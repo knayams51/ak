@@ -1,0 +1,61 @@
+{
+  "id": "x_2127216530840756231",
+  "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
+  "title": "Bihar Winter Session begins today, six key bills on agenda",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-11-30T01:41:57.381Z",
+  "modified_at": "2026-11-30T01:41:57.381Z",
+  "word_count": 328,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2127216530840756231",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2127216530840756231",
+      "original_article_id": "x_2127216530840756231",
+      "published_at": "2026-11-30T01:41:57.381Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2127216530840756231",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-winter-session-begins-today-six-key-bills-on-agenda-756231.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-winter-session-begins-today-six-key-bills-on-agenda-756231.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a7a904c6172bca59f79043f57a10fd7ed4d0f8790fbeb56bd91797896b2f13bf",
+      "last_verified_at": "2026-11-30T07:00:47.293Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

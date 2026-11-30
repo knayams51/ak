@@ -1,0 +1,20 @@
+{
+  "package_name": "feed_run_x_print_20261130_1230",
+  "generated_at": "2026-11-30T07:00:47.294Z",
+  "article_count": 2,
+  "source_type": "x_print_clippings",
+  "articles": [
+    {
+      "id": "x_2127216744108626404",
+      "slug": "lt-gen-rtd-syed-ata-hasnain-bihar-governor-compromise-with-t-626404",
+      "title": "LT GEN (RTD) SYED ATA HASNAIN BIHAR GOVERNOR ‘Compromise with the integrity of an exam a serious breach of public trust’",
+      "sha256": "d503235b83ad253294d281cad2a57c9a4de3ba27732540249d5f04568522b223"
+    },
+    {
+      "id": "x_2127216530840756231",
+      "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
+      "title": "Bihar Winter Session begins today, six key bills on agenda",
+      "sha256": "a7a904c6172bca59f79043f57a10fd7ed4d0f8790fbeb56bd91797896b2f13bf"
+    }
+  ]
+}

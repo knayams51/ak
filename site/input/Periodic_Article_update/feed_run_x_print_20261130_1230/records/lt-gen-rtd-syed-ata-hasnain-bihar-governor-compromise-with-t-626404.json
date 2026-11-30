@@ -1,0 +1,61 @@
+{
+  "id": "x_2127216744108626404",
+  "slug": "lt-gen-rtd-syed-ata-hasnain-bihar-governor-compromise-with-t-626404",
+  "title": "LT GEN (RTD) SYED ATA HASNAIN BIHAR GOVERNOR ‘Compromise with the integrity of an exam a serious breach of public trust’",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-11-30T01:42:48.228Z",
+  "modified_at": "2026-11-30T01:42:48.228Z",
+  "word_count": 811,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2127216744108626404",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2127216744108626404",
+      "original_article_id": "x_2127216744108626404",
+      "published_at": "2026-11-30T01:42:48.228Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2127216744108626404",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/lt-gen-rtd-syed-ata-hasnain-bihar-governor-compromise-with-t-626404.jpg",
+      "clipping_asset_path": "documents/clippings/lt-gen-rtd-syed-ata-hasnain-bihar-governor-compromise-with-t-626404.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d503235b83ad253294d281cad2a57c9a4de3ba27732540249d5f04568522b223",
+      "last_verified_at": "2026-11-30T07:00:47.290Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
