@@ -14,8 +14,13 @@ const formattedDate = new Date(article.published_at).toLocaleDateString('en-IN',
     <div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap;">
       <TaxonomyBadge topic={article.topic} size="small" />
       {article.is_print_exclusive && (
-        <span style="font-size: 0.7rem; font-weight: 700; background: #fee2e2; color: #991b1b; padding: 0.15rem 0.45rem; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.2rem;" title="Print Broadsheet Exclusive (Archived from physical newspaper scan via X)">
+        <span class="print-exclusive-badge" title="Print Broadsheet Exclusive (Archived from physical newspaper scan via X)">
           📰 Print Exclusive
+        </span>
+      )}
+      {article.is_author_blog && (
+        <span class="author-blog-badge" title="Original Essay & Commentary authored directly by Arun Kumar">
+          ✍️ Author's Blog
         </span>
       )}
     </div>
@@ -37,7 +42,45 @@ const formattedDate = new Date(article.published_at).toLocaleDateString('en-IN',
   <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--border-light); padding-top: 0.75rem; margin-top: auto;">
     <span style="font-weight: 600;">By {article.byline} ({article.dateline})</span>
     <a href={`/articles/${article.slug}`} style="font-weight: 600; color: var(--accent-color); text-decoration: none;">
-      Read dispatch →
+      {article.is_author_blog ? 'Read blog post →' : 'Read dispatch →'}
     </a>
   </div>
 </article>
+
+<style>
+  .print-exclusive-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+  }
+
+  :global([data-theme="dark"]) .print-exclusive-badge {
+    background: rgba(239, 68, 68, 0.18);
+    color: #fca5a5;
+  }
+
+  .author-blog-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: #f0fdfa;
+    color: #115e59;
+    border: 1px solid #5eead4;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+  }
+
+  :global([data-theme="dark"]) .author-blog-badge {
+    background: rgba(20, 184, 166, 0.16);
+    color: #5eead4;
+    border-color: rgba(94, 234, 212, 0.4);
+  }
+</style>

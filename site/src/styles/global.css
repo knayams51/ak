@@ -129,6 +129,70 @@ h1, h2, h3, h4, .serif-font {
   margin-bottom: 1.5rem;
 }
 
+.article-body h2 {
+  font-size: 1.55rem;
+  line-height: 1.3;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+}
+
+.article-body h3 {
+  font-size: 1.28rem;
+  line-height: 1.35;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.article-body h4 {
+  font-size: 1.12rem;
+  line-height: 1.4;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.article-body ul,
+.article-body ol {
+  margin: 0 0 1.5rem 1.5rem;
+  padding-left: 0.5rem;
+}
+
+.article-body li {
+  margin-bottom: 0.55rem;
+  line-height: 1.75;
+}
+
+.article-body blockquote {
+  margin: 1.5rem 0;
+  padding: 0.85rem 1.25rem;
+  border-left: 4px solid var(--accent-color);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-style: italic;
+  border-radius: 0 6px 6px 0;
+}
+
+.article-body .blog-figure {
+  margin: 1.75rem 0;
+  text-align: center;
+}
+
+.article-body .blog-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.article-body .blog-figure figcaption {
+  margin-top: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
 /* Card Styling */
 .card {
   background-color: var(--bg-card);

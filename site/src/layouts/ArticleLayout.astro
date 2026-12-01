@@ -6,6 +6,7 @@ import AuthorPortrait from '../components/AuthorPortrait.astro';
 import authorConfig from '../config/author.config.json';
 import siteConfig from '../config/site.config.json';
 import BroadsheetViewer from '../components/BroadsheetViewer.astro';
+import ProvenanceBar from '../components/ProvenanceBar.astro';
 
 const { article, related = [] } = Astro.props;
 
@@ -13,6 +14,12 @@ const provenance = article.provenance || {};
 const primarySource = provenance.primary_source;
 const archivalSource = provenance.archival_source;
 const docProvenance = provenance.document_provenance;
+const isAuthorBlog = Boolean(
+  article.is_author_blog ||
+  article.content_type === 'author_blog' ||
+  primarySource?.is_author_blog ||
+  primarySource?.publication === "Author's Blog"
+);
 
 const formattedDate = new Date(article.published_at).toLocaleDateString('en-IN', {
   weekday: 'long',
@@ -23,14 +30,14 @@ const formattedDate = new Date(article.published_at).toLocaleDateString('en-IN',
 
 const newsArticleSchema = {
   "@context": "https://schema.org",
-  "@type": "NewsArticle",
+  "@type": isAuthorBlog ? "BlogPosting" : "NewsArticle",
   "headline": article.title,
   "description": article.summary,
   "datePublished": article.published_at,
   "dateModified": article.modified_at || article.published_at,
   "author": {
     "@type": "Person",
-    "name": "Arun Kumar",
+    "name": article.byline || "Arun Kumar",
     "jobTitle": "Associate Editor",
     "sameAs": [
       authorConfig.social_links.twitter?.url,
@@ -39,11 +46,16 @@ const newsArticleSchema = {
       authorConfig.social_links.hindustantimes?.url
     ].filter(Boolean)
   },
-  "publisher": {
-    "@type": "NewsMediaOrganization",
-    "name": "Hindustan Times",
-    "url": "https://www.hindustantimes.com"
-  },
+  "publisher": isAuthorBlog
+    ? {
+        "@type": "Person",
+        "name": article.byline || "Arun Kumar"
+      }
+    : {
+        "@type": "NewsMediaOrganization",
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com"
+      },
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": Astro.url.href
@@ -54,7 +66,7 @@ const newsArticleSchema = {
 ---
 
 <BaseLayout
-  title={`${article.title} | Arun Kumar (Hindustan Times)`}
+  title={isAuthorBlog ? `${article.title} | Arun Kumar — Author's Blog` : `${article.title} | Arun Kumar (Hindustan Times)`}
   description={article.summary}
   canonicalUrl={Astro.url.href}
   ogImage={docProvenance?.clipping_public_url || siteConfig.default_og_image}
@@ -69,6 +81,11 @@ const newsArticleSchema = {
         {/* Breadcrumbs & Beat Tag */}
         <div class="breadcrumbs-row">
           <TaxonomyBadge topic={article.topic} />
+          {isAuthorBlog && (
+            <span class="author-blog-crumb" title="Original Essay & Commentary authored directly by Arun Kumar">
+              ✍️ Author's Blog
+            </span>
+          )}
           {article.subtopic && (
             <a 
               href={`/topics/${article.topic?.slug || article.topic?.id}?subtopic=${article.subtopic.slug || article.subtopic.id}`}
@@ -99,60 +116,70 @@ const newsArticleSchema = {
               By <a href="/about" style="color: inherit; text-decoration: none;">{article.byline}</a>
             </div>
             <div class="byline-details">
-              <span>Associate Editor,</span>
-              {primarySource?.canonical_url ? (
-                <a 
-                  href={primarySource.canonical_url} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  class="source-link"
-                  title="View original publication on Hindustan Times"
-                >
-                  Hindustan Times ({article.dateline || 'Patna'}) ↗
-                </a>
+              {isAuthorBlog ? (
+                <>
+                  <span style="font-weight: 700; color: #115e59;" class="author-own-blog-label">Author's Own Blog</span>
+                  <span class="meta-sep">•</span>
+                  <span>{primarySource?.edition || 'Original Essay / Commentary'} ({article.dateline || 'Patna'})</span>
+                </>
               ) : (
-                <span style="font-weight: 600;">Hindustan Times ({article.dateline || 'Patna'})</span>
-              )}
-              {archivalSource?.wayback_url && (
                 <>
-                  <span class="meta-sep">•</span>
-                  <a 
-                    href={archivalSource.wayback_url} 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="wayback-link"
-                    title="Permanent snapshot on Internet Archive Wayback Machine"
-                  >
-                    Wayback Preserved ↗
-                  </a>
-                </>
-              )}
-              {docProvenance?.has_pdf_scan && (
-                <>
-                  <span class="meta-sep">•</span>
-                  <a 
-                    href={docProvenance.pdf_public_url} 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="pdf-link"
-                  >
-                    PDF Scan ↗
-                  </a>
-                </>
-              )}
-              {docProvenance?.clipping_public_url && (
-                <>
-                  <span class="meta-sep">•</span>
-                  <a 
-                    href={docProvenance.clipping_public_url} 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="clipping-link"
-                    style="color: var(--accent-color); font-weight: 700;"
-                    title="View original print newspaper broadsheet scan"
-                  >
-                    📰 Print Clipping ↗
-                  </a>
+                  <span>Associate Editor,</span>
+                  {primarySource?.canonical_url ? (
+                    <a 
+                      href={primarySource.canonical_url} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      class="source-link"
+                      title="View original publication on Hindustan Times"
+                    >
+                      Hindustan Times ({article.dateline || 'Patna'}) ↗
+                    </a>
+                  ) : (
+                    <span style="font-weight: 600;">Hindustan Times ({article.dateline || 'Patna'})</span>
+                  )}
+                  {archivalSource?.wayback_url && (
+                    <>
+                      <span class="meta-sep">•</span>
+                      <a 
+                        href={archivalSource.wayback_url} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="wayback-link"
+                        title="Permanent snapshot on Internet Archive Wayback Machine"
+                      >
+                        Wayback Preserved ↗
+                      </a>
+                    </>
+                  )}
+                  {docProvenance?.has_pdf_scan && (
+                    <>
+                      <span class="meta-sep">•</span>
+                      <a 
+                        href={docProvenance.pdf_public_url} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="pdf-link"
+                      >
+                        PDF Scan ↗
+                      </a>
+                    </>
+                  )}
+                  {docProvenance?.clipping_public_url && (
+                    <>
+                      <span class="meta-sep">•</span>
+                      <a 
+                        href={docProvenance.clipping_public_url} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="clipping-link"
+                        style="color: var(--accent-color); font-weight: 700;"
+                        title="View original print newspaper broadsheet scan"
+                      >
+                        📰 Print Clipping ↗
+                      </a>
+                    </>
+                  )}
                 </>
               )}
             </div>
@@ -164,6 +191,10 @@ const newsArticleSchema = {
             <div class="read-stats">{article.reading_time_minutes || 2} min read • {article.word_count || 400} words</div>
           </div>
         </div>
+
+        {isAuthorBlog && (
+          <ProvenanceBar provenance={provenance} isAuthorBlog={true} title={article.title} />
+        )}
 
         {/* Print Broadsheet Hero Viewer & Accessible Transcript */}
         {docProvenance?.clipping_public_url && (
@@ -313,6 +344,31 @@ const newsArticleSchema = {
   .subtopic-breadcrumb:hover {
     color: var(--accent-color) !important;
     text-decoration: underline !important;
+  }
+
+  .author-blog-crumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    border-radius: 9999px;
+    background: #f0fdfa;
+    color: #115e59;
+    border: 1px solid #5eead4;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  :global([data-theme="dark"]) .author-blog-crumb {
+    background: rgba(20, 184, 166, 0.16);
+    color: #5eead4;
+    border-color: rgba(94, 234, 212, 0.4);
+  }
+
+  :global([data-theme="dark"]) .author-own-blog-label {
+    color: #5eead4 !important;
   }
 
   .article-headline {

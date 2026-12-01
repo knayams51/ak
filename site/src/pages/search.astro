@@ -15,7 +15,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         Search Living Archive
       </h1>
       <p style="font-size: 1.1rem; color: var(--text-secondary);">
-        Search across Arun Kumar's active ongoing and historical Bihar journalistic dispatches by headlines, government policies, legal rulings, and political keywords.
+        Search across Arun Kumar's active ongoing and historical Bihar journalistic dispatches and Author's Blog essays by headlines, government policies, legal rulings, and political keywords.
       </p>
 
       {/* Search Input Box */}
@@ -27,6 +27,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           style="width: 100%; padding: 0.85rem 1.25rem; font-size: 1.1rem; border-radius: 8px; border: 2px solid var(--border-color); background-color: var(--bg-surface); color: var(--text-primary); outline: none;"
           autofocus
         />
+      </div>
+
+      {/* Content Type Quick Filter */}
+      <div id="searchTypeFilters" style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; margin-top: 1rem;">
+        <button type="button" class="search-filter-pill active" data-type="all">All</button>
+        <button type="button" class="search-filter-pill" data-type="author_blog">✍️ Author's Blog</button>
+        <button type="button" class="search-filter-pill" data-type="print_exclusive">📰 Print Exclusive</button>
       </div>
     </div>
 
@@ -40,33 +47,110 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </div>
 
+  <style>
+    .search-filter-pill {
+      padding: 0.25rem 0.7rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .search-filter-pill:hover {
+      border-color: var(--accent-color);
+      color: var(--accent-color);
+    }
+
+    .search-filter-pill.active {
+      background-color: var(--accent-color);
+      border-color: var(--accent-color);
+      color: #ffffff;
+    }
+
+    :global(.search-blog-badge) {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: #f0fdfa;
+      color: #115e59;
+      border: 1px solid #5eead4;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+    }
+
+    :global([data-theme="dark"] .search-blog-badge) {
+      background: rgba(20, 184, 166, 0.16);
+      color: #5eead4;
+      border-color: rgba(94, 234, 212, 0.4);
+    }
+
+    :global(.search-print-badge) {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+    }
+
+    :global([data-theme="dark"] .search-print-badge) {
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+    }
+  </style>
+
   <script>
     let searchIndex: any[] = [];
+    let activeType = 'all';
     const searchInput = document.getElementById('searchInput') as HTMLInputElement;
     const searchMeta = document.getElementById('searchMeta') as HTMLElement;
     const resultsContainer = document.getElementById('resultsContainer') as HTMLElement;
+    const filterButtons = document.querySelectorAll('#searchTypeFilters .search-filter-pill');
+
+    function applySearch() {
+      const q = (searchInput?.value || '').toLowerCase().trim();
+      const filtered = searchIndex.filter(item => {
+        if (activeType === 'author_blog' && !item.is_author_blog) return false;
+        if (activeType === 'print_exclusive' && !item.is_print_exclusive) return false;
+        if (!q) return true;
+        const badgeText = item.is_author_blog ? "author's blog author blog" : (item.is_print_exclusive ? 'print exclusive' : '');
+        const combined = `${item.title} ${item.summary} ${item.topic} ${item.subtopic} ${(item.tags || []).join(' ')} ${item.dateline} ${badgeText}`.toLowerCase();
+        return combined.includes(q);
+      });
+
+      if (q) {
+        searchMeta.textContent = `Found ${filtered.length} matching entries for "${searchInput.value.trim()}"`;
+      } else {
+        searchMeta.textContent = `Showing ${filtered.length} of ${searchIndex.length} entries.`;
+      }
+      renderResults(filtered);
+    }
 
     async function loadIndex() {
       try {
         const res = await fetch('/search-index.json');
         searchIndex = await res.json();
 
-        // Check for URL query parameter
         const urlParams = new URLSearchParams(window.location.search);
         const initialQ = urlParams.get('q');
+        const initialType = urlParams.get('type');
+        if (initialType && ['all', 'author_blog', 'print_exclusive'].includes(initialType)) {
+          activeType = initialType;
+          filterButtons.forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-type') === activeType));
+        }
         if (initialQ && searchInput) {
           searchInput.value = initialQ;
-          const q = initialQ.toLowerCase().trim();
-          const filtered = searchIndex.filter(item => {
-            const combined = `${item.title} ${item.summary} ${item.topic} ${item.subtopic} ${(item.tags || []).join(' ')} ${item.dateline}`.toLowerCase();
-            return combined.includes(q);
-          });
-          searchMeta.textContent = `Found ${filtered.length} matching dispatches for "${initialQ}"`;
-          renderResults(filtered);
-        } else {
-          searchMeta.textContent = `Showing ${searchIndex.length} dispatches. Start typing to search.`;
-          renderResults(searchIndex);
         }
+        applySearch();
       } catch (err) {
         searchMeta.textContent = 'Failed to load search index.';
       }
@@ -89,10 +173,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           day: 'numeric'
         });
 
+        const blogBadge = item.is_author_blog
+          ? `<span class="search-blog-badge">✍️ Author's Blog</span>`
+          : '';
+        const printBadge = item.is_print_exclusive
+          ? `<span class="search-print-badge">📰 Print Exclusive</span>`
+          : '';
+
         return `
           <article class="card" style="padding: 1.25rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.4rem; flex-wrap: wrap;">
-              <span style="font-weight: 700; color: var(--accent-color); text-transform: uppercase;">${item.topic || 'Bihar News'}</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.4rem; flex-wrap: wrap; gap: 0.4rem;">
+              <div style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;">
+                <span style="font-weight: 700; color: var(--accent-color); text-transform: uppercase;">${item.topic || 'Bihar News'}</span>
+                ${printBadge}
+                ${blogBadge}
+              </div>
               <span>${dateStr} • ${item.word_count || 500} words</span>
             </div>
             <h3 style="font-size: 1.25rem; line-height: 1.35; margin-bottom: 0.5rem;">
@@ -105,28 +200,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             </p>
             <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; border-top: 1px solid var(--border-light); padding-top: 0.5rem;">
               <span style="color: var(--text-muted);">By ${item.byline || 'Arun Kumar'} (${item.dateline || 'Patna'})</span>
-              <a href="/articles/${item.slug}" style="font-weight: 600; color: var(--accent-color); text-decoration: none;">Read dispatch →</a>
+              <a href="/articles/${item.slug}" style="font-weight: 600; color: var(--accent-color); text-decoration: none;">${item.is_author_blog ? 'Read blog post →' : 'Read dispatch →'}</a>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    searchInput?.addEventListener('input', (e) => {
-      const q = (e.target as HTMLInputElement).value.toLowerCase().trim();
-      if (!q) {
-        searchMeta.textContent = `Showing all ${searchIndex.length} dispatches.`;
-        renderResults(searchIndex);
-        return;
-      }
-
-      const filtered = searchIndex.filter(item => {
-        const combined = `${item.title} ${item.summary} ${item.topic} ${item.subtopic} ${(item.tags || []).join(' ')} ${item.dateline}`.toLowerCase();
-        return combined.includes(q);
+    searchInput?.addEventListener('input', applySearch);
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeType = btn.getAttribute('data-type') || 'all';
+        filterButtons.forEach(b => b.classList.toggle('active', b === btn));
+        applySearch();
       });
-
-      searchMeta.textContent = `Found ${filtered.length} matching dispatches for "${q}"`;
-      renderResults(filtered);
     });
 
     loadIndex();

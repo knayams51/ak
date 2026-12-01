@@ -63,6 +63,11 @@ if (fs.existsSync(inputDir)) {
         }
 
         record.body_markdown = contentMd;
+        record.is_author_blog = Boolean(
+          record.is_author_blog ||
+          record.content_type === 'author_blog' ||
+          record.provenance?.primary_source?.publication === "Author's Blog"
+        );
 
         if (!seenSlugs.has(record.slug)) {
           seenSlugs.add(record.slug);
@@ -98,7 +103,11 @@ const searchIndex = allArticles.map(a => ({
   topic_slug: a.topic ? a.topic.slug : '',
   subtopic: a.subtopic ? a.subtopic.title : '',
   tags: a.tags || [],
-  word_count: a.word_count
+  word_count: a.word_count,
+  reading_time_minutes: a.reading_time_minutes || 2,
+  is_author_blog: Boolean(a.is_author_blog),
+  is_print_exclusive: Boolean(a.is_print_exclusive),
+  content_type: a.content_type || (a.is_author_blog ? 'author_blog' : (a.is_print_exclusive ? 'print_exclusive' : 'ht_dispatch'))
 }));
 
 const searchIndexPath = path.join(publicDir, 'search-index.json');

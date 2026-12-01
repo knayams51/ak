@@ -1,53 +1,67 @@
 ---
-const { provenance, title = "Article" } = Astro.props;
-if (!provenance) return null;
+const { provenance, title = "Article", isAuthorBlog = false } = Astro.props;
+if (!provenance && !isAuthorBlog) return null;
 
-const { primary_source, archival_source, document_provenance } = provenance;
+const { primary_source, archival_source, document_provenance } = provenance || {};
+const authorBlog = Boolean(
+  isAuthorBlog ||
+  primary_source?.is_author_blog ||
+  primary_source?.publication === "Author's Blog"
+);
 ---
 
 <div class="provenance-action-bar" aria-label="Article source and archival records">
   <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
-    {primary_source?.canonical_url ? (
-      <a 
-        href={primary_source.canonical_url} 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="provenance-pill tag-ht" 
-        title="View original publication on Hindustan Times"
-      >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        Hindustan Times ({primary_source?.dateline || 'Patna'}) ↗
-      </a>
-    ) : (
-      <span class="provenance-pill tag-ht">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        Hindustan Times ({primary_source?.dateline || 'Patna'})
+    {authorBlog ? (
+      <span class="provenance-pill tag-author-blog" title="Original essay or commentary authored directly by Arun Kumar">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        Author's Own Blog — {primary_source?.edition || 'Original Essay / Commentary'} ({primary_source?.dateline || 'Patna'})
       </span>
-    )}
+    ) : (
+      <>
+        {primary_source?.canonical_url ? (
+          <a 
+            href={primary_source.canonical_url} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="provenance-pill tag-ht" 
+            title="View original publication on Hindustan Times"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            Hindustan Times ({primary_source?.dateline || 'Patna'}) ↗
+          </a>
+        ) : (
+          <span class="provenance-pill tag-ht">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            Hindustan Times ({primary_source?.dateline || 'Patna'})
+          </span>
+        )}
 
-    {archival_source?.wayback_url && (
-      <a 
-        href={archival_source.wayback_url} 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="provenance-pill tag-wayback" 
-        title="Permanent snapshot on Internet Archive Wayback Machine"
-      >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Wayback Preserved ↗
-      </a>
-    )}
+        {archival_source?.wayback_url && (
+          <a 
+            href={archival_source.wayback_url} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="provenance-pill tag-wayback" 
+            title="Permanent snapshot on Internet Archive Wayback Machine"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Wayback Preserved ↗
+          </a>
+        )}
 
-    {document_provenance?.has_pdf_scan && (
-      <a 
-        href={document_provenance.pdf_public_url} 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="provenance-pill tag-pdf"
-      >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-        Print PDF Scan ↗
-      </a>
+        {document_provenance?.has_pdf_scan && (
+          <a 
+            href={document_provenance.pdf_public_url} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="provenance-pill tag-pdf"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Print PDF Scan ↗
+          </a>
+        )}
+      </>
     )}
   </div>
 </div>
@@ -113,5 +127,17 @@ const { primary_source, archival_source, document_provenance } = provenance;
     background-color: #3b0764;
     color: #d8b4fe !important;
     border-color: #6b21a8;
+  }
+
+  .tag-author-blog {
+    background-color: #f0fdfa;
+    color: #115e59 !important;
+    border: 1px solid #5eead4;
+  }
+
+  :global([data-theme="dark"]) .tag-author-blog {
+    background-color: rgba(20, 184, 166, 0.16);
+    color: #5eead4 !important;
+    border-color: rgba(94, 234, 212, 0.4);
   }
 </style>

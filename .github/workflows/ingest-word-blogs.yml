@@ -1,0 +1,82 @@
+name: Arun Kumar Living Archive — Word (.docx) Blog Ingestion
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'site/input/word_blogs/*.docx'
+  workflow_dispatch:
+
+concurrency:
+  group: word-blog-ingestion
+  cancel-in-progress: false
+
+jobs:
+  ingest-word-blogs:
+    name: Ingest Word Blogs & Rebuild Archive
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: ⚙️ Setup Node.js (v20)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: 📦 Install Dependencies
+        run: |
+          npm install
+          npm --prefix site install
+
+      - name: 📝 Run Word (.docx) Blog Ingestion Port
+        run: |
+          node pipeline/ingest-word-blogs.js
+
+      - name: 🏗️ Build & Validate Site (Data, Related, Sitemap, RSS, SHA-256, Astro)
+        run: |
+          npm run build --prefix site
+
+      - name: 🔍 Detect Repository Changes
+        id: change_check
+        run: |
+          git status --porcelain
+          if [ -n "$(git status --porcelain site/input/Periodic_Article_update site/input/word_blogs site/src/data site/public)" ]; then
+            echo "has_changes=true" >> $GITHUB_OUTPUT
+            echo "✅ Changes detected from Word blog ingestion."
+          else
+            echo "has_changes=false" >> $GITHUB_OUTPUT
+            echo "ℹ️ No new Word blog changes to commit."
+          fi
+
+      - name: 🚀 Commit & Push Updates to Main
+        if: steps.change_check.outputs.has_changes == 'true'
+        run: |
+          git config user.name "Arun Kumar Living Archive Bot"
+          git config user.email "archive-bot@ak-89y.pages.dev"
+
+          git add -A site/input/Periodic_Article_update/ site/input/word_blogs/ site/src/data/ site/public/
+          git checkout -- .
+
+          DATE_STR=$(date -u +'%Y-%m-%d %H:%M UTC')
+          if git commit -m "chore(blog): ingest Word blog post(s) & rebuild archive [$DATE_STR]"; then
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "ℹ️ No staged changes to commit."
+          fi
+
+      - name: 📋 Post GitHub Step Summary
+        if: always()
+        run: |
+          echo "### ✍️ Word Blog Ingestion Run Complete" >> $GITHUB_STEP_SUMMARY
+          echo "- Trigger: \`${{ github.event_name }}\`" >> $GITHUB_STEP_SUMMARY
+          echo "- Changes committed: \`${{ steps.change_check.outputs.has_changes || 'false' }}\`" >> $GITHUB_STEP_SUMMARY

@@ -13,21 +13,86 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const related = (relatedContent as Record<string, any>)[article.slug] || [];
 
-// Render paragraphs
+function escapeHtml(text: string): string {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatInline(text: string): string {
+  let escaped = escapeHtml(text);
+  escaped = escaped.replace(
+    /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+    '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+  );
+  escaped = escaped
+    .replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, '<em>$1</em>');
+  return escaped;
+}
+
+function renderMarkdownBlock(block: string): string {
+  const trimmed = block.trim();
+  if (!trimmed) return '';
+
+  // Image block: ![alt](src)
+  const imgMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+  if (imgMatch) {
+    const altText = imgMatch[1].trim();
+    const src = escapeHtml(imgMatch[2].trim());
+    const escapedAlt = escapeHtml(altText || article.title);
+    const showCaption = Boolean(altText && !/^image-\d+$/i.test(altText) && !/^Figure \d+$/i.test(altText));
+    return `<figure class="blog-figure"><img src="${src}" alt="${escapedAlt}" loading="lazy" />${showCaption ? `<figcaption>${escapeHtml(altText)}</figcaption>` : ''}</figure>`;
+  }
+
+  // Headings (##, ###, ####)
+  if (trimmed.startsWith('#### ')) {
+    return `<h4>${formatInline(trimmed.slice(5).trim())}</h4>`;
+  }
+  if (trimmed.startsWith('### ')) {
+    return `<h3>${formatInline(trimmed.slice(4).trim())}</h3>`;
+  }
+  if (trimmed.startsWith('## ')) {
+    return `<h2>${formatInline(trimmed.slice(3).trim())}</h2>`;
+  }
+
+  const lines = trimmed.split('\n').map(l => l.trim()).filter(Boolean);
+
+  // Unordered list
+  if (lines.length > 0 && lines.every(l => /^[-*]\s+/.test(l))) {
+    const items = lines.map(l => `<li>${formatInline(l.replace(/^[-*]\s+/, ''))}</li>`).join('');
+    return `<ul>${items}</ul>`;
+  }
+
+  // Ordered list
+  if (lines.length > 0 && lines.every(l => /^\d+\.\s+/.test(l))) {
+    const items = lines.map(l => `<li>${formatInline(l.replace(/^\d+\.\s+/, ''))}</li>`).join('');
+    return `<ol>${items}</ol>`;
+  }
+
+  // Blockquote
+  if (lines.length > 0 && lines.every(l => /^>\s?/.test(l))) {
+    const content = lines.map(l => formatInline(l.replace(/^>\s?/, ''))).join('<br />');
+    return `<blockquote>${content}</blockquote>`;
+  }
+
+  // Standard paragraph
+  return `<p>${formatInline(trimmed).replace(/\n/g, '<br />')}</p>`;
+}
+
 const cleanBody = article.body_markdown
   ? article.body_markdown.replace(/\r\n/g, '\n').replace(/^#\s+[^\n]+\n+/, '')
   : (article.summary || '');
 
-const paragraphs = cleanBody ? cleanBody.split(/\n\s*\n/) : [];
+const blocks = cleanBody ? cleanBody.split(/\n\s*\n/) : [];
+const renderedBlocks = blocks.map(renderMarkdownBlock).filter(Boolean);
 ---
 
 <ArticleLayout article={article} related={related}>
-  {paragraphs.map((p: string) => {
-    const trimmed = p.trim();
-    if (!trimmed) return null;
-    const htmlFormatted = trimmed
-      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-      .replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, '<em>$1</em>');
-    return <p set:html={htmlFormatted} />;
-  })}
+  {renderedBlocks.map((html: string) => (
+    <Fragment set:html={html} />
+  ))}
 </ArticleLayout>
