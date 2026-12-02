@@ -1,0 +1,61 @@
+{
+  "id": "x_2127924821610893461-p1",
+  "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+  "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-02T00:36:27.060Z",
+  "modified_at": "2026-12-02T00:36:27.060Z",
+  "word_count": 225,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BSUSC",
+    "JD(U)",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2127924821610893461",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2127924821610893461",
+      "original_article_id": "x_2127924821610893461-p1",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2127924821610893461",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1.jpg",
+      "clipping_asset_path": "documents/clippings/gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "84c82f74f722353c2edafc88602e0e72e7b929f325ae1780c9dd4c17114f0f77",
+      "last_verified_at": "2026-12-02T01:48:59.222Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

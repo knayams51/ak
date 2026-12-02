@@ -1,0 +1,59 @@
+{
+  "id": "x_2127924502399275370-p1",
+  "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+  "title": "Assembly passes four key bills on 2nd day of session",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-02T00:35:10.954Z",
+  "modified_at": "2026-12-02T00:35:10.954Z",
+  "word_count": 257,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2127924502399275370",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2127924502399275370",
+      "original_article_id": "x_2127924502399275370-p1",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2127924502399275370",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1.jpg",
+      "clipping_asset_path": "documents/clippings/assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a97d75238648fe6f79124dea45ba455687c1f08e2f23030a04364d3261e41e01",
+      "last_verified_at": "2026-12-02T01:48:59.228Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

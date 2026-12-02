@@ -1,4 +1,142 @@
 {
+  "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1": [
+    {
+      "slug": "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533",
+      "title": "RJD seeks Bihar min's House disqualification over 'office of profit'",
+      "published_at": "2026-11-18T12:51:48.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 16
+    },
+    {
+      "slug": "office-of-profit-ministers-asst-professor-role-under-scanner-705172",
+      "title": "Office of profit: Minister’s asst professor role under scanner",
+      "published_at": "2026-11-14T01:11:55.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
+      "slug": "ahead-of-joining-of-asst-profs-fake-teaching-experience-stumps-bbabu-hindustan-t-670972",
+      "title": "Ahead of joining of Asst Profs, fake teaching experience stumps BBABU",
+      "published_at": "2026-04-06T06:41:10.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
+      "slug": "nitish-govt-allocates-highest-ever-60k-cr-for-education-budget-hindustan-times-922195",
+      "title": "Nitish govt allocates highest ever ₹60K-cr for education budget",
+      "published_at": "2026-02-20T03:08:15.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    }
+  ],
+  "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1": [
+    {
+      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
+      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
+      "published_at": "2026-11-28T01:15:55.986Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
+      "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
+      "title": "Samrat-led NDA govt to seek trust vote today",
+      "published_at": "2026-04-23T13:46:01.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
+      "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
+      "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
+      "published_at": "2026-04-19T21:30:15.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
+      "slug": "cm-samrat-to-seek-trust-vote-on-april-24-hindustan-times-149543",
+      "title": "CM Samrat to seek trust vote on April 24",
+      "published_at": "2026-04-18T13:49:09.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    }
+  ],
+  "from-page-1-ihar-bills-tuted-by-the-ministry-of-home-high-ri-275370-p2": [
+    {
+      "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
+      "title": "Bihar Winter Session begins today, six key bills on agenda",
+      "published_at": "2026-11-30T01:41:57.381Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
+      "slug": "6-more-bills-to-be-tabled-in-bihar-house-hindustan-times-890248",
+      "title": "6 more bills to be tabled in Bihar House",
+      "published_at": "2026-02-25T21:48:18.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
+      "slug": "cag-report-for-1st-pandemic-year-flags-bihars-outstanding-debt-hindustan-times-648553",
+      "title": "CAG report for 1st pandemic year flags Bihar's outstanding debt",
+      "published_at": "2022-06-30T15:57:28.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
+      "slug": "centre-approves-rs-3300-cr-for-implementation-of-sarva-shiksha-abhiyaan-in-bihar-3835d2",
+      "title": "Centre approves Rs 3,300-cr for implementation of Sarva Shiksha Abhiyaan in Bihar",
+      "published_at": "2007-05-23T16:06:16.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    }
+  ],
   "lt-gen-rtd-syed-ata-hasnain-bihar-governor-compromise-with-t-626404": [
     {
       "slug": "no-student-will-fail-in-class-10-12-bihar-govt-to-replace-it-with-eligible-for-s-847961",
@@ -47,6 +185,17 @@
   ],
   "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231": [
     {
+      "slug": "from-page-1-ihar-bills-tuted-by-the-ministry-of-home-high-ri-275370-p2",
+      "title": "FROM PAGE 1 IHAR BILLS tuted by the Ministry of Home high-risk inmates, video-confer- approvals online and simpler, reorganisation and electoral eater uniformity and in view Affairs, Government of India encing based legal aid and free —_ with easier rules for building process of municipal bodies, It ‘changing requirements and anc the State Governments have correctional organisations, It homes and using parts of — has made provisions to limit the owing need of shifting focus been requested to amend and also introduces technology- houses for shops or offices after delimitation and restructuring, ‘jail administration from a implement it in accordance based prison management and online approval It amendsthe — during the tenure of the elected arely punitive model to one with the local circumstances tracking mechanisms to moni- Bihar Municipal Act, 2007, and _ bodies and to align the electoral cused on reformation, reha- and requirement,” he added. tor prisoners released on has been passed in the Bihar process in accordance with the litation, security, and hi-tech ‘The minister said that the Bil parole. Legistative Assembly. Itchanges timetable of the general elec- onitoring. provides for transparency and advertisement tax into an — tion. For the smooth conduct of “Many of the provisions pro- discipline in prisons including Bthar Municipal (2nd advertisement fee and sets fines the meetings of the empowered ded under old Acts have biometric — identification, amendment) Bill, 2026 up to 25 lakh for rule violations standing committee and the come unusable and the draft e-prison database, tracking — Introduced by urban develop- or unauthorised ads. board of councillors, the prowi- ‘the Model Prison and Correc- equipment, special provisions ment minister Nitish Mishra, It The Bill also makes necessary —_sion of an alternative authority wral Act, 2023 has been consti- for women, transgender and aims to make house plan reforms in the constitution, has been made to avoid situa- 7 tion when meeting cannot be held for any reason. The District Magistrate has been given the",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "6-more-bills-to-be-tabled-in-bihar-house-hindustan-times-890248",
       "title": "6 more bills to be tabled in Bihar House",
       "published_at": "2026-02-25T21:48:18.000Z",
@@ -78,17 +227,6 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
-    {
-      "slug": "bihar-steps-towards-exam-reforms-842658",
-      "title": "Bihar steps towards exam reforms",
-      "published_at": "2026-09-04T05:14:27.353Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
     }
   ],
   "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688": [
@@ -231,6 +369,17 @@
   ],
   "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1": [
     {
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
       "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
       "title": "Samrat-led NDA govt to seek trust vote today",
       "published_at": "2026-04-23T13:46:01.000Z",
@@ -256,17 +405,6 @@
       "slug": "cm-samrat-to-seek-trust-vote-on-april-24-hindustan-times-149543",
       "title": "CM Samrat to seek trust vote on April 24",
       "published_at": "2026-04-18T13:49:09.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "samrat-choudhary-government-to-seek-trust-vote-in-bihar-assembly-on-april-24-hin-867335",
-      "title": "Samrat Choudhary government to seek trust vote in Bihar Assembly on April 24",
-      "published_at": "2026-04-18T10:41:07.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -921,6 +1059,17 @@
   ],
   "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533": [
     {
+      "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+      "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 16
+    },
+    {
       "slug": "office-of-profit-ministers-asst-professor-role-under-scanner-705172",
       "title": "Office of profit: Minister’s asst professor role under scanner",
       "published_at": "2026-11-14T01:11:55.000Z",
@@ -946,17 +1095,6 @@
       "slug": "nitish-govt-allocates-highest-ever-60k-cr-for-education-budget-hindustan-times-922195",
       "title": "Nitish govt allocates highest ever ₹60K-cr for education budget",
       "published_at": "2026-02-20T03:08:15.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 13
-    },
-    {
-      "slug": "bihar-edu-dept-seeks-clarity-on-ministers-selection-as-asst-prof-india-news-363747",
-      "title": "Bihar edu dept seeks clarity on minister's selection as asst prof",
-      "published_at": "2025-12-29T23:16:06.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -1243,6 +1381,17 @@
   ],
   "office-of-profit-ministers-asst-professor-role-under-scanner-705172": [
     {
+      "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+      "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
       "slug": "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533",
       "title": "RJD seeks Bihar min's House disqualification over 'office of profit'",
       "published_at": "2026-11-18T12:51:48.000Z",
@@ -1268,17 +1417,6 @@
       "slug": "bihar-edu-dept-seeks-clarity-on-ministers-selection-as-asst-prof-india-news-363747",
       "title": "Bihar edu dept seeks clarity on minister's selection as asst prof",
       "published_at": "2025-12-29T23:16:06.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 13
-    },
-    {
-      "slug": "edu-dept-sends-back-bsusc-recommendation-for-ministers-appointment-as-asst-profe-469646",
-      "title": "Edu dept sends back BSUSC 'recommendation' for minister's appointment as Asst Professor",
-      "published_at": "2025-12-29T13:54:29.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -8879,6 +9017,17 @@
   ],
   "6-more-bills-to-be-tabled-in-bihar-house-hindustan-times-890248": [
     {
+      "slug": "from-page-1-ihar-bills-tuted-by-the-ministry-of-home-high-ri-275370-p2",
+      "title": "FROM PAGE 1 IHAR BILLS tuted by the Ministry of Home high-risk inmates, video-confer- approvals online and simpler, reorganisation and electoral eater uniformity and in view Affairs, Government of India encing based legal aid and free —_ with easier rules for building process of municipal bodies, It ‘changing requirements and anc the State Governments have correctional organisations, It homes and using parts of — has made provisions to limit the owing need of shifting focus been requested to amend and also introduces technology- houses for shops or offices after delimitation and restructuring, ‘jail administration from a implement it in accordance based prison management and online approval It amendsthe — during the tenure of the elected arely punitive model to one with the local circumstances tracking mechanisms to moni- Bihar Municipal Act, 2007, and _ bodies and to align the electoral cused on reformation, reha- and requirement,” he added. tor prisoners released on has been passed in the Bihar process in accordance with the litation, security, and hi-tech ‘The minister said that the Bil parole. Legistative Assembly. Itchanges timetable of the general elec- onitoring. provides for transparency and advertisement tax into an — tion. For the smooth conduct of “Many of the provisions pro- discipline in prisons including Bthar Municipal (2nd advertisement fee and sets fines the meetings of the empowered ded under old Acts have biometric — identification, amendment) Bill, 2026 up to 25 lakh for rule violations standing committee and the come unusable and the draft e-prison database, tracking — Introduced by urban develop- or unauthorised ads. board of councillors, the prowi- ‘the Model Prison and Correc- equipment, special provisions ment minister Nitish Mishra, It The Bill also makes necessary —_sion of an alternative authority wral Act, 2023 has been consti- for women, transgender and aims to make house plan reforms in the constitution, has been made to avoid situa- 7 tion when meeting cannot be held for any reason. The District Magistrate has been given the",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
       "title": "Bihar Winter Session begins today, six key bills on agenda",
       "published_at": "2026-11-30T01:41:57.381Z",
@@ -8910,20 +9059,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
+    }
+  ],
+  "bihar-assembly-passes-4-bills-by-voice-vote-within-24-minutes-one-to-replace-188-767302": [
     {
-      "slug": "bihar-steps-towards-exam-reforms-842658",
-      "title": "Bihar steps towards exam reforms",
-      "published_at": "2026-09-04T05:14:27.353Z",
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
-      "score": 14
-    }
-  ],
-  "bihar-assembly-passes-4-bills-by-voice-vote-within-24-minutes-one-to-replace-188-767302": [
+      "score": 13
+    },
     {
       "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
       "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
@@ -8950,17 +9099,6 @@
       "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
       "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
       "published_at": "2026-04-19T21:30:15.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "cm-samrat-to-seek-trust-vote-on-april-24-hindustan-times-149543",
-      "title": "CM Samrat to seek trust vote on April 24",
-      "published_at": "2026-04-18T13:49:09.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9050,9 +9188,9 @@
       "score": 16
     },
     {
-      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
-      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
-      "published_at": "2026-11-28T01:15:55.986Z",
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9201,6 +9339,17 @@
   ],
   "nitish-govt-allocates-highest-ever-60k-cr-for-education-budget-hindustan-times-922195": [
     {
+      "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+      "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
       "slug": "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533",
       "title": "RJD seeks Bihar min's House disqualification over 'office of profit'",
       "published_at": "2026-11-18T12:51:48.000Z",
@@ -9226,17 +9375,6 @@
       "slug": "bpsc-postpones-online-applications-for-tre-4-768537",
       "title": "BPSC postpones online applications for TRE-4",
       "published_at": "2026-09-01T06:30:00.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 13
-    },
-    {
-      "slug": "lathicharge-on-aspirants-protesting-tre-4-delay-in-patna-hindustan-times-845041",
-      "title": "Lathicharge on aspirants protesting TRE-4 delay in Patna",
-      "published_at": "2026-05-08T12:20:44.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -9648,9 +9786,9 @@
       "score": 16
     },
     {
-      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
-      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
-      "published_at": "2026-11-28T01:15:55.986Z",
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9660,6 +9798,17 @@
     }
   ],
   "oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-hindustan-time-333058": [
+    {
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
     {
       "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
       "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
@@ -9686,17 +9835,6 @@
       "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
       "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
       "published_at": "2026-04-19T21:30:15.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "cm-samrat-to-seek-trust-vote-on-april-24-hindustan-times-149543",
-      "title": "CM Samrat to seek trust vote on April 24",
-      "published_at": "2026-04-18T13:49:09.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9994,6 +10132,17 @@
       "score": 16
     },
     {
+      "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+      "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
       "slug": "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533",
       "title": "RJD seeks Bihar min's House disqualification over 'office of profit'",
       "published_at": "2026-11-18T12:51:48.000Z",
@@ -10008,17 +10157,6 @@
       "slug": "office-of-profit-ministers-asst-professor-role-under-scanner-705172",
       "title": "Office of profit: Minister’s asst professor role under scanner",
       "published_at": "2026-11-14T01:11:55.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 13
-    },
-    {
-      "slug": "ahead-of-joining-of-asst-profs-fake-teaching-experience-stumps-bbabu-hindustan-t-670972",
-      "title": "Ahead of joining of Asst Profs, fake teaching experience stumps BBABU",
-      "published_at": "2026-04-06T06:41:10.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -10040,6 +10178,17 @@
       "score": 16
     },
     {
+      "slug": "gautam-krishna-after-sdm-min-rjd-mla-resigns-as-asst-prof-ov-893461-p1",
+      "title": "Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’",
+      "published_at": "2026-12-02T00:36:27.060Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 13
+    },
+    {
       "slug": "rjd-seeks-bihar-mins-house-disqualification-over-office-of-profit-309533",
       "title": "RJD seeks Bihar min's House disqualification over 'office of profit'",
       "published_at": "2026-11-18T12:51:48.000Z",
@@ -10054,17 +10203,6 @@
       "slug": "office-of-profit-ministers-asst-professor-role-under-scanner-705172",
       "title": "Office of profit: Minister’s asst professor role under scanner",
       "published_at": "2026-11-14T01:11:55.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 13
-    },
-    {
-      "slug": "ahead-of-joining-of-asst-profs-fake-teaching-experience-stumps-bbabu-hindustan-t-670972",
-      "title": "Ahead of joining of Asst Profs, fake teaching experience stumps BBABU",
-      "published_at": "2026-04-06T06:41:10.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -11639,6 +11777,17 @@
   ],
   "cag-report-for-1st-pandemic-year-flags-bihars-outstanding-debt-hindustan-times-648553": [
     {
+      "slug": "from-page-1-ihar-bills-tuted-by-the-ministry-of-home-high-ri-275370-p2",
+      "title": "FROM PAGE 1 IHAR BILLS tuted by the Ministry of Home high-risk inmates, video-confer- approvals online and simpler, reorganisation and electoral eater uniformity and in view Affairs, Government of India encing based legal aid and free —_ with easier rules for building process of municipal bodies, It ‘changing requirements and anc the State Governments have correctional organisations, It homes and using parts of — has made provisions to limit the owing need of shifting focus been requested to amend and also introduces technology- houses for shops or offices after delimitation and restructuring, ‘jail administration from a implement it in accordance based prison management and online approval It amendsthe — during the tenure of the elected arely punitive model to one with the local circumstances tracking mechanisms to moni- Bihar Municipal Act, 2007, and _ bodies and to align the electoral cused on reformation, reha- and requirement,” he added. tor prisoners released on has been passed in the Bihar process in accordance with the litation, security, and hi-tech ‘The minister said that the Bil parole. Legistative Assembly. Itchanges timetable of the general elec- onitoring. provides for transparency and advertisement tax into an — tion. For the smooth conduct of “Many of the provisions pro- discipline in prisons including Bthar Municipal (2nd advertisement fee and sets fines the meetings of the empowered ded under old Acts have biometric — identification, amendment) Bill, 2026 up to 25 lakh for rule violations standing committee and the come unusable and the draft e-prison database, tracking — Introduced by urban develop- or unauthorised ads. board of councillors, the prowi- ‘the Model Prison and Correc- equipment, special provisions ment minister Nitish Mishra, It The Bill also makes necessary —_sion of an alternative authority wral Act, 2023 has been consti- for women, transgender and aims to make house plan reforms in the constitution, has been made to avoid situa- 7 tion when meeting cannot be held for any reason. The District Magistrate has been given the",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
       "title": "Bihar Winter Session begins today, six key bills on agenda",
       "published_at": "2026-11-30T01:41:57.381Z",
@@ -11670,17 +11819,6 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
-    {
-      "slug": "bihar-steps-towards-exam-reforms-842658",
-      "title": "Bihar steps towards exam reforms",
-      "published_at": "2026-09-04T05:14:27.353Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
     }
   ],
   "nda-unites-in-house-for-financial-business-but-oppn-continues-boycott-hindustan--598091": [
@@ -12408,9 +12546,9 @@
       "score": 16
     },
     {
-      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
-      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
-      "published_at": "2026-11-28T01:15:55.986Z",
+      "slug": "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1",
+      "title": "Assembly passes four key bills on 2nd day of session",
+      "published_at": "2026-12-02T00:35:10.954Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -15365,6 +15503,17 @@
   ],
   "centre-approves-rs-3300-cr-for-implementation-of-sarva-shiksha-abhiyaan-in-bihar-3835d2": [
     {
+      "slug": "from-page-1-ihar-bills-tuted-by-the-ministry-of-home-high-ri-275370-p2",
+      "title": "FROM PAGE 1 IHAR BILLS tuted by the Ministry of Home high-risk inmates, video-confer- approvals online and simpler, reorganisation and electoral eater uniformity and in view Affairs, Government of India encing based legal aid and free —_ with easier rules for building process of municipal bodies, It ‘changing requirements and anc the State Governments have correctional organisations, It homes and using parts of — has made provisions to limit the owing need of shifting focus been requested to amend and also introduces technology- houses for shops or offices after delimitation and restructuring, ‘jail administration from a implement it in accordance based prison management and online approval It amendsthe — during the tenure of the elected arely punitive model to one with the local circumstances tracking mechanisms to moni- Bihar Municipal Act, 2007, and _ bodies and to align the electoral cused on reformation, reha- and requirement,” he added. tor prisoners released on has been passed in the Bihar process in accordance with the litation, security, and hi-tech ‘The minister said that the Bil parole. Legistative Assembly. Itchanges timetable of the general elec- onitoring. provides for transparency and advertisement tax into an — tion. For the smooth conduct of “Many of the provisions pro- discipline in prisons including Bthar Municipal (2nd advertisement fee and sets fines the meetings of the empowered ded under old Acts have biometric — identification, amendment) Bill, 2026 up to 25 lakh for rule violations standing committee and the come unusable and the draft e-prison database, tracking — Introduced by urban develop- or unauthorised ads. board of councillors, the prowi- ‘the Model Prison and Correc- equipment, special provisions ment minister Nitish Mishra, It The Bill also makes necessary —_sion of an alternative authority wral Act, 2023 has been consti- for women, transgender and aims to make house plan reforms in the constitution, has been made to avoid situa- 7 tion when meeting cannot be held for any reason. The District Magistrate has been given the",
+      "published_at": "2026-12-02T00:35:10.954Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-winter-session-begins-today-six-key-bills-on-agenda-756231",
       "title": "Bihar Winter Session begins today, six key bills on agenda",
       "published_at": "2026-11-30T01:41:57.381Z",
@@ -15396,17 +15545,6 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
-    {
-      "slug": "bihar-steps-towards-exam-reforms-842658",
-      "title": "Bihar steps towards exam reforms",
-      "published_at": "2026-09-04T05:14:27.353Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
     }
   ],
   "bihar-opposes-centres-decision-to-reduce-central-assistance-india-news-ac28e3": [
