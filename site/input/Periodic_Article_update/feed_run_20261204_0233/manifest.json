@@ -1,0 +1,21 @@
+{
+  "package_name": "feed_run_20261204_0233",
+  "generated_at": "2026-12-04T02:33:35.079Z",
+  "article_count": 2,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796300229301",
+      "slug": "lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-s-229301",
+      "title": "Lalu disappointed, will have to act against 3 RJD MPs for cross-voting: Sudhakar Singh",
+      "sha256": "13801aa9b71b30a142843424f9d81a13c991ecace322c52c47a2fb6d419cb8aa"
+    },
+    {
+      "id": "101796286529717",
+      "slug": "delimitation-bill-prashant-kishor-accused-tejashwi-of-secret-deals-with-bjp-asks-529717",
+      "title": "Delimitation bill: Prashant Kishor accused Tejashwi of secret deals with BJP, asks him to join NDA",
+      "sha256": "d2081d70de9e50ec1e190f799bbfb6d03092a0c45c3de40da23cac0dabc99360"
+    }
+  ]
+}

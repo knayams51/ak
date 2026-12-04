@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Lalu disappointed, will have to act against 3 RJD MPs for cross-voting: Sudhakar Singh",
+  "description": "The only option is to suspend them from the party, and that will happen after Lalu Prasad gets a written communication from the Lok Sabha, Singh said",
+  "datePublished": "2026-12-03T12:17:08.000Z",
+  "dateModified": "2026-12-03T12:17:08.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-s-229301"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "wordCount": 502
+}
