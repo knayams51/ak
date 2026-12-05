@@ -1,31 +1,31 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-04  
-**Execution Timestamp**: 2026-12-04T02:34:17.508Z  
-**Duration**: 90 seconds  
-**Archive Total Articles**: **346 articles**
+**Execution Date**: 2026-12-05  
+**Execution Timestamp**: 2026-12-05T09:47:44.400Z  
+**Duration**: 55 seconds  
+**Archive Total Articles**: **349 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 48 |
-| **Already Known / Indexed URLs** | 290 |
+| **Discovered New Candidate URLs** | 46 |
+| **Already Known / Indexed URLs** | 291 |
 | **Candidate URLs Crawled** | 25 |
 | **Accepted Arun Kumar Articles** | **2** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
 | **Filtered Out (Namesakes / Non-Patna)** | 23 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261204_0233` |
+| **New Package Created** | `feed_run_20261205_0947` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [Lalu disappointed, will have to act against 3 RJD MPs for cross-voting: Sudhakar Singh](https://www.hindustantimes.com/india-news/lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-singh-101796300229301.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `d0e850df2b...`*
-- **[ACCEPTED]** [Delimitation bill: Prashant Kishor accused Tejashwi of secret deals with BJP, asks him to join NDA](https://www.hindustantimes.com/india-news/delimitation-bill-prashant-kishor-accused-tejashwi-of-secret-deals-with-bjp-asks-him-to-join-nda-101796286529717.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `95e863e9c2...`*
+- **[ACCEPTED]** [RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha](https://www.hindustantimes.com/cities/patna-news/rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-101796377253312.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `bde7a1f43d...`*
+- **[ACCEPTED]** [Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders](https://www.hindustantimes.com/india-news/lalu-prasad-upset-over-cross-voting-by-3-rjd-mps-including-daughter-misha-bharti-on-delimitation-party-leaders-101796274738631.html)  
+  *Dateline:  | Byline: Anirban Guha Roy, Arun Kumar | SHA-256: `2ad961afbf...`*
 
 ---
 

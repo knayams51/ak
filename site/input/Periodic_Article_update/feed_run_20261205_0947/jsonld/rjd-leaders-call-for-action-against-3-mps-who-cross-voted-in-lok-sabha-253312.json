@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
+  "description": "Senior RJD leader Md Ali Ashraf Fatmi said there could be nothing worse than 3 RJD MPs cross voting, adding that it would weaken the fight for social justice and secularism.",
+  "datePublished": "2026-12-04T09:40:52.000Z",
+  "dateModified": "2026-12-04T09:40:52.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "wordCount": 514
+}

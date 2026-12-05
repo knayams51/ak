@@ -1,0 +1,21 @@
+{
+  "package_name": "feed_run_20261205_0947",
+  "generated_at": "2026-12-05T09:47:38.818Z",
+  "article_count": 2,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796377253312",
+      "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
+      "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
+      "sha256": "7602af8e960174c38c26cd2a64cb503f9c8feaa61b7c3938af37416d5d9e3b04"
+    },
+    {
+      "id": "101796274738631",
+      "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
+      "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
+      "sha256": "a0cae0e31acdd47e879959d1ceb17741a42998e8ece8133f7a199b3536fb6fdc"
+    }
+  ]
+}

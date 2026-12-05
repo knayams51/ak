@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
+  "description": "\"There is going to be some action as the cross-voting by the MPs has embarrassed the party,\" a RJD leader said.",
+  "datePublished": "2026-12-03T05:16:51.000Z",
+  "dateModified": "2026-12-04T03:45:52.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "wordCount": 532
+}
