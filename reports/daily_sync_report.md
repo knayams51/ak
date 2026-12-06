@@ -1,8 +1,8 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-05  
-**Execution Timestamp**: 2026-12-05T09:47:44.400Z  
-**Duration**: 55 seconds  
+**Execution Date**: 2026-12-06  
+**Execution Timestamp**: 2026-12-06T09:29:59.868Z  
+**Duration**: 59 seconds  
 **Archive Total Articles**: **349 articles**
 
 ---
@@ -10,22 +10,19 @@
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 46 |
-| **Already Known / Indexed URLs** | 291 |
+| **Discovered New Candidate URLs** | 32 |
+| **Already Known / Indexed URLs** | 337 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **2** |
+| **Accepted Arun Kumar Articles** | **0** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 23 |
+| **Filtered Out (Namesakes / Non-Patna)** | 25 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261205_0947` |
+| **New Package Created** | `None (Up-to-date)` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha](https://www.hindustantimes.com/cities/patna-news/rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-101796377253312.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `bde7a1f43d...`*
-- **[ACCEPTED]** [Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders](https://www.hindustantimes.com/india-news/lalu-prasad-upset-over-cross-voting-by-3-rjd-mps-including-daughter-misha-bharti-on-delimitation-party-leaders-101796274738631.html)  
-  *Dateline:  | Byline: Anirban Guha Roy, Arun Kumar | SHA-256: `2ad961afbf...`*
+_No new articles discovered in this run. Archive is fully synchronized with Hindustan Times._
 
 ---
 
