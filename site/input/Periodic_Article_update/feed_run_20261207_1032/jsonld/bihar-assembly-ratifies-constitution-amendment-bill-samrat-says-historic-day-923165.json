@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
+  "description": "The constitution amendment bill was one of the three legislation passed by the Lok Sabha on December 1 and the Rajya Sabha on December 3",
+  "datePublished": "2026-12-07T10:22:02.000Z",
+  "dateModified": "2026-12-07T10:22:02.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD"
+  ],
+  "wordCount": 614
+}

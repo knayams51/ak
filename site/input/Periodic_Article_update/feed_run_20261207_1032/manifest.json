@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261207_1032",
+  "generated_at": "2026-12-07T10:32:19.403Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796638923165",
+      "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
+      "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
+      "sha256": "a67766f9d7f24ea489e9fd7ea694e12fdd9597647f2dfa0362019151bc96c12b"
+    }
+  ]
+}
