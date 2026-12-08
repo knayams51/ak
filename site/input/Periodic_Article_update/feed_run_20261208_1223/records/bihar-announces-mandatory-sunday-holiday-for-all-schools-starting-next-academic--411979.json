@@ -1,0 +1,53 @@
+{
+  "id": "101796723411979",
+  "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+  "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+  "summary": "Education minister Mithilesh Tiwari said a break of around an hour will be provided to Muslim teachers for Friday prayers",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-08T09:50:11.000Z",
+  "modified_at": "2026-12-08T09:50:11.000Z",
+  "word_count": 340,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic-session-101796723411979.html",
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic-session-101796723411979.html",
+      "original_article_id": "101796723411979",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "dateline": "Patna"
+    },
+    "archival_source": {
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic-session-101796723411979.html",
+      "wayback_timestamp": null,
+      "archive_status": "pending_snapshot"
+    },
+    "document_provenance": {
+      "has_pdf_scan": false,
+      "pdf_asset_path": null,
+      "pdf_public_url": null
+    },
+    "verification": {
+      "content_sha256": "95a0d22521ae85c510e4da1d20f413aa2e01e94a7825cccbe0e3a87c5dcaa7d6",
+      "last_verified_at": "2026-12-08T12:23:10.802Z",
+      "integrity_status": "tamper_proof"
+    }
+  }
+}

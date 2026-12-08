@@ -1,5 +1,108 @@
 {
+  "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979": [
+    {
+      "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
+      "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
+      "published_at": "2026-11-28T03:01:15.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
+      "slug": "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027",
+      "title": "Bihar notifies Ramdhari Singh Dinkar University in Begusarai, to start next academic session",
+      "published_at": "2026-11-28T02:44:00.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
+      "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
+      "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
+      "published_at": "2026-11-28T01:18:30.949Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
+      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
+      "title": "Bihar minister steps down as asst professor after facing backlash",
+      "published_at": "2026-11-28T01:11:56.257Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    }
+  ],
+  "delimitation-bill-ratified-by-5-states-more-to-follow-670776": [
+    {
+      "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
+      "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
+      "published_at": "2026-12-07T10:22:02.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
+      "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
+      "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
+      "published_at": "2026-04-19T21:30:15.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
+      "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
+      "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
+      "published_at": "2026-12-03T05:16:51.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 17
+    },
+    {
+      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
+      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
+      "published_at": "2026-11-28T01:15:55.986Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    }
+  ],
   "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165": [
+    {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
     {
       "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
       "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
@@ -26,17 +129,6 @@
       "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
       "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
       "published_at": "2026-12-04T09:40:52.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
-    },
-    {
-      "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
-      "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
-      "published_at": "2026-12-04T01:18:34.276Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -369,6 +461,17 @@
   ],
   "assembly-passes-four-key-bills-on-2nd-day-of-session-275370-p1": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
       "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
       "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
       "published_at": "2026-12-07T10:22:02.000Z",
@@ -394,17 +497,6 @@
       "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
       "title": "Samrat-led NDA govt to seek trust vote today",
       "published_at": "2026-04-23T13:46:01.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
-      "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
-      "published_at": "2026-04-19T21:30:15.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -553,6 +645,17 @@
   ],
   "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027",
       "title": "Bihar notifies Ramdhari Singh Dinkar University in Begusarai, to start next academic session",
       "published_at": "2026-11-28T02:44:00.000Z",
@@ -577,17 +680,6 @@
     {
       "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
       "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "caught-in-office-of-profit-row-bihar-min-resigns-as-asst-pro-999656-p1",
-      "title": "Caught in ‘office of profit’ row, Bihar min resigns as asst prof",
       "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
@@ -599,6 +691,17 @@
   ],
   "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -630,20 +733,20 @@
         "title": "Higher Education & Academic Reforms"
       },
       "score": 19
-    },
+    }
+  ],
+  "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1": [
     {
-      "slug": "caught-in-office-of-profit-row-bihar-min-resigns-as-asst-pro-999656-p1",
-      "title": "Caught in ‘office of profit’ row, Bihar min resigns as asst prof",
-      "published_at": "2026-11-28T01:11:56.257Z",
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
         "title": "Higher Education & Academic Reforms"
       },
       "score": 19
-    }
-  ],
-  "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1": [
+    },
     {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
@@ -676,20 +779,20 @@
         "title": "Higher Education & Academic Reforms"
       },
       "score": 19
-    },
-    {
-      "slug": "caught-in-office-of-profit-row-bihar-min-resigns-as-asst-pro-999656-p1",
-      "title": "Caught in ‘office of profit’ row, Bihar min resigns as asst prof",
-      "published_at": "2026-11-28T01:11:56.257Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
     }
   ],
   "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1": [
+    {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
     {
       "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
       "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
@@ -722,20 +825,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 13
-    },
-    {
-      "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
-      "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
-      "published_at": "2026-04-19T21:30:15.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
     }
   ],
   "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2": [
+    {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
     {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
@@ -762,17 +865,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "caught-in-office-of-profit-row-bihar-min-resigns-as-asst-pro-999656-p1",
-      "title": "Caught in ‘office of profit’ row, Bihar min resigns as asst prof",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -783,6 +875,17 @@
   ],
   "caught-in-office-of-profit-row-bihar-min-resigns-as-asst-pro-999656-p1": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -808,17 +911,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -1046,9 +1138,9 @@
       "score": 13
     },
     {
-      "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
-      "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
-      "published_at": "2026-11-28T03:01:15.000Z",
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -1105,6 +1197,17 @@
   ],
   "weatra-sent-convernors-cecretariat-795831": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -1130,17 +1233,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -1979,6 +2071,17 @@
   ],
   "guvs-additional-chief-secy-transferred-amid-vc-appointments--669055-p1": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -2004,17 +2107,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -2853,6 +2945,17 @@
   ],
   "aku-v-c-gets-guvs-show-cause-for-absence-663214": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -2878,17 +2981,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -2991,6 +3083,17 @@
   ],
   "teacher-student-relationship-integral-to-indian-tradition-926159": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -3016,17 +3119,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4049,6 +4141,17 @@
   ],
   "chancellor-curbs-aku-vcs-powers-asked-not-to-leave-hqrs-sans-prior-nod-hindustan-819060": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4074,17 +4177,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4095,6 +4187,17 @@
   ],
   "guv-summons-aku-vcas-probe-panel-prevented-583120": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4120,17 +4223,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4187,6 +4279,17 @@
   ],
   "lok-bhavan-forms-panel-to-rectify-asst-prof-hiring-731762": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4212,17 +4315,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4279,6 +4371,17 @@
   ],
   "iit-bhu-director-amit-patra-gets-additional-charge-of-iit-pa-864682": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4304,17 +4407,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4693,6 +4785,17 @@
   ],
   "guvs-office-to-amend-appointment-statute-for-varsity-registr-699209": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4718,17 +4821,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4750,6 +4842,17 @@
       "score": 13
     },
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 10
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4764,17 +4867,6 @@
       "slug": "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027",
       "title": "Bihar notifies Ramdhari Singh Dinkar University in Begusarai, to start next academic session",
       "published_at": "2026-11-28T02:44:00.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 10
-    },
-    {
-      "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
-      "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
-      "published_at": "2026-11-28T01:18:30.949Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -4923,6 +5015,17 @@
   ],
   "chancellors-secretariat-asks-varsities-to-clear-salarypension-backlogs-by-july-2-616987": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -4948,17 +5051,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5061,6 +5153,17 @@
   ],
   "bihar-lok-bhawan-extends-application-deadline-for-vcs-p-vcs-for-larger-pool-hind-768269": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5086,17 +5189,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5153,6 +5245,17 @@
   ],
   "bihar-misses-july-1-deadline-for-211-new-colleges-hindustan-times-532126": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5178,17 +5281,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5291,6 +5383,17 @@
   ],
   "pm-lauds-nalanda-universitys-initiative-to-protect-ancient-tradition-in-line-wit-547429": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5316,17 +5419,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5337,6 +5429,17 @@
   ],
   "bihar-to-have-new-act-to-govern-state-varsities-hindustan-times-948097": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5362,17 +5465,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5429,6 +5521,17 @@
   ],
   "teachers-shortage-prompts-bihar-govt-to-widen-hiring-ambit-for-degree-colleges-h-499301": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5454,17 +5557,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5889,6 +5981,17 @@
   ],
   "niti-aayog-meet-bihar-cm-seeks-funds-string-of-institutes-from-centre-hindustan--844215": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -5914,17 +6017,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -5981,6 +6073,17 @@
   ],
   "bihar-governor-calls-for-strict-compliance-with-fire-safety-norms-urges-greater--093456": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -6006,17 +6109,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -6325,9 +6417,9 @@
       "score": 13
     },
     {
-      "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
-      "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
-      "published_at": "2026-11-28T03:01:15.000Z",
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -6336,9 +6428,9 @@
       "score": 10
     },
     {
-      "slug": "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027",
-      "title": "Bihar notifies Ramdhari Singh Dinkar University in Begusarai, to start next academic session",
-      "published_at": "2026-11-28T02:44:00.000Z",
+      "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
+      "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
+      "published_at": "2026-11-28T03:01:15.000Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -6441,6 +6533,17 @@
   ],
   "ad-hocism-at-the-top-plagues-bihars-higher-edu-institutions-hindustan-times-951667": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -6466,17 +6569,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -7256,9 +7348,9 @@
       "score": 20
     },
     {
-      "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
-      "title": "Samrat-led NDA govt to seek trust vote today",
-      "published_at": "2026-04-23T13:46:01.000Z",
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -7959,6 +8051,17 @@
   ],
   "nalanda-spirit-of-linking-knowledge-to-well-being-more-relevant-today-president--393335": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -7984,17 +8087,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -8005,6 +8097,17 @@
   ],
   "bihar-show-competence-confident-leadership-guv-to-vcs-hindustan-times-427506": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -8030,17 +8133,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -8925,6 +9017,17 @@
   ],
   "holi-over-eid-nears-but-pension-blues-for-bihar-varsity-staff-continue-hindustan-614295": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -8950,17 +9053,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -9385,6 +9477,17 @@
   ],
   "bihar-assembly-passes-4-bills-by-voice-vote-within-24-minutes-one-to-replace-188-767302": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
       "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
       "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
       "published_at": "2026-12-07T10:22:02.000Z",
@@ -9410,17 +9513,6 @@
       "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
       "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
       "published_at": "2026-11-28T01:15:55.986Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
-      "title": "Samrat-led NDA govt to seek trust vote today",
-      "published_at": "2026-04-23T13:46:01.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9510,9 +9602,9 @@
       "score": 16
     },
     {
-      "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
-      "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
-      "published_at": "2026-12-07T10:22:02.000Z",
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -10075,6 +10167,17 @@
   ],
   "bihar-oppn-members-walk-out-over-ministers-massacre-reference-hindustan-times-639794": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
       "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
       "published_at": "2026-04-19T21:30:15.000Z",
@@ -10106,20 +10209,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 16
-    },
+    }
+  ],
+  "oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-hindustan-time-333058": [
     {
-      "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
-      "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
-      "published_at": "2026-12-07T10:22:02.000Z",
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
       "score": 13
-    }
-  ],
-  "oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-hindustan-time-333058": [
+    },
     {
       "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
       "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
@@ -10146,17 +10249,6 @@
       "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
       "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
       "published_at": "2026-11-28T01:15:55.986Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
-      "title": "Samrat-led NDA govt to seek trust vote today",
-      "published_at": "2026-04-23T13:46:01.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -10765,6 +10857,17 @@
   ],
   "how-jps-total-revolution-brewed-in-bihar-hindustan-times-641069": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
       "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
       "published_at": "2026-04-19T21:30:15.000Z",
@@ -10790,17 +10893,6 @@
       "slug": "cm-samrat-to-seek-trust-vote-on-april-24-hindustan-times-149543",
       "title": "CM Samrat to seek trust vote on April 24",
       "published_at": "2026-04-18T13:49:09.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "bihar-oppn-members-walk-out-over-ministers-massacre-reference-hindustan-times-639794",
-      "title": "Bihar: Oppn members walk out over minister's massacre reference",
-      "published_at": "2026-02-11T21:32:03.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -10903,6 +10995,17 @@
   ],
   "12-lakh-jobs-34-lakh-employment-opportunities-in-bihar-by-poll-date-governor-hin-332971": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -10928,17 +11031,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -11098,6 +11190,17 @@
       "score": 13
     },
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 10
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -11112,17 +11215,6 @@
       "slug": "bihar-notifies-ramdhari-singh-dinkar-university-in-begusarai-to-start-next-acade-781027",
       "title": "Bihar notifies Ramdhari Singh Dinkar University in Begusarai, to start next academic session",
       "published_at": "2026-11-28T02:44:00.000Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 10
-    },
-    {
-      "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
-      "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
-      "published_at": "2026-11-28T01:18:30.949Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -11409,6 +11501,17 @@
   ],
   "noted-economist-appointed-as-nalanda-univ-chancellor-hindustan-times-277291": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -11434,17 +11537,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -12191,6 +12283,17 @@
   ],
   "bihar-passes-bill-to-ease-prohibition-law-hindustan-times-046164": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "pay-scale-for-178-lakh-teachers-to-be-appointed-through-bpsc-finalised-hindustan-632760",
       "title": "Pay scale for 1.78 lakh teachers to be appointed through BPSC finalised",
       "published_at": "2023-04-29T15:03:52.000Z",
@@ -12216,17 +12319,6 @@
       "slug": "the-year-ahead-political-flux-liquor-flow-in-spotlight-hindustan-times-732724",
       "title": "The year ahead: Political flux, liquor flow in spotlight",
       "published_at": "2022-12-31T15:48:52.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
-    },
-    {
-      "slug": "communal-tension-in-bihar-puts-nitish-kumar-in-a-fix-india-news-ff35e9",
-      "title": "Communal tension in Bihar puts Nitish Kumar in a fix",
-      "published_at": "2018-03-30T18:30:26.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -12835,6 +12927,17 @@
   ],
   "ec-notice-to-104-candidates-in-bihar-assembly-polls-for-not-publicising-criminal-7420a2": [
     {
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "published_at": "2026-12-08T00:53:05.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
       "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
       "published_at": "2026-04-19T21:30:15.000Z",
@@ -12866,17 +12969,6 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 16
-    },
-    {
-      "slug": "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165",
-      "title": "Bihar assembly ratifies constitution amendment Bill; Samrat says historic day",
-      "published_at": "2026-12-07T10:22:02.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
     }
   ],
   "bihar-assembly-election-2020-state-faces-flood-challenge-in-run-up-to-polls-hind-fd3d7c": [
@@ -13341,6 +13433,17 @@
   ],
   "back-dated-retirement-of-principals-chancellor-seeks-report-from-bihar-vcs-hindu-5a8af7": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -13366,17 +13469,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -13755,6 +13847,17 @@
   ],
   "accused-of-sexual-harassment-nalanda-university-student-suspended-india-news-40c9aa": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -13780,17 +13883,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14215,6 +14307,17 @@
   ],
   "tomar-taint-may-cost-munger-law-college-its-affiliation-hindustan-times-1b0b86": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14240,17 +14343,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14261,6 +14353,17 @@
   ],
   "george-yeo-to-take-over-as-nalanda-chancellor-india-news-100425": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14286,17 +14389,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14721,6 +14813,17 @@
   ],
   "state-council-to-streamline-higher-education-soon-hindustan-times-e12495": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14746,17 +14849,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14767,6 +14859,17 @@
   ],
   "rationalisation-chancellor-asks-vcs-to-submit-report-hindustan-times-10d54a": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14792,17 +14895,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14813,6 +14905,17 @@
   ],
   "bihar-moots-proposal-for-womens-university-hindustan-times-176759": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14838,17 +14941,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14859,6 +14951,17 @@
   ],
   "dad-denies-phd-scholars-abduction-hindustan-times-be234a": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -14884,17 +14987,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -14997,6 +15089,17 @@
   ],
   "hrd-goes-to-raj-bhawan-for-jurisdiction-over-academic-matters-hindustan-times-423389": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -15022,17 +15125,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -15043,6 +15135,17 @@
   ],
   "fir-against-magadh-university-vice-chancellor-for-corruption-hindustan-times-0dd3ef": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -15068,17 +15171,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -15181,6 +15273,17 @@
   ],
   "indian-artists-featured-at-yale-universitys-new-art-gallery-hindustan-times-307cbf": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -15206,17 +15309,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",
@@ -16055,6 +16147,17 @@
   ],
   "gavai-happy-with-higher-education-in-bihar-india-news-1768fe": [
     {
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "published_at": "2026-12-08T09:50:11.000Z",
+      "topic": {
+        "id": "higher-education-reforms",
+        "slug": "higher-education-reforms",
+        "title": "Higher Education & Academic Reforms"
+      },
+      "score": 19
+    },
+    {
       "slug": "bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-pr-922688",
       "title": "Bihar minister Ashok Choudhary resigns as assistant professor after 'office of profit' charge",
       "published_at": "2026-11-28T03:01:15.000Z",
@@ -16080,17 +16183,6 @@
       "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
       "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
       "published_at": "2026-11-28T01:18:30.949Z",
-      "topic": {
-        "id": "higher-education-reforms",
-        "slug": "higher-education-reforms",
-        "title": "Higher Education & Academic Reforms"
-      },
-      "score": 19
-    },
-    {
-      "slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
-      "title": "Bihar minister steps down as asst professor after facing backlash",
-      "published_at": "2026-11-28T01:11:56.257Z",
       "topic": {
         "id": "higher-education-reforms",
         "slug": "higher-education-reforms",

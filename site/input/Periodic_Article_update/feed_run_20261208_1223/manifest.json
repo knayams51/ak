@@ -1,0 +1,21 @@
+{
+  "package_name": "feed_run_20261208_1223",
+  "generated_at": "2026-12-08T12:23:10.804Z",
+  "article_count": 2,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796723411979",
+      "slug": "bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic--411979",
+      "title": "Bihar announces mandatory Sunday holiday for all schools starting next academic session",
+      "sha256": "95a0d22521ae85c510e4da1d20f413aa2e01e94a7825cccbe0e3a87c5dcaa7d6"
+    },
+    {
+      "id": "101796690670776",
+      "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
+      "title": "Delimitation bill ratified by 5 states; more to follow",
+      "sha256": "073e96183a57fe2cdb2cdb2e69116808dad8535c103d2625257a21590a6561fc"
+    }
+  ]
+}

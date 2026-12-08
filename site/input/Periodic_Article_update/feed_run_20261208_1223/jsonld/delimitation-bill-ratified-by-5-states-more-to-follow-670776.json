@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Delimitation bill ratified by 5 states; more to follow",
+  "description": "At least 13 more states are expected to consider the bills this week. Maharashtra tabled its resolution on Monday and is expected to vote Tuesday.",
+  "datePublished": "2026-12-08T00:53:05.000Z",
+  "dateModified": "2026-12-08T00:53:05.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/delimitation-bill-ratified-by-5-states-more-to-follow-670776"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "Congress"
+  ],
+  "wordCount": 1739
+}
