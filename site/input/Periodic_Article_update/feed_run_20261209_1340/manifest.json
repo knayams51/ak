@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261209_1340",
+  "generated_at": "2026-12-09T13:40:10.491Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796802269471",
+      "slug": "certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-frida-269471",
+      "title": "'Certainly some unease': JDU redflags Bihar decision to replace weekly off on Friday",
+      "sha256": "0dd31567a9a8631eeca1319316d14d67c9029a45f5d130e8c6629ba2924e7531"
+    }
+  ]
+}

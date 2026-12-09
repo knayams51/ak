@@ -1,31 +1,29 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-08  
-**Execution Timestamp**: 2026-12-08T12:23:16.244Z  
-**Duration**: 51 seconds  
-**Archive Total Articles**: **353 articles**
+**Execution Date**: 2026-12-09  
+**Execution Timestamp**: 2026-12-09T13:40:25.961Z  
+**Duration**: 64 seconds  
+**Archive Total Articles**: **354 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 50 |
-| **Already Known / Indexed URLs** | 281 |
+| **Discovered New Candidate URLs** | 47 |
+| **Already Known / Indexed URLs** | 290 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **2** |
+| **Accepted Arun Kumar Articles** | **1** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 23 |
+| **Filtered Out (Namesakes / Non-Patna)** | 24 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261208_1223` |
+| **New Package Created** | `feed_run_20261209_1340` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [Bihar announces mandatory Sunday holiday for all schools starting next academic session](https://www.hindustantimes.com/cities/patna-news/bihar-announces-mandatory-sunday-holiday-for-all-schools-starting-next-academic-session-101796723411979.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `41a07683ec...`*
-- **[ACCEPTED]** [Delimitation bill ratified by 5 states; more to follow](https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html)  
-  *Dateline:  | Byline: Shruti Tomar, Arun Kumar, Srinivasa Rao Apparasu, Biswa Kalyan Purkayastha, Thomas Ngangom | SHA-256: `918585d3c2...`*
+- **[ACCEPTED]** [‘Certainly some unease’: JDU redflags Bihar decision to replace weekly off on Friday](https://www.hindustantimes.com/india-news/certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-friday-101796802269471.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `fe501bb8de...`*
 
 ---
 

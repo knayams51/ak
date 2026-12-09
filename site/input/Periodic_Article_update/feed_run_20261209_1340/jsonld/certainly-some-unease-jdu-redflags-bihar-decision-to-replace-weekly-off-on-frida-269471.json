@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "'Certainly some unease': JDU redflags Bihar decision to replace weekly off on Friday",
+  "description": "JDU leader Rajeev Ranjan Prasad said the party reassures minorities that the traditions and customs that have been followed will continue to be upheld",
+  "datePublished": "2026-12-09T07:44:29.000Z",
+  "dateModified": "2026-12-09T07:45:26.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-frida-269471"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Nitish Kumar"
+  ],
+  "wordCount": 478
+}
