@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261210_1600",
+  "generated_at": "2026-12-10T16:00:15.991Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101796865759914",
+      "slug": "sanjay-jha-likely-to-succeed-nitish-kumar-as-jdu-president-on-dec-13-759914",
+      "title": "Sanjay Jha likely to succeed Nitish Kumar as JD(U) president on Dec 13",
+      "sha256": "61206c72e0de32a98e888a768ebd1730f0c7c35aa5f7e02303c4eeb6ec577617"
+    }
+  ]
+}

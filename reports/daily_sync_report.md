@@ -1,29 +1,29 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-09  
-**Execution Timestamp**: 2026-12-09T13:40:25.961Z  
-**Duration**: 64 seconds  
-**Archive Total Articles**: **354 articles**
+**Execution Date**: 2026-12-10  
+**Execution Timestamp**: 2026-12-10T16:00:36.620Z  
+**Duration**: 69 seconds  
+**Archive Total Articles**: **358 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 47 |
-| **Already Known / Indexed URLs** | 290 |
+| **Discovered New Candidate URLs** | 50 |
+| **Already Known / Indexed URLs** | 286 |
 | **Candidate URLs Crawled** | 25 |
 | **Accepted Arun Kumar Articles** | **1** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
 | **Filtered Out (Namesakes / Non-Patna)** | 24 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261209_1340` |
+| **New Package Created** | `feed_run_20261210_1600` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [‘Certainly some unease’: JDU redflags Bihar decision to replace weekly off on Friday](https://www.hindustantimes.com/india-news/certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-friday-101796802269471.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `fe501bb8de...`*
+- **[ACCEPTED]** [Sanjay Jha likely to succeed Nitish Kumar as JD(U) president on Dec 13](https://www.hindustantimes.com/india-news/sanjay-jha-likely-to-succeed-nitish-kumar-as-jd-u-president-on-dec-13-bihar-patna-101796865759914.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `4d3d1821fe...`*
 
 ---
 
