@@ -1,0 +1,59 @@
+{
+  "id": "x_2130886988974985601",
+  "slug": "shah-to-lay-foundation-for-revival-of-two-sugar-mills-on-dec-985601",
+  "title": "Shah to lay foundation for revival of two sugar mills on December",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-10T04:47:02.794Z",
+  "modified_at": "2026-12-10T04:47:02.794Z",
+  "word_count": 293,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2130886988974985601",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2130886988974985601",
+      "original_article_id": "x_2130886988974985601",
+      "published_at": "2026-12-10T04:47:02.794Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2130886988974985601",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/shah-to-lay-foundation-for-revival-of-two-sugar-mills-on-dec-985601.jpg",
+      "clipping_asset_path": "documents/clippings/shah-to-lay-foundation-for-revival-of-two-sugar-mills-on-dec-985601.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "dceb1c355431a4b575ad62f2c224ebdbdf241783e7eef3fee9691a7385854ccd",
+      "last_verified_at": "2026-12-10T08:10:32.867Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
