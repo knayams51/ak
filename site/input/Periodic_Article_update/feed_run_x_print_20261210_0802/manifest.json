@@ -1,0 +1,20 @@
+{
+  "package_name": "feed_run_x_print_20261210_0802",
+  "generated_at": "2026-12-10T02:32:02.315Z",
+  "article_count": 2,
+  "source_type": "x_print_clippings",
+  "articles": [
+    {
+      "id": "x_2130840544733716816-p1",
+      "slug": "sanjay-jha-santosh-kumarht-sanjay-jha-may-succeed-nitish-as--716816-p1",
+      "title": "Sanjay Jha SANTOSH KUMAR/HT SANJAY JHA MAY SUCCEED NITISH AS JD(U) SUPREMO ON DECEMBER 13",
+      "sha256": "98188e1e8a046dd3b851bdefd6872edb09c87cf07a1dadca513601201b4ea2fa"
+    },
+    {
+      "id": "x_2130826497837674936",
+      "slug": "no-notification-yet-deputy-cm-dismisses-school-holiday-row-674936",
+      "title": "‘No notification yet’: Deputy CM dismisses school holiday row",
+      "sha256": "fb320011de66472e7335467e391697f136716a56243f5ceb966b8feead265ac8"
+    }
+  ]
+}

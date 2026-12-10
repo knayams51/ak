@@ -1,0 +1,17 @@
+# ‘No notification yet’: Deputy CM dismisses school holiday row
+
+**Patna** — aranks @heacustanveres Con
+
+Janata Dal (United), the principal partner of BJP in the ruling NDA. continues to oppase the state government's move to scrap Friday holidays in government-run Urdu medium schools in Bihar, with deputy chief minister Vijay Kumar Chaudhary on Wednesday saying that the issue deserves no attention as "no notification has been issued" in this regard.
+
+Bihar education minister Mithilesh Tiwari on Tuextay announced that Urdu-medium schools will no longer remain closed on Pridays and will instead be shut on Sundays in line with other government schools, starting from the next academic session on January L He also maintained that teachers and students of Urdu schools
+
+- Vijay Kumar Chaudhary
+
+will be given a two-hour window to offer jumma namaz (Friday prayers)
+
+"The truth in this regard is that neither the government has taken any such decision nor the education department has issued any notification in this regard so far." he added.
+
+Chaudhary assured Muslims of Bihar during an interaction with the media that throughout the NDA government's rule.
+
+ERORSEEED FER UL CE NSE PSL Shy BXPEUAPRS SERIES EEEERREOEAS FVENS DDE SELL BOUL PPLE OEE LR, hindrance in observing their Kumarofthe government's deciwith Leader of Opposition in the social and religious rituals. sion and would raise R with chief Bihar assembly Tejashwi Prasad "This policy (of fairtreatment minister Samrat Choudhary as Yadav terming the decision to Muslims) started during the well. "Twillalsotalktotheeduextremely unfortunate and time of former CM Nitish Kumar cation minister, There is cerdeplorable, and present CM SamratChaudtainly some unease among "Through such decisions, this hary is vigorously carrying itfoeminonties. Thisneverhappened government is deliberately conward. In view of the last Ziyears before, as Nitish Kumar took — spiring to spread discord, hatred of NDA rule, the minoritycom- — everyone along —irrespectiveof and ill will in saciety. Urdu is munity has been at ease. They caste and creed. There should —_Bihar's second official language. need not be confused or scepti- = not be any cfforttohurtanyone. Against this backdrop, any cal about the government," he I wil) also discuss it with CM — attempt to erase the historical added. Samyat Choudhary once he is — entity of Urdu schoots and the Earlier, two leaders of Bihar's back from Delhi and hopefully traditions associated with them ruling alliance, including minoreverything will be sorted out We in the name of administrative ity welfare minister Mohd Zama are all one family," Khan said convenience is utterly unacceptKhan, flagged the education late on Tuesday aftereducation —_ able," he added {na social media Gepartment''s decision to replace minister Mithilesh Tiwartmade _ post late on Tuesday. He also the long-standing Friday weekly — the announcementand BJPMP — demanded that the education holiday in Urdu schools with a —_Dilip Jaiswal also backed it. department's decision be withSunday off, saying the move Explaining the government drawn immediately and the caused unease among minori- — move, Tiwari said that the prolong-standing arrangement of a ties, Khan, a Janata Dal (United) — posal was promulgated with a Friday weekly holiday be leader from Kaimur, said thathe — view to giving uniformity tothe —_ retained so that the leave for had apprised party chief and — functioning of all state schools. _ minority staff is unchanged.

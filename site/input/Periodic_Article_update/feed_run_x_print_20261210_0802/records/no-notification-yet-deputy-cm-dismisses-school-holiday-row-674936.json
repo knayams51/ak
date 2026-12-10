@@ -1,0 +1,60 @@
+{
+  "id": "x_2130826497837674936",
+  "slug": "no-notification-yet-deputy-cm-dismisses-school-holiday-row-674936",
+  "title": "‘No notification yet’: Deputy CM dismisses school holiday row",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-10T00:46:40.583Z",
+  "modified_at": "2026-12-10T00:46:40.583Z",
+  "word_count": 536,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2130826497837674936",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2130826497837674936",
+      "original_article_id": "x_2130826497837674936",
+      "published_at": "2026-12-10T00:46:40.583Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2130826497837674936",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/no-notification-yet-deputy-cm-dismisses-school-holiday-row-674936.jpg",
+      "clipping_asset_path": "documents/clippings/no-notification-yet-deputy-cm-dismisses-school-holiday-row-674936.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fb320011de66472e7335467e391697f136716a56243f5ceb966b8feead265ac8",
+      "last_verified_at": "2026-12-10T02:32:02.313Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
