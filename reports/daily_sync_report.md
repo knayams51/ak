@@ -1,8 +1,8 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-10  
-**Execution Timestamp**: 2026-12-10T16:00:36.620Z  
-**Duration**: 69 seconds  
+**Execution Date**: 2026-12-11  
+**Execution Timestamp**: 2026-12-11T17:10:03.006Z  
+**Duration**: 61 seconds  
 **Archive Total Articles**: **358 articles**
 
 ---
@@ -10,20 +10,19 @@
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 50 |
-| **Already Known / Indexed URLs** | 286 |
+| **Discovered New Candidate URLs** | 43 |
+| **Already Known / Indexed URLs** | 294 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **1** |
+| **Accepted Arun Kumar Articles** | **0** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 24 |
+| **Filtered Out (Namesakes / Non-Patna)** | 25 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261210_1600` |
+| **New Package Created** | `None (Up-to-date)` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [Sanjay Jha likely to succeed Nitish Kumar as JD(U) president on Dec 13](https://www.hindustantimes.com/india-news/sanjay-jha-likely-to-succeed-nitish-kumar-as-jd-u-president-on-dec-13-bihar-patna-101796865759914.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `4d3d1821fe...`*
+_No new articles discovered in this run. Archive is fully synchronized with Hindustan Times._
 
 ---
 
