@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha",
+  "description": "Speaking to HT, Jha talks about the significance of his new role, the future of the party, the role of Nitish Kumar's son Nishant Kumar and more.",
+  "datePublished": "2026-12-13T12:42:24.000Z",
+  "dateModified": "2026-12-13T12:42:24.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/ht-interview-nitish-kumar-remains-the-undisputed-force-his-ideology-guides-us-ne-522857"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "wordCount": 622
+}

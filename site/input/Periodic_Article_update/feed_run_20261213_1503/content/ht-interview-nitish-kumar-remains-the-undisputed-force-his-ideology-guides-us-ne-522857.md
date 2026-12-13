@@ -1,0 +1,19 @@
+# HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha
+
+**Patna** — Rajya Sabha MP Sanjay Kumar Jha's elevation as JD(U) national president, succeeding former Bihar chief minister Nitish Kumar, marks a significant transition for the party, which remains a key player in the National Democratic Alliance (NDA).
+
+In an interview with HT, Jha discusses the significance of his new role, the future of the party, the role of Nitish Kumar's son Nishant Kumar in the outfit and JD(U)'s political roadmap in the years ahead.
+
+This is indeed a big opportunity and a symbol of trust reposed in me by Nitish Kumar ji. This is a party built by Nitish Kumar, and it revolves around his ideology, which will be the guiding force for us. Nitish Kumar is a colossal figure, and I know the responsibility this new role brings. It is an overwhelming feeling. I have also learnt a lot from him and will try to take the party forward on the lines of Nitish Kumar.
+
+He is the man for the future. The entire party looks up to him. Till six months ago, he was reluctant to even enter into politics. Today he is a health minister and performing admirably with his sensitive approach. Tomorrow, he will have to shoulder a much bigger role, as everyone in the party wants it. He also knows it and has a mature head on his young shoulders. The benchmark set by Nitish Kumar ji is big. He has a long innings ahead.
+
+JD(U) is an important political party in Bihar, and it will remain so in the years to come. It has been built on the ideology of Nitish Kumar, who pulled Bihar out of the dark age and set the groundwork for the next stage of development. No party can undermine the JD(U) and do politics in Bihar. People know the journey the state has travelled under him [Nitish Kumar], and that will continue to inspire generations to come. Nitish Kumar's opposition to the Farakka barrage is known to all, and we also took his campaign forward, and now the agreement lapsed only on Saturday. The Centre also heeded Nitish Kumar's concerns.
+
+The RJD should care about itself. JD(U) made a big turnaround in the 2025 assembly polls after the 2020 debacle. It also did very well in the 2024 Lok Sabha polls. That shows the strength and resilience of the party. People can write off the JD(U) at their own risk. The JD(U) has often proved its detractors wrong, and it has remained an indispensable part of Bihar politics due to what it has delivered to change lives in Bihar. The BJP and the JD(U) are together because both need each other despite being distinct in more ways than one.
+
+The move to expand the party in Uttar Pradesh ahead of the 2027 assembly elections started with an early-November 2026 campaign in Varanasi. Nishant Kumar was there, and his simplicity struck the right chord with the party workers. We will fight as part of the NDA. Our party footprints are in other states also, and we will keep working there also.
+
+Well, anyone is acceptable in JD(U), because that is how Nitish Kumar has groomed it. Caste and creed don't matter much, ideology certainly does. Nitish Kumar's development work has not been for any particular section or community. It has reached out to all sections in equal measure. As a result, JD-U gets votes from all sections, especially women. That will remain the guiding principle of the party, whoever heads it. This is not the first time an upper caste will head the party, but Nitish Kumar remains the undisputed force.
+
+Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

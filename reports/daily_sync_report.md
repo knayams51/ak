@@ -1,28 +1,31 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-12  
-**Execution Timestamp**: 2026-12-12T16:05:41.064Z  
-**Duration**: 54 seconds  
-**Archive Total Articles**: **358 articles**
+**Execution Date**: 2026-12-13  
+**Execution Timestamp**: 2026-12-13T15:03:15.282Z  
+**Duration**: 62 seconds  
+**Archive Total Articles**: **360 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 33 |
-| **Already Known / Indexed URLs** | 344 |
+| **Discovered New Candidate URLs** | 36 |
+| **Already Known / Indexed URLs** | 336 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **0** |
+| **Accepted Arun Kumar Articles** | **2** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 25 |
+| **Filtered Out (Namesakes / Non-Patna)** | 23 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `None (Up-to-date)` |
+| **New Package Created** | `feed_run_20261213_1503` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-_No new articles discovered in this run. Archive is fully synchronized with Hindustan Times._
+- **[ACCEPTED]** [HT Interview  Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha](https://www.hindustantimes.com/india-news/ht-interview-nitish-kumar-remains-the-undisputed-force-his-ideology-guides-us-new-jd-u-chief-sanjay-jha-101797164522857.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `128b1f0218...`*
+- **[ACCEPTED]** [Sanjay Jha named new JD(U) chief as Nitish Kumar hands over party reins at Patna meeting](https://www.hindustantimes.com/india-news/sanjay-jha-succeeds-nitish-kumar-as-jd-u-national-president-101797154686828.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `07ebd4029d...`*
 
 ---
 

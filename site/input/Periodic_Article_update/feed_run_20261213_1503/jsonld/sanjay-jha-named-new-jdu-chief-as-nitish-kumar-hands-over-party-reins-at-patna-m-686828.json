@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Sanjay Jha named new JD(U) chief as Nitish Kumar hands over party reins at Patna meeting",
+  "description": "The proposal for Sanjay Jha's appointment was moved by Nitish Kumar at the party's national executive and council meeting on Sunday.",
+  "datePublished": "2026-12-13T10:49:00.000Z",
+  "dateModified": "2026-12-13T11:49:15.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/sanjay-jha-named-new-jdu-chief-as-nitish-kumar-hands-over-party-reins-at-patna-m-686828"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "wordCount": 455
+}

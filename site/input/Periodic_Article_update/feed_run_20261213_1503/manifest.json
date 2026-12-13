@@ -1,0 +1,21 @@
+{
+  "package_name": "feed_run_20261213_1503",
+  "generated_at": "2026-12-13T15:03:01.709Z",
+  "article_count": 2,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797164522857",
+      "slug": "ht-interview-nitish-kumar-remains-the-undisputed-force-his-ideology-guides-us-ne-522857",
+      "title": "HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha",
+      "sha256": "83a0f4dda2efefbd15f9205dee71c1c51d1a2bb0b0d55c312428daef595c8197"
+    },
+    {
+      "id": "101797154686828",
+      "slug": "sanjay-jha-named-new-jdu-chief-as-nitish-kumar-hands-over-party-reins-at-patna-m-686828",
+      "title": "Sanjay Jha named new JD(U) chief as Nitish Kumar hands over party reins at Patna meeting",
+      "sha256": "c2077b131c8ab18b12b195d74ffb7aa0550af8a850dcb7cb9461e3a575101c13"
+    }
+  ]
+}
