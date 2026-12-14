@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261214_1623",
+  "generated_at": "2026-12-14T16:23:20.761Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797190022086",
+      "slug": "nitish-kumars-ideology-will-be-the-guiding-force-for-us-sanjay-jha-022086",
+      "title": "'Nitish Kumar's ideology will be the guiding force for us': Sanjay Jha",
+      "sha256": "6040f7769cf3f2c35325e1cdf0acf1491bfd018e082044fce4e0204d79ed6841"
+    }
+  ]
+}

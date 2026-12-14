@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "'Nitish Kumar's ideology will be the guiding force for us': Sanjay Jha",
+  "description": "Rajya Sabha MP Sanjay Kumar Jha's elevation as the Janata Dal (United) president, succeeding former Bihar chief minister Nitish Kumar, is a big transition in the party, which remains key player of the National Democratic Alliance (NDA)In an interview with HT, he talks about the meaning of his elevation, the role of Nitish's son and Bihar minister Nishant Kumar and how the party will head in future",
+  "datePublished": "2026-12-14T02:18:20.000Z",
+  "dateModified": "2026-12-14T02:18:20.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/nitish-kumars-ideology-will-be-the-guiding-force-for-us-sanjay-jha-022086"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "wordCount": 678
+}
