@@ -1,0 +1,61 @@
+{
+  "id": "x_2132330292354658736-p2",
+  "slug": "sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2",
+  "title": "Sev, 28 Hindustan Times Sanjay Jha elevation set to consolidate ties with BJP Smriti Kak Ramachandran i SANJAY JHA JD(U) PRESIDENT",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-14T04:22:13.135Z",
+  "modified_at": "2026-12-14T04:22:13.135Z",
+  "word_count": 1068,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2132330292354658736",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2132330292354658736",
+      "original_article_id": "x_2132330292354658736-p2",
+      "published_at": "2026-12-14T04:22:13.135Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2132330292354658736",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2.jpg",
+      "clipping_asset_path": "documents/clippings/sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2f61104c451190c25de9ffb880eb3d287f3a874b06f22c315d37dfef6bafd142",
+      "last_verified_at": "2026-12-14T08:20:59.506Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

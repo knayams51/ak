@@ -1,0 +1,20 @@
+{
+  "package_name": "feed_run_x_print_20261214_1350",
+  "generated_at": "2026-12-14T08:20:59.508Z",
+  "article_count": 2,
+  "source_type": "x_print_clippings",
+  "articles": [
+    {
+      "id": "x_2132330292354658736-p1",
+      "slug": "sanjay-jha-succeeds-nitish-as-jdu-chief-658736-p1",
+      "title": "Sanjay Jha succeeds Nitish as JD(U) chief",
+      "sha256": "8640bf09239dbb35464f5ef5adac447cb33e776f028457384f2b55d328fb7412"
+    },
+    {
+      "id": "x_2132330292354658736-p2",
+      "slug": "sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2",
+      "title": "Sev, 28 Hindustan Times Sanjay Jha elevation set to consolidate ties with BJP Smriti Kak Ramachandran i SANJAY JHA JD(U) PRESIDENT",
+      "sha256": "2f61104c451190c25de9ffb880eb3d287f3a874b06f22c315d37dfef6bafd142"
+    }
+  ]
+}
