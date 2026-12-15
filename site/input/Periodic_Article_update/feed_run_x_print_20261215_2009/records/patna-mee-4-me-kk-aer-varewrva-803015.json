@@ -1,0 +1,61 @@
+{
+  "id": "x_2132737917298803015",
+  "slug": "patna-mee-4-me-kk-aer-varewrva-803015",
+  "title": "PATNA mee 4... me KK Aer Varewrva",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-15T07:21:58.495Z",
+  "modified_at": "2026-12-15T07:21:58.495Z",
+  "word_count": 1957,
+  "reading_time_minutes": 10,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2132737917298803015",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2132737917298803015",
+      "original_article_id": "x_2132737917298803015",
+      "published_at": "2026-12-15T07:21:58.495Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2132737917298803015",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-mee-4-me-kk-aer-varewrva-803015.jpg",
+      "clipping_asset_path": "documents/clippings/patna-mee-4-me-kk-aer-varewrva-803015.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c88197f1122f44bd9985e85b4d88dfaea394d3395c5da141d98abcec92862020",
+      "last_verified_at": "2026-12-15T14:39:45.105Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
