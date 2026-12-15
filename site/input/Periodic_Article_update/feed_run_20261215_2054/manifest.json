@@ -1,0 +1,21 @@
+{
+  "package_name": "feed_run_20261215_2054",
+  "generated_at": "2026-12-15T20:54:45.046Z",
+  "article_count": 2,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797332665214",
+      "slug": "nitish-era-cant-end-he-rules-hearts-says-janata-dal-united-president-sanjay-kuma-665214",
+      "title": "Nitish era can't end, he rules hearts, says Janata Dal-United president Sanjay Kumar Jha",
+      "sha256": "fa8ec801ae21ac67f09822bfccbbcb3a8f654152516f824f6155f5a7b2546327"
+    },
+    {
+      "id": "101797304704552",
+      "slug": "3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-me-704552",
+      "title": "3 of 4 Bihar NDA constituent RLM MLAs revolt against party leader over bid to 'merge' with BJP",
+      "sha256": "d661d702048c8cfc1f1e24518b3d5d8daf199d7b14bc7712b402cd5027434ca4"
+    }
+  ]
+}

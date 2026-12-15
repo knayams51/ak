@@ -1,0 +1,53 @@
+{
+  "id": "101797304704552",
+  "slug": "3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-me-704552",
+  "title": "3 of 4 Bihar NDA constituent RLM MLAs revolt against party leader over bid to 'merge' with BJP",
+  "summary": "Rebel RLM legislator Anand Madhav said Upendra Kushwaha was attempting to merge the party with the BJP.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-15T03:19:00.000Z",
+  "modified_at": "2026-12-15T03:19:00.000Z",
+  "word_count": 616,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-merge-with-bjp-101797304704552.html",
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-merge-with-bjp-101797304704552.html",
+      "original_article_id": "101797304704552",
+      "published_at": "2026-12-15T03:19:00.000Z",
+      "dateline": "Patna"
+    },
+    "archival_source": {
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-merge-with-bjp-101797304704552.html",
+      "wayback_timestamp": null,
+      "archive_status": "pending_snapshot"
+    },
+    "document_provenance": {
+      "has_pdf_scan": false,
+      "pdf_asset_path": null,
+      "pdf_public_url": null
+    },
+    "verification": {
+      "content_sha256": "d661d702048c8cfc1f1e24518b3d5d8daf199d7b14bc7712b402cd5027434ca4",
+      "last_verified_at": "2026-12-15T20:54:45.046Z",
+      "integrity_status": "tamper_proof"
+    }
+  }
+}

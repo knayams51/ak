@@ -1,29 +1,31 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-14  
-**Execution Timestamp**: 2026-12-14T16:23:26.813Z  
-**Duration**: 56 seconds  
-**Archive Total Articles**: **366 articles**
+**Execution Date**: 2026-12-15  
+**Execution Timestamp**: 2026-12-15T20:54:58.644Z  
+**Duration**: 64 seconds  
+**Archive Total Articles**: **370 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 50 |
-| **Already Known / Indexed URLs** | 287 |
+| **Discovered New Candidate URLs** | 49 |
+| **Already Known / Indexed URLs** | 281 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **1** |
+| **Accepted Arun Kumar Articles** | **2** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 24 |
+| **Filtered Out (Namesakes / Non-Patna)** | 23 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261214_1623` |
+| **New Package Created** | `feed_run_20261215_2054` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [‘Nitish Kumar’s ideology will be the guiding force for us’: Sanjay Jha](https://www.hindustantimes.com/india-news/nitish-kumar-s-ideology-will-be-the-guiding-force-for-us-sanjay-jha-101797190022086.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `409db3ddc8...`*
+- **[ACCEPTED]** [Nitish era can’t end, he rules hearts, says Janata Dal-United president Sanjay Kumar Jha](https://www.hindustantimes.com/cities/patna-news/nitish-era-can-t-end-he-rules-hearts-says-janata-dal-united-president-sanjay-kumar-jha-101797332665214.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `fd66fa2910...`*
+- **[ACCEPTED]** [3 of 4 Bihar NDA constituent RLM MLAs revolt against party leader over bid to ‘merge’ with BJP](https://www.hindustantimes.com/india-news/3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-merge-with-bjp-101797304704552.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `842e6f8945...`*
 
 ---
 

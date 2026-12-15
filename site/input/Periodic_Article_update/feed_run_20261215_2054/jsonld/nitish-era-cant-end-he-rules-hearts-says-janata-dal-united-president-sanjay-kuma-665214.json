@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Nitish era can't end, he rules hearts, says Janata Dal-United president Sanjay Kumar Jha",
+  "description": "The Nitish era can never end, as his invaluable contributions will keep him in people's memories, said Jha",
+  "datePublished": "2026-12-15T11:04:24.000Z",
+  "dateModified": "2026-12-15T11:04:24.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/nitish-era-cant-end-he-rules-hearts-says-janata-dal-united-president-sanjay-kuma-665214"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "Congress"
+  ],
+  "wordCount": 431
+}
