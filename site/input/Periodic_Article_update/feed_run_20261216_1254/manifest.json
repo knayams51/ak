@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261216_1254",
+  "generated_at": "2026-12-16T12:54:22.810Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797400660562",
+      "slug": "lapse-of-farakka-pact-should-lead-to-full-access-of-ganga-water-to-bihar-deputy--660562",
+      "title": "Lapse of Farakka pact should lead to full access of Ganga water to Bihar: Deputy CM",
+      "sha256": "9a26b097c88d0a2a502c515857f3f9492077a7807a0888d5db9c954f01c1f0c4"
+    }
+  ]
+}
