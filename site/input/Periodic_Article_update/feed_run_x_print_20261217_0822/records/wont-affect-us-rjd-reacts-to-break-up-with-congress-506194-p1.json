@@ -1,0 +1,61 @@
+{
+  "id": "x_2133380235303506194-p1",
+  "slug": "wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1",
+  "title": "‘Won't affect us’: RJD reacts to ‘break-up’ with Congress",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-17T01:54:19.041Z",
+  "modified_at": "2026-12-17T01:54:19.041Z",
+  "word_count": 79,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2133380235303506194",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2133380235303506194",
+      "original_article_id": "x_2133380235303506194-p1",
+      "published_at": "2026-12-17T01:54:19.041Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2133380235303506194",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1.jpg",
+      "clipping_asset_path": "documents/clippings/wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "57011531c24f229f71f52f498a3bdb759ad60134d6f598eed9d21dbe2a125855",
+      "last_verified_at": "2026-12-17T02:52:48.450Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
