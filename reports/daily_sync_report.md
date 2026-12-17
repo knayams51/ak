@@ -1,29 +1,29 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-16  
-**Execution Timestamp**: 2026-12-16T12:54:28.562Z  
-**Duration**: 58 seconds  
-**Archive Total Articles**: **371 articles**
+**Execution Date**: 2026-12-17  
+**Execution Timestamp**: 2026-12-17T07:47:22.483Z  
+**Duration**: 67 seconds  
+**Archive Total Articles**: **373 articles**
 
 ---
 
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 47 |
-| **Already Known / Indexed URLs** | 287 |
+| **Discovered New Candidate URLs** | 39 |
+| **Already Known / Indexed URLs** | 312 |
 | **Candidate URLs Crawled** | 25 |
 | **Accepted Arun Kumar Articles** | **1** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
 | **Filtered Out (Namesakes / Non-Patna)** | 24 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261216_1254` |
+| **New Package Created** | `feed_run_20261217_0747` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [Lapse of Farakka pact should lead to full access of Ganga water to Bihar: Deputy CM](https://www.hindustantimes.com/india-news/lapse-of-farakka-pact-should-lead-to-full-access-of-ganga-water-to-bihar-deputy-cm-101797400660562.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `3ff6139572...`*
+- **[ACCEPTED]** [‘Not bothered,’ says RJD state president as Congress weighs ending 30-year alliance in Bihar](https://www.hindustantimes.com/india-news/not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-in-bihar-101797476194596.html)  
+  *Dateline:  | Byline: Arun Kumar | SHA-256: `5bca1cffd8...`*
 
 ---
 

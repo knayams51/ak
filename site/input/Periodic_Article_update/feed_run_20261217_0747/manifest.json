@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261217_0747",
+  "generated_at": "2026-12-17T07:47:06.162Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797476194596",
+      "slug": "not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-194596",
+      "title": "'Not bothered,' says RJD state president as Congress weighs ending 30-year alliance in Bihar",
+      "sha256": "1b340bdcca640fd3881dffe8956ba3fd329b816255770bf10a168b71f60e841d"
+    }
+  ]
+}
