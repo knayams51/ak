@@ -1,0 +1,64 @@
+{
+  "id": "x_2133737465420935337",
+  "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
+  "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
+  "summary": "Arun Kumar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-18T01:33:49.338Z",
+  "modified_at": "2026-12-18T01:33:49.338Z",
+  "word_count": 1151,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2133737465420935337",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2133737465420935337",
+      "original_article_id": "x_2133737465420935337",
+      "published_at": "2026-12-18T01:33:49.338Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2133737465420935337",
+      "tweet_commentary": "Arun Kumar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337.jpg",
+      "clipping_asset_path": "documents/clippings/parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7aa2161a89acd5f37b65df3c05d12ab6f699f401c9be61610c881705aeae4439",
+      "last_verified_at": "2026-12-18T02:55:17.428Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
