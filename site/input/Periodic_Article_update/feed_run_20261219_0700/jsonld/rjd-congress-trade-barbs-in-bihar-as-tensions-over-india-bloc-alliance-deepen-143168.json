@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+  "description": "RJD and Congress leaders traded accusations over Rahul Gandhi's remarks and the party's alleged proximity to the BJP, fuelling questions over INDIA bloc unity.",
+  "datePublished": "2026-12-18T15:02:22.000Z",
+  "dateModified": "2026-12-18T15:02:22.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Arun Kumar",
+    "jobTitle": "Senior Assistant Editor",
+    "sameAs": [
+      "https://x.com/ArunkrHt",
+      "https://muckrack.com/arun-kumar-1",
+      "https://www.hindustantimes.com/authors/arun-kumar"
+    ]
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "Hindustan Times",
+    "url": "https://www.hindustantimes.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://arunkumar-journalism.org/articles/rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168"
+  },
+  "articleSection": "Politics, Elections & Governance",
+  "keywords": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "wordCount": 656
+}

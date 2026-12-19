@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20261219_0700",
+  "generated_at": "2026-12-19T07:00:06.506Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101797606143168",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "sha256": "d5d17c0f95b2609330ea88200e63907f15a69588f6da7bb1f6b60b961a95849f"
+    }
+  ]
+}

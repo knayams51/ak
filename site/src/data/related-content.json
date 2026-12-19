@@ -1,4 +1,50 @@
 {
+  "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168": [
+    {
+      "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
+      "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
+      "published_at": "2026-12-18T01:33:49.338Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
+      "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
+      "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
+      "published_at": "2026-12-03T05:16:51.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
+      "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
+      "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
+      "published_at": "2026-10-05T12:36:27.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
+      "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
+      "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
+      "published_at": "2026-03-10T12:52:20.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    }
+  ],
   "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337": [
     {
       "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
@@ -10,6 +56,17 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 28
+    },
+    {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
     },
     {
       "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
@@ -32,20 +89,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 25
-    },
+    }
+  ],
+  "not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-194596": [
     {
-      "slug": "nishant-holds-centre-stage-at-jdu-meet-amid-speculations-on-political-churning-h-130534",
-      "title": "Nishant holds centre stage at JD(U) meet amid speculations on political churning",
-      "published_at": "2026-09-19T02:01:30.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
-      "score": 25
-    }
-  ],
-  "not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-194596": [
+      "score": 19
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -78,20 +135,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
+    }
+  ],
+  "wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1": [
     {
-      "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
-      "title": "Legislative Council polls: NDA gains in high-stakes showdown",
-      "published_at": "2026-10-29T00:44:35.661Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    }
-  ],
-  "wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1": [
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -118,17 +175,6 @@
       "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
       "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
       "published_at": "2026-12-03T05:16:51.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
-      "title": "Legislative Council polls: NDA gains in high-stakes showdown",
-      "published_at": "2026-10-29T00:44:35.661Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -1035,6 +1081,17 @@
       "score": 19
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 17
+    },
+    {
       "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
       "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
       "published_at": "2026-12-03T05:16:51.000Z",
@@ -1044,17 +1101,6 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 17
-    },
-    {
-      "slug": "bihar-rjd-mp-creates-flutter-by-backing-delimitation-then-do-258278-p1",
-      "title": "BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy",
-      "published_at": "2026-11-28T01:15:55.986Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 16
     }
   ],
   "bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-923165": [
@@ -1092,9 +1138,9 @@
       "score": 16
     },
     {
-      "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
-      "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
-      "published_at": "2026-12-04T09:40:52.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -1105,6 +1151,17 @@
   ],
   "expulsion-of-3-mps-imminent-rjd-654836": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -1130,17 +1187,6 @@
       "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
       "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
       "published_at": "2026-12-04T01:18:34.276Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-s-229301",
-      "title": "Lalu disappointed, will have to act against 3 RJD MPs for cross-voting: Sudhakar Singh",
-      "published_at": "2026-12-03T12:17:08.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -1151,6 +1197,17 @@
   ],
   "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
       "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
       "published_at": "2026-12-04T01:18:34.276Z",
@@ -1182,20 +1239,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 22
-    },
+    }
+  ],
+  "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1": [
     {
-      "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
-      "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
-      "published_at": "2026-12-18T01:33:49.338Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
-      "score": 19
-    }
-  ],
-  "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1": [
+      "score": 22
+    },
     {
       "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
       "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
@@ -1228,20 +1285,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 22
-    },
+    }
+  ],
+  "lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-s-229301": [
     {
-      "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
-      "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
-      "published_at": "2026-12-18T01:33:49.338Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    }
-  ],
-  "lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-s-229301": [
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -1274,20 +1331,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
+    }
+  ],
+  "delimitation-bill-prashant-kishor-accused-tejashwi-of-secret-deals-with-bjp-asks-529717": [
     {
-      "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
-      "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
-      "published_at": "2026-12-04T01:18:34.276Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    }
-  ],
-  "delimitation-bill-prashant-kishor-accused-tejashwi-of-secret-deals-with-bjp-asks-529717": [
+    },
     {
       "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
       "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
@@ -1320,20 +1377,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 19
-    },
+    }
+  ],
+  "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631": [
     {
-      "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
-      "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
-      "published_at": "2026-10-05T12:36:27.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
-      "score": 19
-    }
-  ],
-  "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631": [
+      "score": 25
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -1360,17 +1417,6 @@
       "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
       "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
       "published_at": "2026-12-04T01:18:34.276Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
-      "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
-      "published_at": "2026-10-05T12:36:27.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -2623,6 +2669,17 @@
   ],
   "ljp-rv-to-launch-drive-in-december-for-up-outreach-440519": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -2648,17 +2705,6 @@
       "slug": "rlm-crisis-three-mlas-revolt-over-merger-fears-114266",
       "title": "RLM crisis: Three MLAs revolt over merger fears",
       "published_at": "2026-12-15T01:33:25.499Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 16
-    },
-    {
-      "slug": "sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2",
-      "title": "Sev, 28 Hindustan Times Sanjay Jha elevation set to consolidate ties with BJP Smriti Kak Ramachandran i SANJAY JHA JD(U) PRESIDENT",
-      "published_at": "2026-12-14T04:22:13.135Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -3175,6 +3221,17 @@
   ],
   "jdu-upset-as-rebel-mlcs-switched-to-bjp-calls-review-meeting-677370": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -3200,17 +3257,6 @@
       "slug": "sanjay-kumar-jha-rajya-sabha-mp-and-jdu-national-president-n-693780",
       "title": "SANJAY KUMAR JHA RAJYA SABHA MP AND JD(U) NATIONAL PRESIDENT Nitish guiding force, Nishant future of party",
       "published_at": "2026-12-14T01:24:30.009Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "ht-interview-nitish-kumar-remains-the-undisputed-force-his-ideology-guides-us-ne-522857",
-      "title": "HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha",
-      "published_at": "2026-12-13T12:42:24.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -3359,6 +3405,17 @@
   ],
   "cong-is-conspiring-to-create-an-atmosphere-of-unrest-paswan-494168": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 11
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -3384,17 +3441,6 @@
       "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
       "title": "Legislative Council polls: NDA gains in high-stakes showdown",
       "published_at": "2026-10-29T00:44:35.661Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 11
-    },
-    {
-      "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
-      "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
-      "published_at": "2026-10-05T12:36:27.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -3773,6 +3819,17 @@
   ],
   "cop-sends-legal-notice-to-rjd-mp-over-encounter-allegation-271712-p1": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -3798,17 +3855,6 @@
       "slug": "wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1",
       "title": "‘Won't affect us’: RJD reacts to ‘break-up’ with Congress",
       "published_at": "2026-12-17T01:54:19.041Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "nitish-era-cant-end-he-rules-hearts-says-janata-dal-united-president-sanjay-kuma-665214",
-      "title": "Nitish era can't end, he rules hearts, says Janata Dal-United president Sanjay Kumar Jha",
-      "published_at": "2026-12-15T11:04:24.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -4244,6 +4290,17 @@
       "score": 28
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -4258,17 +4315,6 @@
       "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
       "title": "Legislative Council polls: NDA gains in high-stakes showdown",
       "published_at": "2026-10-29T00:44:35.661Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 25
-    },
-    {
-      "slug": "nishant-holds-centre-stage-at-jdu-meet-amid-speculations-on-political-churning-h-130534",
-      "title": "Nishant holds centre stage at JD(U) meet amid speculations on political churning",
-      "published_at": "2026-09-19T02:01:30.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -4371,6 +4417,17 @@
   ],
   "nda-partners-back-769336": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -4396,17 +4453,6 @@
       "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
       "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
       "published_at": "2026-10-05T12:36:27.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "jdu-announces-candidates-for-4-council-seats-bjp-list-awaite-353507",
-      "title": "JD(U) announces candidates for 4 council seats, BJP list awaited",
-      "published_at": "2026-09-24T01:23:07.372Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -4463,6 +4509,17 @@
   ],
   "jsp-fields-3-remaining-candidates-for-bihar-legislative-coun-169133": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 14
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -4488,17 +4545,6 @@
       "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
       "title": "Legislative Council polls: NDA gains in high-stakes showdown",
       "published_at": "2026-10-29T00:44:35.661Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 14
-    },
-    {
-      "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
-      "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
-      "published_at": "2026-10-05T12:36:27.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -4555,6 +4601,17 @@
   ],
   "jdu-announces-candidates-for-4-council-seats-bjp-list-awaite-353507": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -4580,17 +4637,6 @@
       "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
       "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
       "published_at": "2026-10-05T12:36:27.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "nda-partners-back-769336",
-      "title": "NDA partners back",
-      "published_at": "2026-09-28T02:07:38.496Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -4831,6 +4877,17 @@
   ],
   "cm-reiterates-pay-scale-pledge-for-teachers-ahead-of-mlc-pol-661474": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -4856,17 +4913,6 @@
       "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
       "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
       "published_at": "2026-10-05T12:36:27.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "nda-partners-back-769336",
-      "title": "NDA partners back",
-      "published_at": "2026-09-28T02:07:38.496Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -5383,6 +5429,17 @@
   ],
   "bihar-legislative-council-polls-jan-suraaj-samrat-announcements-add-zing-to-batt-111375": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -5408,17 +5465,6 @@
       "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
       "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
       "published_at": "2026-10-05T12:36:27.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "nda-partners-back-769336",
-      "title": "NDA partners back",
-      "published_at": "2026-09-28T02:07:38.496Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -5508,9 +5554,9 @@
       "score": 25
     },
     {
-      "slug": "nitish-kumars-ideology-will-be-the-guiding-force-for-us-sanjay-jha-022086",
-      "title": "'Nitish Kumar's ideology will be the guiding force for us': Sanjay Jha",
-      "published_at": "2026-12-14T02:18:20.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -5520,6 +5566,17 @@
     }
   ],
   "rjd-mp-seeks-probe-into-medical-purchase-pricing-fund-oversi-307237": [
+    {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 13
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -5546,17 +5603,6 @@
       "slug": "wont-affect-us-rjd-reacts-to-break-up-with-congress-506194-p1",
       "title": "‘Won't affect us’: RJD reacts to ‘break-up’ with Congress",
       "published_at": "2026-12-17T01:54:19.041Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 13
-    },
-    {
-      "slug": "nitish-era-cant-end-he-rules-hearts-says-janata-dal-united-president-sanjay-kuma-665214",
-      "title": "Nitish era can't end, he rules hearts, says Janata Dal-United president Sanjay Kumar Jha",
-      "published_at": "2026-12-15T11:04:24.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -6073,6 +6119,17 @@
   ],
   "crucial-bankipur-bypoll-on-july-30-to-be-test-for-bjp-chief-nabin-bihar-cm-samra-766682": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -6098,17 +6155,6 @@
       "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
       "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
       "published_at": "2026-12-04T09:40:52.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
-      "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
-      "published_at": "2026-12-04T01:18:34.276Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -8051,6 +8097,17 @@
   ],
   "choudhary-wins-trust-vote-vows-to-follow-in-predecessor-nitish-kumars-footsteps--467510": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -8076,17 +8133,6 @@
       "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
       "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
       "published_at": "2026-12-04T01:18:34.276Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
-      "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
-      "published_at": "2026-12-03T05:16:51.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -8292,6 +8338,17 @@
       "score": 22
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 20
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -8306,17 +8363,6 @@
       "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
       "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
       "published_at": "2026-03-10T12:52:20.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 20
-    },
-    {
-      "slug": "jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar-india-news-024c31",
-      "title": "Jitan Ram Manjhi quits NDA, to join RJD-led Grand Alliance in Bihar",
-      "published_at": "2018-02-28T08:14:29.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -8349,9 +8395,9 @@
       "score": 19
     },
     {
-      "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
-      "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
-      "published_at": "2026-12-18T01:33:49.338Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -8360,9 +8406,9 @@
       "score": 17
     },
     {
-      "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
-      "title": "Legislative Council polls: NDA gains in high-stakes showdown",
-      "published_at": "2026-10-29T00:44:35.661Z",
+      "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
+      "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
+      "published_at": "2026-12-18T01:33:49.338Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -9431,6 +9477,17 @@
   ],
   "jdu-seeks-own-mps-disqualification-over-anti-party-activities-hindustan-times-163642": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -9456,17 +9513,6 @@
       "slug": "sanjay-kumar-jha-rajya-sabha-mp-and-jdu-national-president-n-693780",
       "title": "SANJAY KUMAR JHA RAJYA SABHA MP AND JD(U) NATIONAL PRESIDENT Nitish guiding force, Nishant future of party",
       "published_at": "2026-12-14T01:24:30.009Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 16
-    },
-    {
-      "slug": "ht-interview-nitish-kumar-remains-the-undisputed-force-his-ideology-guides-us-ne-522857",
-      "title": "HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha",
-      "published_at": "2026-12-13T12:42:24.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -10040,6 +10086,17 @@
       "score": 28
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
       "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
       "title": "Legislative Council polls: NDA gains in high-stakes showdown",
       "published_at": "2026-10-29T00:44:35.661Z",
@@ -10054,17 +10111,6 @@
       "slug": "bihar-council-polls-turn-into-nda-unity-test-as-jdu-rlm-face-rebellion-rift-in-o-899151",
       "title": "Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too",
       "published_at": "2026-10-05T12:36:27.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 25
-    },
-    {
-      "slug": "nishant-holds-centre-stage-at-jdu-meet-amid-speculations-on-political-churning-h-130534",
-      "title": "Nishant holds centre stage at JD(U) meet amid speculations on political churning",
-      "published_at": "2026-09-19T02:01:30.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -11282,6 +11328,17 @@
       "score": 22
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -11296,17 +11353,6 @@
       "slug": "rjd-leaders-call-for-action-against-3-mps-who-cross-voted-in-lok-sabha-253312",
       "title": "RJD leaders call for action against 3 MPs who cross-voted in Lok Sabha",
       "published_at": "2026-12-04T09:40:52.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "over-cross-voting-in-lok-sabha-rjd-chief-lalu-yadav-will-wri-258932-p1",
-      "title": "OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD",
-      "published_at": "2026-12-04T01:18:34.276Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -11593,6 +11639,17 @@
   ],
   "bjp-jdu-attack-madani-remarks-say-india-is-a-country-of-peace-and-harmony-hindus-101699": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 16
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -11618,17 +11675,6 @@
       "slug": "rlm-crisis-three-mlas-revolt-over-merger-fears-114266",
       "title": "RLM crisis: Three MLAs revolt over merger fears",
       "published_at": "2026-12-15T01:33:25.499Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 16
-    },
-    {
-      "slug": "sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2",
-      "title": "Sev, 28 Hindustan Times Sanjay Jha elevation set to consolidate ties with BJP Smriti Kak Ramachandran i SANJAY JHA JD(U) PRESIDENT",
-      "published_at": "2026-12-14T04:22:13.135Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -11869,6 +11915,17 @@
   ],
   "kept-my-word-razed-terror-hideouts-to-the-ground-modi-in-bihar-hindustan-times-785920": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -11894,17 +11951,6 @@
       "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
       "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
       "published_at": "2026-12-03T05:16:51.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
-      "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
-      "published_at": "2026-03-10T12:52:20.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -11915,6 +11961,17 @@
   ],
   "kept-word-on-punishing-terror-says-pm-modi-in-bihar-delivers-fresh-warning-hindu-640535": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 19
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -11940,17 +11997,6 @@
       "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
       "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
       "published_at": "2026-12-03T05:16:51.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 19
-    },
-    {
-      "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
-      "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
-      "published_at": "2026-03-10T12:52:20.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -14123,6 +14169,17 @@
   ],
   "season-of-shifting-political-loyalties-on-in-bihar-as-2019-lok-sabha-polls-near--ee7ac9": [
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 22
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -14148,17 +14205,6 @@
       "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
       "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
       "published_at": "2026-03-10T12:52:20.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "as-oppn-gears-up-for-unity-meet-bjp-plans-pm-visit-to-bihar-hindustan-times-351092",
-      "title": "As Oppn gears up for unity meet, BJP plans PM visit to Bihar",
-      "published_at": "2023-05-30T16:15:50.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -14272,6 +14318,17 @@
       "score": 28
     },
     {
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
+      "topic": {
+        "id": "politics-elections-governance",
+        "slug": "politics-elections-governance",
+        "title": "Politics, Elections & Governance"
+      },
+      "score": 25
+    },
+    {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
       "published_at": "2026-12-18T01:33:49.338Z",
@@ -14292,20 +14349,20 @@
         "title": "Politics, Elections & Governance"
       },
       "score": 25
-    },
+    }
+  ],
+  "jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar-india-news-024c31": [
     {
-      "slug": "nishant-holds-centre-stage-at-jdu-meet-amid-speculations-on-political-churning-h-130534",
-      "title": "Nishant holds centre stage at JD(U) meet amid speculations on political churning",
-      "published_at": "2026-09-19T02:01:30.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
         "title": "Politics, Elections & Governance"
       },
       "score": 25
-    }
-  ],
-  "jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar-india-news-024c31": [
+    },
     {
       "slug": "parties-remain-dynasty-run-as-bihar-sees-political-re-orderi-935337",
       "title": "Parties remain dynasty-run as Bihar sees political re-ordering",
@@ -14332,17 +14389,6 @@
       "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
       "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
       "published_at": "2026-12-03T05:16:51.000Z",
-      "topic": {
-        "id": "politics-elections-governance",
-        "slug": "politics-elections-governance",
-        "title": "Politics, Elections & Governance"
-      },
-      "score": 22
-    },
-    {
-      "slug": "legislative-council-polls-nda-gains-in-high-stakes-showdown-671269",
-      "title": "Legislative Council polls: NDA gains in high-stakes showdown",
-      "published_at": "2026-10-29T00:44:35.661Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
@@ -15490,9 +15536,9 @@
       "score": 25
     },
     {
-      "slug": "nitish-kumars-ideology-will-be-the-guiding-force-for-us-sanjay-jha-022086",
-      "title": "'Nitish Kumar's ideology will be the guiding force for us': Sanjay Jha",
-      "published_at": "2026-12-14T02:18:20.000Z",
+      "slug": "rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-143168",
+      "title": "RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen",
+      "published_at": "2026-12-18T15:02:22.000Z",
       "topic": {
         "id": "politics-elections-governance",
         "slug": "politics-elections-governance",
