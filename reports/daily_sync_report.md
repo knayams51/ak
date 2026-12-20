@@ -1,8 +1,8 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-19  
-**Execution Timestamp**: 2026-12-19T07:00:23.920Z  
-**Duration**: 66 seconds  
+**Execution Date**: 2026-12-20  
+**Execution Timestamp**: 2026-12-20T07:07:20.340Z  
+**Duration**: 59 seconds  
 **Archive Total Articles**: **375 articles**
 
 ---
@@ -10,20 +10,19 @@
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 36 |
-| **Already Known / Indexed URLs** | 305 |
+| **Discovered New Candidate URLs** | 32 |
+| **Already Known / Indexed URLs** | 340 |
 | **Candidate URLs Crawled** | 25 |
-| **Accepted Arun Kumar Articles** | **1** |
+| **Accepted Arun Kumar Articles** | **0** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
-| **Filtered Out (Namesakes / Non-Patna)** | 24 |
+| **Filtered Out (Namesakes / Non-Patna)** | 25 |
 | **Failed Requests** | 0 |
-| **New Package Created** | `feed_run_20261219_0700` |
+| **New Package Created** | `None (Up-to-date)` |
 
 ---
 
 ## 📰 Ingested Articles in this Run
-- **[ACCEPTED]** [RJD, Congress trade barbs in Bihar as tensions over INDIA bloc alliance deepen](https://www.hindustantimes.com/cities/patna-news/rjd-congress-trade-barbs-in-bihar-as-tensions-over-india-bloc-alliance-deepen-101797606143168.html)  
-  *Dateline:  | Byline: Arun Kumar | SHA-256: `cbd5360592...`*
+_No new articles discovered in this run. Archive is fully synchronized with Hindustan Times._
 
 ---
 
