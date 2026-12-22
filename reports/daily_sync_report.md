@@ -1,8 +1,8 @@
 # Daily Sync & Living Archive QA Report
 
-**Execution Date**: 2026-12-21  
-**Execution Timestamp**: 2026-12-21T07:56:01.804Z  
-**Duration**: 61 seconds  
+**Execution Date**: 2026-12-22  
+**Execution Timestamp**: 2026-12-22T07:59:26.112Z  
+**Duration**: 103 seconds  
 **Archive Total Articles**: **375 articles**
 
 ---
@@ -10,8 +10,8 @@
 ## 📊 Summary Metrics
 | Metric | Value |
 |---|---|
-| **Discovered New Candidate URLs** | 42 |
-| **Already Known / Indexed URLs** | 303 |
+| **Discovered New Candidate URLs** | 48 |
+| **Already Known / Indexed URLs** | 288 |
 | **Candidate URLs Crawled** | 25 |
 | **Accepted Arun Kumar Articles** | **0** |
 | **X Print Broadsheet Clippings Accepted** | **0** |
