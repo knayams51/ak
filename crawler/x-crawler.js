@@ -150,7 +150,7 @@ class XCrawler {
       });
 
       console.log(`[XCrawler] Loading profile page...`);
-      await page.goto(profileUrl, { waitUntil: 'networkidle2', timeout: 35000 });
+      await page.goto(profileUrl, { waitUntil: 'domcontentloaded', timeout: 35000 });
 
       // Wait for client-side tweet hydration or exit immediately on anti-bot challenge title
       await page.waitForFunction(() => {
