@@ -1,0 +1,61 @@
+{
+  "id": "x_2041347733840445492",
+  "slug": "nu-and-sau-sign-mou-for-cooperation-445492",
+  "title": "NU AND SAU SIGN MoU FOR COOPERATION",
+  "summary": "Nalanda University and South Asian University, both governed by the Ministry of External Affairs, have signed MoU to enhance cooperation in academic and research programmes",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-07T02:50:00.811Z",
+  "modified_at": "2026-04-07T02:50:00.811Z",
+  "word_count": 126,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2041347733840445492",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2041347733840445492",
+      "original_article_id": "x_2041347733840445492",
+      "published_at": "2026-04-07T02:50:00.811Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2041347733840445492",
+      "tweet_commentary": "Nalanda University and South Asian University, both governed by the Ministry of External Affairs, have signed MoU to enhance cooperation in academic and research programmes",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nu-and-sau-sign-mou-for-cooperation-445492.jpg",
+      "clipping_asset_path": "documents/clippings/nu-and-sau-sign-mou-for-cooperation-445492.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b7d553ca70a82f56f3ef0016af1bbbc5f8b1fa11ad30a186f0cdbf37f14affa9",
+      "last_verified_at": "2026-12-28T17:24:43.510Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

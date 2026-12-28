@@ -1,0 +1,59 @@
+{
+  "id": "x_2024504235828846934",
+  "slug": "bihar-has-gone-a-long-way-since-2005-min-846934",
+  "title": "Bihar has gone a long way since 2005: Min",
+  "summary": "All about Political Science: The cut motion tangle created by one minister, resolved by another; Speaker says the contentious portion will he expunged",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-19T15:19:57.948Z",
+  "modified_at": "2026-02-19T15:19:57.948Z",
+  "word_count": 207,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2024504235828846934",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2024504235828846934",
+      "original_article_id": "x_2024504235828846934",
+      "published_at": "2026-02-19T15:19:57.948Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2024504235828846934",
+      "tweet_commentary": "All about Political Science: The cut motion tangle created by one minister, resolved by another; Speaker says the contentious portion will he expunged",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-has-gone-a-long-way-since-2005-min-846934.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-has-gone-a-long-way-since-2005-min-846934.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5247d8a3a69e4e3f8209bf8cf1841d80f0413cda51605aa4800697f4b7572321",
+      "last_verified_at": "2026-12-28T17:24:43.538Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

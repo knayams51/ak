@@ -1,0 +1,61 @@
+{
+  "id": "x_2061982203819745749",
+  "slug": "phd-clean-up-guv-bars-varsities-from-own-admission-test-asks-745749",
+  "title": "PhD clean-up: Guv bars varsities from own admission test, asks to adopt NET score —",
+  "summary": "Ph.D clean up: Bihar Guv bars varsities from own admission test, to adopt UGC-NET/CSIR score",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-03T01:24:01.824Z",
+  "modified_at": "2026-06-03T01:24:01.824Z",
+  "word_count": 492,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2061982203819745749",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2061982203819745749",
+      "original_article_id": "x_2061982203819745749",
+      "published_at": "2026-06-03T01:24:01.824Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2061982203819745749",
+      "tweet_commentary": "Ph.D clean up: Bihar Guv bars varsities from own admission test, to adopt UGC-NET/CSIR score",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/phd-clean-up-guv-bars-varsities-from-own-admission-test-asks-745749.jpg",
+      "clipping_asset_path": "documents/clippings/phd-clean-up-guv-bars-varsities-from-own-admission-test-asks-745749.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9a22fb8adc99d2d4202fa105794dadf44ce52b3e84cab006e51333f3761c2fb9",
+      "last_verified_at": "2026-12-28T17:24:43.352Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

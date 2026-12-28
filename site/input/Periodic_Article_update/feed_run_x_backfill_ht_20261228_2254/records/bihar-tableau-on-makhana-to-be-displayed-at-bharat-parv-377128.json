@@ -1,0 +1,62 @@
+{
+  "id": "101769102377128",
+  "slug": "bihar-tableau-on-makhana-to-be-displayed-at-bharat-parv-377128",
+  "title": "Bihar tableau on makhana to be displayed at Bharat Parv",
+  "summary": "Bihar's tableau at Bharat Parv will showcase makhana as a global superfood, highlighting local livelihoods and traditions during Republic Day 2026.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-22T17:19:36.000Z",
+  "modified_at": "2026-01-22T17:19:37.000Z",
+  "word_count": 492,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "heritage-history-patna",
+    "slug": "heritage-history-patna",
+    "title": "Heritage, History & Patna Life"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-tableau-on-makhana-to-be-displayed-at-bharat-parv-101769102377128.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-tableau-on-makhana-to-be-displayed-at-bharat-parv-101769102377128.html",
+      "original_article_id": "101769102377128",
+      "published_at": "2026-01-22T17:19:36.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2014532510030692788",
+      "tweet_commentary": "Bihar tableau on makhana to be displayed at Bharat Parv\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-tableau-on-makhana-to-be-displayed-at-bharat-parv-101769102377128.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "af3e53664353f00ca002b85a638bcb8616b06c7ede7dfb76426b714691cd87ec",
+      "last_verified_at": "2026-12-28T17:24:42.971Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

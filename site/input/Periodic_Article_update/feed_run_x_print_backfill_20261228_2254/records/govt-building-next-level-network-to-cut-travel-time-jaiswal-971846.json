@@ -1,0 +1,59 @@
+{
+  "id": "x_2021418855046971846",
+  "slug": "govt-building-next-level-network-to-cut-travel-time-jaiswal-971846",
+  "title": "Govt building next level network to cut travel time: Jaiswal",
+  "summary": "Road construction minister says expressways, high speed corridors to further reduce travel time in Bihar, all roads to be of minimum two lanes",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-11T02:59:45.846Z",
+  "modified_at": "2026-02-11T02:59:45.846Z",
+  "word_count": 612,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2021418855046971846",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2021418855046971846",
+      "original_article_id": "x_2021418855046971846",
+      "published_at": "2026-02-11T02:59:45.846Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2021418855046971846",
+      "tweet_commentary": "Road construction minister says expressways, high speed corridors to further reduce travel time in Bihar, all roads to be of minimum two lanes",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-building-next-level-network-to-cut-travel-time-jaiswal-971846.jpg",
+      "clipping_asset_path": "documents/clippings/govt-building-next-level-network-to-cut-travel-time-jaiswal-971846.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2d219487439a0cec8c4365f019d874c99453afeccef184305b55af9cb787ae9b",
+      "last_verified_at": "2026-12-28T17:24:43.558Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

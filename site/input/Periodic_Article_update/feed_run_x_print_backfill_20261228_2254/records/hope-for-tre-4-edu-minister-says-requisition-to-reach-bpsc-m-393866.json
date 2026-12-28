@@ -1,0 +1,60 @@
+{
+  "id": "x_2005891712120393866",
+  "slug": "hope-for-tre-4-edu-minister-says-requisition-to-reach-bpsc-m-393866",
+  "title": "Hope for TRE-4, Edu Minister says requisition to reach BPSC mid-Jan",
+  "summary": "Hope for TRE-4, Edu Minister says requisition to reach BPSC mid-Jan",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-12-30T06:40:26.492Z",
+  "modified_at": "2025-12-30T06:40:26.492Z",
+  "word_count": 566,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2005891712120393866",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2005891712120393866",
+      "original_article_id": "x_2005891712120393866",
+      "published_at": "2025-12-30T06:40:26.492Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2005891712120393866",
+      "tweet_commentary": "Hope for TRE-4, Edu Minister says requisition to reach BPSC mid-Jan",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hope-for-tre-4-edu-minister-says-requisition-to-reach-bpsc-m-393866.jpg",
+      "clipping_asset_path": "documents/clippings/hope-for-tre-4-edu-minister-says-requisition-to-reach-bpsc-m-393866.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1251d32714892abfc6bef77dc16c2ff75be8b68ac32c4d0f2dfeea62b23ab61b",
+      "last_verified_at": "2026-12-28T17:24:43.614Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

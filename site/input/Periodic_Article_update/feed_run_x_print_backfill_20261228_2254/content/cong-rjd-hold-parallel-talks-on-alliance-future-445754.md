@@ -1,0 +1,9 @@
+# Cong, RJD hold parallel talks on alliance future
+
+**Patna** — HETEEPPUT POU PR. PT Le A block and panchayat committees had earlier been dissolved in August this year in the wake of party's poor show in 2025 Assembly polls.
+
+However, the presence of party chief Lalu Prasad at the start of the meeting gave ample ee ae nificance in the face of all out attack against the party both from within and outside for the manner in which its three MPs backed the Delimitation Bill in dent Mangni Lal Mandal and other senior leaders were present at the meeting, but the
+
+CRETE PAIRED, > OVEREEIAESES DPE TL, SORAICE , WUT) VULEESEOAS CEUPUERY SEESLY + | was on strengthening the party, He said that the Congress which still enjoyed a big support MLAs had also voted against the | base with or without alliance. etd whip during the Rajya'
+
+"Who remains in alliance bha ection and had no face _ with the RJDand whodoes not = to preach RUD. "RJD on the other hardly matters at this stage hand is acting against its MPs,"| when there is no election in he added. This was the second | rw phate ns, heaneneetains meeting called by the RJD this' and that will be known sooner month. The first meeting of the" than later, The core issue is to — party's MLAs and MLCs on was strengthen the party and the called on December 6 ower the party workers know how imporparty MPs jumping the side to tant it has become ata time vote for the delimitation legisiawhen the BJP is going all outto 'tive package. Party leaders made | swallow smaller regional parlight of pee em meeting | ties. Street talk will not help, but and the reported stand by the reach out to every street cerCongress district units t end the | ainly will," said a senior party —_ party's long-standing alliance.

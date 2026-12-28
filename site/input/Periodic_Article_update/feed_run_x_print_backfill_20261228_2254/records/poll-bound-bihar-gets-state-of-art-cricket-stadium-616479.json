@@ -1,0 +1,59 @@
+{
+  "id": "x_1975037509743616479",
+  "slug": "poll-bound-bihar-gets-state-of-art-cricket-stadium-616479",
+  "title": "Poll-bound Bihar gets state-of-art cricket stadium",
+  "summary": "Rajgir Stadium brings Bihar on the cricketing map. Patna’s iconic Moinilul Haq Stadium, which is under makeover. has a rich legacy of hosting1976 Women’s Test, 1985 Youth Test and matches of 1993 Hero Cup, 1996 World Cup, 1997 Women’s World Cup, but it fell out of favour.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-06T03:16:51.402Z",
+  "modified_at": "2025-10-06T03:16:51.402Z",
+  "word_count": 264,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1975037509743616479",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1975037509743616479",
+      "original_article_id": "x_1975037509743616479",
+      "published_at": "2025-10-06T03:16:51.402Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1975037509743616479",
+      "tweet_commentary": "Rajgir Stadium brings Bihar on the cricketing map. Patna’s iconic Moinilul Haq Stadium, which is under makeover. has a rich legacy of hosting1976 Women’s Test, 1985 Youth Test and matches of 1993 Hero Cup, 1996 World Cup, 1997 Women’s World Cup, but it fell out of favour.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/poll-bound-bihar-gets-state-of-art-cricket-stadium-616479.jpg",
+      "clipping_asset_path": "documents/clippings/poll-bound-bihar-gets-state-of-art-cricket-stadium-616479.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "61e31198be22d1de6a10055b94f7587da350cc76fd08311086b530b7adbd1aad",
+      "last_verified_at": "2026-12-28T17:24:43.741Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

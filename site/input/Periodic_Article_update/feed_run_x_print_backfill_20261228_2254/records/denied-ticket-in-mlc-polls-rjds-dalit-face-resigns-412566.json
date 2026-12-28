@@ -1,0 +1,60 @@
+{
+  "id": "x_2064169984436412566",
+  "slug": "denied-ticket-in-mlc-polls-rjds-dalit-face-resigns-412566",
+  "title": "Denied ticket in MLC polls, RJD’s Dalit face resigns",
+  "summary": "Tumult in RJD over denial of MLC ticket, as party’s Dalit face Shiv Chandra Ram quits, breaks down",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-09T02:17:29.370Z",
+  "modified_at": "2026-06-09T02:17:29.370Z",
+  "word_count": 492,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Lalu Prasad",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2064169984436412566",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2064169984436412566",
+      "original_article_id": "x_2064169984436412566",
+      "published_at": "2026-06-09T02:17:29.370Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2064169984436412566",
+      "tweet_commentary": "Tumult in RJD over denial of MLC ticket, as party’s Dalit face Shiv Chandra Ram quits, breaks down",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/denied-ticket-in-mlc-polls-rjds-dalit-face-resigns-412566.jpg",
+      "clipping_asset_path": "documents/clippings/denied-ticket-in-mlc-polls-rjds-dalit-face-resigns-412566.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f241a895d71fa7f081399578f9d41093b8b8a8a25364c67c34f889160114f4d9",
+      "last_verified_at": "2026-12-28T17:24:43.328Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

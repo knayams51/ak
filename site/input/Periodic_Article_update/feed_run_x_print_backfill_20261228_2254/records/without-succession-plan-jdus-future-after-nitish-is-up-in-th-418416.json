@@ -1,0 +1,63 @@
+{
+  "id": "x_2029767563157418416",
+  "slug": "without-succession-plan-jdus-future-after-nitish-is-up-in-th-418416",
+  "title": "Without succession plan, JD(U)’s future after Nitish is up in the air",
+  "summary": "Without succession plan, JD-U’s future after Nitish is up in the air; job cut out for late entrant Nishant",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-03-06T03:54:32.971Z",
+  "modified_at": "2026-03-06T03:54:32.971Z",
+  "word_count": 956,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2029767563157418416",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2029767563157418416",
+      "original_article_id": "x_2029767563157418416",
+      "published_at": "2026-03-06T03:54:32.971Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2029767563157418416",
+      "tweet_commentary": "Without succession plan, JD-U’s future after Nitish is up in the air; job cut out for late entrant Nishant",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/without-succession-plan-jdus-future-after-nitish-is-up-in-th-418416.jpg",
+      "clipping_asset_path": "documents/clippings/without-succession-plan-jdus-future-after-nitish-is-up-in-th-418416.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e439fceb119efc9e665562f427c579dfe40a3ed3c267a4c061fb5a2b80dc3d4c",
+      "last_verified_at": "2026-12-28T17:24:43.531Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

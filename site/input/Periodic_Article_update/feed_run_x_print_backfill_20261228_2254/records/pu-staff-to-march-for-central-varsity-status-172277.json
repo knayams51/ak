@@ -1,0 +1,61 @@
+{
+  "id": "x_1967782540565172277",
+  "slug": "pu-staff-to-march-for-central-varsity-status-172277",
+  "title": "PU staff to march for central varsity status",
+  "summary": "Poll Push; PU staff to organise march for central university status",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-16T02:48:11.959Z",
+  "modified_at": "2025-09-16T02:48:11.959Z",
+  "word_count": 459,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1967782540565172277",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1967782540565172277",
+      "original_article_id": "x_1967782540565172277",
+      "published_at": "2025-09-16T02:48:11.959Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1967782540565172277",
+      "tweet_commentary": "Poll Push; PU staff to organise march for central university status",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pu-staff-to-march-for-central-varsity-status-172277.jpg",
+      "clipping_asset_path": "documents/clippings/pu-staff-to-march-for-central-varsity-status-172277.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0e5ffb60fd1c63e1df6c294fab0bef5a9b7c2c25ee478d0519db5a9d0152969f",
+      "last_verified_at": "2026-12-28T17:24:43.767Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

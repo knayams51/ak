@@ -1,0 +1,61 @@
+{
+  "id": "x_2130485014567788595",
+  "slug": "all-schools-in-bihar-to-have-uniform-sunday-holiday-addl-nam-788595",
+  "title": "All schools in Bihar to have uniform Sunday holiday, addl ‘namaz’ break for Urdu teachers",
+  "summary": "A new political engagement in Bihar as Amit Shah arrives on sugary mission later this week\nShow this thread",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-09T02:09:44.627Z",
+  "modified_at": "2026-12-09T02:09:44.627Z",
+  "word_count": 186,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2130485014567788595",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2130485014567788595",
+      "original_article_id": "x_2130485014567788595",
+      "published_at": "2026-12-09T02:09:44.627Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2130485014567788595",
+      "tweet_commentary": "A new political engagement in Bihar as Amit Shah arrives on sugary mission later this week\nShow this thread",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/all-schools-in-bihar-to-have-uniform-sunday-holiday-addl-nam-788595.jpg",
+      "clipping_asset_path": "documents/clippings/all-schools-in-bihar-to-have-uniform-sunday-holiday-addl-nam-788595.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "50cb5df6d773e99354fd5a5c82e2e33907fd2c7b222af2cc48b400a72e6aaa15",
+      "last_verified_at": "2026-12-28T17:24:43.182Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

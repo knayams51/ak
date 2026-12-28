@@ -1,0 +1,61 @@
+{
+  "id": "x_1964152875547758745",
+  "slug": "pushed-by-shah-ndas-booth-drive-intensifies-758745",
+  "title": "Pushed by Shah, NDA’s booth drive intensifies",
+  "summary": "Pushed by Shah, NDA intensifies booth-level outreach in Bihar to project cohesion, highlight achievements; to be wrapped up before poll bugle",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-06T02:25:12.383Z",
+  "modified_at": "2025-09-06T02:25:12.383Z",
+  "word_count": 457,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1964152875547758745",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1964152875547758745",
+      "original_article_id": "x_1964152875547758745",
+      "published_at": "2025-09-06T02:25:12.383Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1964152875547758745",
+      "tweet_commentary": "Pushed by Shah, NDA intensifies booth-level outreach in Bihar to project cohesion, highlight achievements; to be wrapped up before poll bugle",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pushed-by-shah-ndas-booth-drive-intensifies-758745.jpg",
+      "clipping_asset_path": "documents/clippings/pushed-by-shah-ndas-booth-drive-intensifies-758745.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6c9540391063c70f80bff80ba3e0d368cd2cc0027eb3f614168f9c1cbe97ad91",
+      "last_verified_at": "2026-12-28T17:24:43.803Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

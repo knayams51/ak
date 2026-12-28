@@ -1,0 +1,63 @@
+{
+  "id": "x_1973221752214802921",
+  "slug": "despite-corruption-buzz-experts-dont-see-much-impact-on-biha-802921",
+  "title": "Despite corruption buzz, experts don’t see much impact on Bihar election outcome",
+  "summary": "The reality of pre-poll corruption buzz in Bihar’s prediminantly personality-centric elections",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-01T03:01:41.072Z",
+  "modified_at": "2025-10-01T03:01:41.072Z",
+  "word_count": 574,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1973221752214802921",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1973221752214802921",
+      "original_article_id": "x_1973221752214802921",
+      "published_at": "2025-10-01T03:01:41.072Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1973221752214802921",
+      "tweet_commentary": "The reality of pre-poll corruption buzz in Bihar’s prediminantly personality-centric elections",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/despite-corruption-buzz-experts-dont-see-much-impact-on-biha-802921.jpg",
+      "clipping_asset_path": "documents/clippings/despite-corruption-buzz-experts-dont-see-much-impact-on-biha-802921.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "192d6f036a4b0ee676bfb745c94b63879b6ef567a49d3327996bbc9efcb8b0fc",
+      "last_verified_at": "2026-12-28T17:24:43.748Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

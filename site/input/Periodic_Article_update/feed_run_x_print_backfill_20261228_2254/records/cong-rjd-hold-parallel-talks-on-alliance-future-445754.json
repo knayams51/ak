@@ -1,0 +1,62 @@
+{
+  "id": "x_2133008189264445754",
+  "slug": "cong-rjd-hold-parallel-talks-on-alliance-future-445754",
+  "title": "Cong, RJD hold parallel talks on alliance future",
+  "summary": "Tejashwi reworks district panels as RJD makes light of Cong call to end alliance",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-16T01:15:56.353Z",
+  "modified_at": "2026-12-16T01:15:56.353Z",
+  "word_count": 310,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2133008189264445754",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2133008189264445754",
+      "original_article_id": "x_2133008189264445754",
+      "published_at": "2026-12-16T01:15:56.353Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2133008189264445754",
+      "tweet_commentary": "Tejashwi reworks district panels as RJD makes light of Cong call to end alliance",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cong-rjd-hold-parallel-talks-on-alliance-future-445754.jpg",
+      "clipping_asset_path": "documents/clippings/cong-rjd-hold-parallel-talks-on-alliance-future-445754.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "410f4f7eb006112f8d0a5bda0d847db1f38af57366b2d2f0d7ad2ceca971ca4e",
+      "last_verified_at": "2026-12-28T17:24:43.178Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

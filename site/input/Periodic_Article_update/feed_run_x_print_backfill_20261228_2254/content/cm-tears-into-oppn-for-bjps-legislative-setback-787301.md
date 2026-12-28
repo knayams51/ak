@@ -1,0 +1,33 @@
+# CM tears into Oppn for BJP’s legislative setback
+
+**Patna** — aruntr@ Mndustantimes com
+
+Chief minister Samrat Choudhary on Sunday said the defeat of the Women's Reservation Bill was a "dark chapter for democracy", as an opportunity created by the Narendra Modiled NDA government to empower women had been lost due to the double-faced Congress-led Opposition.
+
+"Nari Shakti has been insulted and cheated and the women of the country will certainly hold the Opposition accountable and seek answers. Parties like the Congress, TMC, DMK, Samajwadi Party and the RJD rejoiced over the defeat of the Bill, which ts unfortunate. Rahul Gandhi's sister can become an MP, Akhilesh Yadav's wife can be an MP, Lalu Prasad's daughter can be an MP, but they do not want other women from the poor families and marginalised sections to come to the mainstream," he added.
+
+In his first media interaction since assuming charge as CM at the BJP office in Patna, Choudhary. flanked by woman leaders of the NDA, said had the bills been passed, it could have brought about a big positive change, as demonstrated by Bihar through 50% reservation in pancayati raj institutions in the state, which has over 59% women holding the reins of rural governance.
+
+"Some parties have their priorities fully confined to their families and they don't want to look beyond, while BJP thinks of the nation as a family. RJD chief Lalu Prasad used to get the Bill torn. Congress never gave reservation to women and is now putting hurdies when initiatives are being taken. It is the Congress hypocrisy to just give lip service and back out when the time comes to give women their duc." he added.
+
+The Bihar CM said with the passage of the Bill, 272 women could have found place in Lok Sabha. "NDA will make it a national issue, as there ts apparent anger among women over the Opposition's attitude," he added.
+
+"Whenever there is talk of reservation, the Congress and the RJD never support it. Pt Nehru launched a campaign against reservations. When Karpuri Thakur talked about reservation, Kailashpati Mishra stood with him. Narendra Modi's government also gave 10% reservation to the poor among the upper caste. Answers will be sought for the Opposition's deception," he added.
+
+Choudhary said the Congress
+
+be € CM Samrat Choudhary addresse ws
+
+Some parties have their priorities fully confined to their families and they don't want to look beyond, while BJP thinks of the nation as a family
+
+SAMRAT CHOUDHARY, chief minister
+
+and other Opposition parties had been opposed to Mandal Commission as well as Dalit and tribal interests from the outset, while always putting hurdles on way to women's reservation.
+
+"The entire NDA will unite and oppose those who oppose women's reservation across the country. Our government is fully committed to giving reservation to Nari Shakti, and the mothers and sisters will teach the Congress a lesson. This fight for the right of the women will not stop." he added.
+
+On Congress statement that the Bill had been passed in 2023 Itself, Choudhary said PM Modi's government had categorically assured, Amit Shah also assured that through this Bill the number of MPs would increase from 543 to 816 and it could be further taken to 850 to create room for one-third women, but the Opposition had only one plan to stall it. "But the women of the country will ensure that it proves costly for them," he added.
+
+BJP is planning to make a big issue out of it and it could also prove handy ahead of elections in West Bengal and Tamil Nadu. Many senior leaders attended a crucial meeting at
+
+wis f * y ey ' / 7 a £ 7 as a ah RG deter ol sa press conference in Patna, on Sunday SANTOSH KUMARI the BJP's state headquarters in WAS HOPING THE Patna, which deliberated on s preparations for the 'Akrosh | BILL WOULD PASS: March' on April 20 to mobilise public suppurtand 'exposetheJAINA NEHWAL Opposition design". AGENCIES i (iti'S~S The Bill to amend the AGENCIES Women's Reservation Bil] | *ten@heeertertines. com failed to clear the Lok Sabha | BANKA: Former Indian badhurdle on Friday. The Centre | minton player Saina Nehwal needed two-third majority to | said she had hoped the get the Constitution (3st | Women's Reservation Amendment) Bill, 2026, passed, | Bill would be passed, calling but fell short of the mark. Two | it a positive step for the coun | other Bills, including one for | try. delimitation and another for After the defeat of the bill, increasing the number of seats | Saina said that since women in Lok Sabha, were not put to | are making progress in every vote after the first one failed, as | field, greater participation in the Centre termed them intrin- | politics would be beneficial, sically linked to the women's | and that she remains hopeful quota Bill. that the bill will be approved in Leader of Opposition | the future. Tejashwi Prasad Yadav said Saina Nehwal, while spcakSamrat Choudhary mighty | ing to reporters, said, "I was have become CM, but he could | hoping the Bill would pass. It | not understand the Bill. "He is | would have been a good thing acting as Delhi directs, They | for our nation. The women were trying to punsuc delimita- | of our country are progressing tion hiding behind women. The | in every field, and it would Bill was passed three years ago, | have been better if they particibut why was it not imple: | pated more in politics. I mented? It was not even sentto | hope it gets passed in the the President. He will do what | future." Gujarati bhais tell. There The proposed Women's Resare people coming from Delhi | ervation Bill aimed to introto run his government." he | duce a 33 per cent reservation added. within the existing 543 Lok On the other hand, Dy | Sabha seats and extend similar CM Vijay Kumar Choudhary, | provisions to State Assemblies, Union minister Jitan Ram | Delhi, and Union Territories, Manjhi, JD(U) leader Shravan | including Puducherry and Kumar joined other NDA | Jammu and Kashmir. leaders in backing the Bill and The Constitution (One Hunsaid the people would give a | dred and Thirty-First Amendbefitting reply to the Opposi- | ment) Bill, 2026, The Union tion, Territories Laws (Amendment) "Idon't what kind of mindset | Bill, 2026 and The Delimitation the Opposition has shown by | Bill, 2026, linked with the opposing the Bill for women's | amendments to the Nari Shakti reservation, They have stopped | Adhiniyam, aimed at increaswomen from reaching Vidhan | ing the number of seats in the Sabha and Lok Sabha. Now, the | Lok Sabha up to 850. 'women will stop such parties However, opposition parties from reaching the Vidhan | in the Lok Sabha voted against Sabha. NDA isone on women's | the Constitution Amendment quota," said the dy CM. Bill on Friday. OO

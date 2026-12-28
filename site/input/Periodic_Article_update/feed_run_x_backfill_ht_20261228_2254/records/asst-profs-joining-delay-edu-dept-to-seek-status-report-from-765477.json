@@ -1,0 +1,63 @@
+{
+  "id": "101769516765477",
+  "slug": "asst-profs-joining-delay-edu-dept-to-seek-status-report-from-765477",
+  "title": "Asst profs joining delay: Edu dept to seek status report from universities",
+  "summary": "The universities where things have not moved despite end of the government's deadline are Lalit Narayan Mithila University (Darbhanga), Tilka Manjhi Bhagalpur University, Munger University and Patna University, while KSD Darbhanga University is yet to issue even counselling date",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-27T12:26:05.000Z",
+  "modified_at": "2026-01-27T12:26:05.000Z",
+  "word_count": 975,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court",
+    "BPSC",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/asst-profs-joining-delay-edu-dept-to-seek-status-report-from-universities-101769516765477.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/asst-profs-joining-delay-edu-dept-to-seek-status-report-from-universities-101769516765477.html",
+      "original_article_id": "101769516765477",
+      "published_at": "2026-01-27T12:26:05.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2016316686149026304",
+      "tweet_commentary": "Asst profs joining delay: Edu dept to seek status report from universities, many universities yet to move despite end of govt deadline",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/asst-profs-joining-delay-edu-dept-to-seek-status-report-from-universities-101769516765477.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "692a184a952a4cf186ebfe2934ccefc04cf9f21caeba255f76c3e097f4eb4af2",
+      "last_verified_at": "2026-12-28T17:24:42.971Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

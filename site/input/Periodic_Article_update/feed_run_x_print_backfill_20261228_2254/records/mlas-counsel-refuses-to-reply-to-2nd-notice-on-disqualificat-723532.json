@@ -1,0 +1,59 @@
+{
+  "id": "x_2136304048223723532",
+  "slug": "mlas-counsel-refuses-to-reply-to-2nd-notice-on-disqualificat-723532",
+  "title": "MLA'S COUNSEL REFUSES TO REPLY TO 2ND NOTICE ON DISQUALIFICATION FROM ASSEMBLY",
+  "summary": "Anant Singh’s counsel reacts to 2nd Vidhan Sabha notice, seeks reply on maintainability of JD-U petition first",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-25T03:32:30.363Z",
+  "modified_at": "2026-12-25T03:32:30.363Z",
+  "word_count": 255,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "JD(U)"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2136304048223723532",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2136304048223723532",
+      "original_article_id": "x_2136304048223723532",
+      "published_at": "2026-12-25T03:32:30.363Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2136304048223723532",
+      "tweet_commentary": "Anant Singh’s counsel reacts to 2nd Vidhan Sabha notice, seeks reply on maintainability of JD-U petition first",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/mlas-counsel-refuses-to-reply-to-2nd-notice-on-disqualificat-723532.jpg",
+      "clipping_asset_path": "documents/clippings/mlas-counsel-refuses-to-reply-to-2nd-notice-on-disqualificat-723532.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c1154c7fe70cd18b1e7443b06b764b1b86464a96540e7e0dedbf65e9bfaa00fd",
+      "last_verified_at": "2026-12-28T17:24:43.163Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

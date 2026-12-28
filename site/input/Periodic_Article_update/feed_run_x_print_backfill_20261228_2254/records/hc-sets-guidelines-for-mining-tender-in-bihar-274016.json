@@ -1,0 +1,59 @@
+{
+  "id": "x_2106181274931274016",
+  "slug": "hc-sets-guidelines-for-mining-tender-in-bihar-274016",
+  "title": "HC sets guidelines for mining tender in Bihar",
+  "summary": "HC sets  guidelines for mining tender in Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-03T00:35:21.556Z",
+  "modified_at": "2026-10-03T00:35:21.556Z",
+  "word_count": 452,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2106181274931274016",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2106181274931274016",
+      "original_article_id": "x_2106181274931274016",
+      "published_at": "2026-10-03T00:35:21.556Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2106181274931274016",
+      "tweet_commentary": "HC sets  guidelines for mining tender in Bihar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-sets-guidelines-for-mining-tender-in-bihar-274016.jpg",
+      "clipping_asset_path": "documents/clippings/hc-sets-guidelines-for-mining-tender-in-bihar-274016.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b6498fcc7a46f08fad6d30877dad12f502abfb8dba4fdf4ed7c880f7c814d3a7",
+      "last_verified_at": "2026-12-28T17:24:43.237Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "x_2068843329627066801-p1",
+  "slug": "jd-u-hails-samrat-govt-for-taking-forward-nitishs-rich-legac-066801-p1",
+  "title": "JD-U hails Samrat govt for taking forward Nitish’s rich legacy for Bihar’s development, backs Nishant for active role in future",
+  "summary": "JD-U hails Samrat govt for taking forward Nitish’s rich legacy for Bihar’s development, backs Nishant for active role in future",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-21T23:47:41.690Z",
+  "modified_at": "2026-06-21T23:47:41.690Z",
+  "word_count": 298,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2068843329627066801",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2068843329627066801",
+      "original_article_id": "x_2068843329627066801-p1",
+      "published_at": "2026-06-21T23:47:41.690Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2068843329627066801",
+      "tweet_commentary": "JD-U hails Samrat govt for taking forward Nitish’s rich legacy for Bihar’s development, backs Nishant for active role in future",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jd-u-hails-samrat-govt-for-taking-forward-nitishs-rich-legac-066801-p1.jpg",
+      "clipping_asset_path": "documents/clippings/jd-u-hails-samrat-govt-for-taking-forward-nitishs-rich-legac-066801-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fe5da19a4d7982d16c75c47b7152cc03ff55dabf7408b2b0b241aaa840949947",
+      "last_verified_at": "2026-12-28T17:24:43.297Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

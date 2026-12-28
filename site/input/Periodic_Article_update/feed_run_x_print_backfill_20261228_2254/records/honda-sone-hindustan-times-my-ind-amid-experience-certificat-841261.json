@@ -1,0 +1,61 @@
+{
+  "id": "x_2040984395767841261",
+  "slug": "honda-sone-hindustan-times-my-ind-amid-experience-certificat-841261",
+  "title": "HONDA, sone Hindustan Times MY IND Amid experience certificate row, BBABU seeks fresh guidelines",
+  "summary": "From Class 3 staff, non-affiliated institutions, engagement without eligibility criteria, no payment or advt … weird teaching experience accepted by BSUSC and detected during verification ahead of joining has stumped BBABU & it has sought clear guidelines",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-06T02:46:14.264Z",
+  "modified_at": "2026-04-06T02:46:14.264Z",
+  "word_count": 1002,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BPSC",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2040984395767841261",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2040984395767841261",
+      "original_article_id": "x_2040984395767841261",
+      "published_at": "2026-04-06T02:46:14.264Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2040984395767841261",
+      "tweet_commentary": "From Class 3 staff, non-affiliated institutions, engagement without eligibility criteria, no payment or advt … weird teaching experience accepted by BSUSC and detected during verification ahead of joining has stumped BBABU & it has sought clear guidelines",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/honda-sone-hindustan-times-my-ind-amid-experience-certificat-841261.jpg",
+      "clipping_asset_path": "documents/clippings/honda-sone-hindustan-times-my-ind-amid-experience-certificat-841261.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c2744d20ebe1f6317ed9c482fa7ee488b2f247abc4840bf40b506fed2c55a93",
+      "last_verified_at": "2026-12-28T17:24:43.521Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

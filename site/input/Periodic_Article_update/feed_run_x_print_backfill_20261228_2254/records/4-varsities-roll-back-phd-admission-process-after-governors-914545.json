@@ -1,0 +1,61 @@
+{
+  "id": "x_2063877544055914545",
+  "slug": "4-varsities-roll-back-phd-admission-process-after-governors-914545",
+  "title": "4 varsities roll back PhD admission process after governor’s directive",
+  "summary": "4 univs roll back Ph.D admission process after Guv directive",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-08T06:55:26.150Z",
+  "modified_at": "2026-06-08T06:55:26.150Z",
+  "word_count": 312,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2063877544055914545",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2063877544055914545",
+      "original_article_id": "x_2063877544055914545",
+      "published_at": "2026-06-08T06:55:26.150Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2063877544055914545",
+      "tweet_commentary": "4 univs roll back Ph.D admission process after Guv directive",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/4-varsities-roll-back-phd-admission-process-after-governors-914545.jpg",
+      "clipping_asset_path": "documents/clippings/4-varsities-roll-back-phd-admission-process-after-governors-914545.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f2116f5c59bb2db16bd2ea461efe0e5917355cb2b2e3ba6dc05a7a21bb987235",
+      "last_verified_at": "2026-12-28T17:24:43.332Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

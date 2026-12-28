@@ -1,0 +1,64 @@
+{
+  "id": "x_1976850520334536938",
+  "slug": "party-hopping-jdu-ljp-leaders-join-rjd-536938",
+  "title": "Party hopping: JD(U), LJP leaders join RJD —",
+  "summary": "Party hopping picks up in Bihar to get the electoral arithmetic right",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-11T03:21:06.811Z",
+  "modified_at": "2025-10-11T03:21:06.811Z",
+  "word_count": 952,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1976850520334536938",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1976850520334536938",
+      "original_article_id": "x_1976850520334536938",
+      "published_at": "2025-10-11T03:21:06.811Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1976850520334536938",
+      "tweet_commentary": "Party hopping picks up in Bihar to get the electoral arithmetic right",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/party-hopping-jdu-ljp-leaders-join-rjd-536938.jpg",
+      "clipping_asset_path": "documents/clippings/party-hopping-jdu-ljp-leaders-join-rjd-536938.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f21e92274c8bd2375b064ef47e54d6c38afb4920e97991eb8bcc176f496e0cd5",
+      "last_verified_at": "2026-12-28T17:24:43.725Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_1966728724193440226",
+  "slug": "bihars-gsdp-grows-131-in-24-25-outpacing-national-rate-says-440226",
+  "title": "BIHAR’S GSDP GROWS 13.1% IN 24-25, OUTPACING NATIONAL RATE, SAYS MINISTER",
+  "summary": "Industrial sector propels strong Bihar eco growth in 2024–25, Minister hails positive change citing latest NSO figures",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-13T05:00:42.557Z",
+  "modified_at": "2025-09-13T05:00:42.557Z",
+  "word_count": 340,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1966728724193440226",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1966728724193440226",
+      "original_article_id": "x_1966728724193440226",
+      "published_at": "2025-09-13T05:00:42.557Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1966728724193440226",
+      "tweet_commentary": "Industrial sector propels strong Bihar eco growth in 2024–25, Minister hails positive change citing latest NSO figures",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihars-gsdp-grows-131-in-24-25-outpacing-national-rate-says-440226.jpg",
+      "clipping_asset_path": "documents/clippings/bihars-gsdp-grows-131-in-24-25-outpacing-national-rate-says-440226.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2f70ba92f2b1fbbe3316c311622a5cd40f4a71a3b1afc0337b1c2ba49817e111",
+      "last_verified_at": "2026-12-28T17:24:43.784Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

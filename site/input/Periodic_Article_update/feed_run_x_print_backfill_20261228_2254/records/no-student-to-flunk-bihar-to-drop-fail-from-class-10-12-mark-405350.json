@@ -1,0 +1,61 @@
+{
+  "id": "x_2093517594888405350",
+  "slug": "no-student-to-flunk-bihar-to-drop-fail-from-class-10-12-mark-405350",
+  "title": "‘No student to flunk’: Bihar to drop ‘fail’ from Class 10, 12 marksheets",
+  "summary": "Bihar finds way of passing failure!!!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-08-29T01:54:24.954Z",
+  "modified_at": "2026-08-29T01:54:24.954Z",
+  "word_count": 466,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2093517594888405350",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2093517594888405350",
+      "original_article_id": "x_2093517594888405350",
+      "published_at": "2026-08-29T01:54:24.954Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2093517594888405350",
+      "tweet_commentary": "Bihar finds way of passing failure!!!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/no-student-to-flunk-bihar-to-drop-fail-from-class-10-12-mark-405350.jpg",
+      "clipping_asset_path": "documents/clippings/no-student-to-flunk-bihar-to-drop-fail-from-class-10-12-mark-405350.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1ba63af8fb4735676de8a870c805989727fccc6a891d1c499d763e7c91824511",
+      "last_verified_at": "2026-12-28T17:24:43.267Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

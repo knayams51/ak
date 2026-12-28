@@ -1,0 +1,62 @@
+{
+  "id": "101760457285107",
+  "slug": "bihar-2025-no-prashant-kishor-vs-tejashwi-as-jan-suraaj-name-285107",
+  "title": "Bihar 2025: No Prashant Kishor vs Tejashwi as Jan Suraaj names Raghopur candidate",
+  "summary": "Jan Suraaj Party has given the ticket to Chanchal Singh for Raghopur, an assembly seat in Vaishali district.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-14T16:02:42.000Z",
+  "modified_at": "2025-10-14T17:44:39.000Z",
+  "word_count": 348,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/prashant-kishor-tejashwi-as-jan-suraaj-names-raghopur-candidate-bihar-election-2025-101760457285107.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/prashant-kishor-tejashwi-as-jan-suraaj-names-raghopur-candidate-bihar-election-2025-101760457285107.html",
+      "original_article_id": "101760457285107",
+      "published_at": "2025-10-14T16:02:42.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1978169826263674937",
+      "tweet_commentary": "Bihar 2025: No Prashant Kishor vs Tejashwi as Jan Suraaj names Raghopur candidate",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/prashant-kishor-tejashwi-as-jan-suraaj-names-raghopur-candidate-bihar-election-2025-101760457285107.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a4b456ec4f72996f964a6cda23f4dc68337ba308dca68d951b9eba1db8b1b974",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

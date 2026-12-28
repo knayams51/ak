@@ -1,0 +1,61 @@
+{
+  "id": "x_2064537400253227287",
+  "slug": "salaries-pensions-of-teachers-staff-stuck-for-months-227287",
+  "title": "‘Salaries, pensions of teachers, staff stuck for months’",
+  "summary": "Bihar’s varsities’ truth: Race against time for new colleges, endless wait for salary, pension in old ones",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-10T02:37:28.127Z",
+  "modified_at": "2026-06-10T02:37:28.127Z",
+  "word_count": 566,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2064537400253227287",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2064537400253227287",
+      "original_article_id": "x_2064537400253227287",
+      "published_at": "2026-06-10T02:37:28.127Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2064537400253227287",
+      "tweet_commentary": "Bihar’s varsities’ truth: Race against time for new colleges, endless wait for salary, pension in old ones",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/salaries-pensions-of-teachers-staff-stuck-for-months-227287.jpg",
+      "clipping_asset_path": "documents/clippings/salaries-pensions-of-teachers-staff-stuck-for-months-227287.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "60d5a288b389ae2639b1397067fa8061618aead4d410fff9f545ce616349f0d7",
+      "last_verified_at": "2026-12-28T17:24:43.324Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

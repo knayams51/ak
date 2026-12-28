@@ -1,0 +1,61 @@
+{
+  "id": "x_2108355129472958481",
+  "slug": "bihar-lok-bhawan-puts-on-hold-senate-and-syndicate-appointme-958481",
+  "title": "Bihar Lok Bhawan puts on hold senate and syndicate appointments in 13 universities",
+  "summary": "Lok Bhawan puts on hold Senate, Syndicate nominees in 13 varsities within 2 days of nomination",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-09T00:33:28.867Z",
+  "modified_at": "2026-10-09T00:33:28.867Z",
+  "word_count": 324,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2108355129472958481",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2108355129472958481",
+      "original_article_id": "x_2108355129472958481",
+      "published_at": "2026-10-09T00:33:28.867Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2108355129472958481",
+      "tweet_commentary": "Lok Bhawan puts on hold Senate, Syndicate nominees in 13 varsities within 2 days of nomination",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-lok-bhawan-puts-on-hold-senate-and-syndicate-appointme-958481.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-lok-bhawan-puts-on-hold-senate-and-syndicate-appointme-958481.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "08df0350b0dc4122150344a678381254a4e2cf0cb9d61a8c854475112a44f1c3",
+      "last_verified_at": "2026-12-28T17:24:43.230Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

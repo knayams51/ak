@@ -1,0 +1,59 @@
+{
+  "id": "x_2100049692310835604",
+  "slug": "lok-bhavan-sets-up-panels-to-appoint-vcs-for-10-state-univs-835604",
+  "title": "Lok Bhavan sets up panels to appoint VCs for 10 state univs",
+  "summary": "Bihar Lok Bhawan gets going on VCs’ recruitment, AKU VC powers curbed",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-09-16T02:30:38.340Z",
+  "modified_at": "2026-09-16T02:30:38.340Z",
+  "word_count": 927,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2100049692310835604",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2100049692310835604",
+      "original_article_id": "x_2100049692310835604",
+      "published_at": "2026-09-16T02:30:38.340Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2100049692310835604",
+      "tweet_commentary": "Bihar Lok Bhawan gets going on VCs’ recruitment, AKU VC powers curbed",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/lok-bhavan-sets-up-panels-to-appoint-vcs-for-10-state-univs-835604.jpg",
+      "clipping_asset_path": "documents/clippings/lok-bhavan-sets-up-panels-to-appoint-vcs-for-10-state-univs-835604.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "73a8e5a4a99831ae66d1675c95a232fd86a538f5e1e9f3aaacc1803eda2b304f",
+      "last_verified_at": "2026-12-28T17:24:43.259Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_2050765449911304658-p2",
+  "slug": "after-mbbs-exam-fiasco-aku-says-2-papers-cancelled-304658-p2",
+  "title": "After MBBS exam fiasco, AKU says 2 papers cancelled",
+  "summary": "MBBS exam fiasco: No sanctity, no accountability; enough to drown in the expanding ocean of irrelevance",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-03T02:32:39.295Z",
+  "modified_at": "2026-05-03T02:32:39.295Z",
+  "word_count": 285,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2050765449911304658",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2050765449911304658",
+      "original_article_id": "x_2050765449911304658-p2",
+      "published_at": "2026-05-03T02:32:39.295Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2050765449911304658",
+      "tweet_commentary": "MBBS exam fiasco: No sanctity, no accountability; enough to drown in the expanding ocean of irrelevance",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/after-mbbs-exam-fiasco-aku-says-2-papers-cancelled-304658-p2.jpg",
+      "clipping_asset_path": "documents/clippings/after-mbbs-exam-fiasco-aku-says-2-papers-cancelled-304658-p2.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d3de6cfa81a56aec15bd104e78965f7f49f4b19cbb3fb7787312f85fec7077d7",
+      "last_verified_at": "2026-12-28T17:24:43.423Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

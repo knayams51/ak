@@ -1,0 +1,13 @@
+# MEDICAL ASPIRANT'S DEATH Question raised over security in hostels
+
+**Patna** — The death of a girl preparing for the medical entrance test in Patna and living in a private hostel has once again raised a question mark over the larger question: Are girls safe in mushrooming private hostels and lodges?
+
+Thousands of girls from across the state live in Patna weaving a dream of clearing the medical and engineering entrance tests and other competitive exams by taking admission in coaching and other institutions, but they often have to live in private lodges or hostels away from home, where they are vulnerable to all kinds
+
+VV CAP IU IAtiueis, sees Aas US and sexual abuse.
+
+A hostel owner said that the incident was unfortunate and it would earn a bad name to all in the business. Be it Boring road, bazaar samiti, Kankarbagh, Bhola Pahad, Rajendra Nagar or other areas, girls' hostels have mushroomed in the last few years, as parents see in Patna better opportunities for their daughters due to dearth in far-flung areas.
+
+"We just get registered on Aadhar Udyam Portal, India's free, online, and paperless system for Micro, Small, and Medium Enterprises (MSMEs) to register with the government and receive a unique number. It involves a self-declaration
+
+P+ Veo Uolmis UEELY Add SAAR ctcts aii 5 PO LUILIL WU 2 catiich LU pri number, PAN, and GSTIN (if pare for competitive exams, but applicable). Many hostel ownare subjected to exploitation in ers may not be doing it. There — the absence of any law, regulaare no specific bylaws," he tory body or accountability at added. any level. There are lodges With the post-mortem report where both boys and girls live," of the girl pointing to sexual he added. assault, the safety of the girls JD(U) spokesman Neeraj pursuing education in Patna Kumar said it was a heinous has raised questions if it is incident and the police would risky for them to stay away get to the bottom of the matter. from home in private hostels, "Whoever is involved in this which lack security and heinous crime, irrespective of accountability. their clout, will not be spared. Purnea MP Pappu Yadav said Whoever is involved has comthat there was no regulation for mitted a sin. We are in touch private hostels and lodgedand with the bereaved family. they have been reduced to Strongest action will be taken sheer moneyminting enteragainst the culprits within a prise in connivance with the time-frame," said the JD(U) local police and authorities. spokesman.

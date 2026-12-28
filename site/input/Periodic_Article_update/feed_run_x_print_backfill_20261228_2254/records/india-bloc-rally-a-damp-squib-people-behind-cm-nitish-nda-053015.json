@@ -1,0 +1,64 @@
+{
+  "id": "x_1962694126799053015",
+  "slug": "india-bloc-rally-a-damp-squib-people-behind-cm-nitish-nda-053015",
+  "title": "INDIA bloc rally a damp squib, people behind CM Nitish: NDA",
+  "summary": "Rahul’s ‘hydrogen bomb’ threat yet another hoax, Yatra a damp squib in Bihar, says NDA",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-02T01:48:39.579Z",
+  "modified_at": "2025-09-02T01:48:39.579Z",
+  "word_count": 1128,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1962694126799053015",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1962694126799053015",
+      "original_article_id": "x_1962694126799053015",
+      "published_at": "2025-09-02T01:48:39.579Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1962694126799053015",
+      "tweet_commentary": "Rahul’s ‘hydrogen bomb’ threat yet another hoax, Yatra a damp squib in Bihar, says NDA",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/india-bloc-rally-a-damp-squib-people-behind-cm-nitish-nda-053015.jpg",
+      "clipping_asset_path": "documents/clippings/india-bloc-rally-a-damp-squib-people-behind-cm-nitish-nda-053015.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f80fe16707bde5ed5d0333cd29f4363d1061497aa379c5ab24a6fb65baac6c64",
+      "last_verified_at": "2026-12-28T17:24:43.828Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

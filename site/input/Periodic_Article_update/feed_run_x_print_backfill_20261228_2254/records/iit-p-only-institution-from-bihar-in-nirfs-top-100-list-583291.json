@@ -1,0 +1,60 @@
+{
+  "id": "x_1963800310184583291",
+  "slug": "iit-p-only-institution-from-bihar-in-nirfs-top-100-list-583291",
+  "title": "IIT-P only institution from Bihar in NIRF’s top 100 list",
+  "summary": "NIRF ranking: Bihar’s own univs, colleges missing; Central institutions in the state find place",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-05T03:04:14.250Z",
+  "modified_at": "2025-09-05T03:04:14.250Z",
+  "word_count": 448,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University",
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1963800310184583291",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1963800310184583291",
+      "original_article_id": "x_1963800310184583291",
+      "published_at": "2025-09-05T03:04:14.250Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1963800310184583291",
+      "tweet_commentary": "NIRF ranking: Bihar’s own univs, colleges missing; Central institutions in the state find place",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/iit-p-only-institution-from-bihar-in-nirfs-top-100-list-583291.jpg",
+      "clipping_asset_path": "documents/clippings/iit-p-only-institution-from-bihar-in-nirfs-top-100-list-583291.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "43750518da7a2ecf7104badcd662617e51782981063be000908e161337580eb3",
+      "last_verified_at": "2026-12-28T17:24:43.811Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

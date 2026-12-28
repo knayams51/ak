@@ -1,0 +1,61 @@
+{
+  "id": "x_2058747486270021826",
+  "slug": "bihar-imposes-env-cess-to-fund-pollution-control-021826",
+  "title": "Bihar imposes env cess to fund pollution control",
+  "summary": "Deputy CM say Bihar env cess for climate fund amid rising concerns",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-25T03:10:25.062Z",
+  "modified_at": "2026-05-25T03:10:25.062Z",
+  "word_count": 295,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2058747486270021826",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2058747486270021826",
+      "original_article_id": "x_2058747486270021826",
+      "published_at": "2026-05-25T03:10:25.062Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2058747486270021826",
+      "tweet_commentary": "Deputy CM say Bihar env cess for climate fund amid rising concerns",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-imposes-env-cess-to-fund-pollution-control-021826.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-imposes-env-cess-to-fund-pollution-control-021826.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b44fd19ffef193ce48a21e3121296ecfcf1eba8e8c66062acfd4a891bc19b631",
+      "last_verified_at": "2026-12-28T17:24:43.376Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

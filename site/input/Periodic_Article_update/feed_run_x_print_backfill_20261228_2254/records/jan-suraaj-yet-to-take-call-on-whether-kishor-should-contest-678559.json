@@ -1,0 +1,60 @@
+{
+  "id": "x_1963430189343678559",
+  "slug": "jan-suraaj-yet-to-take-call-on-whether-kishor-should-contest-678559",
+  "title": "‘Jan Suraaj yet to take call on whether Kishor should contest polls’",
+  "summary": "Jan Suraj yet to take a call on whether PK should fight, 1st list likely by month end",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-04T02:33:30.565Z",
+  "modified_at": "2025-09-04T02:33:30.565Z",
+  "word_count": 421,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "JD(U)",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1963430189343678559",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1963430189343678559",
+      "original_article_id": "x_1963430189343678559",
+      "published_at": "2025-09-04T02:33:30.565Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1963430189343678559",
+      "tweet_commentary": "Jan Suraj yet to take a call on whether PK should fight, 1st list likely by month end",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jan-suraaj-yet-to-take-call-on-whether-kishor-should-contest-678559.jpg",
+      "clipping_asset_path": "documents/clippings/jan-suraaj-yet-to-take-call-on-whether-kishor-should-contest-678559.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e61d0a1e6b14efb38aa58c6dd5d49bc749f645b21cfebec8b439874ad566cbce",
+      "last_verified_at": "2026-12-28T17:24:43.818Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

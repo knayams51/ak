@@ -1,0 +1,59 @@
+{
+  "id": "x_2023957171789328829",
+  "slug": "govt-targets-1049m-houses-under-pmay-328829",
+  "title": "Govt targets 10.49m houses under PMAY;",
+  "summary": "Bihar has sent requirement of 1.04-core houses under PMAY to Centre, 20-lakh apply online: Minister",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-18T03:06:07.717Z",
+  "modified_at": "2026-02-18T03:06:07.717Z",
+  "word_count": 333,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2023957171789328829",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2023957171789328829",
+      "original_article_id": "x_2023957171789328829",
+      "published_at": "2026-02-18T03:06:07.717Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2023957171789328829",
+      "tweet_commentary": "Bihar has sent requirement of 1.04-core houses under PMAY to Centre, 20-lakh apply online: Minister",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-targets-1049m-houses-under-pmay-328829.jpg",
+      "clipping_asset_path": "documents/clippings/govt-targets-1049m-houses-under-pmay-328829.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bdde1edf105a6af902d089132dc692920f41cee069a456d00c17fac47efee0a5",
+      "last_verified_at": "2026-12-28T17:24:43.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "101759061068135",
+  "slug": "dhritrashtra-of-corruption-tejashwi-dares-nitish-to-show-res-068135",
+  "title": "'Dhritrashtra of corruption': Tejashwi dares Nitish to show resources for poll promises",
+  "summary": "Tejashwi Yadav said corrupt officials who had thrived under the Nitish Kumar regime were already jittery over the mere prospect of change of guard",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-09-28T12:04:27.000Z",
+  "modified_at": "2025-09-28T12:26:15.000Z",
+  "word_count": 770,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/dhritrashtra-of-corruption-tejashwi-dares-nitish-to-show-resources-for-poll-promises-101759061068135.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/dhritrashtra-of-corruption-tejashwi-dares-nitish-to-show-resources-for-poll-promises-101759061068135.html",
+      "original_article_id": "101759061068135",
+      "published_at": "2025-09-28T12:04:27.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1972278521692053876",
+      "tweet_commentary": "‘Dhritrashtra of corruption’: Tejashwi dares Nitish to show resources for poll promises\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/dhritrashtra-of-corruption-tejashwi-dares-nitish-to-show-resources-for-poll-promises-101759061068135.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fad0d075064983965aa6ca8a2f22b778e6dd94b77ae9c6b9422f92e2823a6f30",
+      "last_verified_at": "2026-12-28T17:24:42.977Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

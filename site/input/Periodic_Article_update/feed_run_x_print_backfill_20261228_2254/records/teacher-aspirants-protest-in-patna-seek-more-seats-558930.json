@@ -1,0 +1,60 @@
+{
+  "id": "x_1965594040239558930",
+  "slug": "teacher-aspirants-protest-in-patna-seek-more-seats-558930",
+  "title": "Teacher aspirants protest in Patna, seek more seats",
+  "summary": "Frequent protests, demonstration over TRE, STET, transfer & posting - Bihar’s education deptt always has its hands full, but has it anything to do with lack of policy consistency with 5 different ministers and 5 different ACS in as many years!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-10T01:51:52.821Z",
+  "modified_at": "2025-09-10T01:51:52.821Z",
+  "word_count": 469,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1965594040239558930",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1965594040239558930",
+      "original_article_id": "x_1965594040239558930",
+      "published_at": "2025-09-10T01:51:52.821Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1965594040239558930",
+      "tweet_commentary": "Frequent protests, demonstration over TRE, STET, transfer & posting - Bihar’s education deptt always has its hands full, but has it anything to do with lack of policy consistency with 5 different ministers and 5 different ACS in as many years!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/teacher-aspirants-protest-in-patna-seek-more-seats-558930.jpg",
+      "clipping_asset_path": "documents/clippings/teacher-aspirants-protest-in-patna-seek-more-seats-558930.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cd530abe81896218d3fada0b0b25e40cf8c51712551165167bb8f85021e52802",
+      "last_verified_at": "2026-12-28T17:24:43.787Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

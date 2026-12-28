@@ -1,0 +1,64 @@
+{
+  "id": "x_1981941459608916114",
+  "slug": "legacy-in-fray-as-dynasts-dominate-poll-landscape-916114",
+  "title": "Legacy in fray as dynasts dominate poll landscape",
+  "summary": "Nitish an abberation in Bihar’s thriving dynasty-driven politics across all political parties",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-25T04:30:41.319Z",
+  "modified_at": "2025-10-25T04:30:41.319Z",
+  "word_count": 1318,
+  "reading_time_minutes": 7,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1981941459608916114",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1981941459608916114",
+      "original_article_id": "x_1981941459608916114",
+      "published_at": "2025-10-25T04:30:41.319Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1981941459608916114",
+      "tweet_commentary": "Nitish an abberation in Bihar’s thriving dynasty-driven politics across all political parties",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/legacy-in-fray-as-dynasts-dominate-poll-landscape-916114.jpg",
+      "clipping_asset_path": "documents/clippings/legacy-in-fray-as-dynasts-dominate-poll-landscape-916114.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "11735d78f01a9d7e5ca8b6e938222073eb4e77bf37628e12986960992ed53ce2",
+      "last_verified_at": "2026-12-28T17:24:43.676Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

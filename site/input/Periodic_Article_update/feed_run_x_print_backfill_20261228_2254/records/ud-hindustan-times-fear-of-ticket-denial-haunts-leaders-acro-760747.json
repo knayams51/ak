@@ -1,0 +1,60 @@
+{
+  "id": "x_1975753213400760747",
+  "slug": "ud-hindustan-times-fear-of-ticket-denial-haunts-leaders-acro-760747",
+  "title": "Ud Hindustan Times Fear of ticket denial haunts leaders across parties ahead of polls",
+  "summary": "Fear of ticket denial haunts leaders across parties ahead of polls",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-08T02:40:48.451Z",
+  "modified_at": "2025-10-08T02:40:48.451Z",
+  "word_count": 304,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1975753213400760747",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1975753213400760747",
+      "original_article_id": "x_1975753213400760747",
+      "published_at": "2025-10-08T02:40:48.451Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1975753213400760747",
+      "tweet_commentary": "Fear of ticket denial haunts leaders across parties ahead of polls",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ud-hindustan-times-fear-of-ticket-denial-haunts-leaders-acro-760747.jpg",
+      "clipping_asset_path": "documents/clippings/ud-hindustan-times-fear-of-ticket-denial-haunts-leaders-acro-760747.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "83c94d0ba975c9a96afe1b8f9457b0538d23a67d286805e5ca9d2dcb71db578b",
+      "last_verified_at": "2026-12-28T17:24:43.737Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

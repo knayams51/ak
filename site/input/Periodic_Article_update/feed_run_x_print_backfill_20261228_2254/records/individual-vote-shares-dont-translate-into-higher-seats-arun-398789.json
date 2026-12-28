@@ -1,0 +1,62 @@
+{
+  "id": "x_1990252288389398789",
+  "slug": "individual-vote-shares-dont-translate-into-higher-seats-arun-398789",
+  "title": "Individual vote shares don't translate into higher seats Arun Kumar Accardant CeanlhWsA wee",
+  "summary": "2005-25, Bihar electoral arithmetic remains unchanged, no room for individual vote share: Experts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-17T02:54:57.308Z",
+  "modified_at": "2025-11-17T02:54:57.308Z",
+  "word_count": 907,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1990252288389398789",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1990252288389398789",
+      "original_article_id": "x_1990252288389398789",
+      "published_at": "2025-11-17T02:54:57.308Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1990252288389398789",
+      "tweet_commentary": "2005-25, Bihar electoral arithmetic remains unchanged, no room for individual vote share: Experts",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/individual-vote-shares-dont-translate-into-higher-seats-arun-398789.jpg",
+      "clipping_asset_path": "documents/clippings/individual-vote-shares-dont-translate-into-higher-seats-arun-398789.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1359cb4c8677769a2389b71e3bfd130d0d46421964b090cddbdf245ef23cc65e",
+      "last_verified_at": "2026-12-28T17:24:43.630Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

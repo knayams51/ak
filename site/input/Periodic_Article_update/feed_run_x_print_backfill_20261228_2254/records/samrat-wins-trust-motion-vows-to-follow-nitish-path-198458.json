@@ -1,0 +1,59 @@
+{
+  "id": "x_2047905995247198458",
+  "slug": "samrat-wins-trust-motion-vows-to-follow-nitish-path-198458",
+  "title": "Samrat wins trust motion, vows to follow Nitish path",
+  "summary": "No going back on prohibition in Bihar, says Govt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-25T05:10:12.177Z",
+  "modified_at": "2026-04-25T05:10:12.177Z",
+  "word_count": 264,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2047905995247198458",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2047905995247198458",
+      "original_article_id": "x_2047905995247198458",
+      "published_at": "2026-04-25T05:10:12.177Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2047905995247198458",
+      "tweet_commentary": "No going back on prohibition in Bihar, says Govt",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/samrat-wins-trust-motion-vows-to-follow-nitish-path-198458.jpg",
+      "clipping_asset_path": "documents/clippings/samrat-wins-trust-motion-vows-to-follow-nitish-path-198458.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f34411e213615525c1a572210681bc803a3609160d0d879a88143f5d26446c0d",
+      "last_verified_at": "2026-12-28T17:24:43.426Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

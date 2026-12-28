@@ -1,0 +1,60 @@
+{
+  "id": "x_1981190493808840837",
+  "slug": "nitish-set-to-hit-bihar-poll-trail-with-80-rallies-840837",
+  "title": "Nitish set to hit Bihar poll trail with 80 rallies",
+  "summary": "No age or health barrier for Nitish Kumar in poll campaigning: Over 80 public meetings scheduled",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-23T02:46:37.120Z",
+  "modified_at": "2025-10-23T02:46:37.120Z",
+  "word_count": 454,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1981190493808840837",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1981190493808840837",
+      "original_article_id": "x_1981190493808840837",
+      "published_at": "2025-10-23T02:46:37.120Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1981190493808840837",
+      "tweet_commentary": "No age or health barrier for Nitish Kumar in poll campaigning: Over 80 public meetings scheduled",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-set-to-hit-bihar-poll-trail-with-80-rallies-840837.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-set-to-hit-bihar-poll-trail-with-80-rallies-840837.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c27294d86f1550a6e269c0a6116c867135e8afe93e8c22ed21ef30e09506f744",
+      "last_verified_at": "2026-12-28T17:24:43.692Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

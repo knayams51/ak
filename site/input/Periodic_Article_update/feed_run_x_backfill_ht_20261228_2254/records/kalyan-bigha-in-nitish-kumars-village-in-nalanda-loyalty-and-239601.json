@@ -1,0 +1,62 @@
+{
+  "id": "101761824239601",
+  "slug": "kalyan-bigha-in-nitish-kumars-village-in-nalanda-loyalty-and-239601",
+  "title": "Kalyan Bigha: In Nitish Kumar's village in Nalanda, loyalty and legacy still run deep",
+  "summary": "Kalyan Bigha today stands as a model village with paved roads, concrete houses, and even a shooting range.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-30T11:37:19.000Z",
+  "modified_at": "2025-10-30T11:37:19.000Z",
+  "word_count": 1139,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/kalyan-bigha-in-nitish-kumar-s-village-in-nalanda-loyalty-and-legacy-still-run-deep-101761824239601.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/kalyan-bigha-in-nitish-kumar-s-village-in-nalanda-loyalty-and-legacy-still-run-deep-101761824239601.html",
+      "original_article_id": "101761824239601",
+      "published_at": "2025-10-30T11:37:19.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1984093799203926322",
+      "tweet_commentary": "Kalyan Bigha: In Nitish Kumar’s village in Nalanda, loyalty and legacy still run deep\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/kalyan-bigha-in-nitish-kumar-s-village-in-nalanda-loyalty-and-legacy-still-run-deep-101761824239601.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c39d624190ffc111564c30bdbca6b835c6a80284ea0a6c367ed007b636fe922",
+      "last_verified_at": "2026-12-28T17:24:42.975Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

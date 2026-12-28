@@ -1,0 +1,61 @@
+{
+  "id": "x_2113929740403016019",
+  "slug": "bihar-polls-for-8-council-seats-counting-on-oct-27-016019",
+  "title": "Bihar polls for 8 Council seats; counting on Oct 27",
+  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-24T09:44:59.684Z",
+  "modified_at": "2026-10-24T09:44:59.684Z",
+  "word_count": 322,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2113929740403016019",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2113929740403016019",
+      "original_article_id": "x_2113929740403016019",
+      "published_at": "2026-10-24T09:44:59.684Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2113929740403016019",
+      "tweet_commentary": "Print broadsheet report published in Hindustan Times (Patna)",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-polls-for-8-council-seats-counting-on-oct-27-016019.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-polls-for-8-council-seats-counting-on-oct-27-016019.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "88b175eca07f91d2870a3565a0ed3ad668b939d791a6f0ad5b2e0b09a3163302",
+      "last_verified_at": "2026-12-28T17:24:43.206Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

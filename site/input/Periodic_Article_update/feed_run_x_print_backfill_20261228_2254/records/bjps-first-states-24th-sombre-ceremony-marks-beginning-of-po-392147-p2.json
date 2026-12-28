@@ -1,0 +1,61 @@
+{
+  "id": "x_2044609659672392147-p2",
+  "slug": "bjps-first-states-24th-sombre-ceremony-marks-beginning-of-po-392147-p2",
+  "title": "BJP'S FIRST, STATE'S 24TH SOMBRE CEREMONY MARKS BEGINNING OF POST-NITISH GOVERNMENT Samrat sworn in as Bihar",
+  "summary": "Samrat sworn in with 2 - all ex-Finance Ministers to focus on Bihar’s real challenge ahead",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-16T02:51:44.533Z",
+  "modified_at": "2026-04-16T02:51:44.533Z",
+  "word_count": 761,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2044609659672392147",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2044609659672392147",
+      "original_article_id": "x_2044609659672392147-p2",
+      "published_at": "2026-04-16T02:51:44.533Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2044609659672392147",
+      "tweet_commentary": "Samrat sworn in with 2 - all ex-Finance Ministers to focus on Bihar’s real challenge ahead",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bjps-first-states-24th-sombre-ceremony-marks-beginning-of-po-392147-p2.jpg",
+      "clipping_asset_path": "documents/clippings/bjps-first-states-24th-sombre-ceremony-marks-beginning-of-po-392147-p2.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d8ee3fea2c51c57cc8b567cd00c3fa96079a0bfa230abf90684feb9cbce897ca",
+      "last_verified_at": "2026-12-28T17:24:43.446Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

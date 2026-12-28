@@ -1,0 +1,64 @@
+{
+  "id": "101760600521580",
+  "slug": "jdu-releases-final-44-candidates-completes-101-seat-slate-fo-521580",
+  "title": "JD(U) releases final 44 candidates, completes 101-seat slate for Bihar polls",
+  "summary": "The party has blended several new faces, accommodated turncoats and their wards, and managed to get seats like Karakat and Kahalgaon in seat-swapping with alliance partners",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-16T07:42:01.000Z",
+  "modified_at": "2025-10-16T07:42:01.000Z",
+  "word_count": 611,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/jdu-releases-final-44-candidates-completes-101-seat-slate-for-bihar-polls-101760600521580.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/jdu-releases-final-44-candidates-completes-101-seat-slate-for-bihar-polls-101760600521580.html",
+      "original_article_id": "101760600521580",
+      "published_at": "2025-10-16T07:42:01.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1978728641837355048",
+      "tweet_commentary": "JD(U) releases final 44 candidates, completes 101-seat slate for Bihar polls\nhindustantimes.com/india-news/jdu…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jdu-releases-final-44-candidates-completes-101-seat-slate-for-bihar-polls-101760600521580.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f1580f26ca312efb56ecefab2ebbe25472d39fa62d9ac5d5918d185190a7294e",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

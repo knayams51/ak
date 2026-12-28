@@ -1,0 +1,62 @@
+{
+  "id": "101757529025017",
+  "slug": "jdu-looks-to-get-seat-advantage-over-bjp-025017",
+  "title": "JD(U) looks to get seat advantage over BJP",
+  "summary": "In Bihar, JD(U) and BJP plan to contest around 100 seats each in upcoming assembly elections, aiming for unity and strategic advantages.",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-09-10T22:32:18.000Z",
+  "modified_at": "2025-09-10T22:32:18.000Z",
+  "word_count": 622,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/jdu-looks-to-get-seat-advantage-over-bjp-101757529025017.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/jdu-looks-to-get-seat-advantage-over-bjp-101757529025017.html",
+      "original_article_id": "101757529025017",
+      "published_at": "2025-09-10T22:32:18.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1965969416019149191",
+      "tweet_commentary": "JD(U) looks to get seat advantage over BJP\nhindustantimes.com/india-news/jdu…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jdu-looks-to-get-seat-advantage-over-bjp-101757529025017.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bdbea687d5fec40b3a82196da65d11e7e642c8cbde4fafddcdbb3697a62bddba",
+      "last_verified_at": "2026-12-28T17:24:42.977Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

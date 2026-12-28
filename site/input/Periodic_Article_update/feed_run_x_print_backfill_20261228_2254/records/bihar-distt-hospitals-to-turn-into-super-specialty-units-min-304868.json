@@ -1,0 +1,61 @@
+{
+  "id": "x_2023585731873304868",
+  "slug": "bihar-distt-hospitals-to-turn-into-super-specialty-units-min-304868",
+  "title": "Bihar distt hospitals to turn into super specialty units: Min",
+  "summary": "Amid Opp walkout, Health Minister says Bihar among few states with 6% Budget spending on health, all district hospitals to be upgraded to super speciality hospitals",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-17T02:30:09.540Z",
+  "modified_at": "2026-02-17T02:30:09.540Z",
+  "word_count": 404,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2023585731873304868",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2023585731873304868",
+      "original_article_id": "x_2023585731873304868",
+      "published_at": "2026-02-17T02:30:09.540Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2023585731873304868",
+      "tweet_commentary": "Amid Opp walkout, Health Minister says Bihar among few states with 6% Budget spending on health, all district hospitals to be upgraded to super speciality hospitals",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-distt-hospitals-to-turn-into-super-specialty-units-min-304868.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-distt-hospitals-to-turn-into-super-specialty-units-min-304868.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a9af73db142aace6c4d577d343791c1bca38141b66ebd490381c2c69db21b6de",
+      "last_verified_at": "2026-12-28T17:24:43.547Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

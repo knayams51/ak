@@ -1,0 +1,62 @@
+{
+  "id": "101669220350226",
+  "slug": "mukhiya-clears-building-map-for-apartments-at-danapur-real-e-350226",
+  "title": "Mukhiya clears building map for apartments at Danapur, real estate tribunal orders probe",
+  "summary": "The tribunal expressed surprise how the building plan could be sanctioned by local mukhiya though the place where the project is situated falls under Nagar Parishad (City Council), Khagaul.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-11-23T16:19:09.000Z",
+  "modified_at": "2022-11-23T16:19:10.000Z",
+  "word_count": 399,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "legal-bar-affairs",
+    "slug": "legal-bar-affairs",
+    "title": "Legal Profession & Bar Affairs"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/mukhiya-clears-building-map-for-apartments-at-danapur-real-estate-tribunal-orders-probe-101669220350226.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/mukhiya-clears-building-map-for-apartments-at-danapur-real-estate-tribunal-orders-probe-101669220350226.html",
+      "original_article_id": "101669220350226",
+      "published_at": "2022-11-23T16:19:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2022328732829295072",
+      "tweet_commentary": "With RERA in spotlight after the Apex Court slamming, just came across an old report that points to why it was waiting to happen",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/mukhiya-clears-building-map-for-apartments-at-danapur-real-estate-tribunal-orders-probe-101669220350226.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6e338d606c243559005da689cbfab114f2220714b0407c88d86772707f6fee64",
+      "last_verified_at": "2026-12-28T17:24:42.967Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

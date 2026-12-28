@@ -1,0 +1,61 @@
+{
+  "id": "x_2061649687032234105",
+  "slug": "guv-asks-vcs-to-pick-part-time-college-teachers-in-time-boun-234105",
+  "title": "GUV ASKS VCs TO PICK PART-TIME COLLEGE TEACHERS IN TIME-BOUND RECRUITMENT",
+  "summary": "Guv for time-bound recruitment of part-time college teachers as per new process in Bihar’s perennially understaffed universities/colleges and new proposed additions",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-02T03:22:43.644Z",
+  "modified_at": "2026-06-02T03:22:43.644Z",
+  "word_count": 219,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2061649687032234105",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2061649687032234105",
+      "original_article_id": "x_2061649687032234105",
+      "published_at": "2026-06-02T03:22:43.644Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2061649687032234105",
+      "tweet_commentary": "Guv for time-bound recruitment of part-time college teachers as per new process in Bihar’s perennially understaffed universities/colleges and new proposed additions",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guv-asks-vcs-to-pick-part-time-college-teachers-in-time-boun-234105.jpg",
+      "clipping_asset_path": "documents/clippings/guv-asks-vcs-to-pick-part-time-college-teachers-in-time-boun-234105.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f02560c1a79db08fac9e8de0ea8eaf75e7fa2209101ec41471bcbc6828f2590e",
+      "last_verified_at": "2026-12-28T17:24:43.355Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

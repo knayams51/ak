@@ -1,0 +1,63 @@
+{
+  "id": "x_2044610138934571064",
+  "slug": "samrat-govt-to-follow-nitish-model-dy-cms-571064",
+  "title": "Samrat govt to follow Nitish model: Dy CMs",
+  "summary": "Nitish model of governance to be the guiding force of new Bihar govt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-16T02:53:38.798Z",
+  "modified_at": "2026-04-16T02:53:38.798Z",
+  "word_count": 440,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2044610138934571064",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2044610138934571064",
+      "original_article_id": "x_2044610138934571064",
+      "published_at": "2026-04-16T02:53:38.798Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2044610138934571064",
+      "tweet_commentary": "Nitish model of governance to be the guiding force of new Bihar govt",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/samrat-govt-to-follow-nitish-model-dy-cms-571064.jpg",
+      "clipping_asset_path": "documents/clippings/samrat-govt-to-follow-nitish-model-dy-cms-571064.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "04748ce32c64283ce31e28c8e1ac8b09f5422b25793a5c92e64d05d91c1f5b53",
+      "last_verified_at": "2026-12-28T17:24:43.439Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101763560499292",
+  "slug": "nitish-kumar-meets-bihar-governor-will-take-oath-for-10th-ti-499292",
+  "title": "Nitish Kumar meets Bihar governor, will take oath for 10th time tomorrow morning",
+  "summary": "Nitish Kumar was elected as leader of the newly elected MLAs of the five-party alliance on Wednesday",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-11-19T13:54:58.000Z",
+  "modified_at": "2025-11-19T13:54:59.000Z",
+  "word_count": 399,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/nitish-kumar-meets-bihar-governor-will-take-oath-for-10th-time-tomorrow-morning-101763560499292.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-kumar-meets-bihar-governor-will-take-oath-for-10th-time-tomorrow-morning-101763560499292.html",
+      "original_article_id": "101763560499292",
+      "published_at": "2025-11-19T13:54:58.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1991329828302385647",
+      "tweet_commentary": "Nitish Kumar to take oath for 10th time today at Gandhi Maidan\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-kumar-meets-bihar-governor-will-take-oath-for-10th-time-tomorrow-morning-101763560499292.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ee30c51ccb77c7dbc9b8eda79ff4c858f69e5491951696685c75bccee622cd6c",
+      "last_verified_at": "2026-12-28T17:24:42.973Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

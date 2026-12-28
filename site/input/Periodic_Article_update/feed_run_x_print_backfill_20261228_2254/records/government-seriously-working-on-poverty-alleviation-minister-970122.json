@@ -1,0 +1,59 @@
+{
+  "id": "x_2020036118515970122",
+  "slug": "government-seriously-working-on-poverty-alleviation-minister-970122",
+  "title": "Government seriously working on poverty alleviation: Minister",
+  "summary": "Govt seriously working on poverty alleviation, says Bihar minister Vijay Choudhary as Opp flags poverty, disparity, rising public debt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-07T07:25:15.767Z",
+  "modified_at": "2026-02-07T07:25:15.767Z",
+  "word_count": 398,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2020036118515970122",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2020036118515970122",
+      "original_article_id": "x_2020036118515970122",
+      "published_at": "2026-02-07T07:25:15.767Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2020036118515970122",
+      "tweet_commentary": "Govt seriously working on poverty alleviation, says Bihar minister Vijay Choudhary as Opp flags poverty, disparity, rising public debt",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/government-seriously-working-on-poverty-alleviation-minister-970122.jpg",
+      "clipping_asset_path": "documents/clippings/government-seriously-working-on-poverty-alleviation-minister-970122.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "dd0e62ac38001be8a2ad421b3d830c41fe1f3b68c21c745adaa4c560904c3ffd",
+      "last_verified_at": "2026-12-28T17:24:43.561Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

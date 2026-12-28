@@ -1,0 +1,61 @@
+{
+  "id": "x_2059430385684201839",
+  "slug": "bihar-cm-pushes-new-central-varsity-plan-201839",
+  "title": "Bihar CM pushes new central varsity plan",
+  "summary": "Land for Vikramshila University to be handed over to Centre, new degree colleges to be named after people donating land for them : Samrat",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-27T00:24:00.970Z",
+  "modified_at": "2026-05-27T00:24:00.970Z",
+  "word_count": 495,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2059430385684201839",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2059430385684201839",
+      "original_article_id": "x_2059430385684201839",
+      "published_at": "2026-05-27T00:24:00.970Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2059430385684201839",
+      "tweet_commentary": "Land for Vikramshila University to be handed over to Centre, new degree colleges to be named after people donating land for them : Samrat",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-cm-pushes-new-central-varsity-plan-201839.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-cm-pushes-new-central-varsity-plan-201839.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5e904d1656f0ef9aa350adcf29ff4b5a9c63b10068a706de9423d42fea7f7289",
+      "last_verified_at": "2026-12-28T17:24:43.373Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_2055471370633642004",
+  "slug": "my-india-05-dy-cm-vijay-reviews-drought-flood-preparedness-i-642004",
+  "title": "My INDIA 05 Dy CM Vijay reviews drought, flood preparedness in Patna",
+  "summary": "Deputy CM reviews flood, drought preparedness with officials in Patna",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-16T02:12:18.227Z",
+  "modified_at": "2026-05-16T02:12:18.227Z",
+  "word_count": 338,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2055471370633642004",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2055471370633642004",
+      "original_article_id": "x_2055471370633642004",
+      "published_at": "2026-05-16T02:12:18.227Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2055471370633642004",
+      "tweet_commentary": "Deputy CM reviews flood, drought preparedness with officials in Patna",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/my-india-05-dy-cm-vijay-reviews-drought-flood-preparedness-i-642004.jpg",
+      "clipping_asset_path": "documents/clippings/my-india-05-dy-cm-vijay-reviews-drought-flood-preparedness-i-642004.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2e85b5b838727e84beadb6d2c449d947fd545983921c68454ee38e3b50d8a4dc",
+      "last_verified_at": "2026-12-28T17:24:43.398Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

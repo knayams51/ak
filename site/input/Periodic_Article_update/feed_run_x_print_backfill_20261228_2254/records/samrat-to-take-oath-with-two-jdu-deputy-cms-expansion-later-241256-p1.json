@@ -1,0 +1,61 @@
+{
+  "id": "x_2044219190245241256-p1",
+  "slug": "samrat-to-take-oath-with-two-jdu-deputy-cms-expansion-later-241256-p1",
+  "title": "SAMRAT TO TAKE OATH WITH TWO JD(U) DEPUTY CMs, EXPANSION LATER",
+  "summary": "Samrat to have 2 JD-U veterans as deputies to start, wait for Nishant",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-15T01:00:09.367Z",
+  "modified_at": "2026-04-15T01:00:09.367Z",
+  "word_count": 167,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2044219190245241256",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2044219190245241256",
+      "original_article_id": "x_2044219190245241256-p1",
+      "published_at": "2026-04-15T01:00:09.367Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2044219190245241256",
+      "tweet_commentary": "Samrat to have 2 JD-U veterans as deputies to start, wait for Nishant",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/samrat-to-take-oath-with-two-jdu-deputy-cms-expansion-later-241256-p1.jpg",
+      "clipping_asset_path": "documents/clippings/samrat-to-take-oath-with-two-jdu-deputy-cms-expansion-later-241256-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2146c976753e061272dd92ed05962433cc41b16d822a068741decea33772d9ef",
+      "last_verified_at": "2026-12-28T17:24:43.457Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

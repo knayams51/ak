@@ -1,0 +1,59 @@
+{
+  "id": "x_2073198237901795651-p1",
+  "slug": "i-plan-to-start-211-new-colleges-by-august-j-bihar-govt-noti-795651-p1",
+  "title": "i PLAN TO START 211 NEW COLLEGES BY AUGUST j Bihar govt notifies 3,687 vacancies for Asst Profs",
+  "summary": "Race against time: Bihar notifies 3687 vacancies of Asst Profs on contract basis for a session",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-07-04T00:12:32.733Z",
+  "modified_at": "2026-07-04T00:12:32.733Z",
+  "word_count": 605,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BSUSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2073198237901795651",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2073198237901795651",
+      "original_article_id": "x_2073198237901795651-p1",
+      "published_at": "2026-07-04T00:12:32.733Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2073198237901795651",
+      "tweet_commentary": "Race against time: Bihar notifies 3687 vacancies of Asst Profs on contract basis for a session",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/i-plan-to-start-211-new-colleges-by-august-j-bihar-govt-noti-795651-p1.jpg",
+      "clipping_asset_path": "documents/clippings/i-plan-to-start-211-new-colleges-by-august-j-bihar-govt-noti-795651-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "14d0881561ec4c9b61cf586ea37d84bb827a074d89ed4ce93040821e7ab32894",
+      "last_verified_at": "2026-12-28T17:24:43.283Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

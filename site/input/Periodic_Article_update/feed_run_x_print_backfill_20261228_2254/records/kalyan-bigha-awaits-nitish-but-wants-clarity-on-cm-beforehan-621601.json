@@ -1,0 +1,62 @@
+{
+  "id": "x_1984096993019621601",
+  "slug": "kalyan-bigha-awaits-nitish-but-wants-clarity-on-cm-beforehan-621601",
+  "title": "Kalyan Bigha awaits Nitish, but wants clarity on CM beforehand",
+  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-31T03:16:00.532Z",
+  "modified_at": "2025-10-31T03:16:00.532Z",
+  "word_count": 973,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1984096993019621601",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1984096993019621601",
+      "original_article_id": "x_1984096993019621601",
+      "published_at": "2025-10-31T03:16:00.532Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1984096993019621601",
+      "tweet_commentary": "Print broadsheet report published in Hindustan Times (Patna)",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/kalyan-bigha-awaits-nitish-but-wants-clarity-on-cm-beforehan-621601.jpg",
+      "clipping_asset_path": "documents/clippings/kalyan-bigha-awaits-nitish-but-wants-clarity-on-cm-beforehan-621601.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ee3dd7539d82cbcdcda25dccd23abb66c13aa3f6a225ed16560ee5eadb0fb10d",
+      "last_verified_at": "2026-12-28T17:24:43.662Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

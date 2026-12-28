@@ -1,0 +1,61 @@
+{
+  "id": "x_2053525070447104399",
+  "slug": "super-30-introduces-super-infinity-104399",
+  "title": "Super 30 introduces ‘Super Infinity’",
+  "summary": "Super 30 founder launches ‘Super Infinity’ for digital outreach hindustantimes.com/cities/patna-n…",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-10T17:18:24.102Z",
+  "modified_at": "2026-05-10T17:18:24.102Z",
+  "word_count": 171,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2053525070447104399",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2053525070447104399",
+      "original_article_id": "x_2053525070447104399",
+      "published_at": "2026-05-10T17:18:24.102Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2053525070447104399",
+      "tweet_commentary": "Super 30 founder launches ‘Super Infinity’ for digital outreach hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/super-30-introduces-super-infinity-104399.jpg",
+      "clipping_asset_path": "documents/clippings/super-30-introduces-super-infinity-104399.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4cae5d2c3bae2bfe045a41800085996b8bf07227922be065b693072aaf06e1ba",
+      "last_verified_at": "2026-12-28T17:24:43.415Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

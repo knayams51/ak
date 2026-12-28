@@ -1,0 +1,440 @@
+{
+  "package_name": "feed_run_x_backfill_ht_20261228_2254",
+  "generated_at": "2026-12-28T17:24:43.146Z",
+  "article_count": 72,
+  "source_type": "x_ht_digital_backfill",
+  "articles": [
+    {
+      "id": "101795248070309",
+      "slug": "pm-modi-inaugurates-six-lane-nitish-setu-in-bihar-bridge-nam-070309",
+      "title": "PM Modi inaugurates six-lane Nitish Setu in Bihar: 'Bridge name a tribute to ex-CM'",
+      "sha256": "ef33f7a10d14748123dc32058ca1ce7f3b71a0207a3a329987799b68512dcbeb"
+    },
+    {
+      "id": "101775391348350",
+      "slug": "nda-to-pick-new-bihar-cm-after-nitish-kumars-rajya-sabha-oat-348350",
+      "title": "NDA to pick new Bihar CM after Nitish Kumar's Rajya Sabha oath, says BJP leader",
+      "sha256": "8aba0ddf128aeda42f0f782dc096f9cf33cd87c2ffe3716b9ff7a7a5d06112a2"
+    },
+    {
+      "id": "101772752298113",
+      "slug": "nitish-kumar-announces-rajya-sabha-candidature-bihar-to-get-298113",
+      "title": "Nitish Kumar announces Rajya Sabha candidature, Bihar to get its first BJP CM",
+      "sha256": "ac2f6f2a60996a20125337069ccf6c67234b6c079fc9ad3e351c6faeaac7262b"
+    },
+    {
+      "id": "101772709193995",
+      "slug": "amit-shah-hails-nitish-kumar-as-bihar-chief-minister-files-r-193995",
+      "title": "Amit Shah hails Nitish Kumar as Bihar chief minister files Rajya Sabha nomination",
+      "sha256": "a3aafae33b8a8ff923cbe8dcae45a1b80ec4bda3aecbb82ee1c102049c3a6e7b"
+    },
+    {
+      "id": "101669220350226",
+      "slug": "mukhiya-clears-building-map-for-apartments-at-danapur-real-e-350226",
+      "title": "Mukhiya clears building map for apartments at Danapur, real estate tribunal orders probe",
+      "sha256": "6e338d606c243559005da689cbfab114f2220714b0407c88d86772707f6fee64"
+    },
+    {
+      "id": "101769962207834",
+      "slug": "crucial-bihar-budget-session-from-monday-likely-to-be-stormy-207834",
+      "title": "Crucial Bihar Budget session from Monday likely to be stormy",
+      "sha256": "c44d480cb6c61774dfae0bd0234fef3d905e61b2c036f3a47b271e2d518722e1"
+    },
+    {
+      "id": "101770020907565",
+      "slug": "bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budge-907565",
+      "title": "Bihar Governor outlines jobs push, rule of law focus in Budget session address",
+      "sha256": "412ce0c8849e9b4a270e46584fde1c99a43ce7c530e7ff69f4096fc6adb3756d"
+    },
+    {
+      "id": "101769709704988",
+      "slug": "process-started-for-up-to-2l-aid-under-mahila-rojgar-yojana-704988",
+      "title": "Process started for up to ₹2L aid under Mahila Rojgar Yojana: Nitish",
+      "sha256": "79fa3f02c59007a011e1411620b9b7965d7515387f7bad42b317d74839f9e02d"
+    },
+    {
+      "id": "101769660307219",
+      "slug": "patna-high-court-invokes-mahabharat-upholds-death-sentence-o-307219",
+      "title": "Patna high court invokes Mahabharat, upholds death sentence of murder convicts",
+      "sha256": "833c5114a2d870e991b682191e78fd0585f56b3ddbbc658e36ef91e63c25d3de"
+    },
+    {
+      "id": "101769582993185",
+      "slug": "change-in-persons-name-in-municipal-records-doesnt-affect-la-993185",
+      "title": "Change in person's name in municipal records doesn't affect land title: Patna HC",
+      "sha256": "8003f2f3a451a3fffec3d8c28032193f0782d3ff0a65648c20c6dd16c26569e3"
+    },
+    {
+      "id": "101769516765477",
+      "slug": "asst-profs-joining-delay-edu-dept-to-seek-status-report-from-765477",
+      "title": "Asst profs joining delay: Edu dept to seek status report from universities",
+      "sha256": "692a184a952a4cf186ebfe2934ccefc04cf9f21caeba255f76c3e097f4eb4af2"
+    },
+    {
+      "id": "101769102377128",
+      "slug": "bihar-tableau-on-makhana-to-be-displayed-at-bharat-parv-377128",
+      "title": "Bihar tableau on makhana to be displayed at Bharat Parv",
+      "sha256": "af3e53664353f00ca002b85a638bcb8616b06c7ede7dfb76426b714691cd87ec"
+    },
+    {
+      "id": "101769018032175",
+      "slug": "bpsc-gives-candidates-choice-to-select-interview-board-032175",
+      "title": "BPSC gives candidates choice to select interview board",
+      "sha256": "e91b8a8d2dcdfd976af403d07fc447369742e1f0036f4582380da46aa675b89d"
+    },
+    {
+      "id": "101768757690914",
+      "slug": "opposition-raises-law-and-order-neet-aspirants-death-as-budg-690914",
+      "title": "Opposition raises law and order NEET aspirant's death as Budget session of Bihar House nears",
+      "sha256": "59bc6c2a444ea32d2bd1311d2706e902f44f7765f8c18e6b7709afec68bc8bf4"
+    },
+    {
+      "id": "101768399333001",
+      "slug": "iit-p-placements-core-psu-hiring-picks-up-2-get-117crore-pac-333001",
+      "title": "IIT-P placements: Core, PSU hiring picks up, 2 get ₹1.17crore packages",
+      "sha256": "99a100690376cc48819d4eb97bdac8d996ff0321cce8f92e3f91d82ffa755ce5"
+    },
+    {
+      "id": "101768396420810",
+      "slug": "land-reforms-minister-bats-for-uniformity-in-orders-to-dimin-420810",
+      "title": "Land reforms: Minister bats for uniformity in orders to diminish disputes",
+      "sha256": "a33e3aeb8e76630af9312dd4c2cc3212435cc0a4e866c5b0ce01bbe64aba1b4d"
+    },
+    {
+      "id": "101768312305801",
+      "slug": "bbabu-third-univ-to-clear-decks-for-asst-prof-joining-in-pol-305801",
+      "title": "BBABU third univ to clear decks for Asst Prof joining in Pol Sc",
+      "sha256": "9f567284a14b4515f8b2258c031818768f4280ad1a1990ce3040b049108d962f"
+    },
+    {
+      "id": "101768152652880",
+      "slug": "dgp-calls-for-making-gram-kachaharis-potent-tool-for-rural-j-652880",
+      "title": "DGP calls for making Gram Kachaharis potent tool for 'rural justice', effective policing",
+      "sha256": "fc092a114381a248c3b2c571bd029931fcd35a6ab127ee8c3d701f2f30e24c82"
+    },
+    {
+      "id": "101768140889792",
+      "slug": "nitish-set-to-embark-on-bihar-yatra-from-jan-16-889792",
+      "title": "Nitish set to embark on Bihar Yatra from Jan 16",
+      "sha256": "3f8373a98d586b61dccf9d3afe45483002c92fa18bfa14c19066031110bb9487"
+    },
+    {
+      "id": "101767957220220",
+      "slug": "nda-corners-lalu-and-family-after-delhi-court-order-in-land-220220",
+      "title": "NDA corners Lalu and family after Delhi court order in land-for-jobs case",
+      "sha256": "e1983b61eb54fa30a8d9ac60e1908badc89661adaa54b65e07cea6da3daf9b19"
+    },
+    {
+      "id": "101767552402875",
+      "slug": "worlds-largest-210-tonne-shivling-reaches-bihar-to-be-instal-402875",
+      "title": "World's largest, 210-tonne shivling reaches Bihar, to be installed on Jan 17 at Virat Ramayan Mandir",
+      "sha256": "d47885566706614d93196d6159da3f63e9eced54f39785bffc6fe807ae662775"
+    },
+    {
+      "id": "101767441668367",
+      "slug": "law-is-for-anyone-in-dire-need-of-it-says-cji-at-cnlu-convoc-668367",
+      "title": "Law is for anyone in dire need of it, says CJI at CNLU convocation",
+      "sha256": "bb9a80d29c5706fd275bd62bd0014c9d9d713a489349033cfbef0aec3e5159cd"
+    },
+    {
+      "id": "101766685053211",
+      "slug": "bihar-min-dropped-from-list-for-appointment-as-asst-prof-053211",
+      "title": "Bihar min dropped from list for appointment as asst prof",
+      "sha256": "6b73c25e2bb9ca706a44d34e4287c44a79ba1efc2838aa9d0e877300e4b3a0c9"
+    },
+    {
+      "id": "101766581889734",
+      "slug": "nitish-visits-buhs-beu-campuses-calls-for-timely-completion-889734",
+      "title": "Nitish visits BUHS & BEU campuses, calls for timely completion of construction",
+      "sha256": "dc9354131b40d49573a3cce785cd884f3c9cf07903ec5a4e10991af1f3abf63c"
+    },
+    {
+      "id": "101766323890534",
+      "slug": "bihar-to-provide-both-ease-security-of-doing-business-dilip-890534",
+      "title": "Bihar to provide both ease, security of doing business: Dilip Jaiswal",
+      "sha256": "ac26fa70a497ef51fe389ea931eb2ebfaafc339de3870da8cbbd3b7ee48c0f2c"
+    },
+    {
+      "id": "101766318730353",
+      "slug": "with-one-recruitment-stuck-for-5-years-bihar-govt-moves-to-b-730353",
+      "title": "With one recruitment stuck for 5 years, Bihar govt moves to begin another drive to hire university teachers",
+      "sha256": "7771dce482d2493cf5c9ef89f5f7261133119fd25a3019188e879fd5fc013c4a"
+    },
+    {
+      "id": "101766318969334",
+      "slug": "nitish-leaves-for-new-delhi-to-meet-pm-hm-with-bihar-in-focu-969334",
+      "title": "Nitish leaves for New Delhi, to meet PM, HM with Bihar in focus",
+      "sha256": "a232172c85c94b66ebd4daa68ee7f4f310bf9db4df666249ac1f6aa9566e8a86"
+    },
+    {
+      "id": "101764756866824",
+      "slug": "governor-khan-addresses-joint-assembly-session-outlines-biha-866824",
+      "title": "Governor Khan addresses joint assembly session, outlines Bihar govt's agenda",
+      "sha256": "df9644c53353b9d7cbef936ce48d97bfb3336577743725d92d5837f0c200c7cd"
+    },
+    {
+      "id": "101764593626465",
+      "slug": "house-session-kicks-in-with-multilingual-oaths-by-mlas-626465",
+      "title": "House session kicks in with multilingual oaths by MLAs",
+      "sha256": "c600016f88f702eb811efe0d35f75b6772c0f104ecb1892de093fbcf0d248e04"
+    },
+    {
+      "id": "101764668701267",
+      "slug": "bjps-prem-kumar-unanimously-elected-bihar-speaker-deputy-spe-701267",
+      "title": "BJP's Prem Kumar unanimously elected Bihar Speaker, deputy Speaker poll on Dec 4",
+      "sha256": "1fe32a4772e6ce2772d14804fbe188f1279decb9a0b7e57d298ec19cf4a8d5e3"
+    },
+    {
+      "id": "101764258669617",
+      "slug": "nitish-job-push-integrated-calendar-by-jan-gad-to-take-it-fo-669617",
+      "title": "Nitish job push: Integrated calendar by Jan, GAD to take it forward",
+      "sha256": "ea689b26a1045633957fb7f10f425ce095cc4e7cbba162746bc634878404de8d"
+    },
+    {
+      "id": "101764259690819",
+      "slug": "stiff-competition-1048-graduates-vie-for-each-aedo-post-in-b-690819",
+      "title": "Stiff competition: 1,048 graduates vie for each AEDO post in Bihar",
+      "sha256": "3f85b6b41b2f580dfc59faeee8c40f25c4ab7ff8538551a09c7bcb606c43935a"
+    },
+    {
+      "id": "101763903269924",
+      "slug": "bihar-ministers-assume-charge-jaiswal-says-roadmap-for-indus-269924",
+      "title": "Bihar ministers assume charge, Jaiswal says roadmap for industrialisation soon",
+      "sha256": "6c1f1f1e317ecbc24f5a4486813937540ab35d472c283d64e364681379b8cae0"
+    },
+    {
+      "id": "101763623453974",
+      "slug": "nitish-kumar-sworn-in-as-bihar-cm-for-10th-time-26-mlas-take-453974",
+      "title": "Nitish Kumar sworn in as Bihar CM for 10th time; 26 MLAs take oath as ministers",
+      "sha256": "3b70bb4ab2636ba6499980dbf4a8168db0e58052fefbe2414b9386d5a76a37c9"
+    },
+    {
+      "id": "101763893607468",
+      "slug": "bihar-assembly-new-cabinet-to-finalise-inaugural-session-dat-607468",
+      "title": "Bihar assembly: New cabinet to finalise inaugural session dates on November 25",
+      "sha256": "f7b6e2c8e7d0deaf81260a1bdd7ee5ea137d4e546ad48bbc1278e2b36df2ffdd"
+    },
+    {
+      "id": "101763560499292",
+      "slug": "nitish-kumar-meets-bihar-governor-will-take-oath-for-10th-ti-499292",
+      "title": "Nitish Kumar meets Bihar governor, will take oath for 10th time tomorrow morning",
+      "sha256": "ee30c51ccb77c7dbc9b8eda79ff4c858f69e5491951696685c75bccee622cd6c"
+    },
+    {
+      "id": "101763534033535",
+      "slug": "from-education-in-us-to-vidhan-sabha-journey-of-an-iisc-scie-033535",
+      "title": "From education in US to Vidhan Sabha: Journey of an IISc scientist from Bihar",
+      "sha256": "59a45360bfc41efc8c3644cba7369c65b352f31dac54f2d5b89f14658e69e96f"
+    },
+    {
+      "id": "101763444433489",
+      "slug": "nitish-to-take-oath-at-gandhi-maidan-on-thursday-arif-mohamm-433489",
+      "title": "Nitish to take oath at Gandhi Maidan on Thursday, Arif Mohammad eighth Governor to swear him in",
+      "sha256": "3012423ddee61b78ca84e68be1d1f93e33b99e531ede1c0a6f07b68e80456ed8"
+    },
+    {
+      "id": "101763492088683",
+      "slug": "portfolio-race-picks-up-in-bihar-ahead-of-nitish-kumar-oath-088683",
+      "title": "Portfolio race picks up in Bihar ahead of Nitish Kumar oath",
+      "sha256": "79f8d88c851727e3aa4fdce24b40af8ed4ab54a8c7109565bf67a6075669fef9"
+    },
+    {
+      "id": "101763295349924",
+      "slug": "nitishs-oath-ceremony-to-be-grand-show-matching-scale-of-vic-349924",
+      "title": "Nitish's oath ceremony to be grand show matching scale of victory: JD(U) leader",
+      "sha256": "057dc818b44513dba89b3fbfc247b6490985b6a432617583dff72887f8018bc8"
+    },
+    {
+      "id": "101763148267975",
+      "slug": "5-terms-a-cm-sushasan-babu-nitish-retains-hold-on-top-seat-267975",
+      "title": "5 terms a CM? 'Sushasan Babu' Nitish retains hold on top seat",
+      "sha256": "080abfa2e888a3568ad3fb17c00ac71c9bc53da6efa002b59f922df4b28d6cb0"
+    },
+    {
+      "id": "101763192013949",
+      "slug": "bihar-polls-win-example-of-nitish-kumars-acceptance-as-leade-013949",
+      "title": "Bihar polls win example of Nitish Kumar's acceptance as leader: Vijay Kumar Choudhary",
+      "sha256": "4cc0b94afae7ab03f78ae483a5f540088bb153ba9d2d6829dfb4600753a0ab60"
+    },
+    {
+      "id": "101763122342059",
+      "slug": "bihar-election-results-how-increase-in-turnout-of-women-vote-342059",
+      "title": "Bihar election results: How increase in turnout of women voters helped NDA secure landslide victory",
+      "sha256": "0cf464bea0652d6e8a7556fec982201866114dba6dd362a96ef717c8c6fd5076"
+    },
+    {
+      "id": "101763099835879",
+      "slug": "bihar-the-indomitable-nitish-kumar-835879",
+      "title": "Bihar: The Indomitable Nitish Kumar",
+      "sha256": "f95f36f99fd2078e4378e9ed1d4fce1518727929be4c7a3379671268f26bbbd5"
+    },
+    {
+      "id": "101762496881745",
+      "slug": "x-factor-in-bihar-elections-prashant-kishor-says-migrants-an-881745",
+      "title": "X-factor in Bihar elections: Prashant Kishor says migrants and youth fueled voter turnout",
+      "sha256": "9d91eef0ed9958e3f373497c67c5beba95189803cb9ce23fe593806bfb3589a5"
+    },
+    {
+      "id": "101762330186433",
+      "slug": "joined-politics-to-complete-unfinished-task-of-my-grandfathe-186433",
+      "title": "Joined politics to complete unfinished task of my grandfather, Karpoori Thakur: Jagriti Thakur",
+      "sha256": "6dfed95ea8e3e9b6e777a066cb98ae9ee94b7ed5f3a56c0b8cf93a6aea98e9b4"
+    },
+    {
+      "id": "101762111438521",
+      "slug": "infighting-and-discord-plague-oppn-says-pm-438521",
+      "title": "Infighting and discord plague Oppn, says PM",
+      "sha256": "7d908ea769a580bf10cc1d6a3267b5ac8d08cb68160ff6d9dbb21a0dcf5a9d6a"
+    },
+    {
+      "id": "101762082271547",
+      "slug": "people-understand-everything-theyre-set-to-give-nda-big-mand-271547",
+      "title": "People understand everything, they're set to give NDA big mandate: Modi in Bihar",
+      "sha256": "827390f2feb62a3f731d7b0dd5d1da61a5b6d940f06b69bda3d41f4c30fda7db"
+    },
+    {
+      "id": "101761824239601",
+      "slug": "kalyan-bigha-in-nitish-kumars-village-in-nalanda-loyalty-and-239601",
+      "title": "Kalyan Bigha: In Nitish Kumar's village in Nalanda, loyalty and legacy still run deep",
+      "sha256": "1c39d624190ffc111564c30bdbca6b835c6a80284ea0a6c367ed007b636fe922"
+    },
+    {
+      "id": "101761301719536",
+      "slug": "cant-expect-law-and-order-with-a-party-like-rjd-bihar-to-tak-719536",
+      "title": "Can't expect law and order with a party like RJD; Bihar to take giant leaps under NDA: PM",
+      "sha256": "571af27dfee36cd8eb88c0a5ec0b4253582389068db9dfe55478c77c0fbdd188"
+    },
+    {
+      "id": "101761299739393",
+      "slug": "nitish-remains-fit-to-lead-nda-heading-towards-biger-mandate-739393",
+      "title": "Nitish remains fit to lead, NDA heading towards biger mandate: Choudhary",
+      "sha256": "0add2c5502babeed788de81c512da2974f8471b5c162f444fcc90cfeb694c586"
+    },
+    {
+      "id": "101761040960899",
+      "slug": "bihar-assembly-polls-women-representation-dismal-in-parties-960899",
+      "title": "Bihar assembly polls: Women representation dismal in parties' candidate lists",
+      "sha256": "b2e7faa43f98545ea37d45e3803791f5df8378b4c4ff058f894e64bb94b6c388"
+    },
+    {
+      "id": "101760600521580",
+      "slug": "jdu-releases-final-44-candidates-completes-101-seat-slate-fo-521580",
+      "title": "JD(U) releases final 44 candidates, completes 101-seat slate for Bihar polls",
+      "sha256": "f1580f26ca312efb56ecefab2ebbe25472d39fa62d9ac5d5918d185190a7294e"
+    },
+    {
+      "id": "101760516521955",
+      "slug": "jdu-releases-first-list-of-57-candidates-for-bihar-assembly-521955",
+      "title": "JD(U) releases first list of 57 candidates for Bihar assembly election",
+      "sha256": "15c60e30fbbc81549fabc64034a1201412d7ceaa52a8dafaea33611676a09969"
+    },
+    {
+      "id": "101761045103621",
+      "slug": "prashant-kishor-claims-3-party-candidates-forced-to-withdraw-103621",
+      "title": "Prashant Kishor claims 3 party candidates forced to withdraw Bihar nomination, flags BJP's 'hijacking' trend",
+      "sha256": "467298b189b03eedf49ed8fe70d899fb61101ab5a79cff83af50523e1484eb81"
+    },
+    {
+      "id": "101760457285107",
+      "slug": "bihar-2025-no-prashant-kishor-vs-tejashwi-as-jan-suraaj-name-285107",
+      "title": "Bihar 2025: No Prashant Kishor vs Tejashwi as Jan Suraaj names Raghopur candidate",
+      "sha256": "a4b456ec4f72996f964a6cda23f4dc68337ba308dca68d951b9eba1db8b1b974"
+    },
+    {
+      "id": "101760348100607",
+      "slug": "bihar-election-2025-jan-suraaj-releases-second-list-of-65-ca-100607",
+      "title": "Bihar election 2025: Jan Suraaj releases second list of 65 candidates, Prashant Kishor not yet included",
+      "sha256": "020ee10b5de4b194ca00e18f2d27ef3bf142cf96c83764242aba50a01be5bf41"
+    },
+    {
+      "id": "101760271118359",
+      "slug": "hiccups-in-stitching-seat-deals-reflect-coalition-confusion-118359",
+      "title": "Hiccups in stitching seat deals reflect coalition confusion, say experts",
+      "sha256": "5cb5d201b5d492f5317d62ccbeed644d0ba707031544353030b9e02540c10a5d"
+    },
+    {
+      "id": "101759570008899",
+      "slug": "bihar-modi-targets-rjd-congress-warns-against-attempt-to-ste-008899",
+      "title": "Bihar: Modi targets RJD-Congress, warns against attempt to steal 'Jananayak' tag",
+      "sha256": "7cc7f55532844f6b67abb26286d8e8842f30770b21186a6af932a71ca98c24c9"
+    },
+    {
+      "id": "101760003926640",
+      "slug": "ex-bureaucrats-lawyers-doctors-in-jan-suraajs-first-list-of-926640",
+      "title": "Ex-bureaucrats, lawyers, doctors in Jan Suraaj's first list of 51 candidates for Bihar",
+      "sha256": "722ddb976c805d6dca4f5f6639f43646860b9501baa335657394d10f3b880cc9"
+    },
+    {
+      "id": "101759474338715",
+      "slug": "cm-nitish-kumar-releases-10000-each-to-25-lakh-women-in-biha-338715",
+      "title": "CM Nitish Kumar releases ₹10,000 each to 25 lakh women in Bihar",
+      "sha256": "c7a0a90cf53a2a238bb6f6e0a71e2ebe24528a76be30fd7e2388aeb3dcd54c83"
+    },
+    {
+      "id": "101759061068135",
+      "slug": "dhritrashtra-of-corruption-tejashwi-dares-nitish-to-show-res-068135",
+      "title": "'Dhritrashtra of corruption': Tejashwi dares Nitish to show resources for poll promises",
+      "sha256": "fad0d075064983965aa6ca8a2f22b778e6dd94b77ae9c6b9422f92e2823a6f30"
+    },
+    {
+      "id": "101758881470659",
+      "slug": "women-of-bihar-suffered-a-lot-under-the-rjd-rule-pm-narendra-470659",
+      "title": "Women of Bihar suffered a lot under the RJD rule: PM Narendra Modi",
+      "sha256": "b9c835d2a4fb265ca84f6d7868937537bd97c948926edfa7a6c5b0800c8b181d"
+    },
+    {
+      "id": "101758445694637",
+      "slug": "nitish-announces-financial-incentives-under-bihar-mahadalit-694637",
+      "title": "Nitish announces financial incentives under Bihar Mahadalit Development Mission",
+      "sha256": "2a455a7fb2e4f84b09fb78e4bea142a4092d12abc18141039f0e2d9587e624dd"
+    },
+    {
+      "id": "101758094009718",
+      "slug": "remove-ai-video-of-pm-modis-mother-patna-high-court-tells-co-009718",
+      "title": "'Remove AI video of PM Modi's mother', Patna high court tells Congress",
+      "sha256": "a52a048a0fcc6ab264c95c22dff87ec92cff9df5896c35e8a066560fa3f753b0"
+    },
+    {
+      "id": "101757529025017",
+      "slug": "jdu-looks-to-get-seat-advantage-over-bjp-025017",
+      "title": "JD(U) looks to get seat advantage over BJP",
+      "sha256": "bdbea687d5fec40b3a82196da65d11e7e642c8cbde4fafddcdbb3697a62bddba"
+    },
+    {
+      "id": "101757325763385",
+      "slug": "bihar-polls-nitish-kumar-announces-hike-in-wages-of-anganwad-763385",
+      "title": "Bihar polls: Nitish Kumar announces hike in wages of Anganwadi workers, helpers",
+      "sha256": "fe6f169f056e26e94a242dac514347ebcd60d09bc654baf715e2d06356d144d7"
+    },
+    {
+      "id": "101757235989530",
+      "slug": "nitish-kumar-launches-financial-incentive-scheme-for-women-a-989530",
+      "title": "Nitish Kumar launches financial incentive scheme for women ahead of Bihar polls",
+      "sha256": "fe1d4270396a0fa206339978693f012cd53a930c7b5bc1ea6f90d8b0f7c26ba9"
+    },
+    {
+      "id": "101756990861278",
+      "slug": "nirf-rankings-2025-iit-patna-lone-bihar-presence-in-overall-861278",
+      "title": "NIRF Rankings 2025: IIT Patna lone Bihar presence in overall ranking, state institutions fumble yet again | Education",
+      "sha256": "f59f6841e290c90da30f0ae9516264e7be1ebd6e6d835592eef94bd9b8fe1055"
+    },
+    {
+      "id": "101756806631606",
+      "slug": "stet-first-or-tre-4-bihar-education-department-yet-to-take-a-631606",
+      "title": "STET first or TRE-4: Bihar Education Department yet to take a call, as time ticks fast",
+      "sha256": "0ef19ce1d00b8e91609c0e531137484caff1440924cbb8b4863b7919b15b80e8"
+    },
+    {
+      "id": "101775727586537",
+      "slug": "nitish-to-take-oath-as-rajya-sabha-member-tomorrow-power-tra-586537",
+      "title": "Nitish to take oath as Rajya Sabha member tomorrow; power transition in Bihar to follow",
+      "sha256": "89bb1970b4607e9c40c59bb1900d5ac708edec8d52dbba909d87d9ec9d7dabd9"
+    },
+    {
+      "id": "101774847217908",
+      "slug": "nitish-kumar-resigns-from-bihar-legislative-council-all-eyes-217908",
+      "title": "Nitish Kumar resigns from Bihar legislative council, all eyes on who will be next CM",
+      "sha256": "4e8e883eb0dbc69f15b6e2c3c009d1a4cee99c1fa64d5b74b31a34c8fa1b3ec4"
+    }
+  ]
+}

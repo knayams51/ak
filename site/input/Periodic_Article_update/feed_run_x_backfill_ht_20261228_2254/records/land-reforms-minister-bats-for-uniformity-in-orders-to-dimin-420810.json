@@ -1,0 +1,62 @@
+{
+  "id": "101768396420810",
+  "slug": "land-reforms-minister-bats-for-uniformity-in-orders-to-dimin-420810",
+  "title": "Land reforms: Minister bats for uniformity in orders to diminish disputes",
+  "summary": "Minister Vijay Kumar Sinha aims to standardize land dispute resolutions for transparency and justice, addressing disparities in revenue court orders.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-14T13:13:40.000Z",
+  "modified_at": "2026-01-14T13:13:41.000Z",
+  "word_count": 327,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "legal-bar-affairs",
+    "slug": "legal-bar-affairs",
+    "title": "Legal Profession & Bar Affairs"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/land-reforms-minister-bats-for-uniformity-in-orders-to-diminish-disputes-101768396420810.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/land-reforms-minister-bats-for-uniformity-in-orders-to-diminish-disputes-101768396420810.html",
+      "original_article_id": "101768396420810",
+      "published_at": "2026-01-14T13:13:40.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2011452364524585235",
+      "tweet_commentary": "Land reforms: Minister bats for uniformity in orders to diminish disputes\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/land-reforms-minister-bats-for-uniformity-in-orders-to-diminish-disputes-101768396420810.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a33e3aeb8e76630af9312dd4c2cc3212435cc0a4e866c5b0ce01bbe64aba1b4d",
+      "last_verified_at": "2026-12-28T17:24:42.971Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

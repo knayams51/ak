@@ -1,0 +1,60 @@
+{
+  "id": "101768152652880",
+  "slug": "dgp-calls-for-making-gram-kachaharis-potent-tool-for-rural-j-652880",
+  "title": "DGP calls for making Gram Kachaharis potent tool for 'rural justice', effective policing",
+  "summary": "There are 8,463 Gram Kachaharis in Bihar, one within each Gram Panchayat area. Each one of them is headed by a sarpanch and provides legal services to rural people. They focus on amicably settling both civil and criminal disputes in villages.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-11T21:30:15.000Z",
+  "modified_at": "2026-01-11T21:30:15.000Z",
+  "word_count": 669,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/dgp-calls-for-making-gram-kachaharis-potent-tool-for-rural-justice-effective-policing-101768152652880.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/dgp-calls-for-making-gram-kachaharis-potent-tool-for-rural-justice-effective-policing-101768152652880.html",
+      "original_article_id": "101768152652880",
+      "published_at": "2026-01-11T21:30:15.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2010521915996377542",
+      "tweet_commentary": "DGP calls for making Gram Kachaharis potent tool for ‘rural justice’, effective policing\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/dgp-calls-for-making-gram-kachaharis-potent-tool-for-rural-justice-effective-policing-101768152652880.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fc092a114381a248c3b2c571bd029931fcd35a6ab127ee8c3d701f2f30e24c82",
+      "last_verified_at": "2026-12-28T17:24:42.971Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

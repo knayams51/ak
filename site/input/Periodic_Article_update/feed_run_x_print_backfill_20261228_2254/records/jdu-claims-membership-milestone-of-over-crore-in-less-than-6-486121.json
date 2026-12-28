@@ -1,0 +1,61 @@
+{
+  "id": "x_2062319496493486121",
+  "slug": "jdu-claims-membership-milestone-of-over-crore-in-less-than-6-486121",
+  "title": "JD(U) claims membership milestone of over crore in less than 6 months _,",
+  "summary": "JD-U milestone: Working president Sanjay Jha claims membership crosses one-crore mark",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-03T23:44:18.664Z",
+  "modified_at": "2026-06-03T23:44:18.664Z",
+  "word_count": 412,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2062319496493486121",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2062319496493486121",
+      "original_article_id": "x_2062319496493486121",
+      "published_at": "2026-06-03T23:44:18.664Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2062319496493486121",
+      "tweet_commentary": "JD-U milestone: Working president Sanjay Jha claims membership crosses one-crore mark",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jdu-claims-membership-milestone-of-over-crore-in-less-than-6-486121.jpg",
+      "clipping_asset_path": "documents/clippings/jdu-claims-membership-milestone-of-over-crore-in-less-than-6-486121.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0294b7195eeeeeb00a2650778455872801da2d168ed0fb32f0010cef5fe8dbd8",
+      "last_verified_at": "2026-12-28T17:24:43.344Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

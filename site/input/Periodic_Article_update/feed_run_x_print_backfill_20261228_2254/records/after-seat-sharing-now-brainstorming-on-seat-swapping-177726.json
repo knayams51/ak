@@ -1,0 +1,62 @@
+{
+  "id": "x_1977933586906177726",
+  "slug": "after-seat-sharing-now-brainstorming-on-seat-swapping-177726",
+  "title": "After seat-sharing, now brainstorming on seat-swapping",
+  "summary": "After seat-sharing, brainstorming now on seat swapping in NDA",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-14T03:04:50.004Z",
+  "modified_at": "2025-10-14T03:04:50.004Z",
+  "word_count": 532,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1977933586906177726",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1977933586906177726",
+      "original_article_id": "x_1977933586906177726",
+      "published_at": "2025-10-14T03:04:50.004Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1977933586906177726",
+      "tweet_commentary": "After seat-sharing, brainstorming now on seat swapping in NDA",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/after-seat-sharing-now-brainstorming-on-seat-swapping-177726.jpg",
+      "clipping_asset_path": "documents/clippings/after-seat-sharing-now-brainstorming-on-seat-swapping-177726.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "715fe931ef0a9ce242dd88677118ce38c6d3f4e161825abdedd4b804c59d4e73",
+      "last_verified_at": "2026-12-28T17:24:43.712Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

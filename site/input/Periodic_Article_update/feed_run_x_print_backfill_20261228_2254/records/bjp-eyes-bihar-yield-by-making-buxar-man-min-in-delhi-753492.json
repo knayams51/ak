@@ -1,0 +1,60 @@
+{
+  "id": "x_1893142052218753492",
+  "slug": "bjp-eyes-bihar-yield-by-making-buxar-man-min-in-delhi-753492",
+  "title": "BJP eyes Bihar yield by making Buxar man min in Delhi",
+  "summary": "Buxar connect in Delhi cabinet to set Shahabad region right for the NDA ahead of Bihar polls",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-22T03:33:32.784Z",
+  "modified_at": "2025-02-22T03:33:32.784Z",
+  "word_count": 374,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1893142052218753492",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1893142052218753492",
+      "original_article_id": "x_1893142052218753492",
+      "published_at": "2025-02-22T03:33:32.784Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1893142052218753492",
+      "tweet_commentary": "Buxar connect in Delhi cabinet to set Shahabad region right for the NDA ahead of Bihar polls",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bjp-eyes-bihar-yield-by-making-buxar-man-min-in-delhi-753492.jpg",
+      "clipping_asset_path": "documents/clippings/bjp-eyes-bihar-yield-by-making-buxar-man-min-in-delhi-753492.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "32ca78edc36f2f264a04fd167a55d36962bd7c84f03fa423bdfd5f2ec44a4400",
+      "last_verified_at": "2026-12-28T17:24:43.844Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

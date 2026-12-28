@@ -1,0 +1,63 @@
+{
+  "id": "x_1985901290539638968",
+  "slug": "nda-eyes-repeat-of-its-2020-feat-in-darbhanga-638968",
+  "title": "NDA eyes repeat of its 2020 feat in Darbhanga",
+  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-05T02:45:38.583Z",
+  "modified_at": "2025-11-05T02:45:38.583Z",
+  "word_count": 1108,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1985901290539638968",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1985901290539638968",
+      "original_article_id": "x_1985901290539638968",
+      "published_at": "2025-11-05T02:45:38.583Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1985901290539638968",
+      "tweet_commentary": "Print broadsheet report published in Hindustan Times (Patna)",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nda-eyes-repeat-of-its-2020-feat-in-darbhanga-638968.jpg",
+      "clipping_asset_path": "documents/clippings/nda-eyes-repeat-of-its-2020-feat-in-darbhanga-638968.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "949a866d94c5571c57698d13c67d048ba1fb6906544107240f32b4c0915fd798",
+      "last_verified_at": "2026-12-28T17:24:43.647Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

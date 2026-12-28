@@ -1,0 +1,59 @@
+{
+  "id": "x_2009100302621004251",
+  "slug": "bihar-to-set-up-colleges-in-all-uncovered-blocks-004251",
+  "title": "Bihar to set up colleges in all uncovered blocks",
+  "summary": "Bihar to set up colleges in uncovered blocks, develop centres of excellence to do the much-needed catching up in rapidly changing higher education landscape, but a lot more is needed",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-08T03:10:14.080Z",
+  "modified_at": "2026-01-08T03:10:14.080Z",
+  "word_count": 694,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2009100302621004251",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2009100302621004251",
+      "original_article_id": "x_2009100302621004251",
+      "published_at": "2026-01-08T03:10:14.080Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2009100302621004251",
+      "tweet_commentary": "Bihar to set up colleges in uncovered blocks, develop centres of excellence to do the much-needed catching up in rapidly changing higher education landscape, but a lot more is needed",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-to-set-up-colleges-in-all-uncovered-blocks-004251.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-to-set-up-colleges-in-all-uncovered-blocks-004251.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d6b6011a1e5d3e6b9912f160c8e1a90f49bf515d87bd208ba497efeb935059f8",
+      "last_verified_at": "2026-12-28T17:24:43.610Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_2003665364987838748",
+  "slug": "hc-awards-compensation-for-vehicle-auctioned-in-liquor-case-838748",
+  "title": "HC awards compensation for vehicle auctioned in liquor case, orders probe",
+  "summary": "For every prohibition you create you also create an underground. - Jello Biafra",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-12-24T03:13:43.972Z",
+  "modified_at": "2025-12-24T03:13:43.972Z",
+  "word_count": 607,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "prohibition-seizure-jurisprudence",
+    "slug": "prohibition-seizure-jurisprudence",
+    "title": "Prohibition & Law Enforcement Rulings"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2003665364987838748",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2003665364987838748",
+      "original_article_id": "x_2003665364987838748",
+      "published_at": "2025-12-24T03:13:43.972Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2003665364987838748",
+      "tweet_commentary": "For every prohibition you create you also create an underground. - Jello Biafra",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-awards-compensation-for-vehicle-auctioned-in-liquor-case-838748.jpg",
+      "clipping_asset_path": "documents/clippings/hc-awards-compensation-for-vehicle-auctioned-in-liquor-case-838748.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "64058844832786eba20eecf68e5d02785d4700c740383de0d8b4672ebbe093be",
+      "last_verified_at": "2026-12-28T17:24:43.622Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

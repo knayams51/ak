@@ -1,0 +1,62 @@
+{
+  "id": "x_1977564821374505368",
+  "slug": "leaders-switching-sides-to-secure-own-kins-political-future-505368",
+  "title": "Leaders switching sides to secure own, kin’s political future",
+  "summary": "Party hopping: Big faces switch over to secure own, kin future, as alliances try to get arithmetic right",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-13T02:39:29.450Z",
+  "modified_at": "2025-10-13T02:39:29.450Z",
+  "word_count": 660,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1977564821374505368",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1977564821374505368",
+      "original_article_id": "x_1977564821374505368",
+      "published_at": "2025-10-13T02:39:29.450Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1977564821374505368",
+      "tweet_commentary": "Party hopping: Big faces switch over to secure own, kin future, as alliances try to get arithmetic right",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/leaders-switching-sides-to-secure-own-kins-political-future-505368.jpg",
+      "clipping_asset_path": "documents/clippings/leaders-switching-sides-to-secure-own-kins-political-future-505368.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "db34fe57abbcf9fd328745e0df94d3a89ee2a197252d8b5f3e4450f578fe0dfc",
+      "last_verified_at": "2026-12-28T17:24:43.716Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

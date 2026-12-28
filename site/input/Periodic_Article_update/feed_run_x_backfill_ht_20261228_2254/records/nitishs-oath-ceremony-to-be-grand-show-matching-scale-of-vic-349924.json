@@ -1,0 +1,62 @@
+{
+  "id": "101763295349924",
+  "slug": "nitishs-oath-ceremony-to-be-grand-show-matching-scale-of-vic-349924",
+  "title": "Nitish's oath ceremony to be grand show matching scale of victory: JD(U) leader",
+  "summary": "PM Modi, who is expected to attend the ceremony, ended his Bihar election campaign with a promise to return for the oath ceremony after the NDA's victory.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-16T13:01:18.000Z",
+  "modified_at": "2025-11-16T13:01:18.000Z",
+  "word_count": 442,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/nitishs-oath-ceremony-to-be-grand-show-matching-scale-of-victory-jd-u-leader-101763295349924.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/nitishs-oath-ceremony-to-be-grand-show-matching-scale-of-victory-jd-u-leader-101763295349924.html",
+      "original_article_id": "101763295349924",
+      "published_at": "2025-11-16T13:01:18.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1990097686268440983",
+      "tweet_commentary": "Nitish’s oath ceremony to be grand show at Patna’s Gandhi Maidan on November 20 matching scale of victory: JD(U) leader\nhindustantimes.com/india-news/nit…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nitishs-oath-ceremony-to-be-grand-show-matching-scale-of-victory-jd-u-leader-101763295349924.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "057dc818b44513dba89b3fbfc247b6490985b6a432617583dff72887f8018bc8",
+      "last_verified_at": "2026-12-28T17:24:42.974Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

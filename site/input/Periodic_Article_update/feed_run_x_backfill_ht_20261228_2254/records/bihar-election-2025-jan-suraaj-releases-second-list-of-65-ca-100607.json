@@ -1,0 +1,63 @@
+{
+  "id": "101760348100607",
+  "slug": "bihar-election-2025-jan-suraaj-releases-second-list-of-65-ca-100607",
+  "title": "Bihar election 2025: Jan Suraaj releases second list of 65 candidates, Prashant Kishor not yet included",
+  "summary": "Prashant Kishor's name was expected to contest the polls from the Raghopur seat",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-10-13T10:11:40.000Z",
+  "modified_at": "2025-10-13T13:40:44.000Z",
+  "word_count": 470,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-election-2025-jan-suraaj-releases-second-list-of-candidates-for-65-bihar-seats-prashant-kishor-not-yet-included-101760348100607.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-election-2025-jan-suraaj-releases-second-list-of-candidates-for-65-bihar-seats-prashant-kishor-not-yet-included-101760348100607.html",
+      "original_article_id": "101760348100607",
+      "published_at": "2025-10-13T10:11:40.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1977764955265933358",
+      "tweet_commentary": "Bihar election 2025: Jan Suraaj releases second list of 65 candidates, Prashant Kishor not yet included\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-election-2025-jan-suraaj-releases-second-list-of-candidates-for-65-bihar-seats-prashant-kishor-not-yet-included-101760348100607.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "020ee10b5de4b194ca00e18f2d27ef3bf142cf96c83764242aba50a01be5bf41",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

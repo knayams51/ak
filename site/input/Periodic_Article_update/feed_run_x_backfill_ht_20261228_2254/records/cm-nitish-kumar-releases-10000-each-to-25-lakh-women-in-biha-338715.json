@@ -1,0 +1,61 @@
+{
+  "id": "101759474338715",
+  "slug": "cm-nitish-kumar-releases-10000-each-to-25-lakh-women-in-biha-338715",
+  "title": "CM Nitish Kumar releases ₹10,000 each to 25 lakh women in Bihar",
+  "summary": "Speaking at the event via video conference, CM Kumar said that his government was working for Bihar's development with a key focus on women empowerment",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-03T06:52:18.000Z",
+  "modified_at": "2025-10-03T06:52:18.000Z",
+  "word_count": 431,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/cm-nitish-kumar-releases-10-000-each-to-25-lakh-women-in-bihar-101759474338715.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/cm-nitish-kumar-releases-10-000-each-to-25-lakh-women-in-bihar-101759474338715.html",
+      "original_article_id": "101759474338715",
+      "published_at": "2025-10-03T06:52:18.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1974037128645321058",
+      "tweet_commentary": "CM Nitish Kumar releases  ₹10,000 each to 25 lakh women in Bihar\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/cm-nitish-kumar-releases-10-000-each-to-25-lakh-women-in-bihar-101759474338715.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c7a0a90cf53a2a238bb6f6e0a71e2ebe24528a76be30fd7e2388aeb3dcd54c83",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

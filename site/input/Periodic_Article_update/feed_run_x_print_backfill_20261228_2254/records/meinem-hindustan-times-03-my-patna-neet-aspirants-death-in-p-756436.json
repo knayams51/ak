@@ -1,0 +1,59 @@
+{
+  "id": "x_2013815357635756436",
+  "slug": "meinem-hindustan-times-03-my-patna-neet-aspirants-death-in-p-756436",
+  "title": "MEINEM Hindustan Times 03 My PATNA NEET aspirant’s death in Patna brings into focus unrestrained drug abuse in ‘dry Bihar’",
+  "summary": "Medical aspirant’s death brings into focus unbridled drug abuse, threat to Bihar’s demographic dividend",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-21T03:26:10.797Z",
+  "modified_at": "2026-01-21T03:26:10.797Z",
+  "word_count": 2038,
+  "reading_time_minutes": 11,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2013815357635756436",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2013815357635756436",
+      "original_article_id": "x_2013815357635756436",
+      "published_at": "2026-01-21T03:26:10.797Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2013815357635756436",
+      "tweet_commentary": "Medical aspirant’s death brings into focus unbridled drug abuse, threat to Bihar’s demographic dividend",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/meinem-hindustan-times-03-my-patna-neet-aspirants-death-in-p-756436.jpg",
+      "clipping_asset_path": "documents/clippings/meinem-hindustan-times-03-my-patna-neet-aspirants-death-in-p-756436.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "344fc81860d105beb5894fc616508f25d2186f65b4a852c46e39f8743b6331f1",
+      "last_verified_at": "2026-12-28T17:24:43.582Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

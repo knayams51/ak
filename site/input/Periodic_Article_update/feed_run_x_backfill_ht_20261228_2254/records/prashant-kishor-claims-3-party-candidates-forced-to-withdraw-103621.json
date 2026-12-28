@@ -1,0 +1,61 @@
+{
+  "id": "101761045103621",
+  "slug": "prashant-kishor-claims-3-party-candidates-forced-to-withdraw-103621",
+  "title": "Prashant Kishor claims 3 party candidates forced to withdraw Bihar nomination, flags BJP's 'hijacking' trend",
+  "summary": "Taking a dig at the BJP, Prashant Kishor also said that the BJP \"has developed a reputation\" of forming the government in Bihar regardless of who wins.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-21T11:14:05.000Z",
+  "modified_at": "2025-10-21T11:28:15.000Z",
+  "word_count": 662,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/prashant-kishor-jan-suraaj-candidates-forced-to-withdraw-bihar-nomination-pressure-intimidation-bjp-101761045103621.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/prashant-kishor-jan-suraaj-candidates-forced-to-withdraw-bihar-nomination-pressure-intimidation-bjp-101761045103621.html",
+      "original_article_id": "101761045103621",
+      "published_at": "2025-10-21T11:14:05.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1980600104798335485",
+      "tweet_commentary": "Prashant Kishor claims 3 party candidates forced to withdraw Bihar nomination, flags BJP's ‘hijacking’ trend\nhindustantimes.com/india-news/pra…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/prashant-kishor-jan-suraaj-candidates-forced-to-withdraw-bihar-nomination-pressure-intimidation-bjp-101761045103621.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "467298b189b03eedf49ed8fe70d899fb61101ab5a79cff83af50523e1484eb81",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

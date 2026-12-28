@@ -1,0 +1,59 @@
+{
+  "id": "x_1967458862958870654",
+  "slug": "16l-yr-old-patna-college-to-begin-science-stream-870654",
+  "title": "16l-yr-old Patna College to begin science stream",
+  "summary": "The art & science of education in Bihar: Patna College has a lot to say",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-15T05:22:01.204Z",
+  "modified_at": "2025-09-15T05:22:01.204Z",
+  "word_count": 393,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1967458862958870654",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1967458862958870654",
+      "original_article_id": "x_1967458862958870654",
+      "published_at": "2025-09-15T05:22:01.204Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1967458862958870654",
+      "tweet_commentary": "The art & science of education in Bihar: Patna College has a lot to say",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/16l-yr-old-patna-college-to-begin-science-stream-870654.jpg",
+      "clipping_asset_path": "documents/clippings/16l-yr-old-patna-college-to-begin-science-stream-870654.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c68d15953bc5eddbda2da2b791caa4ae89a276276a46b07f354eaf0628e72744",
+      "last_verified_at": "2026-12-28T17:24:43.771Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_2099309966213685672",
+  "slug": "step-to-create-right-ambience-for-higher-edu-bihar-cm-exhort-685672",
+  "title": "‘STEP TO CREATE RIGHT AMBIENCE FOR HIGHER EDU’ Bihar CM exhorts teachers to bring students to classrooms",
+  "summary": "Samrat’s call to new teachers: Bring students to colleges for right ambiance",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-09-14T01:31:13.895Z",
+  "modified_at": "2026-09-14T01:31:13.895Z",
+  "word_count": 663,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2099309966213685672",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2099309966213685672",
+      "original_article_id": "x_2099309966213685672",
+      "published_at": "2026-09-14T01:31:13.895Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2099309966213685672",
+      "tweet_commentary": "Samrat’s call to new teachers: Bring students to colleges for right ambiance",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/step-to-create-right-ambience-for-higher-edu-bihar-cm-exhort-685672.jpg",
+      "clipping_asset_path": "documents/clippings/step-to-create-right-ambience-for-higher-edu-bihar-cm-exhort-685672.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2b382debb48f123488ed1bb0e396555d5f13d4489b9e458cbc7249020a6747fc",
+      "last_verified_at": "2026-12-28T17:24:43.264Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101763192013949",
+  "slug": "bihar-polls-win-example-of-nitish-kumars-acceptance-as-leade-013949",
+  "title": "Bihar polls win example of Nitish Kumar's acceptance as leader: Vijay Kumar Choudhary",
+  "summary": "In a conversation with HT, Bihar's water resources minister Vijay Kumar Choudhary light on how the National Democratic Alliance (NDA) earned a landslide mandate from the people of Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-15T07:33:33.000Z",
+  "modified_at": "2025-11-15T07:33:33.000Z",
+  "word_count": 713,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-polls-win-example-of-nitish-kumar-s-acceptance-as-leader-vijay-kumar-choudhary-101763192013949.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-polls-win-example-of-nitish-kumar-s-acceptance-as-leader-vijay-kumar-choudhary-101763192013949.html",
+      "original_article_id": "101763192013949",
+      "published_at": "2025-11-15T07:33:33.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1989608234811117804",
+      "tweet_commentary": "Nitish made Bihar aspirational and Opp misread it as anti-incumbency, says Bihar minister Vijay Kumar Choudhary\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-polls-win-example-of-nitish-kumar-s-acceptance-as-leader-vijay-kumar-choudhary-101763192013949.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4cc0b94afae7ab03f78ae483a5f540088bb153ba9d2d6829dfb4600753a0ab60",
+      "last_verified_at": "2026-12-28T17:24:42.975Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

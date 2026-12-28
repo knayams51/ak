@@ -1,0 +1,61 @@
+{
+  "id": "x_1973222251940995575",
+  "slug": "bihar-govt-constitutes-cs-led-panel-to-address-long-pending-995575",
+  "title": "Bihar govt constitutes CS-led panel to address long-pending issues of education institutions",
+  "summary": "Govt sets up CS-led high-level panel for long-pending and vexed issues confronting hundreds of Bihar aided/unaided institutions",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-01T03:03:40.216Z",
+  "modified_at": "2025-10-01T03:03:40.216Z",
+  "word_count": 313,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1973222251940995575",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1973222251940995575",
+      "original_article_id": "x_1973222251940995575",
+      "published_at": "2025-10-01T03:03:40.216Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1973222251940995575",
+      "tweet_commentary": "Govt sets up CS-led high-level panel for long-pending and vexed issues confronting hundreds of Bihar aided/unaided institutions",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-govt-constitutes-cs-led-panel-to-address-long-pending-995575.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-govt-constitutes-cs-led-panel-to-address-long-pending-995575.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f24e90355e190765b7eaf6068a0ac34b0383ce0b8828d1e1939917e892001327",
+      "last_verified_at": "2026-12-28T17:24:43.744Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

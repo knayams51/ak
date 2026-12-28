@@ -1,0 +1,63 @@
+{
+  "id": "x_1986993230056243507",
+  "slug": "10-hindustan-times-state-elections-25-high-turnout-proof-tha-243507",
+  "title": "10 Hindustan Times STATE ELECTIONS ’25 © High turnout proof that Bihar trusts ‘Narendra-Nitish’: Modi",
+  "summary": "Hugh turnout proof that Bihar trusts ‘Narendra-Nitish’: Modi",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-08T03:04:37.251Z",
+  "modified_at": "2025-11-08T03:04:37.251Z",
+  "word_count": 772,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1986993230056243507",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1986993230056243507",
+      "original_article_id": "x_1986993230056243507",
+      "published_at": "2025-11-08T03:04:37.251Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1986993230056243507",
+      "tweet_commentary": "Hugh turnout proof that Bihar trusts ‘Narendra-Nitish’: Modi",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/10-hindustan-times-state-elections-25-high-turnout-proof-tha-243507.jpg",
+      "clipping_asset_path": "documents/clippings/10-hindustan-times-state-elections-25-high-turnout-proof-tha-243507.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c861574f1dde053cd0298fb0879e129c71be591f1f575f017ad66f5bfafeaacc",
+      "last_verified_at": "2026-12-28T17:24:43.642Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

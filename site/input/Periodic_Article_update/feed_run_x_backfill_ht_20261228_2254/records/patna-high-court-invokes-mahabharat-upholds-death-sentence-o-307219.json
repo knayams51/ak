@@ -1,0 +1,60 @@
+{
+  "id": "101769660307219",
+  "slug": "patna-high-court-invokes-mahabharat-upholds-death-sentence-o-307219",
+  "title": "Patna high court invokes Mahabharat, upholds death sentence of murder convicts",
+  "summary": "In a January 22 order, uploaded on Wednesday, the court underscored the epic's message: \"Aggressors meet a tragic end as divine punishment for their adharm (injustice)\"",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-29T04:18:26.000Z",
+  "modified_at": "2026-01-29T04:18:26.000Z",
+  "word_count": 339,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/patna-high-court-invokes-mahabharat-upholds-death-sentence-of-murder-convicts-101769660307219.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/patna-high-court-invokes-mahabharat-upholds-death-sentence-of-murder-convicts-101769660307219.html",
+      "original_article_id": "101769660307219",
+      "published_at": "2026-01-29T04:18:26.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2016869193472414099",
+      "tweet_commentary": "Patna high court invokes Mahabharat, upholds death sentence of murder convicts\nhindustantimes.com/india-news/pat…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/patna-high-court-invokes-mahabharat-upholds-death-sentence-of-murder-convicts-101769660307219.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "833c5114a2d870e991b682191e78fd0585f56b3ddbbc658e36ef91e63c25d3de",
+      "last_verified_at": "2026-12-28T17:24:42.968Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

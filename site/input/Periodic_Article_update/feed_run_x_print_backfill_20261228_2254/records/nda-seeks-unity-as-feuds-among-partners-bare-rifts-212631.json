@@ -1,0 +1,60 @@
+{
+  "id": "x_2108746726593212631",
+  "slug": "nda-seeks-unity-as-feuds-among-partners-bare-rifts-212631",
+  "title": "NDA seeks unity as feuds among partners bare rifts",
+  "summary": "Council polls: NDA seeks unity as feud among partners bare rifts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-10T02:29:32.896Z",
+  "modified_at": "2026-10-10T02:29:32.896Z",
+  "word_count": 579,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2108746726593212631",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2108746726593212631",
+      "original_article_id": "x_2108746726593212631",
+      "published_at": "2026-10-10T02:29:32.896Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2108746726593212631",
+      "tweet_commentary": "Council polls: NDA seeks unity as feud among partners bare rifts",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nda-seeks-unity-as-feuds-among-partners-bare-rifts-212631.jpg",
+      "clipping_asset_path": "documents/clippings/nda-seeks-unity-as-feuds-among-partners-bare-rifts-212631.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ff0633eddf450a3fcffe858a2e6a087dd106f7512b5b1aa813982a0dfd1cfd6f",
+      "last_verified_at": "2026-12-28T17:24:43.226Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

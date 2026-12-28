@@ -1,0 +1,60 @@
+{
+  "id": "x_2106179629505806341",
+  "slug": "jdu-deputes-lalan-to-resolve-tussle-between-two-leaders-amid-806341",
+  "title": "JD(U) deputes Lalan to resolve tussle between two leaders amid polls",
+  "summary": "JD-U entrusts Lalan Singh to resolve Anand-Neeraj tussle for Council poll",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-03T00:28:49.256Z",
+  "modified_at": "2026-10-03T00:28:49.256Z",
+  "word_count": 335,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2106179629505806341",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2106179629505806341",
+      "original_article_id": "x_2106179629505806341",
+      "published_at": "2026-10-03T00:28:49.256Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2106179629505806341",
+      "tweet_commentary": "JD-U entrusts Lalan Singh to resolve Anand-Neeraj tussle for Council poll",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jdu-deputes-lalan-to-resolve-tussle-between-two-leaders-amid-806341.jpg",
+      "clipping_asset_path": "documents/clippings/jdu-deputes-lalan-to-resolve-tussle-between-two-leaders-amid-806341.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f0e9f3ef96beeff4092f47896a94a98fc1b692ee53d1ef26ce4626eb39b4700d",
+      "last_verified_at": "2026-12-28T17:24:43.241Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

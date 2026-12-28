@@ -1,0 +1,61 @@
+{
+  "id": "x_2105813254069272827",
+  "slug": "time-to-change-bihars-education-narrative-272827",
+  "title": "‘Time to change Bihar’s education narrative’",
+  "summary": "Guv’s clear message to VCs: Time to change negative image of higher edu",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-02T00:12:58.545Z",
+  "modified_at": "2026-10-02T00:12:58.545Z",
+  "word_count": 517,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2105813254069272827",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2105813254069272827",
+      "original_article_id": "x_2105813254069272827",
+      "published_at": "2026-10-02T00:12:58.545Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2105813254069272827",
+      "tweet_commentary": "Guv’s clear message to VCs: Time to change negative image of higher edu",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/time-to-change-bihars-education-narrative-272827.jpg",
+      "clipping_asset_path": "documents/clippings/time-to-change-bihars-education-narrative-272827.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "edd3362569aff1b9af325452ca62327aaf589d316f70ac08d9b3f206ebe826c7",
+      "last_verified_at": "2026-12-28T17:24:43.245Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

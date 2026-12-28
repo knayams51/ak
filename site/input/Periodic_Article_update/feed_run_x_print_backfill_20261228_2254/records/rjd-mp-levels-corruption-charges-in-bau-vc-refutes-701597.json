@@ -1,0 +1,60 @@
+{
+  "id": "x_2040304616546701597",
+  "slug": "rjd-mp-levels-corruption-charges-in-bau-vc-refutes-701597",
+  "title": "RJD MP levels corruption charges in BAU, VC refutes",
+  "summary": "BAU controversy: Buxar MP levels serious charges, VC refutes; reality is that in the last one decade the institution has often been in the dock for one reason or the other",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-04T05:45:02.268Z",
+  "modified_at": "2026-04-04T05:45:02.268Z",
+  "word_count": 579,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BPSC",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2040304616546701597",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2040304616546701597",
+      "original_article_id": "x_2040304616546701597",
+      "published_at": "2026-04-04T05:45:02.268Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2040304616546701597",
+      "tweet_commentary": "BAU controversy: Buxar MP levels serious charges, VC refutes; reality is that in the last one decade the institution has often been in the dock for one reason or the other",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/rjd-mp-levels-corruption-charges-in-bau-vc-refutes-701597.jpg",
+      "clipping_asset_path": "documents/clippings/rjd-mp-levels-corruption-charges-in-bau-vc-refutes-701597.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3a8ac37b82e721bc88c82508b885928d28f6254b12de84dc9ced23c517ee3420",
+      "last_verified_at": "2026-12-28T17:24:43.527Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

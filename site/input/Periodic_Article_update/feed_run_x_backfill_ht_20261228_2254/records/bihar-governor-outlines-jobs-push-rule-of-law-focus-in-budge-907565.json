@@ -1,0 +1,60 @@
+{
+  "id": "101770020907565",
+  "slug": "bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budge-907565",
+  "title": "Bihar Governor outlines jobs push, rule of law focus in Budget session address",
+  "summary": "Bihar Governor Arif Mohammad Khan said work was underway on a large number of new projects to accelerate Bihar's development.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-02T08:28:27.000Z",
+  "modified_at": "2026-02-02T08:28:27.000Z",
+  "word_count": 563,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "PMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budget-session-address-101770020907565.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budget-session-address-101770020907565.html",
+      "original_article_id": "101770020907565",
+      "published_at": "2026-02-02T08:28:27.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2018273303719485732",
+      "tweet_commentary": "Bihar Governor outlines jobs push, rule of law focus in Budget session address\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budget-session-address-101770020907565.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "412ce0c8849e9b4a270e46584fde1c99a43ce7c530e7ff69f4096fc6adb3756d",
+      "last_verified_at": "2026-12-28T17:24:42.968Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

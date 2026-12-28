@@ -1,0 +1,62 @@
+{
+  "id": "101764756866824",
+  "slug": "governor-khan-addresses-joint-assembly-session-outlines-biha-866824",
+  "title": "Governor Khan addresses joint assembly session, outlines Bihar govt's agenda",
+  "summary": "Governor Arif Mohammad Khan reiterated the commitment to create 10 million jobs and employment opportunities in the next five years and financial assistance to women",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-12-03T10:14:26.000Z",
+  "modified_at": "2025-12-03T10:14:26.000Z",
+  "word_count": 395,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/governor-khan-addresses-joint-assembly-session-outlines-bihar-govt-s-agenda-101764756866824.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/governor-khan-addresses-joint-assembly-session-outlines-bihar-govt-s-agenda-101764756866824.html",
+      "original_article_id": "101764756866824",
+      "published_at": "2025-12-03T10:14:26.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1996183999014989939",
+      "tweet_commentary": "Governor Khan addresses joint assembly session, outlines Bihar govt’s agenda\nhindustantimes.com/india-news/gov…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/governor-khan-addresses-joint-assembly-session-outlines-bihar-govt-s-agenda-101764756866824.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "df9644c53353b9d7cbef936ce48d97bfb3336577743725d92d5837f0c200c7cd",
+      "last_verified_at": "2026-12-28T17:24:42.972Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

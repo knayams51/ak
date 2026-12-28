@@ -1,0 +1,59 @@
+{
+  "id": "x_2011294543002693899",
+  "slug": "wraeepey-sone-hindustan-times-my-ind-bbabu-third-varsity-to-693899",
+  "title": "WRAEEPEY sone Hindustan Times MY IND BBABU third varsity to clear Pol Science asst professors’ joining",
+  "summary": "3 univs notify joining of Asst Profs in Pol Sc, rest not yet",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-14T04:29:21.754Z",
+  "modified_at": "2026-01-14T04:29:21.754Z",
+  "word_count": 829,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BSUSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2011294543002693899",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2011294543002693899",
+      "original_article_id": "x_2011294543002693899",
+      "published_at": "2026-01-14T04:29:21.754Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2011294543002693899",
+      "tweet_commentary": "3 univs notify joining of Asst Profs in Pol Sc, rest not yet",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/wraeepey-sone-hindustan-times-my-ind-bbabu-third-varsity-to-693899.jpg",
+      "clipping_asset_path": "documents/clippings/wraeepey-sone-hindustan-times-my-ind-bbabu-third-varsity-to-693899.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a400cab3499f879dd24dc667366deb42f3b05c4969fb4a86a56b9705837fccc3",
+      "last_verified_at": "2026-12-28T17:24:43.600Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

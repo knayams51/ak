@@ -1,0 +1,64 @@
+{
+  "id": "101762111438521",
+  "slug": "infighting-and-discord-plague-oppn-says-pm-438521",
+  "title": "Infighting and discord plague Oppn, says PM",
+  "summary": "Speaking at back-to-back rallies in Bhojpur and Nawada districts, Modi accused the two key Opposition parties of plotting against each other, contrasting this with the National Democratic Alliance (NDA), which he said was united in its efforts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-03T00:20:06.000Z",
+  "modified_at": "2025-11-03T00:20:06.000Z",
+  "word_count": 805,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "JD(U)",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/infighting-and-discord-plague-oppn-says-pm-101762111438521.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/infighting-and-discord-plague-oppn-says-pm-101762111438521.html",
+      "original_article_id": "101762111438521",
+      "published_at": "2025-11-03T00:20:06.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1985688915811188846",
+      "tweet_commentary": "Infighting and discord plague Oppn, says PM\nhindustantimes.com/india-news/inf…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/infighting-and-discord-plague-oppn-says-pm-101762111438521.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7d908ea769a580bf10cc1d6a3267b5ac8d08cb68160ff6d9dbb21a0dcf5a9d6a",
+      "last_verified_at": "2026-12-28T17:24:42.975Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

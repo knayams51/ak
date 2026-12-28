@@ -1,0 +1,59 @@
+{
+  "id": "x_2055470880965501369",
+  "slug": "bihar-lok-bhawan-asks-vcs-to-apply-for-any-leave-through-sam-501369",
+  "title": "Bihar Lok Bhawan asks VCs to apply for any leave through Samarth portal only",
+  "summary": "VCs in Bihar to now apply for any leave through Samarth portal only for Chancellor’s approval",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-16T02:10:21.481Z",
+  "modified_at": "2026-05-16T02:10:21.481Z",
+  "word_count": 389,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2055470880965501369",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2055470880965501369",
+      "original_article_id": "x_2055470880965501369",
+      "published_at": "2026-05-16T02:10:21.481Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2055470880965501369",
+      "tweet_commentary": "VCs in Bihar to now apply for any leave through Samarth portal only for Chancellor’s approval",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-lok-bhawan-asks-vcs-to-apply-for-any-leave-through-sam-501369.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-lok-bhawan-asks-vcs-to-apply-for-any-leave-through-sam-501369.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "90a4696d6864d385c4a99f783e36e02fb6f4a91825e1d4f1d4d89fad1eca7d8a",
+      "last_verified_at": "2026-12-28T17:24:43.401Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

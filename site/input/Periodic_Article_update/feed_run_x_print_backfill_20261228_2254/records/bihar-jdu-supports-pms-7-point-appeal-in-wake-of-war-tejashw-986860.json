@@ -1,0 +1,61 @@
+{
+  "id": "x_2054366586618986860",
+  "slug": "bihar-jdu-supports-pms-7-point-appeal-in-wake-of-war-tejashw-986860",
+  "title": "Bihar: JD(U) supports PM’s 7-point appeal in wake of war; Tejashwi, others train guns",
+  "summary": "JD-U backs PM’s appeal in face of global crisis due to war, Opp trains guns",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-13T01:02:17.192Z",
+  "modified_at": "2026-05-13T01:02:17.192Z",
+  "word_count": 455,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2054366586618986860",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2054366586618986860",
+      "original_article_id": "x_2054366586618986860",
+      "published_at": "2026-05-13T01:02:17.192Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2054366586618986860",
+      "tweet_commentary": "JD-U backs PM’s appeal in face of global crisis due to war, Opp trains guns",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-jdu-supports-pms-7-point-appeal-in-wake-of-war-tejashw-986860.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-jdu-supports-pms-7-point-appeal-in-wake-of-war-tejashw-986860.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cb9aa4b37cab4fd23ad220c0f8ee5eedf844e4b1af2721b94334e3ca27a0decd",
+      "last_verified_at": "2026-12-28T17:24:43.412Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

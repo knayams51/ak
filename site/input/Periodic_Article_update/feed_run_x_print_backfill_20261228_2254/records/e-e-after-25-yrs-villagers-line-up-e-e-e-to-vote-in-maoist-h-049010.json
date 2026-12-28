@@ -1,0 +1,60 @@
+{
+  "id": "x_1988442609053049010",
+  "slug": "e-e-after-25-yrs-villagers-line-up-e-e-e-to-vote-in-maoist-h-049010",
+  "title": "e e After 25 yrs, villagers line up e e e to vote in Maoist-hit areas",
+  "summary": "A nice story by @avinashdnr from remote and difficult terrains once feared as Maoist badlands and where people came out to vote with hope of a new dawn due to changed atmosphere and assured security - something statistics alone cannot say",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-12T03:03:56.132Z",
+  "modified_at": "2025-11-12T03:03:56.132Z",
+  "word_count": 1010,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1988442609053049010",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1988442609053049010",
+      "original_article_id": "x_1988442609053049010",
+      "published_at": "2025-11-12T03:03:56.132Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1988442609053049010",
+      "tweet_commentary": "A nice story by @avinashdnr from remote and difficult terrains once feared as Maoist badlands and where people came out to vote with hope of a new dawn due to changed atmosphere and assured security - something statistics alone cannot say",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/e-e-after-25-yrs-villagers-line-up-e-e-e-to-vote-in-maoist-h-049010.jpg",
+      "clipping_asset_path": "documents/clippings/e-e-after-25-yrs-villagers-line-up-e-e-e-to-vote-in-maoist-h-049010.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "72f62f672e9c303b94d735557baddc75593587b575e5ababfb354ebb8c658ed4",
+      "last_verified_at": "2026-12-28T17:24:43.635Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

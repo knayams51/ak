@@ -1,0 +1,60 @@
+{
+  "id": "x_2047501749678952738",
+  "slug": "people-see-development-not-treasury-says-952738",
+  "title": "People see development, not treasury, says",
+  "summary": "When the coffers are empty and their bellies growl …",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-24T02:23:52.523Z",
+  "modified_at": "2026-04-24T02:23:52.523Z",
+  "word_count": 244,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "JD(U)",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2047501749678952738",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2047501749678952738",
+      "original_article_id": "x_2047501749678952738",
+      "published_at": "2026-04-24T02:23:52.523Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2047501749678952738",
+      "tweet_commentary": "When the coffers are empty and their bellies growl …",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/people-see-development-not-treasury-says-952738.jpg",
+      "clipping_asset_path": "documents/clippings/people-see-development-not-treasury-says-952738.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8e0ee61108f110066630dc8c686175262054fdda3dd3ba63e3d57fdfc08a7111",
+      "last_verified_at": "2026-12-28T17:24:43.429Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

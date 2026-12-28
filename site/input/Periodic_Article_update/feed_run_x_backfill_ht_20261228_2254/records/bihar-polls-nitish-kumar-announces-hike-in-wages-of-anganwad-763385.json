@@ -1,0 +1,60 @@
+{
+  "id": "101757325763385",
+  "slug": "bihar-polls-nitish-kumar-announces-hike-in-wages-of-anganwad-763385",
+  "title": "Bihar polls: Nitish Kumar announces hike in wages of Anganwadi workers, helpers",
+  "summary": "The CM said the hike in honorarium would boost the morale of the Anganwadi workers to further improve the services for the targeted group.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-08T10:02:42.000Z",
+  "modified_at": "2025-09-08T10:02:43.000Z",
+  "word_count": 380,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "welfare-schemes-monitoring",
+    "slug": "welfare-schemes-monitoring",
+    "title": "Welfare Schemes & School Monitoring"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-polls-nitish-kumar-announces-hike-in-wages-of-anganwadi-workers-helpers-101757325763385.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-polls-nitish-kumar-announces-hike-in-wages-of-anganwadi-workers-helpers-101757325763385.html",
+      "original_article_id": "101757325763385",
+      "published_at": "2025-09-08T10:02:42.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1964996683688800599",
+      "tweet_commentary": "Bihar polls: Nitish Kumar announces hike in wages of Anganwadi workers, helpers\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-polls-nitish-kumar-announces-hike-in-wages-of-anganwadi-workers-helpers-101757325763385.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fe6f169f056e26e94a242dac514347ebcd60d09bc654baf715e2d06356d144d7",
+      "last_verified_at": "2026-12-28T17:24:42.977Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

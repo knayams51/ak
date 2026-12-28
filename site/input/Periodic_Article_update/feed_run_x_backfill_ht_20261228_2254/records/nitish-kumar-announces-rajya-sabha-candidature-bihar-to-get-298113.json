@@ -1,0 +1,65 @@
+{
+  "id": "101772752298113",
+  "slug": "nitish-kumar-announces-rajya-sabha-candidature-bihar-to-get-298113",
+  "title": "Nitish Kumar announces Rajya Sabha candidature, Bihar to get its first BJP CM",
+  "summary": "The ruling NDA commands a brute majority of 202 in the 243-member assembly and is comfortably placed to ensure Kumar's victory.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-03-05T23:19:35.000Z",
+  "modified_at": "2026-03-06T11:18:59.000Z",
+  "word_count": 1297,
+  "reading_time_minutes": 7,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/nitish-kumar-announces-rajya-sabha-candidature-bihar-to-get-its-first-bjp-cm-101772752298113.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/nitish-kumar-announces-rajya-sabha-candidature-bihar-to-get-its-first-bjp-cm-101772752298113.html",
+      "original_article_id": "101772752298113",
+      "published_at": "2026-03-05T23:19:35.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2029713284287582242",
+      "tweet_commentary": "Nitish Kumar announces Rajya Sabha candidature, Bihar to get its first BJP CM\nhindustantimes.com/india-news/nit…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nitish-kumar-announces-rajya-sabha-candidature-bihar-to-get-its-first-bjp-cm-101772752298113.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ac2f6f2a60996a20125337069ccf6c67234b6c079fc9ad3e351c6faeaac7262b",
+      "last_verified_at": "2026-12-28T17:24:42.967Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

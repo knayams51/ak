@@ -1,0 +1,63 @@
+{
+  "id": "101763893607468",
+  "slug": "bihar-assembly-new-cabinet-to-finalise-inaugural-session-dat-607468",
+  "title": "Bihar assembly: New cabinet to finalise inaugural session dates on November 25",
+  "summary": "The pro-tem Speaker, usually the longest-serving legislator, will administer the oath to all 243 legislators.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-23T10:26:47.000Z",
+  "modified_at": "2025-11-23T10:26:47.000Z",
+  "word_count": 431,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-new-cabinet-to-finalise-inaugural-session-dates-on-november-25-101763893607468.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-new-cabinet-to-finalise-inaugural-session-dates-on-november-25-101763893607468.html",
+      "original_article_id": "101763893607468",
+      "published_at": "2025-11-23T10:26:47.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1992788344267551124",
+      "tweet_commentary": "Bihar assembly: New cabinet to finalise inaugural session dates on November 25\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-assembly-new-cabinet-to-finalise-inaugural-session-dates-on-november-25-101763893607468.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f7b6e2c8e7d0deaf81260a1bdd7ee5ea137d4e546ad48bbc1278e2b36df2ffdd",
+      "last_verified_at": "2026-12-28T17:24:42.973Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

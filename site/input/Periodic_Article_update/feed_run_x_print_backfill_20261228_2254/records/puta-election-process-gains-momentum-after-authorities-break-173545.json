@@ -1,0 +1,59 @@
+{
+  "id": "x_2113427135088173545",
+  "slug": "puta-election-process-gains-momentum-after-authorities-break-173545",
+  "title": "PUTA election process gains momentum after authorities break open locked panel office",
+  "summary": "PUTA election process gains momentum as authorities break open locked office",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-10-23T00:27:49.239Z",
+  "modified_at": "2026-10-23T00:27:49.239Z",
+  "word_count": 316,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2113427135088173545",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2113427135088173545",
+      "original_article_id": "x_2113427135088173545",
+      "published_at": "2026-10-23T00:27:49.239Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2113427135088173545",
+      "tweet_commentary": "PUTA election process gains momentum as authorities break open locked office",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/puta-election-process-gains-momentum-after-authorities-break-173545.jpg",
+      "clipping_asset_path": "documents/clippings/puta-election-process-gains-momentum-after-authorities-break-173545.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "04fd4ea467a0961ee19d239585f8cd8eda9d744e27c109d2a0b6b28ce2ada63c",
+      "last_verified_at": "2026-12-28T17:24:43.214Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

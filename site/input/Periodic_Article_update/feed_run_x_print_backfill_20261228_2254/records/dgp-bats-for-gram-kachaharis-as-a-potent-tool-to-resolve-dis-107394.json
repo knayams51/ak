@@ -1,0 +1,61 @@
+{
+  "id": "x_2010543068941107394",
+  "slug": "dgp-bats-for-gram-kachaharis-as-a-potent-tool-to-resolve-dis-107394",
+  "title": "DGP bats for Gram Kachaharis as a potent tool to resolve disputes, make policing more effective",
+  "summary": "DGP bats for Gram Kachaharis as a potent tool to resolve disputes, make policing more effective",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-12T02:43:16.376Z",
+  "modified_at": "2026-01-12T02:43:16.376Z",
+  "word_count": 685,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2010543068941107394",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2010543068941107394",
+      "original_article_id": "x_2010543068941107394",
+      "published_at": "2026-01-12T02:43:16.376Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2010543068941107394",
+      "tweet_commentary": "DGP bats for Gram Kachaharis as a potent tool to resolve disputes, make policing more effective",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/dgp-bats-for-gram-kachaharis-as-a-potent-tool-to-resolve-dis-107394.jpg",
+      "clipping_asset_path": "documents/clippings/dgp-bats-for-gram-kachaharis-as-a-potent-tool-to-resolve-dis-107394.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "52781424feb83ff5829b9f29024b484905ce4dbc32cd3b203ba1d02fe4bb8778",
+      "last_verified_at": "2026-12-28T17:24:43.605Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

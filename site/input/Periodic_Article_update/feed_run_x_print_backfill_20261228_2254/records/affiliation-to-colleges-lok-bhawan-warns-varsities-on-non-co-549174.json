@@ -1,0 +1,59 @@
+{
+  "id": "x_2061245985515549174",
+  "slug": "affiliation-to-colleges-lok-bhawan-warns-varsities-on-non-co-549174",
+  "title": "AFFILIATION TO COLLEGES Lok Bhawan warns varsities on non-compliance",
+  "summary": "Vexed issue of affiliation to colleges: Lok Bhawan warns varsities on non-compliance, which is more of a norm than exception",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-01T00:38:33.702Z",
+  "modified_at": "2026-06-01T00:38:33.702Z",
+  "word_count": 238,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2061245985515549174",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2061245985515549174",
+      "original_article_id": "x_2061245985515549174",
+      "published_at": "2026-06-01T00:38:33.702Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2061245985515549174",
+      "tweet_commentary": "Vexed issue of affiliation to colleges: Lok Bhawan warns varsities on non-compliance, which is more of a norm than exception",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/affiliation-to-colleges-lok-bhawan-warns-varsities-on-non-co-549174.jpg",
+      "clipping_asset_path": "documents/clippings/affiliation-to-colleges-lok-bhawan-warns-varsities-on-non-co-549174.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "63c010bebe258130731a1d9f9b01149e9e3a6dcfc0a7f5408109b5a17e7a0232",
+      "last_verified_at": "2026-12-28T17:24:43.358Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

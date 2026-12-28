@@ -1,0 +1,59 @@
+{
+  "id": "x_2135544138531803244",
+  "slug": "bihar-cabinet-to-hold-meet-at-buddhist-museum-803244",
+  "title": "Bihar cabinet to hold meet at Buddhist Museum",
+  "summary": "Bihar cabinet to hold meet at Vaishali Buddhist Museum on Dec 30",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-23T01:12:53.774Z",
+  "modified_at": "2026-12-23T01:12:53.774Z",
+  "word_count": 215,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2135544138531803244",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2135544138531803244",
+      "original_article_id": "x_2135544138531803244",
+      "published_at": "2026-12-23T01:12:53.774Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2135544138531803244",
+      "tweet_commentary": "Bihar cabinet to hold meet at Vaishali Buddhist Museum on Dec 30",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-cabinet-to-hold-meet-at-buddhist-museum-803244.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-cabinet-to-hold-meet-at-buddhist-museum-803244.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d8b640befae0b24aeca451495da49a7621626bba18804f61a7822311aeae091f",
+      "last_verified_at": "2026-12-28T17:24:43.170Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

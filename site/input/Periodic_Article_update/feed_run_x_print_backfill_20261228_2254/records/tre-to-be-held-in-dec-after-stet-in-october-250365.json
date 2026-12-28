@@ -1,0 +1,61 @@
+{
+  "id": "x_1963092741774250365",
+  "slug": "tre-to-be-held-in-dec-after-stet-in-october-250365",
+  "title": "‘TRE to be held in Dec after STET in October’",
+  "summary": "TRE-4 in December after STET in October, fresh move to sort out vexed transfer issue",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-03T04:12:36.795Z",
+  "modified_at": "2025-09-03T04:12:36.795Z",
+  "word_count": 704,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1963092741774250365",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1963092741774250365",
+      "original_article_id": "x_1963092741774250365",
+      "published_at": "2025-09-03T04:12:36.795Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1963092741774250365",
+      "tweet_commentary": "TRE-4 in December after STET in October, fresh move to sort out vexed transfer issue",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/tre-to-be-held-in-dec-after-stet-in-october-250365.jpg",
+      "clipping_asset_path": "documents/clippings/tre-to-be-held-in-dec-after-stet-in-october-250365.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9af382b8b89ec28e46dd3e447d8cb222a9eb641e9d84c68cf0bacd37e70ed9dd",
+      "last_verified_at": "2026-12-28T17:24:43.823Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

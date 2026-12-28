@@ -1,0 +1,60 @@
+{
+  "id": "x_1981190967958130726",
+  "slug": "pm-rally-puts-focus-on-karpoori-thakur-village-130726",
+  "title": "PM rally puts focus on Karpoori Thakur village",
+  "summary": "JD-U seat, RJD stronghold, Karpoori Thakur legacy: Why PM’s poll campaign launch from Samastipur is significant for NDA",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-23T02:48:30.166Z",
+  "modified_at": "2025-10-23T02:48:30.166Z",
+  "word_count": 338,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "JD(U)",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1981190967958130726",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1981190967958130726",
+      "original_article_id": "x_1981190967958130726",
+      "published_at": "2025-10-23T02:48:30.166Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1981190967958130726",
+      "tweet_commentary": "JD-U seat, RJD stronghold, Karpoori Thakur legacy: Why PM’s poll campaign launch from Samastipur is significant for NDA",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pm-rally-puts-focus-on-karpoori-thakur-village-130726.jpg",
+      "clipping_asset_path": "documents/clippings/pm-rally-puts-focus-on-karpoori-thakur-village-130726.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f78994244f659008de6146ff9d70e0983ef9000af84fdd979d7c0f4bb1cfe0f4",
+      "last_verified_at": "2026-12-28T17:24:43.689Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

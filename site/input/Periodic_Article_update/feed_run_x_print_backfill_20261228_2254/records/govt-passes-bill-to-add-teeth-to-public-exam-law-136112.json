@@ -1,0 +1,61 @@
+{
+  "id": "x_2128311424674136112",
+  "slug": "govt-passes-bill-to-add-teeth-to-public-exam-law-136112",
+  "title": "Govt passes bill to add teeth to public exam law",
+  "summary": "Bihar Legislative Assembly passes  Bihar Public Examination (Prevention of Unfair Means) Bill in 2024, amends it in 2026, while questions remain",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-03T02:12:40.413Z",
+  "modified_at": "2026-12-03T02:12:40.413Z",
+  "word_count": 567,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2128311424674136112",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2128311424674136112",
+      "original_article_id": "x_2128311424674136112",
+      "published_at": "2026-12-03T02:12:40.413Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2128311424674136112",
+      "tweet_commentary": "Bihar Legislative Assembly passes  Bihar Public Examination (Prevention of Unfair Means) Bill in 2024, amends it in 2026, while questions remain",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-passes-bill-to-add-teeth-to-public-exam-law-136112.jpg",
+      "clipping_asset_path": "documents/clippings/govt-passes-bill-to-add-teeth-to-public-exam-law-136112.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8115445041fd7c37c5347e7270ffa4557be2b02a18aaa55c2077679fe274fd13",
+      "last_verified_at": "2026-12-28T17:24:43.188Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

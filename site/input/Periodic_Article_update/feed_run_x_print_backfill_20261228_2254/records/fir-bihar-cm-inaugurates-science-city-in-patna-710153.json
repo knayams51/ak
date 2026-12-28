@@ -1,0 +1,60 @@
+{
+  "id": "x_1969959375528710153",
+  "slug": "fir-bihar-cm-inaugurates-science-city-in-patna-710153",
+  "title": "fir Bihar CM inaugurates science City in Patna",
+  "summary": "As Nitish inaugurates Kalam Science City, JD-U cites RJD-era Charwaha Vidyalay to draw comparison",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-22T02:58:09.858Z",
+  "modified_at": "2025-09-22T02:58:09.858Z",
+  "word_count": 397,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1969959375528710153",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1969959375528710153",
+      "original_article_id": "x_1969959375528710153",
+      "published_at": "2025-09-22T02:58:09.858Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1969959375528710153",
+      "tweet_commentary": "As Nitish inaugurates Kalam Science City, JD-U cites RJD-era Charwaha Vidyalay to draw comparison",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/fir-bihar-cm-inaugurates-science-city-in-patna-710153.jpg",
+      "clipping_asset_path": "documents/clippings/fir-bihar-cm-inaugurates-science-city-in-patna-710153.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e1df2c2afeb04ebefb06f00a1b82e4e3a74d6d045352a3104d7aeef8c5ea0c86",
+      "last_verified_at": "2026-12-28T17:24:43.763Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

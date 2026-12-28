@@ -1,0 +1,59 @@
+{
+  "id": "x_1994983210661679468-p1",
+  "slug": "cop-who-dared-shahabuddin-in-siwan-retires-679468-p1",
+  "title": "Cop who dared Shahabuddin in Siwan retires",
+  "summary": "The IPS officer who first took on the might of Md Shahabuddin in the latter’s stronghold to create a flutter hangs up his boots with head high",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-11-30T04:13:57.074Z",
+  "modified_at": "2025-11-30T04:13:57.074Z",
+  "word_count": 284,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1994983210661679468",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1994983210661679468",
+      "original_article_id": "x_1994983210661679468-p1",
+      "published_at": "2025-11-30T04:13:57.074Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1994983210661679468",
+      "tweet_commentary": "The IPS officer who first took on the might of Md Shahabuddin in the latter’s stronghold to create a flutter hangs up his boots with head high",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cop-who-dared-shahabuddin-in-siwan-retires-679468-p1.jpg",
+      "clipping_asset_path": "documents/clippings/cop-who-dared-shahabuddin-in-siwan-retires-679468-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e130702589e832612379f90b69a136107efb066a5771d752a4d7ac98b4b583e6",
+      "last_verified_at": "2026-12-28T17:24:43.625Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

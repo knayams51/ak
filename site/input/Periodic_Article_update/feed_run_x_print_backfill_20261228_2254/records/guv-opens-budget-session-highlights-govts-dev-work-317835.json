@@ -1,0 +1,60 @@
+{
+  "id": "x_2018524655171317835",
+  "slug": "guv-opens-budget-session-highlights-govts-dev-work-317835",
+  "title": "Guv opens budget session, highlights govt’s dev work",
+  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-02-03T03:19:14.824Z",
+  "modified_at": "2026-02-03T03:19:14.824Z",
+  "word_count": 584,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Tejashwi Yadav",
+    "PMCH"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2018524655171317835",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2018524655171317835",
+      "original_article_id": "x_2018524655171317835",
+      "published_at": "2026-02-03T03:19:14.824Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2018524655171317835",
+      "tweet_commentary": "Print broadsheet report published in Hindustan Times (Patna)",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guv-opens-budget-session-highlights-govts-dev-work-317835.jpg",
+      "clipping_asset_path": "documents/clippings/guv-opens-budget-session-highlights-govts-dev-work-317835.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ac3a77e1a2b687dcaeee42427f89b21f651c01e291baa9e28a51d8b68c3e5d4e",
+      "last_verified_at": "2026-12-28T17:24:43.565Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

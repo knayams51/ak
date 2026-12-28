@@ -1,0 +1,61 @@
+{
+  "id": "x_2058024452659495418-p1",
+  "slug": "100000-teachers-will-be-appointed-in-5yrs-transfer-to-be-eas-495418-p1",
+  "title": "100,000 teachers will be appointed in 5yrs, transfer to be easy: Samrat",
+  "summary": "Samrat announces appointment of 1-lakh school teachers over the next  5 years, transparent transfer policy; varsity teachers, staff & pensioners await payment for 3 months",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-23T03:17:20.416Z",
+  "modified_at": "2026-05-23T03:17:20.416Z",
+  "word_count": 490,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2058024452659495418",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2058024452659495418",
+      "original_article_id": "x_2058024452659495418-p1",
+      "published_at": "2026-05-23T03:17:20.416Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2058024452659495418",
+      "tweet_commentary": "Samrat announces appointment of 1-lakh school teachers over the next  5 years, transparent transfer policy; varsity teachers, staff & pensioners await payment for 3 months",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/100000-teachers-will-be-appointed-in-5yrs-transfer-to-be-eas-495418-p1.jpg",
+      "clipping_asset_path": "documents/clippings/100000-teachers-will-be-appointed-in-5yrs-transfer-to-be-eas-495418-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "486967f264d21b80637c7dd70a47d1c0c73e379f8bc3afc47cb8d6001f8a252e",
+      "last_verified_at": "2026-12-28T17:24:43.386Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

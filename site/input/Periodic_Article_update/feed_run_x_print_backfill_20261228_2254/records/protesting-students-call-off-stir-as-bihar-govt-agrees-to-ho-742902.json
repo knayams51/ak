@@ -1,0 +1,60 @@
+{
+  "id": "x_2093132005118742902",
+  "slug": "protesting-students-call-off-stir-as-bihar-govt-agrees-to-ho-742902",
+  "title": "Protesting students call off stir as Bihar govt agrees to hold single-phase TRE-4",
+  "summary": "Protesting students call off stir as Bihar govt agrees to hold TRE-4 in one phase, accepts other demands, Samrat says govt committed to welfare of students and their bright future",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-08-28T00:22:13.189Z",
+  "modified_at": "2026-08-28T00:22:13.189Z",
+  "word_count": 538,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2093132005118742902",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2093132005118742902",
+      "original_article_id": "x_2093132005118742902",
+      "published_at": "2026-08-28T00:22:13.189Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2093132005118742902",
+      "tweet_commentary": "Protesting students call off stir as Bihar govt agrees to hold TRE-4 in one phase, accepts other demands, Samrat says govt committed to welfare of students and their bright future",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/protesting-students-call-off-stir-as-bihar-govt-agrees-to-ho-742902.jpg",
+      "clipping_asset_path": "documents/clippings/protesting-students-call-off-stir-as-bihar-govt-agrees-to-ho-742902.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5155698bde45d66f322ac661e0ea613cc09accc01ca2c92a86b04415eff685b8",
+      "last_verified_at": "2026-12-28T17:24:43.277Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "x_2054761739573723494",
+  "slug": "committee-for-transfer-of-principals-guvs-office-seeks-clean-723494",
+  "title": "COMMITTEE FOR TRANSFER OF PRINCIPALS Guv’s office seeks clean names from varsities for transfer panel",
+  "summary": "Pure vibes: Bihar Guv seeks clean names with high moral values from varsities for nomination in panel",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-05-14T03:12:28.998Z",
+  "modified_at": "2026-05-14T03:12:28.998Z",
+  "word_count": 354,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "bureaucratic-appointments-policy",
+    "slug": "bureaucratic-appointments-policy",
+    "title": "Bureaucratic Transfers & Policy"
+  },
+  "tags": [
+    "Patna High Court",
+    "BSUSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2054761739573723494",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2054761739573723494",
+      "original_article_id": "x_2054761739573723494",
+      "published_at": "2026-05-14T03:12:28.998Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2054761739573723494",
+      "tweet_commentary": "Pure vibes: Bihar Guv seeks clean names with high moral values from varsities for nomination in panel",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/committee-for-transfer-of-principals-guvs-office-seeks-clean-723494.jpg",
+      "clipping_asset_path": "documents/clippings/committee-for-transfer-of-principals-guvs-office-seeks-clean-723494.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6b22b12dadbb86b1513b13e609d4eb2ba984c086f00cb3d0999095ad073f6f43",
+      "last_verified_at": "2026-12-28T17:24:43.408Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

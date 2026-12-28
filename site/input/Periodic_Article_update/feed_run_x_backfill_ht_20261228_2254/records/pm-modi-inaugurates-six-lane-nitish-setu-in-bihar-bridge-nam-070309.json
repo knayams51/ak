@@ -1,0 +1,64 @@
+{
+  "id": "101795248070309",
+  "slug": "pm-modi-inaugurates-six-lane-nitish-setu-in-bihar-bridge-nam-070309",
+  "title": "PM Modi inaugurates six-lane Nitish Setu in Bihar: 'Bridge name a tribute to ex-CM'",
+  "summary": "The 9.76-km-long structure has been built at a cost of around ₹4,280 crore and will connect Bidupur in Vaishali with Kachchi Dargah on the outskirts of Patna.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-11-21T08:35:07.000Z",
+  "modified_at": "2026-11-21T14:17:40.000Z",
+  "word_count": 874,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/pm-modi-inaugurates-six-lane-nitish-setu-bridge-in-bihar-s-vaishali-101795248070309.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/pm-modi-inaugurates-six-lane-nitish-setu-bridge-in-bihar-s-vaishali-101795248070309.html",
+      "original_article_id": "101795248070309",
+      "published_at": "2026-11-21T08:35:07.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2124145411028062469",
+      "tweet_commentary": "PM Modi inaugurates six-lane ‘Nitish Setu’ bridge in Bihar’s Vaishali",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/pm-modi-inaugurates-six-lane-nitish-setu-bridge-in-bihar-s-vaishali-101795248070309.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ef33f7a10d14748123dc32058ca1ce7f3b71a0207a3a329987799b68512dcbeb",
+      "last_verified_at": "2026-12-28T17:24:42.966Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

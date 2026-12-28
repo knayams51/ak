@@ -1,0 +1,62 @@
+{
+  "id": "101760003926640",
+  "slug": "ex-bureaucrats-lawyers-doctors-in-jan-suraajs-first-list-of-926640",
+  "title": "Ex-bureaucrats, lawyers, doctors in Jan Suraaj's first list of 51 candidates for Bihar",
+  "summary": "The prominent names in the list include Bhojpuri singer Ritesh Ranjan Pandey, who will contest from Kargahar, and Pritti Kinnar from Bhorey seat in Gopalganj.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-09T10:01:42.000Z",
+  "modified_at": "2025-10-09T14:26:19.000Z",
+  "word_count": 644,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Patna University",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/prashant-kishors-jan-suraaj-releases-first-list-of-51-candidates-for-bihar-assembly-polls-101760003926640.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/prashant-kishors-jan-suraaj-releases-first-list-of-51-candidates-for-bihar-assembly-polls-101760003926640.html",
+      "original_article_id": "101760003926640",
+      "published_at": "2025-10-09T10:01:42.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1976246629326782759",
+      "tweet_commentary": "Ex-bureaucrats, lawyers, doctors in Jan Suraaj's first list of 51 candidates for Bihar\nhindustantimes.com/india-news/pra…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/prashant-kishors-jan-suraaj-releases-first-list-of-51-candidates-for-bihar-assembly-polls-101760003926640.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "722ddb976c805d6dca4f5f6639f43646860b9501baa335657394d10f3b880cc9",
+      "last_verified_at": "2026-12-28T17:24:42.976Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_2102212571692745139",
+  "slug": "patna-hc-asks-cops-to-find-out-age-of-accused-745139",
+  "title": "Patna HC asks cops to find out age of accused",
+  "summary": "1 2",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-09-22T01:45:08.969Z",
+  "modified_at": "2026-09-22T01:45:08.969Z",
+  "word_count": 538,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2102212571692745139",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2102212571692745139",
+      "original_article_id": "x_2102212571692745139",
+      "published_at": "2026-09-22T01:45:08.969Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2102212571692745139",
+      "tweet_commentary": "1 2",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-hc-asks-cops-to-find-out-age-of-accused-745139.jpg",
+      "clipping_asset_path": "documents/clippings/patna-hc-asks-cops-to-find-out-age-of-accused-745139.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1abdacc16b4f3c306fd32f61ab8676636e2e831ea425d81aa02f320366ad9ec2",
+      "last_verified_at": "2026-12-28T17:24:43.255Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

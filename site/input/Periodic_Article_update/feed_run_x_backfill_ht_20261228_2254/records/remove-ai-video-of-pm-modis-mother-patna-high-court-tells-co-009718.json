@@ -1,0 +1,62 @@
+{
+  "id": "101758094009718",
+  "slug": "remove-ai-video-of-pm-modis-mother-patna-high-court-tells-co-009718",
+  "title": "'Remove AI video of PM Modi's mother', Patna high court tells Congress",
+  "summary": "The Patna High Court also directed all the intermediaries to stall the circulation of the video.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-17T07:29:39.000Z",
+  "modified_at": "2025-09-17T09:52:52.000Z",
+  "word_count": 449,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Patna High Court",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/remove-ai-video-of-pm-modis-mother-patna-high-court-tells-congress-101758094009718.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/remove-ai-video-of-pm-modis-mother-patna-high-court-tells-congress-101758094009718.html",
+      "original_article_id": "101758094009718",
+      "published_at": "2025-09-17T07:29:39.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1968257123915338186",
+      "tweet_commentary": "'Remove AI video of PM Modi's mother', Patna high court tells Congress\nhindustantimes.com/india-news/rem…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/remove-ai-video-of-pm-modis-mother-patna-high-court-tells-congress-101758094009718.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a52a048a0fcc6ab264c95c22dff87ec92cff9df5896c35e8a066560fa3f753b0",
+      "last_verified_at": "2026-12-28T17:24:42.977Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101766685053211",
+  "slug": "bihar-min-dropped-from-list-for-appointment-as-asst-prof-053211",
+  "title": "Bihar min dropped from list for appointment as asst prof",
+  "summary": "Bihar's rural work minister Ashok Choudhary awaits appointment as assistant professor at Pataliputra University, lacking required document scrutiny.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-12-25T21:32:12.000Z",
+  "modified_at": "2025-12-25T21:32:12.000Z",
+  "word_count": 654,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BPSC",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-min-dropped-from-list-for-appointment-as-asst-prof-101766685053211.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-min-dropped-from-list-for-appointment-as-asst-prof-101766685053211.html",
+      "original_article_id": "101766685053211",
+      "published_at": "2025-12-25T21:32:12.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2004365019128254910",
+      "tweet_commentary": "Food for thought: Bihar min dropped from list for appointment as asst prof after being recommended by BSUSC\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-min-dropped-from-list-for-appointment-as-asst-prof-101766685053211.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6b73c25e2bb9ca706a44d34e4287c44a79ba1efc2838aa9d0e877300e4b3a0c9",
+      "last_verified_at": "2026-12-28T17:24:42.972Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

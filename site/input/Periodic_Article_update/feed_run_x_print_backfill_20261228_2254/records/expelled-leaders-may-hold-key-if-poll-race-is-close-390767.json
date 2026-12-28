@@ -1,0 +1,63 @@
+{
+  "id": "x_1983758539660390767",
+  "slug": "expelled-leaders-may-hold-key-if-poll-race-is-close-390767",
+  "title": "Expelled leaders may hold key if poll race is close",
+  "summary": "Rebellion haunts big parties, over 60 expelled in main alliances",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-10-30T04:51:06.963Z",
+  "modified_at": "2025-10-30T04:51:06.963Z",
+  "word_count": 455,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Tejashwi Yadav",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1983758539660390767",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1983758539660390767",
+      "original_article_id": "x_1983758539660390767",
+      "published_at": "2025-10-30T04:51:06.963Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1983758539660390767",
+      "tweet_commentary": "Rebellion haunts big parties, over 60 expelled in main alliances",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/expelled-leaders-may-hold-key-if-poll-race-is-close-390767.jpg",
+      "clipping_asset_path": "documents/clippings/expelled-leaders-may-hold-key-if-poll-race-is-close-390767.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c2f91b8d3d96cf2107822008bbaf53f8c78d7c8964761e050bfd6ccf51eb774",
+      "last_verified_at": "2026-12-28T17:24:43.666Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

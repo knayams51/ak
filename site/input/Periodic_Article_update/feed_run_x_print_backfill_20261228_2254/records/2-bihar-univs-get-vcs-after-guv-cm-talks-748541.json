@@ -1,0 +1,59 @@
+{
+  "id": "x_2136636115465748541",
+  "slug": "2-bihar-univs-get-vcs-after-guv-cm-talks-748541",
+  "title": "2 Bihar univs get VCs after Guv-CM talks",
+  "summary": "2 Bihar univs get VCs after Guv-CM talks to end long spell of ad hocism, more to follow within a month",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-26T01:32:01.363Z",
+  "modified_at": "2026-12-26T01:32:01.363Z",
+  "word_count": 480,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2136636115465748541",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2136636115465748541",
+      "original_article_id": "x_2136636115465748541",
+      "published_at": "2026-12-26T01:32:01.363Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2136636115465748541",
+      "tweet_commentary": "2 Bihar univs get VCs after Guv-CM talks to end long spell of ad hocism, more to follow within a month",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/2-bihar-univs-get-vcs-after-guv-cm-talks-748541.jpg",
+      "clipping_asset_path": "documents/clippings/2-bihar-univs-get-vcs-after-guv-cm-talks-748541.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f497e6f4ff27c50740694fd7d2d24a0a05ea6a9d4c4db9c66193387ac6e3f326",
+      "last_verified_at": "2026-12-28T17:24:43.159Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# a woes PATNA UNIVERSITY In pursuance of Governor's Sceretariat, Bihar memo no. PU(ITG)-08/2025-1948/GS(1) dated
+
+**Patna** — cum — officiating Vice Chancellor. P. U., (12) The Dean of all the Faculties, P. U., (11) Head of all the Departments, P. U., (13) Principal of all the Colleges, P, U., (14) Director of all the Institutes, P. U.. (15) Warden / Superintendent of all the Hostels, P. U., (16) All Officers of Patna University, (17) The Chief Managers, Indian }3ank, Patna University Branch / State Bank of India, Main Branch and Chauhatta Branch / Central Bank of India, Patna University Branch, Patna, (18) All Scction Officers of Patna University, (19) Secretary to the Vice Chancellor, P. U. and (20) P. A. to the Vice Chancellor, P. U.

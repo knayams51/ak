@@ -1,0 +1,61 @@
+{
+  "id": "101764668701267",
+  "slug": "bjps-prem-kumar-unanimously-elected-bihar-speaker-deputy-spe-701267",
+  "title": "BJP's Prem Kumar unanimously elected Bihar Speaker, deputy Speaker poll on Dec 4",
+  "summary": "Chief minister Nitish Kumar and leader of Opposition, Tejashwi Prasad Yadav, in keeping with the tradition, took Prem Kumar to the dais where he occupied the Speaker's chair",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-12-02T09:45:00.000Z",
+  "modified_at": "2025-12-02T09:45:01.000Z",
+  "word_count": 718,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bjps-prem-kumar-unanimously-elected-bihar-speaker-deputy-speaker-poll-on-dec-4-101764668701267.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bjps-prem-kumar-unanimously-elected-bihar-speaker-deputy-speaker-poll-on-dec-4-101764668701267.html",
+      "original_article_id": "101764668701267",
+      "published_at": "2025-12-02T09:45:00.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1995802423227809925",
+      "tweet_commentary": "BJP’s Prem Kumar unanimously elected Bihar Speaker, deputy Speaker poll on Dec 4\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bjps-prem-kumar-unanimously-elected-bihar-speaker-deputy-speaker-poll-on-dec-4-101764668701267.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1fe32a4772e6ce2772d14804fbe188f1279decb9a0b7e57d298ec19cf4a8d5e3",
+      "last_verified_at": "2026-12-28T17:24:42.973Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

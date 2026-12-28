@@ -1,0 +1,60 @@
+{
+  "id": "x_2004196259746455589",
+  "slug": "speed-up-buhs-beu-campus-work-nitish-455589",
+  "title": "Speed up BUHS, BEU campus work: Nitish",
+  "summary": "Chancellor’s take!!!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-12-25T14:23:19.146Z",
+  "modified_at": "2025-12-25T14:23:19.146Z",
+  "word_count": 580,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2004196259746455589",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2004196259746455589",
+      "original_article_id": "x_2004196259746455589",
+      "published_at": "2025-12-25T14:23:19.146Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2004196259746455589",
+      "tweet_commentary": "Chancellor’s take!!!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/speed-up-buhs-beu-campus-work-nitish-455589.jpg",
+      "clipping_asset_path": "documents/clippings/speed-up-buhs-beu-campus-work-nitish-455589.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9bc68cdf99e8a5143da4d1af79c1d613207bc3dc17961fcfba1ff1283ed73ddb",
+      "last_verified_at": "2026-12-28T17:24:43.618Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

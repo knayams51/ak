@@ -1,0 +1,60 @@
+{
+  "id": "x_1964886979046408619",
+  "slug": "dont-get-misled-by-oppn-they-did-nothing-for-bihar-408619",
+  "title": "‘Don't get misled by Oppn, they did nothing for Bihar’",
+  "summary": "Nitish Kumar goes on implementing what he promised during Pragati Yatra, cautions people not to get misled by rhetoric of those who never worked, as poll approaches",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-09-08T03:02:16.296Z",
+  "modified_at": "2025-09-08T03:02:16.296Z",
+  "word_count": 423,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1964886979046408619",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1964886979046408619",
+      "original_article_id": "x_1964886979046408619",
+      "published_at": "2025-09-08T03:02:16.296Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1964886979046408619",
+      "tweet_commentary": "Nitish Kumar goes on implementing what he promised during Pragati Yatra, cautions people not to get misled by rhetoric of those who never worked, as poll approaches",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/dont-get-misled-by-oppn-they-did-nothing-for-bihar-408619.jpg",
+      "clipping_asset_path": "documents/clippings/dont-get-misled-by-oppn-they-did-nothing-for-bihar-408619.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "abbf037b3aa4c5c53a88820c71d9582a6f2715c30273954cff9c14df76371992",
+      "last_verified_at": "2026-12-28T17:24:43.799Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

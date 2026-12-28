@@ -1,0 +1,59 @@
+{
+  "id": "x_2012354983728165067",
+  "slug": "medical-aspirants-death-question-raised-over-security-in-hos-165067",
+  "title": "MEDICAL ASPIRANT'S DEATH Question raised over security in hostels",
+  "summary": "After medical aspirant’s death, question mark over mushrooming girls’ hostels in Patna sans accountability, high vulnerability",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-01-17T02:43:10.525Z",
+  "modified_at": "2026-01-17T02:43:10.525Z",
+  "word_count": 408,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "administrative-accountability-orders",
+    "slug": "administrative-accountability-orders",
+    "title": "Administrative Accountability Orders"
+  },
+  "tags": [
+    "JD(U)"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2012354983728165067",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2012354983728165067",
+      "original_article_id": "x_2012354983728165067",
+      "published_at": "2026-01-17T02:43:10.525Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2012354983728165067",
+      "tweet_commentary": "After medical aspirant’s death, question mark over mushrooming girls’ hostels in Patna sans accountability, high vulnerability",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/medical-aspirants-death-question-raised-over-security-in-hos-165067.jpg",
+      "clipping_asset_path": "documents/clippings/medical-aspirants-death-question-raised-over-security-in-hos-165067.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7c2f20efabb070214f7d7b65175b7a9d67714519dd8858b462c531bb160fa3ab",
+      "last_verified_at": "2026-12-28T17:24:43.587Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

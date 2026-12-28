@@ -1,0 +1,62 @@
+{
+  "id": "101762082271547",
+  "slug": "people-understand-everything-theyre-set-to-give-nda-big-mand-271547",
+  "title": "People understand everything, they're set to give NDA big mandate: Modi in Bihar",
+  "summary": "PM Modi said those who pushed Bihar into the dark period of jungle rai cannot be trusted to change and usher in development",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-11-02T11:17:51.000Z",
+  "modified_at": "2025-11-02T11:17:51.000Z",
+  "word_count": 922,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/people-understand-everything-they-re-set-to-give-nda-big-mandate-modi-in-bihar-101762082271547.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/people-understand-everything-they-re-set-to-give-nda-big-mandate-modi-in-bihar-101762082271547.html",
+      "original_article_id": "101762082271547",
+      "published_at": "2025-11-02T11:17:51.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1984954320287379869",
+      "tweet_commentary": "People understand everything, they’re set to give NDA big mandate: Modi in Bihar\nhindustantimes.com/india-news/peo…\n\nFor News on the go, Download HT app. Click hindustantimes.com/s/14lS24m",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/people-understand-everything-they-re-set-to-give-nda-big-mandate-modi-in-bihar-101762082271547.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "827390f2feb62a3f731d7b0dd5d1da61a5b6d940f06b69bda3d41f4c30fda7db",
+      "last_verified_at": "2026-12-28T17:24:42.975Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

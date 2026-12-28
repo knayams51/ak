@@ -1,0 +1,62 @@
+{
+  "id": "101775727586537",
+  "slug": "nitish-to-take-oath-as-rajya-sabha-member-tomorrow-power-tra-586537",
+  "title": "Nitish to take oath as Rajya Sabha member tomorrow; power transition in Bihar to follow",
+  "summary": "JD(U) leader Sanjay Kumar Jha said the process to pick Kumar's successor will commence after the inauspicious period of 'Khadmas' ends on April 13",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-04-09T09:39:45.000Z",
+  "modified_at": "2026-04-09T09:49:39.000Z",
+  "word_count": 456,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/nitish-to-take-oath-as-rs-member-tomorrow-power-transition-in-bihar-to-follow-101775727586537.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/nitish-to-take-oath-as-rs-member-tomorrow-power-transition-in-bihar-to-follow-101775727586537.html",
+      "original_article_id": "101775727586537",
+      "published_at": "2026-04-09T09:39:45.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2042178128706146452",
+      "tweet_commentary": "",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nitish-to-take-oath-as-rs-member-tomorrow-power-transition-in-bihar-to-follow-101775727586537.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "89bb1970b4607e9c40c59bb1900d5ac708edec8d52dbba909d87d9ec9d7dabd9",
+      "last_verified_at": "2026-12-28T17:24:42.977Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

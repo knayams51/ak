@@ -1,0 +1,59 @@
+{
+  "id": "x_2068141089861902457",
+  "slug": "hc-flags-failure-of-agencies-in-curbing-air-noise-pollution-902457",
+  "title": "HC flags failure of agencies in curbing air, noise pollution -",
+  "summary": "HC flags failure to agencies to check noise, air pollution",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-06-20T01:17:14.683Z",
+  "modified_at": "2026-06-20T01:17:14.683Z",
+  "word_count": 357,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "administrative-accountability-orders",
+    "slug": "administrative-accountability-orders",
+    "title": "Administrative Accountability Orders"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2068141089861902457",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2068141089861902457",
+      "original_article_id": "x_2068141089861902457",
+      "published_at": "2026-06-20T01:17:14.683Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2068141089861902457",
+      "tweet_commentary": "HC flags failure to agencies to check noise, air pollution",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-flags-failure-of-agencies-in-curbing-air-noise-pollution-902457.jpg",
+      "clipping_asset_path": "documents/clippings/hc-flags-failure-of-agencies-in-curbing-air-noise-pollution-902457.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a277c42be0955078c5698298a603fcff6e6391793104fe67c2a976ae3fe6c1d1",
+      "last_verified_at": "2026-12-28T17:24:43.300Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
