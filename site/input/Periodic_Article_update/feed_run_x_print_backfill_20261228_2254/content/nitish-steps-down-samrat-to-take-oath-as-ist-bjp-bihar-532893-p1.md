@@ -1,4 +1,4 @@
-# Nitish steps down, Samrat to take oath as Ist BJP Bihar
+# Nitish steps down, Samrat to take oath as 1st BJP Bihar CM
 
 **Patna** — Bharatiya Janata Party (BJP) lawmaker Samrat Choudhary will take oath as the 24th chief minister of Bihar on Wednesday, marking the first time the national party has claimed the top position in the state.
 

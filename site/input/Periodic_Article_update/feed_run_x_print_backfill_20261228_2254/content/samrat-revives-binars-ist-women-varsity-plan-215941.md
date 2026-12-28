@@ -1,4 +1,4 @@
-# Samrat revives Binar’s Ist women varsity plan
+# Samrat revives Bihar’s 1st women varsity plan
 
 **Patna** — Bihar chief minister Samrat Choudhary on Thursday announced setting up of the state's first "Women's University" with only women holding administrative positions and all students being girls.
 

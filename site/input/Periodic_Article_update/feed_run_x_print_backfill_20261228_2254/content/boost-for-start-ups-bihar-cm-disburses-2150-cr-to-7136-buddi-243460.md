@@ -1,4 +1,4 @@
-# Boost for start-ups: Bihar CM disburses 2150-cr to 7,136 budding entrepreneurs
+# Boost for start-ups: Bihar CM disburses ₹150-cr to 7,136 budding entrepreneurs
 
 **Patna** — Chief minister Samrat Chaudhary on Thursday transferred 2150 crore to 7,136 aspiring entrepreneurs as part of the Bihar MSME Policy 2026 under the Mukhyamantri Udyami Yojana.
 

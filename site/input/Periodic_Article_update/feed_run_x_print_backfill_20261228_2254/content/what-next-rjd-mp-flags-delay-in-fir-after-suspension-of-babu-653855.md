@@ -1,4 +1,4 @@
-# What next? RJD MP flags delay _ in FIR after suspension of babus
+# What next? RJD MP flags delay in FIR after suspension of babus
 
 **Patna** — Rishu Shree FILE PHOTO government to walk the talk on "zero tolerance to corruption'. "Picking up small fries is easier, but when it comes to bigwigs the system develops cold feet. The delay means sabotaging the case, as this would have not happened had there been an involvement of junior officers or political leaders. I had to resign from the Nitish government as soon as I flagged corruption issues. During my brief tenure I got a hang of the state of affairs," he added.
 

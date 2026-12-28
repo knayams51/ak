@@ -1,4 +1,4 @@
-# Wishant Kumar NITISH’S SON, PAWAN SINGH IN BJP-JD(U) LISTS FOR MLC POLLS
+# Nitish’s son, Pawan Singh in BJP-JD(U) lists for MLC polls
 
 **Patna** — Two principal political parties of the ruling National Democratic Alliance (NDA) — BJP and JD(U) -- on Friday names of candidates for upcoming Legislative Council polls. Nine seats will see election, while one vacated by former chief minister Nitish Kumar will witness bypoll.
 

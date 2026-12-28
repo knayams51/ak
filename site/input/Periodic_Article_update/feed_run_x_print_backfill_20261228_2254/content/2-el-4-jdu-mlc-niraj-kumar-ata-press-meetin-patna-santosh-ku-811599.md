@@ -1,4 +1,4 @@
-# = 2 el ¥ 4 JD(U) MLC Niraj Kumar ata press meetin Patna. SANTOSH KUMAR/HT Gangster’s murder: JD(U) attacks RJD for patronising criminals
+# Gangster’s murder: JD(U) attacks RJD for patronising criminals
 
 **Patna** — The murder of a gangster, who faced over three dozen crime cases, in Bihar's Siwan district in a filmi style over what the police said was a land dispute, has taken serious political overtones in the poll-bound state, bringing the RJD and the JD(U) face to face on the crucial law & order issue.
 

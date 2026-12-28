@@ -1,4 +1,4 @@
-# BJP'S FIRST, STATE'S 24TH SOMBRE CEREMONY MARKS BEGINNING OF POST-NITISH GOVERNMENT Samrat sworn in as Bihar
+# Samrat sworn in as Bihar CM with two deputies from JD(U)
 
 **Patna** — Former deputy chief minister Samrat Choudhary on Wednesday took oath as Bihar's 24th chief minister and first from the Bharatiya Janata Party. With him, two deputy CMs Bijendra Prasad Yadav and Vijay Kumar Choudhary — both from JD(U) -- were also sworn in.
 

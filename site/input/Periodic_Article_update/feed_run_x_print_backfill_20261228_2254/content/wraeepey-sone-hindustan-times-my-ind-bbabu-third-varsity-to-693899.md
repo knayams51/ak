@@ -1,4 +1,4 @@
-# WRAEEPEY sone Hindustan Times MY IND BBABU third varsity to clear Pol Science asst professors’ joining
+# BBABU third varsity to clear Pol Science asst professors’ joining
 
 **Patna** — The Babasaheb Bhimrao Ambedkar Bihar University (Muzaffarpur), popularly also known as BR Ambedkar Bihar University, on Tuesday became the third university to notify posting of 50 assistant professors in political science, whose names were recommended by the Bihar State University Service Commission (BSUSC) for appointment in the political science subject.
 

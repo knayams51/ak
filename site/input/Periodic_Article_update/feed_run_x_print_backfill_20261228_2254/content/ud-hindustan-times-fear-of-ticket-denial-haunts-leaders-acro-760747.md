@@ -1,4 +1,4 @@
-# Ud Hindustan Times Fear of ticket denial haunts leaders across parties ahead of polls
+# Fear of ticket denial haunts leaders across parties ahead of polls
 
 **Patna** — A senior party leader said that fresh faces could constitute up to 35-40% of seats, as Tejashwi Prasad Yadav was increasingly choosy this time to put the best foot forward.
 

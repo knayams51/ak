@@ -1,4 +1,4 @@
-# 16l-yr-old Patna College to begin science stream
+# 161-yr-old Patna College to begin science stream
 
 **Patna** — The 16l-year-old Patna College, the oldest institution under Patna University (PU) ranked 'C' in 2020 due to staff shortage and other factors, will start science stream to align with the New Education Policy (NEP), 2020 to have more multitude-disciplinary colleges.
 

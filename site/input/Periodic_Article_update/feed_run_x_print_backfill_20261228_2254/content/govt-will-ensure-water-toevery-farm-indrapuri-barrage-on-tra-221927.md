@@ -1,4 +1,4 @@
-# ‘Govt will ensure water toevery ; farm; Indrapuri barrage on track’ :
+# ‘Govt will ensure water to every farm; Indrapuri barrage on track’
 
 **Patna** — Water resources minister Vijay Kumar Choudhary said in the Vidhan Sabha on Thursday that the government would ensure water to every farm in a phased manner by creating 23.38-lakh hectares command area through work under Guarantee for Rojgar and Ajeevika Mission (Gramin) (VB—G RAM G).
 

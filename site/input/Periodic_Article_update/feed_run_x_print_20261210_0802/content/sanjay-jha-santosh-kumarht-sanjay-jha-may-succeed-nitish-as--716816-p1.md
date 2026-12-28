@@ -1,4 +1,4 @@
-# Sanjay Jha SANTOSH KUMAR/HT SANJAY JHA MAY SUCCEED NITISH AS JD(U) SUPREMO ON DECEMBER 13
+# Sanjay Jha may succeed Nitish as JD(U) supremo on December 13
 
 **Patna** — arveks Ohadasl eit mes Com
 

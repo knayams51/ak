@@ -1,4 +1,4 @@
-# Personality-centric polls, delayed ticket distribution amid shadow boxing, scope limited to high-flying campaigning by top leaders in the mi
+# ‘Bid to ward off dissension in personality-centric polls’
 
 **Patna** — The nomination filing for seats is set to commence from October 10 and by October 20, it would end for both the phases, but forget about seat distribution, even seat sharing formula is not yet out from any of the two main alliances.
 

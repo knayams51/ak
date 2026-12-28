@@ -1,7 +1,7 @@
 {
   "id": "x_1976482149877600584",
   "slug": "all-names-to-be-out-in-4-5-days-jsp-releases-ist-list-for-51-600584",
-  "title": "‘ALL NAMES TO BE OUT IN 4-5 DAYS’ JSP releases Ist list for 51 seats",
+  "title": "JSP releases 1st list for 51 seats",
   "summary": "Print broadsheet report published in Hindustan Times (Patna)",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -52,7 +52,7 @@
     },
     "verification": {
       "content_sha256": "190539f98e855647265d85cc04ffeeb968d2815f3f01bf32a1f8af27ded0159d",
-      "last_verified_at": "2026-12-28T17:24:43.729Z",
+      "last_verified_at": "2026-12-28T17:39:40.447Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }

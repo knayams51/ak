@@ -1,4 +1,4 @@
-# dence,” he added. Nitish Kumar, we will together The minister also stressed the make Bihar prosperous and need to eliminate caste-based or make the country developed,” derogatory terms from official he said in his address to legis- records. lators. “Words that have historically Kumar proposed his name been used ina derogatoryman- inan NDA meeting. ner should not be recorded. Earlier in the afternoon, Respectful alternatives must be Kumar submitted his resigna- adopted,” he said. tion after holding the outgoing Teachers’ bodies say they government's last cabinet have been asked to begin the meeting. exercise immediately. “We are Kumar reflected on his discussing with parents and experiences spanning his necessary actions will betaken 20-year tenure and described accordingly,” said Vipin howhe accelerated the pace of Sharma, president of the Rajast- Bihar’s development. han School Teachers Associa- A senior JD(U) leader said
+# Nitish steps down, Samrat to take oath as 1st BJP Bihar CM (From Page 1)
 
 **Patna** — SAMRAT CHOUDHARY hary's name was proposed by deputy chief minister Vijay Kumar Sinha and seconded by senior leaders Renu Devi and Mangal Pandey.
 

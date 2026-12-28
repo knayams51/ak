@@ -1,4 +1,4 @@
-# INTERVIEW ASHOK KUMAR, FORMER CONGRESS LEADER (4 e here is no match to the e e o,°e@ 9 vision of Nitish Kumar Atirek Kumar is a JD(U) candi- * a J) date from Kusheshwar Asthan “ (reserved) seat in Darbhanga, * and is being seen as lucky even before the elections, as he does a ed not face any opponent. VIP had £ - ic fielded a candidate from there, E eS but his nomination got y.4 “ee
+# ‘There is no match to the vision of Nitish Kumar’
 
 **Patna** — It was not so, but my son wanted to contest election and CM Nitish Kumar straightaway asked him to work in the constituency. My resignation from the Congress was a well thought out decision, as I gota feel that my services were no more required by the party the way I was treated during the last Lok Sabha election and after that.
 

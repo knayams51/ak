@@ -1,4 +1,4 @@
-# OVER CROSS-VOTING IN LOK SABHA RJD CHIEF LALU YADAV WILL WRITE TO SPEAKER, SAYS BUXAR MP No option but to remove rebels: RJD
+# No option but to remove rebels: RJD MP
 
 **Patna** — arenk: @tendustantewes com
 

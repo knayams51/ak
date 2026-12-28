@@ -1,4 +1,4 @@
-# Oo Ge ¥ ied se De, CM pushes for nod to 250K-cr road blueprint
+# CM pushes for nod to ₹50K-cr road blueprint
 
 **Patna** — Chief minister Samrat Chaudhary on Monday discussed in detail the strengthening of the infrastructure of national highways and expressways in Bihar and early start of pending projects during his meeting with Union minister for road transport and highways Nitin Gadkari at the latter's residence in New Delhi.
 

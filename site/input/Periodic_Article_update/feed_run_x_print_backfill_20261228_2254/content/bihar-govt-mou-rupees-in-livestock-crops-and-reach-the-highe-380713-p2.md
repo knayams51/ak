@@ -1,4 +1,4 @@
-# BIHAR GOVT MOU rupees in livestock, crops and reach the highest level in three other infrastructure damage major rivers. The high HFLisan across the state. With the sign- indicator of heavy siltation in ing of the MoU, Bihar hopes to rivers,” he added. address two key challenges -- With heavy sedimentation ensuring flood management drastically reducing the depth and meeting shortage of afford- and carrying capacity of the able road construction material. Ganga and its major tributaries Lower material procurement (such as the Kosi,Gandak, and __ costs for highway infrastructure
+# Bihar govt signs MoU with MoRTH to take silt from rivers (From Page 1)
 
 **Patna** — Ddasittall), US to ALU TOUULEG do one key reason behind Bihar's severe annual flooding, as the one witnessed this year. The issue has also echoed during the statewide "Nitish Samvad" campaign of the JD(U), seeking protection of Bihar interests on sharing of the Ganga river water in the Indo-Bangladesh treaty, which expires next month.
 

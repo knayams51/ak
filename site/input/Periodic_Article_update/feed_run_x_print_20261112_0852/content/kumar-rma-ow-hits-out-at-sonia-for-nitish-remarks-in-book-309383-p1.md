@@ -1,4 +1,4 @@
-# Kumar, rma ow) HITS OUT AT SONIA FOR NITISH REMARKS IN BOOK
+# JD(U) hits out at Sonia for Nitish remarks in book
 
 **Patna** — Janata Dal (United) has taken umbrage over the portrayal of party's supremo and former chief minister Nitish Kumar in Congress leader Sonia Gandhi's just released autobiography Belonging: A Journey of Love.
 

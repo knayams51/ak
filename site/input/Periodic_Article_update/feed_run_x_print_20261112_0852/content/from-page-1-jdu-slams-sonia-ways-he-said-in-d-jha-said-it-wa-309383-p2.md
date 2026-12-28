@@ -1,4 +1,4 @@
-# FROM PAGE 1 JD(U) SLAMS SONIA ways,” he said. IN D Jha said it was total misrep- “ resentation of facts to say that wei eyeone “Nitish Kumar was not on FO), q board”; as he was the one who eh had insisted on keeping the Congress in the grouping. tremens a nea + ——-++ “There are some basic ques- Sonia Gandhiand Nitish tions that need to be answered — Kumar during an INDIA bloc to get the facts right. Who meeting, HTFILE formed the INDIA alliance? Nit- . '
+# JD(U) hits out at Sonia for Nitish remarks in book (From Page 1)
 
 **Patna** — the first meeting in Patna in 2023. However, once he gave alliance shape, the Congress' role was unacceptable not only to him, but also to others. The comments about Nitish Kumar are light and at the low-level, It reflects Congress' mindset. There was no reason to refer Nitish Kumar in the book," said Sha.
 

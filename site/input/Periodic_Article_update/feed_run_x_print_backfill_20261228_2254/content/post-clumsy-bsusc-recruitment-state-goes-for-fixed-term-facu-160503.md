@@ -1,4 +1,4 @@
-# POST CLUMSY BSUSC RECRUITMENT State goes for fixed-term faculty e e e in 6 subjects in 211 new colleges SS aean Bihar signs MoU for apprenticeship embedded ssi ie cacne PATNA The chancdlovsere’ degree in 13 colleges under 5 state universities Pssimwilbe intially for jus ute for engneementof fieedterm after 11 months based on per-
+# State goes for fixed-term faculty in 6 subjects in 211 new colleges
 
 **Patna** — aS proposed degree colleges in uncovered blocks under the state universities concerned and circulated it for opinion on Wednesday.
 

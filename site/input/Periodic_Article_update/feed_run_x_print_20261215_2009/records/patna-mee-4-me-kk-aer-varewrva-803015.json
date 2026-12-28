@@ -1,14 +1,14 @@
 {
   "id": "x_2132737917298803015",
   "slug": "patna-mee-4-me-kk-aer-varewrva-803015",
-  "title": "PATNA mee 4... me KK Aer Varewrva",
+  "title": "Corruption or diarchy, struggling universities search for answers",
   "summary": "Arun Kumar",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-12-15T07:21:58.495Z",
   "modified_at": "2026-12-15T07:21:58.495Z",
-  "word_count": 1957,
-  "reading_time_minutes": 10,
+  "word_count": 1782,
+  "reading_time_minutes": 9,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -52,10 +52,10 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "c88197f1122f44bd9985e85b4d88dfaea394d3395c5da141d98abcec92862020",
-      "last_verified_at": "2026-12-15T14:39:45.105Z",
+      "content_sha256": "7d5a676c03e019571cdb6438f85fbbf8dd88b6abf407c5a52d21cf67d388851e",
+      "last_verified_at": "2026-12-28T17:39:40.421Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)"
     }
   }
 }

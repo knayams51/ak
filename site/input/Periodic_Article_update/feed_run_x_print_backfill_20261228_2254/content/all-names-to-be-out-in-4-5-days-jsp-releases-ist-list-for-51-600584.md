@@ -1,4 +1,4 @@
-# ‘ALL NAMES TO BE OUT IN 4-5 DAYS’ JSP releases Ist list for 51 seats
+# JSP releases 1st list for 51 seats
 
 **Patna** — A former vice chancellor,
 

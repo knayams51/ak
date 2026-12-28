@@ -1,4 +1,4 @@
-# ) FROM MODI HAILS NITISH within sate. “I thank the PM for Centre's continued assistance, In railways alone, Bihar has over @1 lakh crore schemes run- ning, while in the road sector it is over 74.5 lakh crore. while
+# PM inaugurates Nitish Setu, hails former CM for Bihar’s progress (From Page 1)
 
 **Patna** — prior to 2012 Il Was Not even worth 750,000 crore," he added,
 

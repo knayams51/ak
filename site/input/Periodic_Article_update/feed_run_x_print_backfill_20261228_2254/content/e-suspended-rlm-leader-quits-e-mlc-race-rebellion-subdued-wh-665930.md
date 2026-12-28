@@ -1,4 +1,4 @@
-# e Suspended RLM leader quits e MLC race; rebellion subdued ' While there is finally truce
+# Suspended RLM leader quits MLC race; rebellion subdued
 
 **Patna** — Rashtriya Lok Morcha (RLM)'s rebel Ramapukar Sinha, who had fled nomination to contest the upcoming legislative council polls and was suspended by the party for six years for doing so, withdrew from the race on Friday.
 

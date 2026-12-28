@@ -1,4 +1,4 @@
-# BIHAR RJD MP CREATES FLUTTER BY BACKING DELIMITATION, THEN DOES U-TURN Oppn slams spl session as bid to destroy democracy
+# Oppn slams spl session as bid to destroy democracy
 
 **Patna** — seuek r@bndustaxtimes com
 

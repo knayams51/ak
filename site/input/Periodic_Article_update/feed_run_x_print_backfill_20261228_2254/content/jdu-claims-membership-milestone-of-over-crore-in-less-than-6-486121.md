@@ -1,4 +1,4 @@
-# JD(U) claims membership milestone of over crore in less than 6 months _,
+# JD(U) claims membership milestone of over 1 crore in less than 6 months
 
 **Patna** — The Janata Dal (United) has claimed to have achieved the first target of making more than one crore primary members under 'JD(U) membership campaign 2025-28', launched by the party's national president Nitish Kumar on December 6, 2025.
 

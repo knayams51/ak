@@ -11,13 +11,20 @@
     "total_unique_posts_scanned": 614,
     "total_step_files": 86,
     "new_ht_digital_articles_ingested": 72,
-    "new_print_clippings_ingested": 164,
-    "total_new_articles_ingested": 236,
-    "projected_archive_total": 612
+    "new_print_clippings_ingested": 160,
+    "total_new_articles_ingested": 232,
+    "projected_archive_total": 608
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
     "feed_run_x_print_backfill_20261228_2254"
   ],
-  "notes": "Stopped at Sep 2, 2025 timeline checkpoint per user request. Resume scrolling from tweet 1962694126799053015 (and optionally scan /ArunkrHt/media) for pre-September 2025 backfill."
+  "notes": "Stopped at Sep 2, 2025 timeline checkpoint per user request. Resume scrolling from tweet 1962694126799053015 (and optionally scan /ArunkrHt/media) for pre-September 2025 backfill.",
+  "vision_ocr_cleanup": {
+    "applied_at": "2026-12-28T17:39:40.526Z",
+    "false_positives_removed": 4,
+    "headlines_cleaned_with_vision": 53,
+    "bodies_retranscribed_verbatim_with_vision": 4,
+    "summaries_backfilled_from_x": 34
+  }
 }

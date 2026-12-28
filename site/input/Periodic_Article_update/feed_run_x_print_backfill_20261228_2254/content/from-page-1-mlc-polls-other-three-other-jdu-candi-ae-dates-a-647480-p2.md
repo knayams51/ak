@@ -1,4 +1,4 @@
-# FROM PAGE 1 MLC POLLS § other three other JD(U) candi- ae dates are Bharti Mehta (Mad- . “Matec hubani) Shivani Devi Prajapat’ © the four seats, (West Champaran) and Lalan three candidates Prasad (Sheikhpura). = are from EBC. while
+# Nitish’s son, Pawan Singh in BJP-JD(U) lists for MLC polls (From Page 1)
 
 **Patna** — (RLM) is set to field Deepak Prakash, son of party chief Upendra Kushwaha, who is also minister for panchayat raj in the cabinet of CM Samrat Choudhary .
 

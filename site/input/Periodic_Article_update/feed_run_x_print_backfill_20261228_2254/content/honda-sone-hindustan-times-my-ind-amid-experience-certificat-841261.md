@@ -1,4 +1,4 @@
-# HONDA, sone Hindustan Times MY IND Amid experience certificate row, BBABU seeks fresh guidelines
+# Amid experience certificate row, BBABU seeks fresh guidelines
 
 **Patna** — The controversy-ridden appointment of assistant professors in Bihar has faced yet another roadblock, with the Babasaheb Bhimrao Ambedkar Bihar University (BBABU, Muzaffarpur) writing to the Bihar State University Service Commission (BSUSC) and the department of higher education for specific guidelines to determine the yardstick for verification of experience certificates after the recommendation has been made.
 

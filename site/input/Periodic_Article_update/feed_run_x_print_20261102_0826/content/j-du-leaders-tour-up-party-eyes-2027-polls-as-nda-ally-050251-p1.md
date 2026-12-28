@@ -1,4 +1,4 @@
-# J D(U) leaders tour UP, party eyes 2027 polls as NDA ally
+# JD(U) leaders tour UP, party eyes 2027 polls as NDA ally
 
 **Patna** — Bihar health minister Nishant Kumar said on Sunday that his party was exploring the possibility of fighting upcoming assembly elections in Uttar Pradesh as an ally of the BJP-led NDA. Nishant, the son of JD(U) supremo Nitish Kumar, was in Varanasi with party leaders like Sanjay Jha, Shrawan Kumar, Jama Khan and others.
 

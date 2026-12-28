@@ -1,37 +1,35 @@
-# Sev, 28 Hindustan Times Sanjay Jha elevation set to consolidate ties with BJP Smriti Kak Ramachandran i SANJAY JHA JD(U) PRESIDENT
+# ‘Nitish Kumar’s ideology will be the guiding force for us’
 
-**Patna** — JTAU) 1S @ Rey ally of the ruling (NDA), and its support was instrumental in helping the BUP forma government at the centre for the third time in a row.
+**Patna** — Rajya Sabha MP Sanjay Kumar Jha's elevation as the Janata Dal (United) president, succeeding former Bihar chief minister Nitish Kumar, is a big transition in the party, which remains key player of the National Democratic Alliance (NDA)
 
-For the ruling National Demomatic Alliance (NDA) coalition led by the BJP, Jha's presidency is expected to pave the way for smoother relations, said leaders of both parties who: wHT. tect of the BJP-JD(U) reunion in 2024. He played a key role in convincing Nitish Kumar to walk away from the INDIA bloc, which was incklentally initiated by Kumar. "He was mentored by the late Arun Jaitley and has a deep understanding of the BUP's ideology and functioning, As the righthand man of Nitish Kumar, he is equally well versed in socialist potities. His elevation will further strengthen the NDA." said senior BJP leader.
+In an interview with HT, he talks about the meaning of his elevation, the role of Nitish's son and Bihar minister Nishant Kumar and how the party will head in future.
 
-The leader compared the transition from Nitish Kumar to Jha to "The transition from the VajpayeeAdvani era to the Modi-Shah era was smooth, and it infused fresh energy and vitality into the party, Having seen his styte of leadership and functioning, the JD(U) too will build on the foundation laid by Kumar," the leader explained.
+Edited excerpts:
 
-A party colleague who has worked closely with Jha said that the new president will have the task of steering the party ata time when it is a prominent player in the national
+How do you see this big opportunity to head a political party as Nitish Kumar's successor?
 
-oer at the national level under Kumar, He was in the Vajpayee cabinet (1998-2004), or even carlier when he was past of the VP Singh cabinet (in 1990 during the National was limited to being a Union minister, But the JD(U) was not a key Player inthe government. things
+This is indeed a big opportunity and a symbol of trust reposed in me by Nitish Kumar ji. This is a party built by him and it revolves around his ideology, which will be the guiding force for us. Nitish Kumar is a colossal figure and I know what the responsibility of being his successor means. It is an overwhelming feeling. I have also learnt a lot from him and will try to take the party forward on the lines of Nitish Kumar. He remains the pivot.
 
-'now changed on that front," the JD(U) leader said.
+What will be the role of Nishant Kumar?
 
-On whether he will find wider
+He is the man for the future. The entire party looks up to him. Till six months ago, he was reluctant to even enter into politics. Today he is a health minister and performing admirably with his sensitive approach. Tomorrow, he will have to shoulder a much bigger role, as everyone in the party wants it. He also knows it. The benchmark set by Nitish Kumar ji is big. He has a long innings ahead.
 
-a S| iM Sanjay Jha acceptance among the OBCs and in the party itself, the leader said Jha's ability to take people along will hold him in good stead.
+How do you see the role of JD(U) post-Nitish Kumar?
 
-"A Brahmin heading a Kurmi arty is devtacon from tradition
+JD(U) is an important political party in Bihar and it will remain so in the years to come. Nitish Kumar has pulled Bihar out of the dark age and set the stage for future development. No party can undermine the JD(U) and do politics in Bihar.
 
-it also indicates that Nitish Kumar's son, Nishant, may havea later role in the future," the JD(U) leader said.
+People know the journey the state has taken under him and that will continue to inspire generations to come. Nitish Kumar's opposition to Farakka barrage is known to all and we also took his campaign forward, and now the agreement lapsed only on Saturday.
 
-'The challenge for Jha, however, will be ensuring that while he steers the coalition and keeps it steady, the JDXU)'s identity is not subsumed by the BUP.
+The Centre also heeded Nitish Kumar's concerns.
 
-Jha was appointed as the ID(U) president in a meeting attended by members of the party's national council and the national executive, along with the national officebearers, who unanimously acuepted the proposal,
+Will JD(U) contest the Uttar Pradesh assembly elections seriously?
 
-"Sanjay Jha has been the wore ing president of the party, and once Nitish Kumar proposed his name for the president's post. he became the unanimous choice," JD(U) MLC and party spokesperson Bharti Mehta said.
+Move to expand the party in Uttar Pradesh ahead of the 2027 assembly elections started with an early-November 2026 campaign kicked off in Varanasi. Nishant Kumar was there and his simplicity struck the right chord with the party workers. We will fight as part of the NDA. Our party footprints are in other states also and we will keep working there.
 
-JD(U) MLA Binay Kumar Chaudhary said Jha's name was supported by Union minister Rajiv Ranjan, alias Laan Singh, and all other members followed suit,
+Will a party head from the Brahmin community be acceptable in the JD(U)?
 
-Expressing gratitude, Jha wrote on X that he will "remain forever grateful to our universally respected leader, the Vishwakarma of a new Bihar, the embod!- ment of development with justice' and 'good governance', the venerable Nitish Kumar ji...
+Well, anyone is acceptable in the JD(U), because that is how Nitish Kumar has groomed it. Caste and creed don't matter much, ideology certainly does. Nitish Kumar's development work has not been for any particular section or community. It has reached out to all sections in equal measure.
 
-Kumar welcomed Use development in a post on X."Heartfeit congratulations and best wishes to Shri Sanjay Jha on taking on the new responsibility as National President of Janata Dal (United)."
+As a result, the JD(U) gets votes from all sections, especially women. That will remain the guiding principle of the party whoever heads it.
 
-(With imputs from Arun Kumar in Paine)
-
-eas yin Baran wlan partyin and it will remain (ateestiindectnctincscemn so in the years to come. Nitish PATNA: Rajya Sabha MP Sanjay Kumar has pulled Bihar out of Kumar Jha's elevation as the the dark age and set the stage for Janata Dal (United) president, future development. No party succeeding former Bihar chief can undermine the JD(U) and do minister Nitish Kumar, isa big politics in Bihar. transition in the party, which People know the journey the remains key player of the — state has taken under him and National Democratic Alliance that will continue to inspire gen- (NDA) erations to come. Nitish Kumar's In an interview with HT, be opposition to Parakka barrage is talks about the meaning of his known qoall and we also took his elevation, the role of Nitish's son — campaign forward, and now the and Bihar minister Nishant agreement lapsed only on Satur~ Kumar and how the party will day. head In future. The Centre also heeded Nitish Edited excerpts: Kumar's concerns. How do you see this big Will JD(U) contest the Uttar opportunity to head a polit Pradesh assembly elections party as Nitish Kumar's seriously? successor? Move to expand the party in This is indeed a big opportu: Uttar Pradesh ahead of the 2027 nity and a symbol of trust assembly elections started with reposed in me by Nitish Kumar an early-November 2026 camji. This is a party built by him — paign kicked off in Varanasi. and it revolves on his ideology, Nishant Kumar was there and which will be the guiding force his simplicity struck the right for us. Nitish Kumar isacolossal chord with the party workers. figure and I know the responsi- — We will fight as part of the NDA. bility this new role brings. It ts Our party foogprints are in other an overwhelming feeling. [have — states and we will keep also learnt a lot from him and — working there. will try to take the party forward Willa party head from the on the lines of Nitish Kumar.He Brahmin community be remains the pivot. acceptable in the JD(U)? 'Well, anyone is acceptable in 'What will be the role of the JD(U), because that is how Nishant Kumar? Nitish Kumar has groomed it. He is the man for the future. Caste and creed don't matter The entire party looks uptohim. much, ideology certainly does. Till six months ago, he was Nitish Kumar's development reluctant to even enter into poliwork has not been for any partictics. Today he isa health minisular section or community. It ter and performing admirably has reached out toall sections in with his sensitive approach. equal measure, Tomorrow, he will have to As a result, the JD(U) gets shoulder a much bigger role,as votes from all sections, espeeveryone in the party wants it. cially women. That will remain He also knows it. The benchthe guiding principle of the party mark set by Nitish Kumar jiis whoever heads it, big. He has a long innings ahead. This is not the first time an upper caste will head the party, How do you see the role of but Nitish Kumar remains the JD(U) post-Nitish Kumar? undisputed force.
+This is not the first time an upper caste will head the party, but Nitish Kumar remains the undisputed force.

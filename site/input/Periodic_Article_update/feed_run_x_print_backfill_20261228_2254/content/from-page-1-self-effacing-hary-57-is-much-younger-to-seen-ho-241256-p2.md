@@ -1,4 +1,4 @@
-# FROM PAGE 1 SELF-EFFACING hary, 57, is much younger to seen how soon the expansion Diwakar,a senior goliticalana- Yadav, 80, and Vijay Kumar takes place after Wednesday's lyst and former digector of AN Choudhary, 69. oath. Clehkan Tee reise ff @.wlenl Carlen WaT ne te olor clemifinnnt wkernse Te «cell ha Anweldend nnwnbectlbes
+# Samrat to take oath with two JD(U) deputy CMs, expansion later (From Page 1)
 
 **Patna** — Of course, Chouflhary now set to take the reins pf Bihar on Wednesday has mary a challenges and had court ntroversies over his age ip his early political innings in999, a fact opponents of the BJP CM-designate like Jan Surajfounder Prashant Kishore an national working presidgnt Tejashwi Prasad Yadav hay raised vociferously during tlfe campaign of the last 2025 asgbmbly polls.
 

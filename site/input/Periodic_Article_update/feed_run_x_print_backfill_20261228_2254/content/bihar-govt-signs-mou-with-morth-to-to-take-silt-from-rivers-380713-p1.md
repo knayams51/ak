@@ -1,4 +1,4 @@
-# Bihar govt signs MoU with MoRTH to to take silt from rivers for laying roads
+# Bihar govt signs MoU with MoRTH to take silt from rivers
 
 **Patna** — The Government of Bihar and the Union ministry of road transport and highways (MoRTH) on Monday signed an important Memorandum of Understanding (MoU) in New Delhi. Under it, the MoRTH will dredge the state's rivers and route recovered sand, silt and sediment into National Highway projects.
 

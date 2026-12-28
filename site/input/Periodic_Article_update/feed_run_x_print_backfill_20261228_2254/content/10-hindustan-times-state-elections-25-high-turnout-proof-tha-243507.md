@@ -1,4 +1,4 @@
-# 10 Hindustan Times STATE ELECTIONS ’25 © High turnout proof that Bihar trusts ‘Narendra-Nitish’: Modi
+# High turnout proof that Bihar trusts ‘Narendra-Nitish’: Modi
 
 **Patna** — The highest-ever turnout during the first phase of polling in Bihar is proof the trust people have reposed in the "track record of Narendra and Nitish", Prime Minister Narendra Modi said on Friday as he led the ruling National Democratic Alliance's (NDA) campaign for the November Il second phase of Bihar assembly polls.
 

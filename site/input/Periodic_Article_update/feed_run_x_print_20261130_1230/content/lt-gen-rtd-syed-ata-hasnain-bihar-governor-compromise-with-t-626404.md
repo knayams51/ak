@@ -1,4 +1,4 @@
-# LT GEN (RTD) SYED ATA HASNAIN BIHAR GOVERNOR ‘Compromise with the integrity of an exam a serious breach of public trust’
+# ‘Compromise with the integrity of an exam a serious breach of public trust’
 
 **Patna** — Oki Dh awasteatmes Com
 

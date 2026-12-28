@@ -1,4 +1,4 @@
-# FROM PAGE 1 taxes and social welfare, went to Experts say that Bihar’s fiscal Bijendra Prasad Yadav. challenge stems largely from difficulties in meeting expendi- 3 ex-FMs in top 3 ture commitments outlined in What is significant about the the 2025-2026 state budget. top three in the new cabinet is “The state government issued that all have been former huge supplementary budgets finance ministers, with Bijendra amounting to nearly half of the Prasad Yadav having held the ' original budget allocation in position in the last Nitish 2025-26. This has raised con-
+# Samrat sworn in as Bihar CM: 3 ex-FMs in top 3 (From Page 1)
 
 **Patna** — For Bihar, which faces an enormous fiscal challenge characterised by high debt of over %3.5-lakh crore, high committed expenditure, and significant reliance on central transfers, the trio will have their task cut out from day one.
 

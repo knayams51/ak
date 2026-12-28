@@ -1,4 +1,4 @@
-# FROM PAGE 1 s In a related administrative February 17, 2026. He applied got appointed as assistant pro- reform, the revenue department fora lien (or leave without pay) —_ fessor in 2026 and his term in will create a dedicated land-ac- just a day after joining the col- the Legislative Council would quisition cell with about 328 lege and the Lok Bhawan has — end on March 16, 2027. permanent posts. Cabinet _ referred the matter tothe Advo- “Dipak Kumar Singh, former approval for the posts has cate General (AG). Additional Chief Secretary
+# RJD seeks action on Ashok Choudhary’s assistant professor post (From Page 1)
 
 **Patna** — ister explained that delays in land acquisition for roads, railways, airports, government offices and security force establishments have been pushing up project costs and holding up development works, A separate cell and directorate, he said, would help remove these bottlenecks,
 

@@ -1,7 +1,7 @@
 {
   "id": "x_2103666053134028939",
   "slug": "rjd-mp-targets-state-govt-over-student-credit-card-scheme-028939",
-  "title": "RJD MP targets state govt over student credit card scheme ©",
+  "title": "RJD MP targets state govt over student credit card scheme",
   "summary": "RJD MP targets Bihar govt over students credit card scheme, seeks white paper",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -48,7 +48,7 @@
     },
     "verification": {
       "content_sha256": "eaf992b23875dc2dab4c95f468b7f9d6781fce0f7e89e9cc3af0e87c2f38e7b6",
-      "last_verified_at": "2026-09-26T02:03:24.145Z",
+      "last_verified_at": "2026-12-28T17:39:40.229Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
