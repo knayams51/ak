@@ -4,6 +4,10 @@
 $ProjectDir = if ($PSScriptRoot) { (Resolve-Path (Join-Path $PSScriptRoot "..")).Path } else { "c:\Users\Mayank Shekhar\Documents\Website_repos\Arun_Kumar" }
 Set-Location -Path $ProjectDir
 
+try {
+    [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+} catch {}
+
 $LogDir = Join-Path $ProjectDir "reports"
 if (-not (Test-Path $LogDir)) {
     New-Item -ItemType Directory -Path $LogDir -Force | Out-Null
@@ -13,62 +17,135 @@ $LogFile = Join-Path $LogDir "local_x_sync.log"
 function Write-Log {
     param([string]$Message)
     $Entry = "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] $Message"
-    Add-Content -Path $LogFile -Value $Entry
+    Add-Content -Path $LogFile -Value $Entry -Encoding utf8
 }
 
-Write-Log "==============================================================="
-Write-Log "   Starting Background X Broadsheet Harvester                  "
-Write-Log "==============================================================="
+function Invoke-LoggedCommand {
+    param([scriptblock]$Command)
+    $prevEAP = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    $global:LASTEXITCODE = 0
+    try {
+        & $Command 2>&1 | ForEach-Object {
+            if ($_ -is [System.Management.Automation.ErrorRecord]) {
+                $_.Exception.Message
+            } else {
+                "$_"
+            }
+        } | Out-File -Append -FilePath $LogFile -Encoding utf8
+        return $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $prevEAP
+    }
+}
 
-# 1. Check internet connectivity to x.com
+# Single-instance mutex so Scheduled Task and Startup launcher cannot collide
+$mutexName = "Local\ArunKumarArchive_XSync_Mutex"
+$mutex = New-Object System.Threading.Mutex($false, $mutexName)
+$hasLock = $false
+
 try {
-    $tcp = New-Object System.Net.Sockets.TcpClient
-    $connect = $tcp.BeginConnect("x.com", 443, $null, $null)
-    $wait = $connect.AsyncWaitHandle.WaitOne(4000, $false)
-    if (-not $wait) {
-        $tcp.Close()
-        Write-Log "No network connection to x.com. Skipping sync."
+    try {
+        $hasLock = $mutex.WaitOne(0)
+    } catch [System.Threading.AbandonedMutexException] {
+        $hasLock = $true
+    }
+
+    if (-not $hasLock) {
+        Write-Log "[SKIP] Another X sync instance is already running. Exiting."
         exit 0
     }
-    $tcp.EndConnect($connect)
-    $tcp.Close()
-} catch {
-    Write-Log "Network check warning: $($_.Exception.Message). Proceeding..."
+
+    Write-Log "==============================================================="
+    Write-Log "   Starting Background X Broadsheet Harvester                  "
+    Write-Log "==============================================================="
+
+    # 1. Check internet connectivity to x.com
+    try {
+        $tcp = New-Object System.Net.Sockets.TcpClient
+        $connect = $tcp.BeginConnect("x.com", 443, $null, $null)
+        $wait = $connect.AsyncWaitHandle.WaitOne(4000, $false)
+        if (-not $wait) {
+            $tcp.Close()
+            Write-Log "No network connection to x.com. Skipping sync."
+            exit 0
+        }
+        $tcp.EndConnect($connect)
+        $tcp.Close()
+    } catch {
+        Write-Log "Network check warning: $($_.Exception.Message). Proceeding..."
+    }
+
+    # 2. Pull remote changes (stay synced with daily HT articles from GitHub Actions)
+    Write-Log "Pulling latest changes from origin/main..."
+    $pullExit = Invoke-LoggedCommand { & git pull --rebase origin main }
+    if ($pullExit -ne 0) {
+        Write-Log "[ERROR] git pull --rebase origin main failed with exit code $pullExit. Aborting run to protect local state."
+        exit $pullExit
+    }
+
+    # 3. Execute X Harvester & OCR Engine
+    Write-Log "Launching X Harvester & OCR engine..."
+    $env:NODE_PATH = "$ProjectDir\crawler\node_modules"
+    $env:PATH = "C:\Program Files\Tesseract-OCR;" + $env:PATH
+
+    $nodeExit = Invoke-LoggedCommand { & node "$ProjectDir\crawler\x-sync.js" }
+    if ($nodeExit -ne 0) {
+        Write-Log "[ERROR] X Harvester exited with code $nodeExit."
+    }
+
+    # 4. Check for newly ingested broadsheets
+    $gitStatus = & git status --porcelain site/input/Periodic_Article_update/ site/public/documents/ site/src/data/ site/public/
+    if ($gitStatus) {
+        Write-Log "[FOUND] New broadsheet dispatches detected! Validating before commit..."
+        $valExit = Invoke-LoggedCommand { & node "$ProjectDir\site\scripts\validate-site.js" }
+        if ($valExit -ne 0) {
+            Write-Log "[ERROR] Site validation failed (exit code $valExit). Refusing to commit invalid state."
+            exit $valExit
+        }
+
+        $addExit = Invoke-LoggedCommand { & git add site/input/Periodic_Article_update/ site/public/documents/ site/src/data/ site/public/ reports/ }
+        if ($addExit -ne 0) {
+            Write-Log "[ERROR] git add failed with exit code $addExit."
+            exit $addExit
+        }
+
+        $dateStr = Get-Date -Format "yyyy-MM-dd HH:mm"
+        $commitExit = Invoke-LoggedCommand { & git commit -m "feat(sync): automated print broadsheet harvest from X [$dateStr]" }
+        if ($commitExit -ne 0) {
+            Write-Log "[ERROR] git commit failed with exit code $commitExit."
+            exit $commitExit
+        }
+
+        Write-Log "Pushing updates to GitHub origin/main..."
+        $rebaseExit = Invoke-LoggedCommand { & git pull --rebase origin main }
+        if ($rebaseExit -ne 0) {
+            Write-Log "[ERROR] git pull --rebase before push failed with exit code $rebaseExit."
+            exit $rebaseExit
+        }
+
+        $pushExit = Invoke-LoggedCommand { & git push origin main }
+        if ($pushExit -ne 0) {
+            Write-Log "[ERROR] git push origin main failed with exit code $pushExit."
+            exit $pushExit
+        }
+
+        Write-Log "[SUCCESS] Successfully pushed new broadsheets to GitHub. Cloudflare Pages build triggered."
+    } elseif ($nodeExit -eq 0) {
+        Write-Log "[INFO] Archive is up-to-date with X print dispatches. No new broadsheets."
+    }
+
+    Write-Log "==============================================================="
+    Write-Log "   Background X Sync Finished (nodeExit=$nodeExit)             "
+    Write-Log "==============================================================="
+
+    if ($nodeExit -ne 0) {
+        exit $nodeExit
+    }
+    exit 0
+} finally {
+    if ($hasLock) {
+        try { $mutex.ReleaseMutex() } catch {}
+    }
+    $mutex.Dispose()
 }
-
-# 2. Pull remote changes (stay synced with daily HT articles from GitHub Actions)
-Write-Log "Pulling latest changes from origin/main..."
-try {
-    & git pull --rebase origin main 2>&1 | Out-File -Append -FilePath $LogFile -Encoding utf8
-} catch {
-    Write-Log "Git pull error: $($_.Exception.Message)"
-}
-
-# 3. Execute X Harvester & OCR Engine
-Write-Log "Launching X Harvester & OCR engine..."
-$env:NODE_PATH = "$ProjectDir\crawler\node_modules"
-$env:PATH = "C:\Program Files\Tesseract-OCR;" + $env:PATH
-
-$nodeResult = & node "$ProjectDir\crawler\x-sync.js" 2>&1
-$nodeResult | Out-File -Append -FilePath $LogFile -Encoding utf8
-
-# 4. Check for newly ingested broadsheets
-$gitStatus = & git status --porcelain site/input/Periodic_Article_update/ site/public/documents/clippings/ site/src/data/ site/public/
-if ($gitStatus) {
-    Write-Log "[FOUND] New broadsheet dispatches detected! Staging and committing..."
-    & git add site/input/Periodic_Article_update/ site/public/documents/clippings/ site/src/data/ site/public/ reports/ 2>&1 | Out-File -Append -FilePath $LogFile -Encoding utf8
-    
-    $dateStr = Get-Date -Format "yyyy-MM-dd HH:mm"
-    & git commit -m "feat(sync): automated print broadsheet harvest from X [$dateStr]" 2>&1 | Out-File -Append -FilePath $LogFile -Encoding utf8
-    
-    Write-Log "Pushing updates to GitHub origin/main..."
-    & git pull --rebase origin main 2>&1 | Out-File -Append -FilePath $LogFile -Encoding utf8
-    & git push origin main 2>&1 | Out-File -Append -FilePath $LogFile -Encoding utf8
-    Write-Log "[SUCCESS] Successfully pushed new broadsheets to GitHub. Cloudflare Pages build triggered."
-} else {
-    Write-Log "[INFO] Archive is up-to-date with X print dispatches. No new broadsheets."
-}
-
-Write-Log "==============================================================="
-Write-Log "   Background X Sync Finished                                  "
-Write-Log "==============================================================="

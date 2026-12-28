@@ -140,6 +140,38 @@ for (const art of articles) {
 }
 console.log(`[Validation] Cryptographically verified ${verifiedHashes}/${articles.length} article content SHA-256 hashes.`);
 
+// 3b. Verify document provenance assets (clipping_public_url / pdf_public_url) exist under site/public/
+const publicDir = path.join(__dirname, '..', 'public');
+const resolvedPublicDir = path.resolve(publicDir);
+let checkedAssets = 0;
+let verifiedAssets = 0;
+for (const art of articles) {
+  const docProv = art.provenance?.document_provenance;
+  if (!docProv) continue;
+  for (const [label, assetUrl] of [
+    ['clipping_public_url', docProv.clipping_public_url],
+    ['pdf_public_url', docProv.pdf_public_url]
+  ]) {
+    if (!assetUrl) continue;
+    checkedAssets++;
+    const relPath = String(assetUrl).replace(/^\/+/, '');
+    const assetPath = path.resolve(resolvedPublicDir, relPath);
+    if (!assetPath.startsWith(resolvedPublicDir + path.sep)) {
+      console.error(`[FAIL] Invalid ${label} path outside site/public/ for ${art.slug}: ${assetUrl}`);
+      errors++;
+    } else if (!fs.existsSync(assetPath)) {
+      console.error(`[FAIL] Missing ${label} asset for ${art.slug}: ${assetUrl}`);
+      errors++;
+    } else if (fs.statSync(assetPath).size === 0) {
+      console.error(`[FAIL] Empty (0-byte) ${label} asset for ${art.slug}: ${assetUrl}`);
+      errors++;
+    } else {
+      verifiedAssets++;
+    }
+  }
+}
+console.log(`[Validation] Verified ${verifiedAssets}/${checkedAssets} document provenance assets under site/public/.`);
+
 // 4. Check search index
 const searchIndexPath = path.join(__dirname, '..', 'public', 'search-index.json');
 if (!fs.existsSync(searchIndexPath)) {

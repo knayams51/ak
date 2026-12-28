@@ -36,6 +36,10 @@ class XSyncEngine {
       ocrValidClippings: 0,
       printExclusives: 0,
       alreadyIngested: 0,
+      downloadFailures: 0,
+      challengeDetected: false,
+      hydrationFailed: false,
+      crawlError: null,
       acceptedArticles: []
     };
   }
@@ -115,7 +119,15 @@ class XSyncEngine {
       headers: { 'User-Agent': 'Mozilla/5.0' },
       timeout: 20000
     });
-    fs.writeFileSync(destPath, Buffer.from(resp.data));
+    const contentType = String(resp.headers?.['content-type'] || '').toLowerCase();
+    const buf = Buffer.from(resp.data);
+    if (buf.length === 0) {
+      throw new Error('Downloaded image is empty (0 bytes)');
+    }
+    if (contentType && !contentType.startsWith('image/')) {
+      throw new Error(`Unexpected content-type "${contentType}" (expected image/*)`);
+    }
+    fs.writeFileSync(destPath, buf);
   }
 
   generateSlug(headline, tweetId) {
@@ -147,6 +159,9 @@ class XSyncEngine {
 
     const tweets = await xCrawler.crawlProfile();
     this.stats.tweetsScanned = tweets.length;
+    this.stats.challengeDetected = Boolean(xCrawler.challengeDetected);
+    this.stats.hydrationFailed = Boolean(xCrawler.hydrationFailed);
+    this.stats.crawlError = xCrawler.failureReason || null;
 
     const mediaTweets = tweets.filter(t => t.has_images && t.images.length > 0);
     this.stats.tweetsWithMedia = mediaTweets.length;
@@ -160,7 +175,8 @@ class XSyncEngine {
       console.log(`        Text: "${tweet.text.replace(/\n/g, ' ')}"`);
 
       // Check if status URL already ingested
-      if (knownIds.has(tweet.status_url.toLowerCase()) || (tweet.tweet_id && knownIds.has(tweet.tweet_id))) {
+      const idKey = tweet.tweet_id ? String(tweet.tweet_id).toLowerCase() : '';
+      if (knownIds.has(tweet.status_url.toLowerCase()) || (idKey && (knownIds.has(idKey) || knownIds.has(`x_${idKey}`)))) {
         console.log(`[XSync] ℹ️ Tweet already ingested. Skipping.`);
         this.stats.alreadyIngested++;
         continue;
@@ -220,8 +236,16 @@ class XSyncEngine {
         console.log(`[XSync] Saving permanent clipping scan to: ${clippingLocalPath}`);
         try {
           await this.downloadClippingImage(imgUrl, clippingLocalPath);
+          if (!fs.existsSync(clippingLocalPath) || fs.statSync(clippingLocalPath).size === 0) {
+            throw new Error('Saved clipping file is missing or empty');
+          }
         } catch (e) {
-          console.warn(`[XSync] Warning downloading clipping: ${e.message}`);
+          console.error(`[XSync] ❌ Failed downloading clipping (${imgUrl}): ${e.message}. Skipping article to avoid broken provenance asset.`);
+          if (fs.existsSync(clippingLocalPath) && fs.statSync(clippingLocalPath).size === 0) {
+            fs.unlinkSync(clippingLocalPath);
+          }
+          this.stats.downloadFailures++;
+          continue;
         }
 
         // Construct normalized article object
@@ -274,9 +298,13 @@ class XSyncEngine {
       // Rebuild site data
       this.rebuildSiteData();
     } else {
-      if (xCrawler.challengeDetected) {
-        console.warn(`\n[XSync] ⚠️ Harvester completed with 0 tweets due to Cloudflare anti-bot challenge on X profile.`);
+      if (this.stats.challengeDetected) {
+        console.warn(`\n[XSync] ⚠️ Harvester failed due to Cloudflare anti-bot challenge on X profile.`);
         console.warn(`[XSync] ℹ️ Hint: Check if X_AUTH_TOKEN secret in GitHub repository is expired or invalid.`);
+      } else if (this.stats.hydrationFailed || this.stats.crawlError) {
+        console.error(`\n[XSync] ❌ Harvester failed: ${this.stats.crawlError || 'Profile failed to hydrate.'}`);
+      } else if (this.stats.downloadFailures > 0) {
+        console.error(`\n[XSync] ❌ Clipping download failed for ${this.stats.downloadFailures} image(s); no new articles packaged.`);
       } else {
         console.log(`\n[XSync] ✅ Archive is up to date with X print dispatches.`);
       }
@@ -302,7 +330,8 @@ class XSyncEngine {
     console.log(`\n[XSync] Processing ${linkTweets.length} HT digital link tweet(s) shared by @${this.options.screenName}...`);
 
     for (const tweet of linkTweets) {
-      if (knownIds.has(tweet.status_url.toLowerCase()) || (tweet.tweet_id && knownIds.has(tweet.tweet_id))) {
+      const idKey = tweet.tweet_id ? String(tweet.tweet_id).toLowerCase() : '';
+      if (knownIds.has(tweet.status_url.toLowerCase()) || (idKey && (knownIds.has(idKey) || knownIds.has(`x_${idKey}`)))) {
         console.log(`[XSync] ℹ️ Link tweet already ingested (${tweet.status_url}). Skipping.`);
         this.stats.alreadyIngested++;
         continue;
@@ -553,6 +582,10 @@ class XSyncEngine {
     console.log(`Valid Arun Kumar Clippings (OCR):   ${this.stats.ocrValidClippings}`);
     console.log(`Print Broadsheet Exclusives:        ${this.stats.printExclusives}`);
     console.log(`Already Ingested / Duplicates:      ${this.stats.alreadyIngested}`);
+    console.log(`Clipping Download Failures:         ${this.stats.downloadFailures}`);
+    if (this.stats.crawlError) {
+      console.log(`Crawl Failure Reason:               ${this.stats.crawlError}`);
+    }
     console.log(`Newly Accepted & Packaged:          ${this.stats.acceptedArticles.length}`);
     this.stats.acceptedArticles.forEach(a => {
       console.log(` - 📰 "${a.headline}" (${a.dateline}) [${a.is_print_exclusive ? 'PRINT EXCLUSIVE' : 'DIGITAL'}]`);
@@ -576,7 +609,8 @@ if (require.main === module) {
 
   const engine = new XSyncEngine({ limit, screenName, forceRebuild });
   engine.run().then(stats => {
-    process.exit(0);
+    const failed = Boolean(stats.challengeDetected || stats.hydrationFailed || stats.crawlError || stats.downloadFailures > 0);
+    process.exit(failed ? 1 : 0);
   }).catch(err => {
     console.error('Fatal X Sync error:', err);
     process.exit(1);

@@ -12,6 +12,8 @@ class XCrawler {
       chromePath: this.findChromePath()
     }, options);
     this.challengeDetected = false;
+    this.hydrationFailed = false;
+    this.failureReason = null;
   }
 
   findChromePath() {
@@ -62,7 +64,10 @@ class XCrawler {
 
     try {
       const page = await browser.newPage();
-      await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36');
+      const browserVersion = await browser.version();
+      const chromeMajorMatch = browserVersion.match(/(?:Chrome|Edg)\/(\d+)/);
+      const chromeMajor = chromeMajorMatch ? chromeMajorMatch[1] : '133';
+      await page.setUserAgent(`Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`);
       await page.setViewport({ width: 1280, height: 900 });
 
       // Stealth evasion to bypass Cloudflare / bot heuristics in cloud datacenter runners
@@ -73,12 +78,18 @@ class XCrawler {
         Object.defineProperty(navigator, 'languages', { get: () => ['en-US', 'en'] });
       });
 
+      // Avoid Upgrade-Insecure-Requests and stale Sec-Ch-Ua headers: api.x.com CORS preflight rejects them
       await page.setExtraHTTPHeaders({
-        'Accept-Language': 'en-US,en;q=0.9',
-        'Upgrade-Insecure-Requests': '1',
-        'Sec-Ch-Ua': '"Not(A:Brand";v="99", "Google Chrome";v="133", "Chromium";v="133"',
-        'Sec-Ch-Ua-Mobile': '?0',
-        'Sec-Ch-Ua-Platform': '"Windows"'
+        'Accept-Language': 'en-US,en;q=0.9'
+      });
+
+      page.on('console', (msg) => {
+        if (msg.type() === 'error') {
+          const text = msg.text();
+          if (/cors|access-control|preflight|upgrade-insecure-requests/i.test(text)) {
+            console.warn(`[XCrawler] Browser CORS/network error: ${text}`);
+          }
+        }
       });
 
       // Inject auth_token cookie if provided (via env or .env file)
@@ -141,11 +152,15 @@ class XCrawler {
       console.log(`[XCrawler] Loading profile page...`);
       await page.goto(profileUrl, { waitUntil: 'networkidle2', timeout: 35000 });
 
-      // Allow initial client-side hydrate
-      await new Promise(r => setTimeout(r, 3500));
+      // Wait for client-side tweet hydration instead of a fixed 3.5s sleep
+      await page.waitForSelector('article', { timeout: 20000 }).catch(() => {});
+      await new Promise(r => setTimeout(r, 1500));
 
       const pageTitle = await page.title();
       console.log(`[XCrawler] Page title: "${pageTitle}"`);
+
+      const initialArticleCount = await page.evaluate(() => document.querySelectorAll('article').length);
+      const isUnhydratedTitle = !pageTitle || /^(profile\s*\/\s*x|x|x\.com|log in.*|sign in.*)$/i.test(pageTitle.trim());
 
       // Check for Cloudflare Turnstile or anti-bot challenge
       if (/just a moment|cloudflare|attention required|challenge|verify you are human|turnstile/i.test(pageTitle)) {
@@ -153,93 +168,172 @@ class XCrawler {
         console.warn(`[XCrawler] ⚠️ Cloudflare/X security challenge prevented automated profile hydration.`);
         console.warn(`[XCrawler] ℹ️ Hint: Verify or refresh the repository secret X_AUTH_TOKEN with a fresh session cookie.`);
         this.challengeDetected = true;
+        this.failureReason = `Anti-bot challenge detected (Page title: "${pageTitle}")`;
+      } else if (initialArticleCount === 0) {
+        this.hydrationFailed = true;
+        this.failureReason = isUnhydratedTitle
+          ? `Profile page failed to hydrate (Page title: "${pageTitle}", 0 <article> elements)`
+          : `Profile page rendered 0 <article> elements (Page title: "${pageTitle}")`;
+        console.warn(`[XCrawler] ⚠️ ${this.failureReason}`);
+        console.warn(`[XCrawler] ℹ️ Hint: Check browser CORS/network errors, X DOM changes, or login-wall redirects.`);
       } else {
         // Scroll and harvest loop
+        let stagnantSteps = 0;
         for (let step = 0; step < this.options.scrollSteps; step++) {
-        const batch = await page.evaluate(() => {
-          const results = [];
-          const articles = document.querySelectorAll('article');
+          const prevSize = harvestedTweets.size;
+          const batch = await page.evaluate((targetUserLower) => {
+            const results = [];
+            const articles = Array.from(document.querySelectorAll('article'));
 
-          articles.forEach(art => {
-            let tweetId = '';
-            const linkEl = art.querySelector('a[href*="/status/"]');
-            const statusUrl = linkEl ? linkEl.href : '';
-            const idMatch = statusUrl.match(/\/status\/(\d+)/);
-            if (idMatch) tweetId = idMatch[1];
-
-            // Modern text selector fallback (supports legacy tweetText and modern Chirp containers)
-            const textEl = art.querySelector('div[data-testid="tweetText"]')
-                        || art.querySelector('div[dir="auto"].font-chirp')
-                        || art.querySelector('div[dir="auto"]');
-            const text = textEl ? textEl.innerText.trim() : '';
-
-            // Extract timestamp: prefer <time> tag, otherwise mathematically decode Twitter Snowflake ID
-            let time = '';
-            const timeEl = art.querySelector('time');
-            if (timeEl && timeEl.getAttribute('datetime')) {
-              time = timeEl.getAttribute('datetime');
-            } else if (tweetId) {
+            const normalizeStatusHref = (rawHref) => {
+              if (!rawHref) return null;
               try {
-                const ms = Number((BigInt(tweetId) >> 22n) + 1288834974657n);
-                time = new Date(ms).toISOString();
-              } catch (e) {
-                time = new Date().toISOString();
+                const u = new URL(rawHref, 'https://x.com');
+                const m = u.pathname.match(/^\/([^/]+)\/status\/(\d+)(?:\/|$)/i);
+                if (!m) return null;
+                return {
+                  handle: m[1],
+                  handleLower: m[1].toLowerCase(),
+                  tweetId: m[2],
+                  canonicalUrl: `https://x.com/${m[1]}/status/${m[2]}`,
+                  isMediaSubpath: /\/(?:photo|video|analytics)\b/i.test(u.pathname)
+                };
+              } catch {
+                return null;
               }
-            }
+            };
 
-            // Extract attached images (skipping avatars and emojis)
-            const images = [];
-            art.querySelectorAll('div[data-testid="tweetPhoto"] img, img[src*="pbs.twimg.com/media"]').forEach(img => {
-              const src = img.src || '';
-              if (src && src.includes('pbs.twimg.com/media') && !src.includes('profile_images')) {
-                // Ensure uncompressed original JPG format
-                let highRes = src;
-                if (highRes.includes('&name=')) {
-                  highRes = highRes.replace(/&name=[a-z0-9]+/i, '&name=orig');
-                } else if (!highRes.includes('name=')) {
-                  highRes += highRes.includes('?') ? '&name=orig' : '?format=jpg&name=orig';
+            articles.forEach(art => {
+              // Scope all queries strictly to this <article> so nested quote tweets do not leak into parent tweets
+              const ownEls = (selector) =>
+                Array.from(art.querySelectorAll(selector)).filter(el => el.closest('article') === art);
+
+              const ownStatusLinks = ownEls('a[href*="/status/"]')
+                .map(a => normalizeStatusHref(a.getAttribute('href') || a.href))
+                .filter(Boolean);
+
+              // Keep only tweets authored by the target user (includes outer tweets AND nested self-quotes;
+              // excludes foreign quoted tweets and reposts of other accounts)
+              const ownTargetLinks = ownStatusLinks.filter(l => l.handleLower === targetUserLower);
+              const primaryLink = ownTargetLinks.find(l => !l.isMediaSubpath) || ownTargetLinks[0];
+              if (!primaryLink) return;
+
+              const tweetId = primaryLink.tweetId;
+              const statusUrl = primaryLink.canonicalUrl;
+
+              // Extract tweet body text (skip display-name/handle div[dir="auto"] nodes in guest DOM)
+              let text = '';
+              const tweetTextEl = ownEls('div[data-testid="tweetText"]').find(el => el.innerText.trim());
+              if (tweetTextEl) {
+                text = tweetTextEl.innerText.trim();
+              } else {
+                const langEl = ownEls('div[dir="auto"][lang]').find(el => el.innerText.trim());
+                if (langEl) {
+                  text = langEl.innerText.trim();
+                } else {
+                  const chirpEl = ownEls('div[dir="auto"].letterforms-chirp, div[dir="auto"].font-chirp, div[dir="auto"].whitespace-pre-wrap')
+                    .find(el => el.innerText.trim());
+                  if (chirpEl) {
+                    text = chirpEl.innerText.trim();
+                  } else {
+                    const fallbackEl = ownEls('div[dir="auto"]').find(el => {
+                      const t = (el.innerText || '').trim();
+                      if (!t) return false;
+                      const cls = String(el.className || '');
+                      if (/\btruncate\b|\bfont-semibold\b/.test(cls)) return false;
+                      const linkAncestor = el.closest('a[href]');
+                      if (linkAncestor) {
+                        const href = (linkAncestor.getAttribute('href') || '').toLowerCase();
+                        if (href === `/${targetUserLower}` || href.startsWith(`/${targetUserLower}?`)) return false;
+                      }
+                      if (t.toLowerCase() === targetUserLower || t.startsWith('@')) return false;
+                      return true;
+                    });
+                    text = fallbackEl ? fallbackEl.innerText.trim() : '';
+                  }
                 }
-                if (highRes.includes('format=')) {
-                  highRes = highRes.replace(/format=[a-z0-9]+/i, 'format=jpg');
+              }
+
+              // Extract timestamp: prefer own <time> tag, otherwise mathematically decode Twitter Snowflake ID
+              let time = '';
+              const timeEl = ownEls('time')[0];
+              if (timeEl && timeEl.getAttribute('datetime')) {
+                time = timeEl.getAttribute('datetime');
+              } else if (tweetId) {
+                try {
+                  const ms = Number((BigInt(tweetId) >> 22n) + 1288834974657n);
+                  time = new Date(ms).toISOString();
+                } catch (e) {
+                  time = new Date().toISOString();
                 }
-                if (!images.includes(highRes)) images.push(highRes);
+              }
+
+              // Extract attached images strictly from this <article> (skipping avatars and emojis)
+              const images = [];
+              ownEls('div[data-testid="tweetPhoto"] img, img[src*="pbs.twimg.com/media"]').forEach(img => {
+                const src = img.src || '';
+                if (src && src.includes('pbs.twimg.com/media') && !src.includes('profile_images')) {
+                  // Ensure uncompressed original JPG format
+                  let highRes = src;
+                  if (highRes.includes('&name=')) {
+                    highRes = highRes.replace(/&name=[a-z0-9]+/i, '&name=orig');
+                  } else if (highRes.includes('?name=')) {
+                    highRes = highRes.replace(/\?name=[a-z0-9]+/i, '?name=orig');
+                  } else if (!highRes.includes('name=')) {
+                    highRes += highRes.includes('?') ? '&name=orig' : '?format=jpg&name=orig';
+                  }
+                  if (highRes.includes('format=')) {
+                    highRes = highRes.replace(/format=[a-z0-9]+/i, 'format=jpg');
+                  }
+                  if (!images.includes(highRes)) images.push(highRes);
+                }
+              });
+
+              if (tweetId || text || images.length > 0) {
+                results.push({
+                  tweet_id: tweetId,
+                  status_url: statusUrl,
+                  created_at: time,
+                  text: text,
+                  images: images,
+                  has_images: images.length > 0
+                });
               }
             });
 
-            if (tweetId || text || images.length > 0) {
-              results.push({
-                tweet_id: tweetId,
-                status_url: statusUrl,
-                created_at: time,
-                text: text,
-                images: images,
-                has_images: images.length > 0
-              });
+            return results;
+          }, targetUser.toLowerCase());
+
+          // Store into map
+          for (const t of batch) {
+            const key = t.tweet_id || t.status_url || t.text.substring(0, 40);
+            if (!harvestedTweets.has(key)) {
+              harvestedTweets.set(key, t);
             }
-          });
-
-          return results;
-        });
-
-        // Store into map
-        for (const t of batch) {
-          const key = t.tweet_id || t.status_url || t.text.substring(0, 40);
-          if (!harvestedTweets.has(key)) {
-            harvestedTweets.set(key, t);
           }
+
+          console.log(`[XCrawler] Scroll step ${step + 1}/${this.options.scrollSteps} — Collected: ${harvestedTweets.size} unique tweets`);
+
+          if (harvestedTweets.size >= maxTweets) break;
+
+          if (harvestedTweets.size === prevSize) {
+            stagnantSteps++;
+            if (stagnantSteps >= 2) {
+              console.log(`[XCrawler] No new tweets after ${stagnantSteps} scroll attempts; stopping early (guest view cap or end of feed).`);
+              break;
+            }
+          } else {
+            stagnantSteps = 0;
+          }
+
+          // Scroll down
+          await page.evaluate(() => window.scrollBy(0, 1200));
+          await new Promise(r => setTimeout(r, this.options.scrollDelayMs));
         }
-
-        console.log(`[XCrawler] Scroll step ${step + 1}/${this.options.scrollSteps} — Collected: ${harvestedTweets.size} unique tweets`);
-
-        if (harvestedTweets.size >= maxTweets) break;
-
-        // Scroll down
-        await page.evaluate(() => window.scrollBy(0, 1200));
-        await new Promise(r => setTimeout(r, this.options.scrollDelayMs));
-      }
       }
 
     } catch (err) {
+      this.failureReason = err.message;
       console.error(`[XCrawler] Error during crawl: ${err.message}`);
     } finally {
       await browser.close();
@@ -276,6 +370,9 @@ if (require.main === module) {
         console.log(`     Image: ${t.images[0]}`);
       }
     });
+    if (crawler.challengeDetected || crawler.hydrationFailed || crawler.failureReason) {
+      process.exit(1);
+    }
   }).catch(e => {
     console.error(e);
     process.exit(1);

@@ -150,6 +150,7 @@ class DailySyncEngine {
    */
   async discoverRecentCandidates(existingIndex) {
     const candidateUrls = new Set();
+    const candidateNormalized = new Set();
 
     // 1. Arun Kumar Author Feed (Pages 1 to N)
     for (let page = 1; page <= this.options.pages; page++) {
@@ -170,8 +171,9 @@ class DailySyncEngine {
               const fullUrl = href.startsWith('http') ? href : ((href.startsWith('hindustantimes.com') || href.startsWith('www.hindustantimes.com')) ? `https://www.${href.replace(/^www\./, '')}` : `https://www.hindustantimes.com${href.startsWith('/') ? '' : '/'}${href}`);
               const normalized = fullUrl.toLowerCase().trim();
 
-              if (!existingIndex.has(normalized) && !candidateUrls.has(fullUrl)) {
+              if (!existingIndex.has(normalized) && !candidateNormalized.has(normalized)) {
                 candidateUrls.add(fullUrl);
+                candidateNormalized.add(normalized);
                 foundCount++;
               } else {
                 this.stats.alreadyKnownCount++;
@@ -189,14 +191,15 @@ class DailySyncEngine {
       await new Promise(r => setTimeout(r, 1000));
     }
 
-    // 2. Section Feeds (Patna News, Education, India News)
+    // 2. Section Feeds (Patna News, Education, India News) — scoped to each section's own path segment
     if (this.options.includeSections) {
-      const sectionUrls = [
-        config.seeds.section_patna,
-        config.seeds.section_education,
-        config.seeds.section_india
-      ].filter(Boolean);
-      for (const sectionUrl of sectionUrls) {
+      const sections = [
+        { url: config.seeds.section_patna, pathToken: '/patna-news/' },
+        { url: config.seeds.section_education, pathToken: '/education/' },
+        { url: config.seeds.section_india, pathToken: '/india-news/' }
+      ].filter(s => Boolean(s.url));
+      for (const section of sections) {
+        const sectionUrl = section.url;
         try {
           console.log(`[Discovery] Scanning Section: ${sectionUrl}`);
           const response = await axios.get(sectionUrl, { headers: this.headers, timeout: 15000 });
@@ -208,12 +211,13 @@ class DailySyncEngine {
               const href = $(el).attr('href');
               if (!href) return;
 
-              if (href.match(/-(\d+)\.html$/) && (href.includes('/patna-news/') || href.includes('/education/') || href.includes('/india-news/'))) {
+              if (href.match(/-(\d+)\.html$/) && href.includes(section.pathToken)) {
                 const fullUrl = href.startsWith('http') ? href : ((href.startsWith('hindustantimes.com') || href.startsWith('www.hindustantimes.com')) ? `https://www.${href.replace(/^www\./, '')}` : `https://www.hindustantimes.com${href.startsWith('/') ? '' : '/'}${href}`);
                 const normalized = fullUrl.toLowerCase().trim();
 
-                if (!existingIndex.has(normalized)) {
+                if (!existingIndex.has(normalized) && !candidateNormalized.has(normalized)) {
                   candidateUrls.add(fullUrl);
+                  candidateNormalized.add(normalized);
                   foundCount++;
                 } else {
                   this.stats.alreadyKnownCount++;
@@ -382,6 +386,16 @@ class DailySyncEngine {
 
     const allAcceptedRows = [...digitalRows, ...printRows].join('\n');
     const totalAcceptedInRun = (this.stats.acceptedCount || 0) + (this.stats.xStats?.acceptedArticles?.length || 0);
+    const xStats = this.stats.xStats || null;
+    const xStatus = !this.options.includeX
+      ? 'Skipped'
+      : (xStats?.challengeDetected
+        ? 'FAILED (Anti-bot challenge)'
+        : (xStats?.hydrationFailed || xStats?.crawlError
+          ? `FAILED (${xStats.crawlError || 'Unhydrated profile'})`
+          : (xStats?.downloadFailures > 0
+            ? `PARTIAL/WARN (${xStats.downloadFailures} download failure(s))`
+            : `OK (${xStats?.tweetsScanned ?? 0} tweets scanned)`)));
 
     const reportContent = `# Daily Sync & Living Archive QA Report
 
@@ -400,6 +414,7 @@ class DailySyncEngine {
 | **Candidate URLs Crawled** | ${this.stats.candidatesCrawled} |
 | **Accepted Arun Kumar Articles** | **${this.stats.acceptedCount}** |
 | **X Print Broadsheet Clippings Accepted** | **${this.stats.xStats?.acceptedArticles?.length || 0}** |
+| **X Harvester Status** | ${xStatus} |
 | **Filtered Out (Namesakes / Non-Patna)** | ${this.stats.filteredCount} |
 | **Failed Requests** | ${this.stats.failedCount} |
 | **New Package Created** | \`${this.stats.newPackage ? this.stats.newPackage.runName : 'None (Up-to-date)'}\` |
