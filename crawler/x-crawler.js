@@ -152,9 +152,19 @@ class XCrawler {
       console.log(`[XCrawler] Loading profile page...`);
       await page.goto(profileUrl, { waitUntil: 'networkidle2', timeout: 35000 });
 
-      // Wait for client-side tweet hydration instead of a fixed 3.5s sleep
-      await page.waitForSelector('article', { timeout: 20000 }).catch(() => {});
-      await new Promise(r => setTimeout(r, 1500));
+      // Wait for client-side tweet hydration or exit immediately on anti-bot challenge title
+      await page.waitForFunction(() => {
+        const title = document.title || '';
+        if (/just a moment|cloudflare|attention required|challenge|verify you are human|turnstile/i.test(title)) {
+          return true;
+        }
+        return document.querySelectorAll('article').length > 0;
+      }, { timeout: 20000 }).catch(() => {});
+
+      const challengeCheckTitle = await page.title();
+      if (!/just a moment|cloudflare|attention required|challenge|verify you are human|turnstile/i.test(challengeCheckTitle)) {
+        await new Promise(r => setTimeout(r, 1500));
+      }
 
       const pageTitle = await page.title();
       console.log(`[XCrawler] Page title: "${pageTitle}"`);
@@ -179,10 +189,12 @@ class XCrawler {
       } else {
         // Scroll and harvest loop
         let stagnantSteps = 0;
+        let sawAnyStatusLink = false;
         for (let step = 0; step < this.options.scrollSteps; step++) {
           const prevSize = harvestedTweets.size;
-          const batch = await page.evaluate((targetUserLower) => {
+          const evalResult = await page.evaluate((targetUserLower) => {
             const results = [];
+            let foundAnyStatusLink = false;
             const articles = Array.from(document.querySelectorAll('article'));
 
             const normalizeStatusHref = (rawHref) => {
@@ -211,6 +223,7 @@ class XCrawler {
               const ownStatusLinks = ownEls('a[href*="/status/"]')
                 .map(a => normalizeStatusHref(a.getAttribute('href') || a.href))
                 .filter(Boolean);
+              if (ownStatusLinks.length > 0) foundAnyStatusLink = true;
 
               // Keep only tweets authored by the target user (includes outer tweets AND nested self-quotes;
               // excludes foreign quoted tweets and reposts of other accounts)
@@ -221,7 +234,7 @@ class XCrawler {
               const tweetId = primaryLink.tweetId;
               const statusUrl = primaryLink.canonicalUrl;
 
-              // Extract tweet body text (skip display-name/handle div[dir="auto"] nodes in guest DOM)
+              // Extract tweet body text (skip display-name/handle/UI-chrome div[dir="auto"] nodes in guest DOM)
               let text = '';
               const tweetTextEl = ownEls('div[data-testid="tweetText"]').find(el => el.innerText.trim());
               if (tweetTextEl) {
@@ -239,6 +252,7 @@ class XCrawler {
                     const fallbackEl = ownEls('div[dir="auto"]').find(el => {
                       const t = (el.innerText || '').trim();
                       if (!t) return false;
+                      if (el.closest('[data-testid="User-Name"]')) return false;
                       const cls = String(el.className || '');
                       if (/\btruncate\b|\bfont-semibold\b/.test(cls)) return false;
                       const linkAncestor = el.closest('a[href]');
@@ -247,6 +261,7 @@ class XCrawler {
                         if (href === `/${targetUserLower}` || href.startsWith(`/${targetUserLower}?`)) return false;
                       }
                       if (t.toLowerCase() === targetUserLower || t.startsWith('@')) return false;
+                      if (/^(quote|reposted|pinned|show more|translate post|reply|post)$/i.test(t)) return false;
                       return true;
                     });
                     text = fallbackEl ? fallbackEl.innerText.trim() : '';
@@ -273,17 +288,15 @@ class XCrawler {
               ownEls('div[data-testid="tweetPhoto"] img, img[src*="pbs.twimg.com/media"]').forEach(img => {
                 const src = img.src || '';
                 if (src && src.includes('pbs.twimg.com/media') && !src.includes('profile_images')) {
-                  // Ensure uncompressed original JPG format
+                  // Ensure uncompressed original JPG format via URL API
                   let highRes = src;
-                  if (highRes.includes('&name=')) {
-                    highRes = highRes.replace(/&name=[a-z0-9]+/i, '&name=orig');
-                  } else if (highRes.includes('?name=')) {
-                    highRes = highRes.replace(/\?name=[a-z0-9]+/i, '?name=orig');
-                  } else if (!highRes.includes('name=')) {
-                    highRes += highRes.includes('?') ? '&name=orig' : '?format=jpg&name=orig';
-                  }
-                  if (highRes.includes('format=')) {
-                    highRes = highRes.replace(/format=[a-z0-9]+/i, 'format=jpg');
+                  try {
+                    const u = new URL(src);
+                    u.searchParams.set('format', 'jpg');
+                    u.searchParams.set('name', 'orig');
+                    highRes = u.toString();
+                  } catch {
+                    highRes = src;
                   }
                   if (!images.includes(highRes)) images.push(highRes);
                 }
@@ -301,8 +314,11 @@ class XCrawler {
               }
             });
 
-            return results;
+            return { results, foundAnyStatusLink };
           }, targetUser.toLowerCase());
+
+          const batch = evalResult.results;
+          if (evalResult.foundAnyStatusLink) sawAnyStatusLink = true;
 
           // Store into map
           for (const t of batch) {
@@ -329,6 +345,12 @@ class XCrawler {
           // Scroll down
           await page.evaluate(() => window.scrollBy(0, 1200));
           await new Promise(r => setTimeout(r, this.options.scrollDelayMs));
+        }
+
+        if (harvestedTweets.size === 0 && !sawAnyStatusLink) {
+          this.hydrationFailed = true;
+          this.failureReason = `Rendered ${initialArticleCount} <article> elements but found 0 parseable status links (possible X DOM change)`;
+          console.warn(`[XCrawler] ⚠️ ${this.failureReason}`);
         }
       }
 

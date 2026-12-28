@@ -13,7 +13,8 @@ class XSyncEngine {
     this.options = Object.assign({
       screenName: 'ArunkrHt',
       limit: 15,
-      forceRebuild: false
+      forceRebuild: false,
+      skipRebuild: false
     }, options);
 
     this.packageBuilder = new PackageBuilder();
@@ -113,6 +114,17 @@ class XSyncEngine {
     }
   }
 
+  isValidImageBuffer(buf) {
+    if (!buf || buf.length < 12) return false;
+    const isJpeg = buf[0] === 0xFF && buf[1] === 0xD8 && buf[2] === 0xFF;
+    const isPng = buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4E && buf[3] === 0x47 &&
+      buf[4] === 0x0D && buf[5] === 0x0A && buf[6] === 0x1A && buf[7] === 0x0A;
+    const ascii6 = buf.slice(0, 6).toString('ascii');
+    const isGif = ascii6 === 'GIF87a' || ascii6 === 'GIF89a';
+    const isWebp = buf.slice(0, 4).toString('ascii') === 'RIFF' && buf.slice(8, 12).toString('ascii') === 'WEBP';
+    return isJpeg || isPng || isGif || isWebp;
+  }
+
   async downloadClippingImage(imageUrl, destPath) {
     const resp = await axios.get(imageUrl, {
       responseType: 'arraybuffer',
@@ -124,20 +136,34 @@ class XSyncEngine {
     if (buf.length === 0) {
       throw new Error('Downloaded image is empty (0 bytes)');
     }
-    if (contentType && !contentType.startsWith('image/')) {
+    if (contentType && !contentType.startsWith('image/') && !contentType.startsWith('application/octet-stream')) {
       throw new Error(`Unexpected content-type "${contentType}" (expected image/*)`);
     }
-    fs.writeFileSync(destPath, buf);
+    if (!this.isValidImageBuffer(buf)) {
+      throw new Error(`Downloaded payload is not a valid image (content-type="${contentType || 'missing'}", ${buf.length} bytes)`);
+    }
+    const tmpPath = `${destPath}.tmp-${process.pid}-${Date.now()}`;
+    try {
+      fs.writeFileSync(tmpPath, buf);
+      fs.renameSync(tmpPath, destPath);
+    } catch (err) {
+      if (fs.existsSync(tmpPath)) {
+        try { fs.unlinkSync(tmpPath); } catch {}
+      }
+      throw err;
+    }
   }
 
   generateSlug(headline, tweetId) {
-    const base = headline
+    const base = String(headline || '')
       .toLowerCase()
       .replace(/[^a-z0-9\s-]/g, '')
       .trim()
       .replace(/\s+/g, '-')
-      .substring(0, 60);
-    const suffix = tweetId ? tweetId.slice(-6) : Math.random().toString(36).substring(2, 8);
+      .replace(/-+/g, '-')
+      .substring(0, 60)
+      .replace(/^-+|-+$/g, '') || 'clipping';
+    const suffix = tweetId ? String(tweetId).slice(-6) : Math.random().toString(36).substring(2, 8);
     return `${base}-${suffix}`;
   }
 
@@ -280,8 +306,8 @@ class XSyncEngine {
         this.stats.acceptedArticles.push(articleData);
         currentTweetTitles.add(normTitle);
         knownTitles.add(normTitle);
-        if (tweet.tweet_id) knownIds.add(tweet.tweet_id);
-        knownIds.add(articleId);
+        if (tweet.tweet_id) knownIds.add(String(tweet.tweet_id).toLowerCase());
+        knownIds.add(String(articleId).toLowerCase());
       }
     }
 
@@ -295,8 +321,10 @@ class XSyncEngine {
       console.log(`===============================================================`);
       this.packagePrintArticles(this.stats.acceptedArticles);
 
-      // Rebuild site data
-      this.rebuildSiteData();
+      // Rebuild site data (unless caller orchestrates a single combined rebuild)
+      if (!this.options.skipRebuild) {
+        this.rebuildSiteData();
+      }
     } else {
       if (this.stats.challengeDetected) {
         console.warn(`\n[XSync] ⚠️ Harvester failed due to Cloudflare anti-bot challenge on X profile.`);
@@ -308,7 +336,7 @@ class XSyncEngine {
       } else {
         console.log(`\n[XSync] ✅ Archive is up to date with X print dispatches.`);
       }
-      if (this.options.forceRebuild) {
+      if (this.options.forceRebuild && !this.options.skipRebuild) {
         this.rebuildSiteData();
       }
     }

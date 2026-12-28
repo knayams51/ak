@@ -148,26 +148,73 @@ let verifiedAssets = 0;
 for (const art of articles) {
   const docProv = art.provenance?.document_provenance;
   if (!docProv) continue;
-  for (const [label, assetUrl] of [
-    ['clipping_public_url', docProv.clipping_public_url],
-    ['pdf_public_url', docProv.pdf_public_url]
+  for (const [flagLabel, flagVal, label, assetUrl] of [
+    ['has_clipping_image', docProv.has_clipping_image, 'clipping_public_url', docProv.clipping_public_url],
+    ['has_pdf_scan', docProv.has_pdf_scan, 'pdf_public_url', docProv.pdf_public_url]
   ]) {
+    if (flagVal === true && !assetUrl) {
+      console.error(`[FAIL] ${flagLabel} is true but ${label} is missing for ${art.slug}`);
+      errors++;
+      continue;
+    }
     if (!assetUrl) continue;
     checkedAssets++;
-    const relPath = String(assetUrl).replace(/^\/+/, '');
+    const rawUrl = String(assetUrl);
+    if (/^[a-zA-Z][a-zA-Z0-9+.-]*:|^\/\//.test(rawUrl)) {
+      console.error(`[FAIL] External or non-local ${label} is not allowed under site/public/ for ${art.slug}: ${assetUrl}`);
+      errors++;
+      continue;
+    }
+    let decoded;
+    try {
+      decoded = decodeURIComponent(rawUrl.split(/[?#]/)[0]);
+    } catch {
+      console.error(`[FAIL] Malformed URL encoding in ${label} for ${art.slug}: ${assetUrl}`);
+      errors++;
+      continue;
+    }
+    if (decoded.includes('\0')) {
+      console.error(`[FAIL] Invalid null byte in ${label} for ${art.slug}: ${assetUrl}`);
+      errors++;
+      continue;
+    }
+    const relPath = decoded.replace(/^\/+/, '');
     const assetPath = path.resolve(resolvedPublicDir, relPath);
     if (!assetPath.startsWith(resolvedPublicDir + path.sep)) {
       console.error(`[FAIL] Invalid ${label} path outside site/public/ for ${art.slug}: ${assetUrl}`);
       errors++;
-    } else if (!fs.existsSync(assetPath)) {
+      continue;
+    }
+    if (!fs.existsSync(assetPath)) {
       console.error(`[FAIL] Missing ${label} asset for ${art.slug}: ${assetUrl}`);
       errors++;
-    } else if (fs.statSync(assetPath).size === 0) {
+      continue;
+    }
+    const stat = fs.statSync(assetPath);
+    if (!stat.isFile()) {
+      console.error(`[FAIL] ${label} does not point to a regular file for ${art.slug}: ${assetUrl}`);
+      errors++;
+      continue;
+    }
+    if (stat.size === 0) {
       console.error(`[FAIL] Empty (0-byte) ${label} asset for ${art.slug}: ${assetUrl}`);
       errors++;
-    } else {
-      verifiedAssets++;
+      continue;
     }
+    // Enforce exact segment casing so paths valid on Windows NTFS do not 404 on Linux/Cloudflare Pages
+    const segments = path.relative(resolvedPublicDir, assetPath).split(path.sep);
+    let curDir = resolvedPublicDir;
+    let caseOk = true;
+    for (const seg of segments) {
+      if (!fs.readdirSync(curDir).includes(seg)) {
+        console.error(`[FAIL] Case mismatch in ${label} for ${art.slug}: ${assetUrl} (segment "${seg}")`);
+        errors++;
+        caseOk = false;
+        break;
+      }
+      curDir = path.join(curDir, seg);
+    }
+    if (caseOk) verifiedAssets++;
   }
 }
 console.log(`[Validation] Verified ${verifiedAssets}/${checkedAssets} document provenance assets under site/public/.`);

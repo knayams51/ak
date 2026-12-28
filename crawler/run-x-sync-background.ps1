@@ -6,6 +6,7 @@ Set-Location -Path $ProjectDir
 
 try {
     [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+    $OutputEncoding = [System.Text.Encoding]::UTF8
 } catch {}
 
 $LogDir = Join-Path $ProjectDir "reports"
@@ -13,11 +14,31 @@ if (-not (Test-Path $LogDir)) {
     New-Item -ItemType Directory -Path $LogDir -Force | Out-Null
 }
 $LogFile = Join-Path $LogDir "local_x_sync.log"
+$Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+
+function Append-LogLine {
+    param([string]$Line)
+    try {
+        $fs = [System.IO.File]::Open($LogFile, [System.IO.FileMode]::Append, [System.IO.FileAccess]::Write, [System.IO.FileShare]::ReadWrite)
+        try {
+            $sw = New-Object System.IO.StreamWriter($fs, $Utf8NoBom)
+            try {
+                $sw.WriteLine($Line)
+            } finally {
+                $sw.Dispose()
+            }
+        } finally {
+            $fs.Dispose()
+        }
+    } catch {
+        # Never crash sync/skip exit paths if another process holds an exclusive lock on the log file
+    }
+}
 
 function Write-Log {
     param([string]$Message)
     $Entry = "[$((Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))] $Message"
-    Add-Content -Path $LogFile -Value $Entry -Encoding utf8
+    Append-LogLine $Entry
 }
 
 function Invoke-LoggedCommand {
@@ -28,14 +49,27 @@ function Invoke-LoggedCommand {
     try {
         & $Command 2>&1 | ForEach-Object {
             if ($_ -is [System.Management.Automation.ErrorRecord]) {
-                $_.Exception.Message
+                Append-LogLine $_.Exception.Message
             } else {
-                "$_"
+                Append-LogLine "$_"
             }
-        } | Out-File -Append -FilePath $LogFile -Encoding utf8
-        return $LASTEXITCODE
+        }
+        if ($null -eq $LASTEXITCODE) {
+            return 1
+        }
+        return [int]$LASTEXITCODE
+    } catch {
+        Append-LogLine $_.Exception.Message
+        return 1
     } finally {
         $ErrorActionPreference = $prevEAP
+    }
+}
+
+function Abort-RebaseIfActive {
+    if ((Test-Path (Join-Path $ProjectDir ".git\rebase-merge")) -or (Test-Path (Join-Path $ProjectDir ".git\rebase-apply"))) {
+        Write-Log "[WARN] Aborting interrupted git rebase to keep working tree clean."
+        [void](Invoke-LoggedCommand { & git rebase --abort })
     }
 }
 
@@ -80,6 +114,7 @@ try {
     Write-Log "Pulling latest changes from origin/main..."
     $pullExit = Invoke-LoggedCommand { & git pull --rebase origin main }
     if ($pullExit -ne 0) {
+        Abort-RebaseIfActive
         Write-Log "[ERROR] git pull --rebase origin main failed with exit code $pullExit. Aborting run to protect local state."
         exit $pullExit
     }
@@ -96,6 +131,10 @@ try {
 
     # 4. Check for newly ingested broadsheets
     $gitStatus = & git status --porcelain site/input/Periodic_Article_update/ site/public/documents/ site/src/data/ site/public/
+    if ($LASTEXITCODE -ne 0) {
+        Write-Log "[ERROR] git status failed with exit code $LASTEXITCODE."
+        exit $LASTEXITCODE
+    }
     if ($gitStatus) {
         Write-Log "[FOUND] New broadsheet dispatches detected! Validating before commit..."
         $valExit = Invoke-LoggedCommand { & node "$ProjectDir\site\scripts\validate-site.js" }
@@ -120,6 +159,7 @@ try {
         Write-Log "Pushing updates to GitHub origin/main..."
         $rebaseExit = Invoke-LoggedCommand { & git pull --rebase origin main }
         if ($rebaseExit -ne 0) {
+            Abort-RebaseIfActive
             Write-Log "[ERROR] git pull --rebase before push failed with exit code $rebaseExit."
             exit $rebaseExit
         }

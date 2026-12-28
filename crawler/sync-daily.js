@@ -86,12 +86,21 @@ class DailySyncEngine {
         const xEngine = new XSyncEngine({
           screenName: 'ArunkrHt',
           limit: this.options.xLimit,
-          forceRebuild: false
+          forceRebuild: false,
+          skipRebuild: true
         });
         const xStats = await xEngine.run();
         this.stats.xStats = xStats;
       } catch (err) {
         console.warn(`[Sync] ⚠️ Warning during X print sync: ${err.message}. Continuing...`);
+        this.stats.xStats = {
+          tweetsScanned: 0,
+          downloadFailures: 0,
+          challengeDetected: false,
+          hydrationFailed: false,
+          crawlError: err.message,
+          acceptedArticles: []
+        };
       }
     }
 
@@ -167,16 +176,17 @@ class DailySyncEngine {
             const href = $(el).attr('href');
             if (!href) return;
 
-            if (href.match(/-(\d+)\.html$/) && !href.includes('/photos/') && !href.includes('/videos/')) {
-              const fullUrl = href.startsWith('http') ? href : ((href.startsWith('hindustantimes.com') || href.startsWith('www.hindustantimes.com')) ? `https://www.${href.replace(/^www\./, '')}` : `https://www.hindustantimes.com${href.startsWith('/') ? '' : '/'}${href}`);
+            const hrefNoQuery = href.split(/[?#]/)[0];
+            if (hrefNoQuery.match(/-(\d+)\.html$/) && !hrefNoQuery.includes('/photos/') && !hrefNoQuery.includes('/videos/')) {
+              const fullUrl = hrefNoQuery.startsWith('http') ? hrefNoQuery : ((hrefNoQuery.startsWith('hindustantimes.com') || hrefNoQuery.startsWith('www.hindustantimes.com')) ? `https://www.${hrefNoQuery.replace(/^www\./, '')}` : `https://www.hindustantimes.com${hrefNoQuery.startsWith('/') ? '' : '/'}${hrefNoQuery}`);
               const normalized = fullUrl.toLowerCase().trim();
 
-              if (!existingIndex.has(normalized) && !candidateNormalized.has(normalized)) {
+              if (existingIndex.has(normalized)) {
+                this.stats.alreadyKnownCount++;
+              } else if (!candidateNormalized.has(normalized)) {
                 candidateUrls.add(fullUrl);
                 candidateNormalized.add(normalized);
                 foundCount++;
-              } else {
-                this.stats.alreadyKnownCount++;
               }
             }
           });
@@ -194,9 +204,9 @@ class DailySyncEngine {
     // 2. Section Feeds (Patna News, Education, India News) — scoped to each section's own path segment
     if (this.options.includeSections) {
       const sections = [
-        { url: config.seeds.section_patna, pathToken: '/patna-news/' },
-        { url: config.seeds.section_education, pathToken: '/education/' },
-        { url: config.seeds.section_india, pathToken: '/india-news/' }
+        { url: config.seeds.section_patna, pathPrefix: '/cities/patna-news/' },
+        { url: config.seeds.section_education, pathPrefix: '/education/' },
+        { url: config.seeds.section_india, pathPrefix: '/india-news/' }
       ].filter(s => Boolean(s.url));
       for (const section of sections) {
         const sectionUrl = section.url;
@@ -211,17 +221,25 @@ class DailySyncEngine {
               const href = $(el).attr('href');
               if (!href) return;
 
-              if (href.match(/-(\d+)\.html$/) && href.includes(section.pathToken)) {
-                const fullUrl = href.startsWith('http') ? href : ((href.startsWith('hindustantimes.com') || href.startsWith('www.hindustantimes.com')) ? `https://www.${href.replace(/^www\./, '')}` : `https://www.hindustantimes.com${href.startsWith('/') ? '' : '/'}${href}`);
-                const normalized = fullUrl.toLowerCase().trim();
+              const hrefNoQuery = href.split(/[?#]/)[0];
+              if (!hrefNoQuery.match(/-(\d+)\.html$/)) return;
 
-                if (!existingIndex.has(normalized) && !candidateNormalized.has(normalized)) {
-                  candidateUrls.add(fullUrl);
-                  candidateNormalized.add(normalized);
-                  foundCount++;
-                } else {
-                  this.stats.alreadyKnownCount++;
-                }
+              const fullUrl = hrefNoQuery.startsWith('http') ? hrefNoQuery : ((hrefNoQuery.startsWith('hindustantimes.com') || hrefNoQuery.startsWith('www.hindustantimes.com')) ? `https://www.${hrefNoQuery.replace(/^www\./, '')}` : `https://www.hindustantimes.com${hrefNoQuery.startsWith('/') ? '' : '/'}${hrefNoQuery}`);
+              let pathname = '';
+              try {
+                pathname = new URL(fullUrl).pathname.toLowerCase();
+              } catch {
+                return;
+              }
+              if (!pathname.startsWith(section.pathPrefix)) return;
+
+              const normalized = fullUrl.toLowerCase().trim();
+              if (existingIndex.has(normalized)) {
+                this.stats.alreadyKnownCount++;
+              } else if (!candidateNormalized.has(normalized)) {
+                candidateUrls.add(fullUrl);
+                candidateNormalized.add(normalized);
+                foundCount++;
               }
             });
 
@@ -389,13 +407,15 @@ class DailySyncEngine {
     const xStats = this.stats.xStats || null;
     const xStatus = !this.options.includeX
       ? 'Skipped'
-      : (xStats?.challengeDetected
-        ? 'FAILED (Anti-bot challenge)'
-        : (xStats?.hydrationFailed || xStats?.crawlError
-          ? `FAILED (${xStats.crawlError || 'Unhydrated profile'})`
-          : (xStats?.downloadFailures > 0
-            ? `PARTIAL/WARN (${xStats.downloadFailures} download failure(s))`
-            : `OK (${xStats?.tweetsScanned ?? 0} tweets scanned)`)));
+      : (!xStats
+        ? 'FAILED (X sync did not complete)'
+        : (xStats.challengeDetected
+          ? 'FAILED (Anti-bot challenge)'
+          : (xStats.hydrationFailed || xStats.crawlError
+            ? `FAILED (${xStats.crawlError || 'Unhydrated profile'})`
+            : (xStats.downloadFailures > 0
+              ? `PARTIAL/WARN (${xStats.downloadFailures} download failure(s))`
+              : `OK (${xStats.tweetsScanned ?? 0} tweets scanned)`))));
 
     const reportContent = `# Daily Sync & Living Archive QA Report
 
