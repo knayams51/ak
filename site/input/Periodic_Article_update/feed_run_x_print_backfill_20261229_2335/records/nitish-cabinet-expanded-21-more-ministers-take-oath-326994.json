@@ -1,0 +1,60 @@
+{
+  "id": "x_1768848411422326994",
+  "slug": "nitish-cabinet-expanded-21-more-ministers-take-oath-326994",
+  "title": "Nitish cabinet expanded, 21 more ministers take oath",
+  "summary": "Bihar Chief Minister Nitish Kumar expanded his cabinet with 21 new ministers—12 from the BJP and nine from the JD-U—taking total strength to 30.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-16T03:54:59.554Z",
+  "modified_at": "2024-03-16T03:54:59.554Z",
+  "word_count": 460,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1768848411422326994",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1768848411422326994",
+      "original_article_id": "x_1768848411422326994",
+      "published_at": "2024-03-16T03:54:59.554Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1768848411422326994",
+      "tweet_commentary": "Nitish Cabinet Minister expansion finally done",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-cabinet-expanded-21-more-ministers-take-oath-326994.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-cabinet-expanded-21-more-ministers-take-oath-326994.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d7f4d28b34bf071cefdd37312db9ca44448952225d68959a4491a0c351e09a02",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

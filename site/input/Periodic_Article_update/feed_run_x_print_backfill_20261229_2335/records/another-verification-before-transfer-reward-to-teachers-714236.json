@@ -1,0 +1,59 @@
+{
+  "id": "x_1812689809619714236",
+  "slug": "another-verification-before-transfer-reward-to-teachers-714236",
+  "title": "Another verification before transfer reward to teachers",
+  "summary": "Bihar’s education department planned counselling and document verification for over three lakh BPSC and competency-test teachers before carrying out transfers and postings.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-15T03:25:03.418Z",
+  "modified_at": "2024-07-15T03:25:03.418Z",
+  "word_count": 866,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1812689809619714236",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1812689809619714236",
+      "original_article_id": "x_1812689809619714236",
+      "published_at": "2024-07-15T03:25:03.418Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1812689809619714236",
+      "tweet_commentary": "Bihar education department grapples with its vexed issues as it strives to improve quality in schools",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/another-verification-before-transfer-reward-to-teachers-714236.jpg",
+      "clipping_asset_path": "documents/clippings/another-verification-before-transfer-reward-to-teachers-714236.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5530c1b826c1a4c6d43d9bc2e3e21817e3e73d708ea45daa2a3c708c632ea7dc",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

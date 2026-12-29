@@ -1,0 +1,59 @@
+{
+  "id": "x_1769563026645258604",
+  "slug": "lack-of-credible-evidence-bpsc-refuses-to-cancel-tre-258604",
+  "title": "Lack of credible evidence: BPSC refuses to cancel TRE",
+  "summary": "What can be asserted without evidence can also be dismissed without evidence. - Christopher Hitchens",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-18T03:14:37.100Z",
+  "modified_at": "2024-03-18T03:14:37.100Z",
+  "word_count": 425,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1769563026645258604",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1769563026645258604",
+      "original_article_id": "x_1769563026645258604",
+      "published_at": "2024-03-18T03:14:37.100Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1769563026645258604",
+      "tweet_commentary": "What can be asserted without evidence can also be dismissed without evidence.\n- Christopher Hitchens",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/lack-of-credible-evidence-bpsc-refuses-to-cancel-tre-258604.jpg",
+      "clipping_asset_path": "documents/clippings/lack-of-credible-evidence-bpsc-refuses-to-cancel-tre-258604.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7ec0c69ebcfbdde337cba14af64817f1a43213d12f44b1a98c8a1a14c6b93467",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

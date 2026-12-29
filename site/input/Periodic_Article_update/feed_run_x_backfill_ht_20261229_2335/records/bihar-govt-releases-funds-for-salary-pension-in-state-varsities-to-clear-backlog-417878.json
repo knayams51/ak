@@ -1,0 +1,62 @@
+{
+  "id": "101718861417878",
+  "slug": "bihar-govt-releases-funds-for-salary-pension-in-state-varsities-to-clear-backlog-417878",
+  "title": "Bihar govt releases funds for salary, pension in state varsities to clear backlog",
+  "summary": "The government released ₹308.18 crore grant-in-aid for the state universities and constituent colleges, minority and aided institutions for salary and pension to teachers and employees",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-20T05:30:17.000Z",
+  "modified_at": "2024-06-20T05:30:17.000Z",
+  "word_count": 184,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-releases-funds-for-salary-pension-in-state-varsities-to-clear-backlog-101718861417878.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-releases-funds-for-salary-pension-in-state-varsities-to-clear-backlog-101718861417878.html",
+      "original_article_id": "101718861417878",
+      "published_at": "2024-06-20T05:30:17.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1803684438934692099",
+      "tweet_commentary": "Bihar govt releases funds for salary, pension in state varsities to clear backlog\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-govt-releases-funds-for-salary-pension-in-state-varsities-to-clear-backlog-101718861417878.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "047097d6092d46f0c507c09f1a94ac00bb7254814177269a8bb52f47632d6906",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

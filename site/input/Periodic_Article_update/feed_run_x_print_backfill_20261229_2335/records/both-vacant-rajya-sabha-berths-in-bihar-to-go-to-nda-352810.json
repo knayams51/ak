@@ -1,0 +1,60 @@
+{
+  "id": "x_1821374859697352810",
+  "slug": "both-vacant-rajya-sabha-berths-in-bihar-to-go-to-nda-352810",
+  "title": "Both vacant Rajya Sabha berths in Bihar to go to NDA",
+  "summary": "RS polls on 2 seats in Bihar: NDA to benefit, Kushwaha to go on one, 2nd to be decided soon",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-08T02:36:20.717Z",
+  "modified_at": "2024-08-08T02:36:20.717Z",
+  "word_count": 349,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1821374859697352810",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1821374859697352810",
+      "original_article_id": "x_1821374859697352810",
+      "published_at": "2024-08-08T02:36:20.717Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1821374859697352810",
+      "tweet_commentary": "RS polls on 2 seats in Bihar: NDA to benefit, Kushwaha to go on one, 2nd to be decided soon",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/both-vacant-rajya-sabha-berths-in-bihar-to-go-to-nda-352810.jpg",
+      "clipping_asset_path": "documents/clippings/both-vacant-rajya-sabha-berths-in-bihar-to-go-to-nda-352810.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b0d22e8225f274276b03521d83a883784001ea054656be5d2b25b59d9ad2507a",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

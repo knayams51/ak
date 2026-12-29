@@ -1,0 +1,60 @@
+{
+  "id": "x_1809063403161596367",
+  "slug": "pil-filed-in-sc-for-structural-audit-of-bridges-in-bihar-596367",
+  "title": "PIL filed in SC for structural audit of bridges in Bihar",
+  "summary": "A public interest litigation filed in the Supreme Court sought a structural audit of all existing and under-construction bridges in Bihar amid a spate of collapses.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-05T03:15:00.743Z",
+  "modified_at": "2024-07-05T03:15:00.743Z",
+  "word_count": 537,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "public-works-infrastructure",
+    "slug": "public-works-infrastructure",
+    "title": "Public Works & Infrastructure"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1809063403161596367",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1809063403161596367",
+      "original_article_id": "x_1809063403161596367",
+      "published_at": "2024-07-05T03:15:00.743Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1809063403161596367",
+      "tweet_commentary": "Bridge collapse: Last yr matter landed in HC, this year the disconcerting streak has landed in SC. Petitioner seeks structural audit",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pil-filed-in-sc-for-structural-audit-of-bridges-in-bihar-596367.jpg",
+      "clipping_asset_path": "documents/clippings/pil-filed-in-sc-for-structural-audit-of-bridges-in-bihar-596367.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f095ace968e16d578e91489430281f472860a18f924d142462452f47f2bc7ef5",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

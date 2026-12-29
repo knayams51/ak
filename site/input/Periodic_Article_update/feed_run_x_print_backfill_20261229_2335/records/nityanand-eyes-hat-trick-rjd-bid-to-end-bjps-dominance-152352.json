@@ -1,0 +1,60 @@
+{
+  "id": "x_1788747636159152352",
+  "slug": "nityanand-eyes-hat-trick-rjd-bid-to-end-bjps-dominance-152352",
+  "title": "Nityanand eyes hat-trick, RJD bid to end BJP’s dominance",
+  "summary": "Ujiarpur: BJP’s Nityanand Rai eyes hat-trick, RJD’s Alok Mehta tries to be third-time lucky",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-05-10T01:47:24.441Z",
+  "modified_at": "2024-05-10T01:47:24.441Z",
+  "word_count": 834,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1788747636159152352",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1788747636159152352",
+      "original_article_id": "x_1788747636159152352",
+      "published_at": "2024-05-10T01:47:24.441Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1788747636159152352",
+      "tweet_commentary": "Ujiarpur: BJP’s Nityanand Rai eyes hat-trick, RJD’s Alok Mehta tries to be third-time lucky",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nityanand-eyes-hat-trick-rjd-bid-to-end-bjps-dominance-152352.jpg",
+      "clipping_asset_path": "documents/clippings/nityanand-eyes-hat-trick-rjd-bid-to-end-bjps-dominance-152352.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fd601d71ce3271fb529289b4d0f724661dfeea579dd1ee027f003cc12a91af11",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

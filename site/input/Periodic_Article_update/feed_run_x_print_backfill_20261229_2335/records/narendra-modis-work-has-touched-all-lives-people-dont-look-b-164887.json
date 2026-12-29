@@ -1,0 +1,60 @@
+{
+  "id": "x_1787286401186164887",
+  "slug": "narendra-modis-work-has-touched-all-lives-people-dont-look-b-164887",
+  "title": "‘Narendra Modi’s work has touched all lives, people don’t look beyond’",
+  "summary": "Union Minister Nityanand Kumar exudes confidence as he strives for third term, says people don’t look beyond Narendra Modi and Opposition has no face",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-05-06T01:00:58.875Z",
+  "modified_at": "2024-05-06T01:00:58.875Z",
+  "word_count": 524,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1787286401186164887",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1787286401186164887",
+      "original_article_id": "x_1787286401186164887",
+      "published_at": "2024-05-06T01:00:58.875Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1787286401186164887",
+      "tweet_commentary": "Union Minister Nityanand Kumar exudes confidence as he strives for third term, says people don’t look beyond Narendra Modi and Opposition has no face",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/narendra-modis-work-has-touched-all-lives-people-dont-look-b-164887.jpg",
+      "clipping_asset_path": "documents/clippings/narendra-modis-work-has-touched-all-lives-people-dont-look-b-164887.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "54cf5e69c2f58f490cf2c5a5735bcff3c5990fae3fb563045a0ec9e1d11a5484",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101709297651816",
+  "slug": "wanton-interference-raj-bhavan-stings-bihar-education-dept-over-letter-to-v-cs-651816",
+  "title": "'Wanton interference': Raj Bhavan stings Bihar education dept over letter to V-Cs",
+  "summary": "The Raj Bhavan's letter was sent hours after the Bihar education department sent a letter to vice chancellors that threatened action for skipping a meeting",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2024-03-01T12:54:11.000Z",
+  "modified_at": "2024-03-01T12:54:11.000Z",
+  "word_count": 446,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/wanton-interference-raj-bhavan-stings-bihar-education-dept-over-letter-to-vcs-101709297651816.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/wanton-interference-raj-bhavan-stings-bihar-education-dept-over-letter-to-vcs-101709297651816.html",
+      "original_article_id": "101709297651816",
+      "published_at": "2024-03-01T12:54:11.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1763550987090886977",
+      "tweet_commentary": "‘Wanton interference’: Raj Bhavan stings Bihar education dept over letter to V-Cs\nhindustantimes.com/india-news/wan…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/wan…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/wanton-interference-raj-bhavan-stings-bihar-education-dept-over-letter-to-vcs-101709297651816.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "74add3fcc3b38aea2d53bbf20053714121bb57f3a3ad52fcfc38fed4e1ff8ea9",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

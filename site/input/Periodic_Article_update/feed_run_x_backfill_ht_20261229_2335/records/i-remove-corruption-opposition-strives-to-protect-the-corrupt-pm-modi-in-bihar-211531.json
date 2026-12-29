@@ -1,0 +1,63 @@
+{
+  "id": "101712484211531",
+  "slug": "i-remove-corruption-opposition-strives-to-protect-the-corrupt-pm-modi-in-bihar-211531",
+  "title": "'I remove corruption, Opposition strives to protect the corrupt': PM Modi in Bihar",
+  "summary": "Prime Minister Narendra Modi also claimed that the Congress's Lok Sabha poll manifesto has an imprint of the Muslim League and said it is nothing more than an appeasement draft",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-04-07T10:03:31.000Z",
+  "modified_at": "2024-04-07T10:03:31.000Z",
+  "word_count": 995,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/i-remove-corruption-opposition-strives-to-protect-the-corrupt-pm-modi-in-bihar-101712484211531.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/i-remove-corruption-opposition-strives-to-protect-the-corrupt-pm-modi-in-bihar-101712484211531.html",
+      "original_article_id": "101712484211531",
+      "published_at": "2024-04-07T10:03:31.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1776920749787525205",
+      "tweet_commentary": "‘I remove corruption, Opposition strives to protect the corrupt’: PM Modi in Bihar\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/i-remove-corruption-opposition-strives-to-protect-the-corrupt-pm-modi-in-bihar-101712484211531.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "19b939658bca1b32f428aa9bb108b232c3fdadb1cc98c187eb1bbb764b0671a2",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

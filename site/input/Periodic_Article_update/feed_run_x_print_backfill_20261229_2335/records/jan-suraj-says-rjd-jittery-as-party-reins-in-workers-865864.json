@@ -1,0 +1,60 @@
+{
+  "id": "x_1810359662895865864",
+  "slug": "jan-suraj-says-rjd-jittery-as-party-reins-in-workers-865864",
+  "title": "Jan Suraj says RJD jittery as party reins in workers",
+  "summary": "RJD calls Jan Suraj B-team of BJP, BJP says RJD having a pact with Jan Suraj. Jan Suraj says it will offer a new alternative. But what Bihar says will matter in the end. Still, the buzz is there.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-08T17:05:53.147Z",
+  "modified_at": "2024-07-08T17:05:53.147Z",
+  "word_count": 554,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1810359662895865864",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1810359662895865864",
+      "original_article_id": "x_1810359662895865864",
+      "published_at": "2024-07-08T17:05:53.147Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1810359662895865864",
+      "tweet_commentary": "RJD calls Jan Suraj B-team of BJP, BJP says RJD having a pact with Jan Suraj. Jan Suraj says it will offer a new alternative. But what Bihar says will matter in the end. Still, the buzz is there.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jan-suraj-says-rjd-jittery-as-party-reins-in-workers-865864.jpg",
+      "clipping_asset_path": "documents/clippings/jan-suraj-says-rjd-jittery-as-party-reins-in-workers-865864.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fab54bc72c243fc9a3f0c61a8327ca51a2b7bca71c14b45ed673ac0d6ed45c32",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

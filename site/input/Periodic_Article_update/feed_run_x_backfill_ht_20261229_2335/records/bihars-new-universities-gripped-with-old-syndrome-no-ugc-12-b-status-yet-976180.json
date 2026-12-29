@@ -1,0 +1,60 @@
+{
+  "id": "101723427976180",
+  "slug": "bihars-new-universities-gripped-with-old-syndrome-no-ugc-12-b-status-yet-976180",
+  "title": "Bihar's new universities gripped with old syndrome: No UGC 12-B status yet",
+  "summary": "3 new state universities in Bihar has got recognition under Section 12-B of the UGC after 6 years of formation. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-12T02:03:33.000Z",
+  "modified_at": "2024-08-12T02:03:33.000Z",
+  "word_count": 790,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/bihars-new-universities-gripped-with-old-syndrome-no-ugc-12-b-status-yet-101723427976180.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/bihars-new-universities-gripped-with-old-syndrome-no-ugc-12-b-status-yet-101723427976180.html",
+      "original_article_id": "101723427976180",
+      "published_at": "2024-08-12T02:03:33.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1822841023833182394",
+      "tweet_commentary": "Bihar’s new universities gripped with old syndrome: No UGC 12-B status yet\nhindustantimes.com/education/news…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/bihars-new-universities-gripped-with-old-syndrome-no-ugc-12-b-status-yet-101723427976180.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e0063d47a91cc81381adabf10d8e3d0eb5a6f59626a139b1daafe0d60f257fd6",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

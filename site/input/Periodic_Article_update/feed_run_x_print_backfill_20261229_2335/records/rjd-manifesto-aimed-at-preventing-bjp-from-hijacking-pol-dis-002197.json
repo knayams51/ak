@@ -1,0 +1,63 @@
+{
+  "id": "x_1779730043474002197",
+  "slug": "rjd-manifesto-aimed-at-preventing-bjp-from-hijacking-pol-dis-002197",
+  "title": "‘RJD manifesto aimed at preventing BJP from hijacking pol discourse’",
+  "summary": "RJD manifesto aimed at preventing BJP from hijacking political discourse: Experts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-04-15T04:34:42.806Z",
+  "modified_at": "2024-04-15T04:34:42.806Z",
+  "word_count": 569,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1779730043474002197",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1779730043474002197",
+      "original_article_id": "x_1779730043474002197",
+      "published_at": "2024-04-15T04:34:42.806Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1779730043474002197",
+      "tweet_commentary": "RJD manifesto aimed at preventing BJP from hijacking political discourse: Experts",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/rjd-manifesto-aimed-at-preventing-bjp-from-hijacking-pol-dis-002197.jpg",
+      "clipping_asset_path": "documents/clippings/rjd-manifesto-aimed-at-preventing-bjp-from-hijacking-pol-dis-002197.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "113d723cb32484db3e8b0ace517c43c0139ff5ddde321385a92eeabb997f8364",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

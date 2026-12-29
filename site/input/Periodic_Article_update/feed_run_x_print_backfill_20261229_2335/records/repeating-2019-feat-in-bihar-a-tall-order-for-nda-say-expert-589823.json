@@ -1,0 +1,64 @@
+{
+  "id": "x_1778844783567589823",
+  "slug": "repeating-2019-feat-in-bihar-a-tall-order-for-nda-say-expert-589823",
+  "title": "Repeating 2019 feat in Bihar a tall order for NDA, say experts",
+  "summary": "Repeating 2019 Bihar feat not so easy for the NDA as it aims 400+",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-04-12T17:57:00.397Z",
+  "modified_at": "2024-04-12T17:57:00.397Z",
+  "word_count": 953,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1778844783567589823",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1778844783567589823",
+      "original_article_id": "x_1778844783567589823",
+      "published_at": "2024-04-12T17:57:00.397Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1778844783567589823",
+      "tweet_commentary": "Repeating 2019 Bihar feat not so easy for the NDA as it aims 400+",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/repeating-2019-feat-in-bihar-a-tall-order-for-nda-say-expert-589823.jpg",
+      "clipping_asset_path": "documents/clippings/repeating-2019-feat-in-bihar-a-tall-order-for-nda-say-expert-589823.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "be3c1b70f91e79e946693bd4c74b2eac2e8d106dae375362112129b0c2f4cdb7",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

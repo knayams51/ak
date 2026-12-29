@@ -1,0 +1,59 @@
+{
+  "id": "x_1775370936151404929",
+  "slug": "teachers-in-old-cadre-get-job-assurance-from-hc-404929",
+  "title": "Teachers in old cadre get job assurance from HC",
+  "summary": "The Patna High Court struck down the termination clause for old-cadre local body teachers who did not clear a competency test, while keeping the test framework intact.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-04-03T03:53:10.632Z",
+  "modified_at": "2024-04-03T03:53:10.632Z",
+  "word_count": 635,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1775370936151404929",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1775370936151404929",
+      "original_article_id": "x_1775370936151404929",
+      "published_at": "2024-04-03T03:53:10.632Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1775370936151404929",
+      "tweet_commentary": "Old teachers get relief from HC, Govt says termination was never intended",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/teachers-in-old-cadre-get-job-assurance-from-hc-404929.jpg",
+      "clipping_asset_path": "documents/clippings/teachers-in-old-cadre-get-job-assurance-from-hc-404929.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "573d159cea4fee3edf80ef31a0dc74065fee928e6782353209a574646988dd64",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

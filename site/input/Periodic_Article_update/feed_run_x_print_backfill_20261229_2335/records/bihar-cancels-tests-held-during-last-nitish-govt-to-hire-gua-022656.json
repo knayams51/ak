@@ -1,0 +1,61 @@
+{
+  "id": "x_1765248429700022656",
+  "slug": "bihar-cancels-tests-held-during-last-nitish-govt-to-hire-gua-022656",
+  "title": "Bihar cancels tests held during last Nitish govt to hire guards for assembly",
+  "summary": "The Bihar government cancelled preliminary and physical tests conducted for 69 security guard vacancies in the legislative assembly during the previous Grand Alliance regime.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-06T05:29:57.027Z",
+  "modified_at": "2024-03-06T05:29:57.027Z",
+  "word_count": 310,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1765248429700022656",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1765248429700022656",
+      "original_article_id": "x_1765248429700022656",
+      "published_at": "2024-03-06T05:29:57.027Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1765248429700022656",
+      "tweet_commentary": "Previous Nitish govt decision reviewed and cancelled by the new Nitish govt epaper.hindustantimes.com/Home/ShareArti…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-cancels-tests-held-during-last-nitish-govt-to-hire-gua-022656.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-cancels-tests-held-during-last-nitish-govt-to-hire-gua-022656.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d049ca2a7f4239382ebb235c6078fe6dd7015b657342478b9be0f83596b524e8",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

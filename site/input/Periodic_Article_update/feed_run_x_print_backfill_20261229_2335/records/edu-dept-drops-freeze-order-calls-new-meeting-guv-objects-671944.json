@@ -1,0 +1,61 @@
+{
+  "id": "x_1765574314596671944",
+  "slug": "edu-dept-drops-freeze-order-calls-new-meeting-guv-objects-671944",
+  "title": "Edu dept drops freeze order, calls new meeting; Guv objects",
+  "summary": "Bihar’s education department withdrew its February 28 order freezing university bank accounts and called a fresh meeting, even as Raj Bhawan told VCs not to leave headquarters without permission.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-07T03:04:54.041Z",
+  "modified_at": "2024-03-07T03:04:54.041Z",
+  "word_count": 389,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1765574314596671944",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1765574314596671944",
+      "original_article_id": "x_1765574314596671944",
+      "published_at": "2024-03-07T03:04:54.041Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1765574314596671944",
+      "tweet_commentary": "Test of nerves & muscle: Bihar Raj Bhawan lays down contours as Education Deptt again calls meeting of VCs",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/edu-dept-drops-freeze-order-calls-new-meeting-guv-objects-671944.jpg",
+      "clipping_asset_path": "documents/clippings/edu-dept-drops-freeze-order-calls-new-meeting-guv-objects-671944.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "457a2dca989d2f3543968bbd7b83f7f56a0363843a2ad3355455751db108a50d",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

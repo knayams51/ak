@@ -1,0 +1,60 @@
+{
+  "id": "x_1808333993039089722",
+  "slug": "patna-university-gets-a-new-vc-089722",
+  "title": "Patna University gets a new VC",
+  "summary": "Patna University gets new VC, Edu Dept gets tough with delay in timely compliance of court orders",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-03T02:56:35.818Z",
+  "modified_at": "2024-07-03T02:56:35.818Z",
+  "word_count": 421,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1808333993039089722",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1808333993039089722",
+      "original_article_id": "x_1808333993039089722",
+      "published_at": "2024-07-03T02:56:35.818Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1808333993039089722",
+      "tweet_commentary": "Patna University gets new VC, Edu Dept gets tough with delay in timely compliance of court orders",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-university-gets-a-new-vc-089722.jpg",
+      "clipping_asset_path": "documents/clippings/patna-university-gets-a-new-vc-089722.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fd70b4fa0a4b62b769fab38499d558a036427bf5784c72ff124b904f4ccfb46a",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "x_1820288465273262211",
+  "slug": "saryu-rai-bihar-rjd-leaders-in-jd-u-fold-262211",
+  "title": "Saryu Rai, Bihar RJD leaders in JD-U fold",
+  "summary": "Political churn that has a lot more to it than meets the eye!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-05T02:39:24.102Z",
+  "modified_at": "2024-08-05T02:39:24.102Z",
+  "word_count": 602,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1820288465273262211",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1820288465273262211",
+      "original_article_id": "x_1820288465273262211",
+      "published_at": "2024-08-05T02:39:24.102Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1820288465273262211",
+      "tweet_commentary": "Political churn that has a  lot more to it than meets the eye!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/saryu-rai-bihar-rjd-leaders-in-jd-u-fold-262211.jpg",
+      "clipping_asset_path": "documents/clippings/saryu-rai-bihar-rjd-leaders-in-jd-u-fold-262211.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "12ff1c062a081dc66dada1d9d976361ae7f481d8ea63fcd676f7807834ccc8f0",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

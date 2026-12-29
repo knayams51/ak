@@ -1,0 +1,61 @@
+{
+  "id": "x_1805078890886709670",
+  "slug": "bihar-to-extend-free-textbook-scheme-to-secondary-students-709670",
+  "title": "Bihar to extend free textbook scheme to secondary students",
+  "summary": "Bihar education minister Sunil Kumar said the state government was considering extending free textbooks from Classes 1-8 to Classes 9-12 across 75,000 schools.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-24T03:21:58.988Z",
+  "modified_at": "2024-06-24T03:21:58.988Z",
+  "word_count": 570,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1805078890886709670",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1805078890886709670",
+      "original_article_id": "x_1805078890886709670",
+      "published_at": "2024-06-24T03:21:58.988Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1805078890886709670",
+      "tweet_commentary": "Bihar to extend free textbooks to class 9-12, teacher suspended for refusing to engage classes",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-to-extend-free-textbook-scheme-to-secondary-students-709670.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-to-extend-free-textbook-scheme-to-secondary-students-709670.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "99766efffec2e7dbf3c662830f8f694bf190743a7c32e201e85d8f9b05eaaa1e",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

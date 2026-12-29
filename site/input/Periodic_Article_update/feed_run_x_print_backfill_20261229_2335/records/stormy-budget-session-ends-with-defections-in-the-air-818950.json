@@ -1,0 +1,63 @@
+{
+  "id": "x_1763748256989818950",
+  "slug": "stormy-budget-session-ends-with-defections-in-the-air-818950",
+  "title": "Stormy budget session ends with ‘defections in the air’",
+  "summary": "The Bihar legislature’s budget session ended amid political crossovers, trust-vote drama, debates over school timings, and 12 bills passed.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-02T02:08:47.981Z",
+  "modified_at": "2024-03-02T02:08:47.981Z",
+  "word_count": 635,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1763748256989818950",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1763748256989818950",
+      "original_article_id": "x_1763748256989818950",
+      "published_at": "2024-03-02T02:08:47.981Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1763748256989818950",
+      "tweet_commentary": "Bihar Budget session ends with crossovers, bureaucrats hogging limelight",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/stormy-budget-session-ends-with-defections-in-the-air-818950.jpg",
+      "clipping_asset_path": "documents/clippings/stormy-budget-session-ends-with-defections-in-the-air-818950.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8adf227032c6c5df79dc8e0f8dc78c2379af0f68bf424324f7e8568bc6f7ae29",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

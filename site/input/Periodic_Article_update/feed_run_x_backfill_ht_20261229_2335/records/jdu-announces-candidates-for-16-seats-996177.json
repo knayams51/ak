@@ -1,0 +1,62 @@
+{
+  "id": "101711309996177",
+  "slug": "jdu-announces-candidates-for-16-seats-996177",
+  "title": "JD(U) announces candidates for 16 seats",
+  "summary": "General elections in Bihar will be held in all seven phases from 19 April to 1 June to elect 40 members of the 18th Lok Sabha",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-24T19:53:15.000Z",
+  "modified_at": "2024-03-25T01:32:19.000Z",
+  "word_count": 514,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/jdu-announces-candidates-for-16-seats-101711309996177.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/jdu-announces-candidates-for-16-seats-101711309996177.html",
+      "original_article_id": "101711309996177",
+      "published_at": "2024-03-24T19:53:15.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1772130685030957355",
+      "tweet_commentary": "JD(U) announces candidates for 16 seats\nhindustantimes.com/india-news/jdu…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/jdu…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jdu-announces-candidates-for-16-seats-101711309996177.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "db7252f43dcb7d4b37abcfa3b7da4b5ac84bec48080f8a2472de4b753b59b53a",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1829703071737528390",
+  "slug": "inspect-your-colleges-chancellor-tells-vcs-528390",
+  "title": "Inspect your colleges, Chancellor tells VCs",
+  "summary": "Inspect your colleges, Chancellor tells VCs",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-31T02:09:41.198Z",
+  "modified_at": "2024-08-31T02:09:41.198Z",
+  "word_count": 534,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1829703071737528390",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1829703071737528390",
+      "original_article_id": "x_1829703071737528390",
+      "published_at": "2024-08-31T02:09:41.198Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1829703071737528390",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/inspect-your-colleges-chancellor-tells-vcs-528390.jpg",
+      "clipping_asset_path": "documents/clippings/inspect-your-colleges-chancellor-tells-vcs-528390.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5114025a9223b43305418703ae88f8051e6db6254d442f062166512a7bd92b1a",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

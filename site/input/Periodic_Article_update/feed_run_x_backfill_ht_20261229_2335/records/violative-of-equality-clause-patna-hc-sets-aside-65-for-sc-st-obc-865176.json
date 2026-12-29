@@ -1,0 +1,60 @@
+{
+  "id": "101718871865176",
+  "slug": "violative-of-equality-clause-patna-hc-sets-aside-65-for-sc-st-obc-865176",
+  "title": "'Violative of equality clause': Patna HC sets aside 65% for SC, ST & OBC",
+  "summary": "Under the new provision, based on the findings of the landmark caste-based survey in the state, the quota for SC goes up to 20%, while that of ST to 2%, EBC to 25% and OBC to 18% to take the total reservation to 65%",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-20T08:24:24.000Z",
+  "modified_at": "2024-06-20T11:14:29.000Z",
+  "word_count": 810,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/patna-hc-strikes-down-bihar-govt-s-move-raising-reservation-to-65-101718871865176.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/patna-hc-strikes-down-bihar-govt-s-move-raising-reservation-to-65-101718871865176.html",
+      "original_article_id": "101718871865176",
+      "published_at": "2024-06-20T08:24:24.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1803707361896595856",
+      "tweet_commentary": "Patna HC strikes down Bihar govt’s move raising reservation to 65%\nhindustantimes.com/india-news/pat…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/pat…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/patna-hc-strikes-down-bihar-govt-s-move-raising-reservation-to-65-101718871865176.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "02dc0521c372a4c9567c74412a31c8ebb06b980955bc535bd792802f5b2f79d2",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

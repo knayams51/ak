@@ -1,0 +1,63 @@
+{
+  "id": "101717528652636",
+  "slug": "for-modi-30-ball-in-kingmakers-court-652636",
+  "title": "For Modi 3.0, ball in kingmakers' court",
+  "summary": "Despite being NDA allies, and party leaders insisting that they would stand by the BJP, experts say that Naidu and Kumar hold all the cards",
+  "byline": "Arun Kumar, Srinivasa Rao Apparasu",
+  "dateline": "Patna",
+  "published_at": "2024-06-04T19:17:32.000Z",
+  "modified_at": "2024-06-05T01:24:04.000Z",
+  "word_count": 878,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/for-modi-3-0-ball-in-kingmakers-court-101717528652636.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/for-modi-3-0-ball-in-kingmakers-court-101717528652636.html",
+      "original_article_id": "101717528652636",
+      "published_at": "2024-06-04T19:17:32.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1798247687848173797",
+      "tweet_commentary": "For Modi 3.0, ball in kingmakers’ court\nhindustantimes.com/india-news/for…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/for…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/for-modi-3-0-ball-in-kingmakers-court-101717528652636.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c33671345bc25832c942472587faa74aab6248207889f132b9238dd42ec94c0f",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

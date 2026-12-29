@@ -1,0 +1,59 @@
+{
+  "id": "x_1805437260042846457",
+  "slug": "raj-bhawan-appoints-registrars-in-7-universities-846457",
+  "title": "Raj Bhawan appoints registrars in 7 universities",
+  "summary": "The Chancellor Secretariat appointed registrars in seven Bihar state universities, while noting VC vacancies and stuck appointments at several others.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-25T03:06:00.853Z",
+  "modified_at": "2024-06-25T03:06:00.853Z",
+  "word_count": 221,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1805437260042846457",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1805437260042846457",
+      "original_article_id": "x_1805437260042846457",
+      "published_at": "2024-06-25T03:06:00.853Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1805437260042846457",
+      "tweet_commentary": "A wise man adapts to circumstances as water shapes according to the vessel.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/raj-bhawan-appoints-registrars-in-7-universities-846457.jpg",
+      "clipping_asset_path": "documents/clippings/raj-bhawan-appoints-registrars-in-7-universities-846457.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "779371b7527029114151df60117bcbc21517fb39818dce5f4048a92bf0a37b46",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

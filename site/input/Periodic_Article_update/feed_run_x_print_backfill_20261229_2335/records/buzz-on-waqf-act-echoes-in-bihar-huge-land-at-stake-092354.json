@@ -1,0 +1,61 @@
+{
+  "id": "x_1820655784231092354",
+  "slug": "buzz-on-waqf-act-echoes-in-bihar-huge-land-at-stake-092354",
+  "title": "Buzz on Waqf Act echoes in Bihar, huge land at stake",
+  "summary": "Waqf Act: Amendment move creates buzz in Bihar, as huge land at stake",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-06T02:58:59.766Z",
+  "modified_at": "2024-08-06T02:58:59.766Z",
+  "word_count": 669,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1820655784231092354",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1820655784231092354",
+      "original_article_id": "x_1820655784231092354",
+      "published_at": "2024-08-06T02:58:59.766Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1820655784231092354",
+      "tweet_commentary": "Waqf Act: Amendment move creates buzz in Bihar, as huge land at stake",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/buzz-on-waqf-act-echoes-in-bihar-huge-land-at-stake-092354.jpg",
+      "clipping_asset_path": "documents/clippings/buzz-on-waqf-act-echoes-in-bihar-huge-land-at-stake-092354.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a971429fd9489cfd3f93bd7d25003a764de47a651b0adf0931499e5b7cd2c01d",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

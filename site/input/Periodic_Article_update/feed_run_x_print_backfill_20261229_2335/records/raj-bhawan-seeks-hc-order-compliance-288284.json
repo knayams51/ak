@@ -1,0 +1,59 @@
+{
+  "id": "x_1791011296076288284",
+  "slug": "raj-bhawan-seeks-hc-order-compliance-288284",
+  "title": "Raj Bhawan seeks HC order compliance",
+  "summary": "Raj Bhawan asked Bihar state universities to submit compliance status on the Patna High Court order regarding removal of the account freeze and payment of dues.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-05-16T07:42:23.022Z",
+  "modified_at": "2024-05-16T07:42:23.022Z",
+  "word_count": 310,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "administrative-accountability-orders",
+    "slug": "administrative-accountability-orders",
+    "title": "Administrative Accountability Orders"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1791011296076288284",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1791011296076288284",
+      "original_article_id": "x_1791011296076288284",
+      "published_at": "2024-05-16T07:42:23.022Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1791011296076288284",
+      "tweet_commentary": "Bihar’s first: Retired and aged await pension for months, working for salary, as state universities ‘orphaned’",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/raj-bhawan-seeks-hc-order-compliance-288284.jpg",
+      "clipping_asset_path": "documents/clippings/raj-bhawan-seeks-hc-order-compliance-288284.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "86950c78d28c68f2d365963553cd672a49a252d9e049133dc476639a0ee2ec82",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

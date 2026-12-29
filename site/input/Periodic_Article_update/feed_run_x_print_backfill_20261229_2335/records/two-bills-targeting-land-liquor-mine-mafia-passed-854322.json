@@ -1,0 +1,59 @@
+{
+  "id": "x_1763377303847854322",
+  "slug": "two-bills-targeting-land-liquor-mine-mafia-passed-854322",
+  "title": "Two bills targeting ‘land, liquor, mine mafia’ passed",
+  "summary": "Bihar Assembly passes 10 bills, two for crime control and taking on land, liquor & mining mafia",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-01T01:34:45.860Z",
+  "modified_at": "2024-03-01T01:34:45.860Z",
+  "word_count": 486,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1763377303847854322",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1763377303847854322",
+      "original_article_id": "x_1763377303847854322",
+      "published_at": "2024-03-01T01:34:45.860Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1763377303847854322",
+      "tweet_commentary": "Bihar Assembly passes 10 bills, two for crime control and taking on land, liquor & mining mafia",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/two-bills-targeting-land-liquor-mine-mafia-passed-854322.jpg",
+      "clipping_asset_path": "documents/clippings/two-bills-targeting-land-liquor-mine-mafia-passed-854322.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bb7d9886ef7058a8ec8b9240dbc830e64d842acacca5cd55e05851769b3302ac",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

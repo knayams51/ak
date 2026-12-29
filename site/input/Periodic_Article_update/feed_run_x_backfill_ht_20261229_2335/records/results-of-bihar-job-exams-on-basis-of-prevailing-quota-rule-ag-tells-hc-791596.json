@@ -1,0 +1,61 @@
+{
+  "id": "101722602791596",
+  "slug": "results-of-bihar-job-exams-on-basis-of-prevailing-quota-rule-ag-tells-hc-791596",
+  "title": "Results of Bihar job exams on basis of prevailing quota rule, AG tells HC",
+  "summary": "The education department has already reverted to the old 50% formula for teachers' recruitment. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-03T12:56:02.000Z",
+  "modified_at": "2024-08-03T12:56:02.000Z",
+  "word_count": 831,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/results-of-bihar-job-exams-on-basis-of-prevailing-quota-rule-ag-tells-hc-101722602791596.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/results-of-bihar-job-exams-on-basis-of-prevailing-quota-rule-ag-tells-hc-101722602791596.html",
+      "original_article_id": "101722602791596",
+      "published_at": "2024-08-03T12:56:02.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1819744931835248825",
+      "tweet_commentary": "Results of Bihar job exams on basis of prevailing quota rule, AG tells HC\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/education/news…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/results-of-bihar-job-exams-on-basis-of-prevailing-quota-rule-ag-tells-hc-101722602791596.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "77a6d638f73bbc393689e3194cd42860d413111ea8ccdef0a335a03c6bd86504",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

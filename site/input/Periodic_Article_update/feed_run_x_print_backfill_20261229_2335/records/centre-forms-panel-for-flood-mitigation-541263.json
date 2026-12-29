@@ -1,0 +1,59 @@
+{
+  "id": "x_1808699939662541263",
+  "slug": "centre-forms-panel-for-flood-mitigation-541263",
+  "title": "Centre forms panel for flood mitigation",
+  "summary": "The Centre formed a five-member high-level committee under the Central Water Commission to study barrages and river structures for flood mitigation in Bihar.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-04T03:10:44.292Z",
+  "modified_at": "2024-07-04T03:10:44.292Z",
+  "word_count": 382,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1808699939662541263",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1808699939662541263",
+      "original_article_id": "x_1808699939662541263",
+      "published_at": "2024-07-04T03:10:44.292Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1808699939662541263",
+      "tweet_commentary": "Centre forms panel after JD-U working chief Sanjay Jha shares Bihar’s flood concerns with FM",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/centre-forms-panel-for-flood-mitigation-541263.jpg",
+      "clipping_asset_path": "documents/clippings/centre-forms-panel-for-flood-mitigation-541263.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "39779f1da00860e85a1dc17fc76b95c140f03533e8ef42e7996de5bcabd353ff",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

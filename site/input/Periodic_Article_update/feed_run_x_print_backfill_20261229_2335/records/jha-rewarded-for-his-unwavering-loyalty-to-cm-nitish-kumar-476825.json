@@ -1,0 +1,61 @@
+{
+  "id": "x_1807226590113476825",
+  "slug": "jha-rewarded-for-his-unwavering-loyalty-to-cm-nitish-kumar-476825",
+  "title": "Jha rewarded for his unwavering loyalty to CM Nitish Kumar",
+  "summary": "Sanjay Jha: Rewarded for proven Nitish loyalty, ability to handle difficult issues with composure",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-30T01:36:10.386Z",
+  "modified_at": "2024-06-30T01:36:10.386Z",
+  "word_count": 436,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1807226590113476825",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1807226590113476825",
+      "original_article_id": "x_1807226590113476825",
+      "published_at": "2024-06-30T01:36:10.386Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1807226590113476825",
+      "tweet_commentary": "Sanjay Jha: Rewarded for proven Nitish loyalty, ability to handle difficult issues with composure",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jha-rewarded-for-his-unwavering-loyalty-to-cm-nitish-kumar-476825.jpg",
+      "clipping_asset_path": "documents/clippings/jha-rewarded-for-his-unwavering-loyalty-to-cm-nitish-kumar-476825.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4928b0bbae72d1af1141b2c5052c59c1b96194747d214d0c0c5f45c4efdc1db5",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

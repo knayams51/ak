@@ -1,0 +1,59 @@
+{
+  "id": "x_1772129731674026027",
+  "slug": "bjp-drops-union-minister-choubey-in-its-bihar-list-026027",
+  "title": "BJP drops union minister Choubey in its Bihar list",
+  "summary": "4 new faces in BJP list of 17 for Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-25T05:13:47.266Z",
+  "modified_at": "2024-03-25T05:13:47.266Z",
+  "word_count": 254,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1772129731674026027",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1772129731674026027",
+      "original_article_id": "x_1772129731674026027",
+      "published_at": "2024-03-25T05:13:47.266Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1772129731674026027",
+      "tweet_commentary": "4 new faces in BJP list of 17 for Bihar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bjp-drops-union-minister-choubey-in-its-bihar-list-026027.jpg",
+      "clipping_asset_path": "documents/clippings/bjp-drops-union-minister-choubey-in-its-bihar-list-026027.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "66c6cd2ea1d5d3beb11a7a90b034567b58c93e1cc38b507fd3d83ce4e775aafc",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Minister, MP daughter script book on Nitish
+
+**Patna** — Several books have been written on CM Nitish Kumar. The latest and the first of its kind, describing the longest serving CM of the state as 'Bihar's Gandhi is from a Bihar minister and his MP daughter. The book, written by Bihar building construction minister Dr Ashok Choudhary and his daughter, Samastipur MP MNeViay! VMOU y Us tat LJP. encapsulates Nitish Kumar's journey right through his student days to his political struggle and rise to become Union minister and the chiet minister after missing the opportunity first time. "Nitish Kumar is work in progress. He has changed a lot in Bihar, but a bot still remains to be done and he is busy laying the foundation for them to leave a lasting legacy," Choudhary said.

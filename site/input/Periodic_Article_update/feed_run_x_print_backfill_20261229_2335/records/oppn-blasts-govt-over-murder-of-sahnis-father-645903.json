@@ -1,0 +1,62 @@
+{
+  "id": "x_1813444253898645903",
+  "slug": "oppn-blasts-govt-over-murder-of-sahnis-father-645903",
+  "title": "Oppn blasts govt over murder of Sahni’s father",
+  "summary": "Oppn corners Bihar govt over law & order after murder of Sahni’s father",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-17T05:22:56.951Z",
+  "modified_at": "2024-07-17T05:22:56.951Z",
+  "word_count": 973,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1813444253898645903",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1813444253898645903",
+      "original_article_id": "x_1813444253898645903",
+      "published_at": "2024-07-17T05:22:56.951Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1813444253898645903",
+      "tweet_commentary": "Oppn corners Bihar govt over law & order after murder of Sahni’s father",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/oppn-blasts-govt-over-murder-of-sahnis-father-645903.jpg",
+      "clipping_asset_path": "documents/clippings/oppn-blasts-govt-over-murder-of-sahnis-father-645903.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8bedcec87b9c20f5487d377ec0adbe46e03202295994b465d343b5cdcdffc768",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

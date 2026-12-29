@@ -1,0 +1,61 @@
+{
+  "id": "x_1767429685221224951",
+  "slug": "raj-bhavan-seeks-info-on-withdrawal-of-show-cause-letter-to-224951",
+  "title": "Raj Bhavan seeks info on withdrawal of show cause letter to VCs",
+  "summary": "From Edu Deptt, Raj Bhawan wants to know …",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-03-12T05:57:28.869Z",
+  "modified_at": "2024-03-12T05:57:28.869Z",
+  "word_count": 314,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1767429685221224951",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1767429685221224951",
+      "original_article_id": "x_1767429685221224951",
+      "published_at": "2024-03-12T05:57:28.869Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1767429685221224951",
+      "tweet_commentary": "From Edu Deptt, Raj Bhawan wants to know …",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/raj-bhavan-seeks-info-on-withdrawal-of-show-cause-letter-to-224951.jpg",
+      "clipping_asset_path": "documents/clippings/raj-bhavan-seeks-info-on-withdrawal-of-show-cause-letter-to-224951.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "db450f6d86bb25c72cb971b064ab0fc6cdba0632f8e9c3b4c5def3fd122a2aaf",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "x_1790176445601394910",
+  "slug": "nobody-can-tamper-with-reservation-says-modi-in-fresh-attack-394910",
+  "title": "Nobody can tamper with reservation, says Modi in fresh attack on RJD, Cong",
+  "summary": "Modi launched a sharp attack on the RJD and Congress across three Bihar Lok Sabha rallies in Hajipur, Muzaffarpur and Saran, ruling out any tampering with reservation.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-05-14T00:24:59.158Z",
+  "modified_at": "2024-05-14T00:24:59.158Z",
+  "word_count": 760,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1790176445601394910",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1790176445601394910",
+      "original_article_id": "x_1790176445601394910",
+      "published_at": "2024-05-14T00:24:59.158Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1790176445601394910",
+      "tweet_commentary": "Modi launches all-out attack on RJD, Cong in Bihar rallies",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nobody-can-tamper-with-reservation-says-modi-in-fresh-attack-394910.jpg",
+      "clipping_asset_path": "documents/clippings/nobody-can-tamper-with-reservation-says-modi-in-fresh-attack-394910.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9db118d719b50a857a39cb598eab37e33cf11a6296104bfbc1db91797609a587",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

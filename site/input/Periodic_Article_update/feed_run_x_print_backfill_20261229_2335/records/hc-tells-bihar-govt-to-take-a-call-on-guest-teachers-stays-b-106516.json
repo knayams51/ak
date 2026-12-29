@@ -1,0 +1,60 @@
+{
+  "id": "x_1796590443549106516",
+  "slug": "hc-tells-bihar-govt-to-take-a-call-on-guest-teachers-stays-b-106516",
+  "title": "HC tells Bihar govt to take a call on guest teachers, stays BPSC advt",
+  "summary": "After HC stays Advt, Edu Dept writes to BPSC for due weightage to guest teachers",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-05-31T17:11:55.435Z",
+  "modified_at": "2024-05-31T17:11:55.435Z",
+  "word_count": 294,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1796590443549106516",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1796590443549106516",
+      "original_article_id": "x_1796590443549106516",
+      "published_at": "2024-05-31T17:11:55.435Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1796590443549106516",
+      "tweet_commentary": "After HC stays Advt, Edu Dept writes to BPSC for due weightage to guest teachers",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-tells-bihar-govt-to-take-a-call-on-guest-teachers-stays-b-106516.jpg",
+      "clipping_asset_path": "documents/clippings/hc-tells-bihar-govt-to-take-a-call-on-guest-teachers-stays-b-106516.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2b76a3d9112ad771dbe8cd895983edc05da32a146be425431f10decfdff30c8a",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101716305963885",
+  "slug": "modi-invokes-bihari-pride-to-attack-congress-rjd-963885",
+  "title": "Modi invokes Bihari pride to attack Congress, RJD",
+  "summary": "Prime Minister Narendra Modi addressed rallies at Motihari and Maharajganj in Bihar on Tuesday as part of his Lok Sabha poll campaign.",
+  "byline": "Arun Kumar, Sandeep Bhaskar",
+  "dateline": "Patna",
+  "published_at": "2024-05-21T15:39:23.000Z",
+  "modified_at": "2024-05-21T15:39:23.000Z",
+  "word_count": 741,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/modi-invokes-bihari-pride-to-attack-congress-rjd-101716305963885.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/modi-invokes-bihari-pride-to-attack-congress-rjd-101716305963885.html",
+      "original_article_id": "101716305963885",
+      "published_at": "2024-05-21T15:39:23.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1792949149631119747",
+      "tweet_commentary": "Modi invokes Bihari pride to attack Congress, RJD\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/modi-invokes-bihari-pride-to-attack-congress-rjd-101716305963885.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8186084b92851f599ca6b238e540218423c3b6421970463325847c18235e4f15",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

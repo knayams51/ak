@@ -1,0 +1,61 @@
+{
+  "id": "x_1797419213340209411",
+  "slug": "pathak-proceeds-on-long-leave-yet-again-siddharth-gets-addl-209411",
+  "title": "Pathak proceeds on long leave yet again, Siddharth gets addl charge",
+  "summary": "Siddharth gets addl charge of edu deptt as KK Pathak proceeds on leave",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-03T00:05:09.551Z",
+  "modified_at": "2024-06-03T00:05:09.551Z",
+  "word_count": 607,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1797419213340209411",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1797419213340209411",
+      "original_article_id": "x_1797419213340209411",
+      "published_at": "2024-06-03T00:05:09.551Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1797419213340209411",
+      "tweet_commentary": "Siddharth gets addl charge of edu deptt as KK Pathak proceeds on leave",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pathak-proceeds-on-long-leave-yet-again-siddharth-gets-addl-209411.jpg",
+      "clipping_asset_path": "documents/clippings/pathak-proceeds-on-long-leave-yet-again-siddharth-gets-addl-209411.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fce30f4e032c4634732ccd05e530a6c87a7eb625baaa89dacc37e883fc72ee46",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

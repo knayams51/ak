@@ -1,0 +1,59 @@
+{
+  "id": "x_1818112026285339034",
+  "slug": "sc-seeks-reply-of-bihar-govt-on-bridge-collapses-339034",
+  "title": "SC seeks reply of Bihar govt on bridge collapses",
+  "summary": "Bihar Bridge collapse: SC seeks reply from govt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-07-30T02:31:00.611Z",
+  "modified_at": "2024-07-30T02:31:00.611Z",
+  "word_count": 466,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "public-works-infrastructure",
+    "slug": "public-works-infrastructure",
+    "title": "Public Works & Infrastructure"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1818112026285339034",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1818112026285339034",
+      "original_article_id": "x_1818112026285339034",
+      "published_at": "2024-07-30T02:31:00.611Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1818112026285339034",
+      "tweet_commentary": "Bihar Bridge collapse: SC seeks reply from govt",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/sc-seeks-reply-of-bihar-govt-on-bridge-collapses-339034.jpg",
+      "clipping_asset_path": "documents/clippings/sc-seeks-reply-of-bihar-govt-on-bridge-collapses-339034.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4045a33543ad023d9b3031be2829579d14e42de81b378e260329e59c5e3d2f0b",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

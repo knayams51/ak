@@ -1,0 +1,59 @@
+{
+  "id": "x_1826819212045902250",
+  "slug": "nitish-in-action-mode-reviews-string-of-projects-over-a-week-902250",
+  "title": "Nitish in action mode: Reviews string of projects over a week",
+  "summary": "Nitish gets down to brass tacks to send a clear message across: He means business",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-08-23T03:10:15.468Z",
+  "modified_at": "2024-08-23T03:10:15.468Z",
+  "word_count": 649,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1826819212045902250",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1826819212045902250",
+      "original_article_id": "x_1826819212045902250",
+      "published_at": "2024-08-23T03:10:15.468Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1826819212045902250",
+      "tweet_commentary": "Nitish gets down to brass tacks to send a clear message across: He means business",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-in-action-mode-reviews-string-of-projects-over-a-week-902250.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-in-action-mode-reviews-string-of-projects-over-a-week-902250.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0842f586a11187a553ad89e3590151fff8268b65f4808404d0ac373f297b3333",
+      "last_verified_at": "2026-12-29T18:05:33.435Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
