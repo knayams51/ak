@@ -1,0 +1,61 @@
+{
+  "id": "x_1854346286084108654",
+  "slug": "as-govt-prepares-for-transfer-and-posting-teachers-reps-demu-108654",
+  "title": "As govt prepares for transfer and posting, teachers’ reps demur",
+  "summary": "Transfer & posting of teachers: As govt goes ahead, teacher representatives voice concern",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-07T02:13:01.347Z",
+  "modified_at": "2024-11-07T02:13:01.347Z",
+  "word_count": 479,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "bureaucratic-appointments-policy",
+    "slug": "bureaucratic-appointments-policy",
+    "title": "Bureaucratic Transfers & Policy"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1854346286084108654",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1854346286084108654",
+      "original_article_id": "x_1854346286084108654",
+      "published_at": "2024-11-07T02:13:01.347Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1854346286084108654",
+      "tweet_commentary": "Transfer & posting of teachers: As govt goes ahead, teacher representatives voice concern",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/as-govt-prepares-for-transfer-and-posting-teachers-reps-demu-108654.jpg",
+      "clipping_asset_path": "documents/clippings/as-govt-prepares-for-transfer-and-posting-teachers-reps-demu-108654.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "07d533c5f9e263c00fa5b4dff8ec4a427c7501b246bfea379edb74c76c051b41",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

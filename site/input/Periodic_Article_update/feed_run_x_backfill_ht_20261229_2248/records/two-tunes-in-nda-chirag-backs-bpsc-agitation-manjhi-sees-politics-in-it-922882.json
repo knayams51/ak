@@ -1,0 +1,61 @@
+{
+  "id": "101737550922882",
+  "slug": "two-tunes-in-nda-chirag-backs-bpsc-agitation-manjhi-sees-politics-in-it-922882",
+  "title": "Two tunes in NDA: Chirag backs BPSC agitation, Manjhi sees politics in it",
+  "summary": "Bihar's BPSC aspirants' agitation intensifies political tensions ahead of elections, with Dalit leaders split on demands for re-examinations.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-22T13:02:02.000Z",
+  "modified_at": "2025-01-22T13:02:06.000Z",
+  "word_count": 493,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/two-tunes-in-nda-chirag-backs-bpsc-agitation-manjhi-sees-politics-in-it-101737550922882.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/two-tunes-in-nda-chirag-backs-bpsc-agitation-manjhi-sees-politics-in-it-101737550922882.html",
+      "original_article_id": "101737550922882",
+      "published_at": "2025-01-22T13:02:02.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1882075890517262804",
+      "tweet_commentary": "Two tunes in NDA: Chirag backs BPSC agitation, Manjhi sees politics in it\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/two-tunes-in-nda-chirag-backs-bpsc-agitation-manjhi-sees-politics-in-it-101737550922882.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "649a194687f271154f04d67750d643e1919f8534200430fcba20a8b659795b60",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "x_1832972739734642965",
+  "slug": "playing-both-ends-against-the-middle-buzz-around-nitish-kuma-642965",
+  "title": "Playing both ends against the middle, buzz around Nitish Kumar never stops",
+  "summary": "Playing both ends against the middle, the buzz around Nitish Kumar never stops",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-09T02:42:10.796Z",
+  "modified_at": "2024-09-09T02:42:10.796Z",
+  "word_count": 981,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1832972739734642965",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1832972739734642965",
+      "original_article_id": "x_1832972739734642965",
+      "published_at": "2024-09-09T02:42:10.796Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1832972739734642965",
+      "tweet_commentary": "Playing both ends against the middle, the buzz around Nitish Kumar never stops",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/playing-both-ends-against-the-middle-buzz-around-nitish-kuma-642965.jpg",
+      "clipping_asset_path": "documents/clippings/playing-both-ends-against-the-middle-buzz-around-nitish-kuma-642965.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "998919f839179763b7d9ac4183d4a7a70d7d9dd40ac50bff89bc1553e03a7b65",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

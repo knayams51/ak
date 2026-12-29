@@ -1,0 +1,60 @@
+{
+  "id": "x_1859496777738600845",
+  "slug": "nitishs-no-shifting-balm-to-old-teachers-getting-govt-employ-600845",
+  "title": "Nitish’s ‘no shifting’ balm to old teachers getting govt employee status",
+  "summary": "Nitish’s ‘no shifting’ balm to old teachers getting govt employee status",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-21T07:19:14.249Z",
+  "modified_at": "2024-11-21T07:19:14.249Z",
+  "word_count": 762,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1859496777738600845",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1859496777738600845",
+      "original_article_id": "x_1859496777738600845",
+      "published_at": "2024-11-21T07:19:14.249Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1859496777738600845",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitishs-no-shifting-balm-to-old-teachers-getting-govt-employ-600845.jpg",
+      "clipping_asset_path": "documents/clippings/nitishs-no-shifting-balm-to-old-teachers-getting-govt-employ-600845.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6b540626c8202ded658e3ed85b68f5f3dde234941b8fb9c33063fef2fdbfa2d2",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

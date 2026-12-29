@@ -1,0 +1,61 @@
+{
+  "id": "x_1881221219111805192",
+  "slug": "ls-speaker-om-birla-to-inaugurate-aipoc-today-805192",
+  "title": "LS Speaker Om Birla to inaugurate AIPOC today",
+  "summary": "LS Speaker Om Birla to inaugurate AIPOC at Bihar Vidhan Sabha Central Hall",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-20T06:04:24.693Z",
+  "modified_at": "2025-01-20T06:04:24.693Z",
+  "word_count": 339,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1881221219111805192",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1881221219111805192",
+      "original_article_id": "x_1881221219111805192",
+      "published_at": "2025-01-20T06:04:24.693Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1881221219111805192",
+      "tweet_commentary": "LS Speaker Om Birla to inaugurate AIPOC at Bihar Vidhan Sabha Central Hall",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ls-speaker-om-birla-to-inaugurate-aipoc-today-805192.jpg",
+      "clipping_asset_path": "documents/clippings/ls-speaker-om-birla-to-inaugurate-aipoc-today-805192.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6d1ca29c6e57b463cbf49894c19f834dbe237b40142813684262f8aaa914b9d2",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

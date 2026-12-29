@@ -1,0 +1,61 @@
+{
+  "id": "x_1861980187409461449",
+  "slug": "bedlam-in-bihar-assembly-over-waqf-461449",
+  "title": "Bedlam in Bihar Assembly over Waqf",
+  "summary": "Bills passed without debate amid bedlam in Assembly over Waqf",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-28T03:47:25.254Z",
+  "modified_at": "2024-11-28T03:47:25.254Z",
+  "word_count": 496,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1861980187409461449",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1861980187409461449",
+      "original_article_id": "x_1861980187409461449",
+      "published_at": "2024-11-28T03:47:25.254Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1861980187409461449",
+      "tweet_commentary": "Bills passed without debate amid bedlam in Assembly over Waqf",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bedlam-in-bihar-assembly-over-waqf-461449.jpg",
+      "clipping_asset_path": "documents/clippings/bedlam-in-bihar-assembly-over-waqf-461449.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "100d3fbd0655e13a646f0dc14ae33fa18d47d80939902f5ea4bfec3d4be750b3",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

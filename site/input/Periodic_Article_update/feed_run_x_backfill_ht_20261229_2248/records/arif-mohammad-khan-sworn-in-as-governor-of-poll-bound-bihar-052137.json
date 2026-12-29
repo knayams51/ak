@@ -1,0 +1,66 @@
+{
+  "id": "101735807052137",
+  "slug": "arif-mohammad-khan-sworn-in-as-governor-of-poll-bound-bihar-052137",
+  "title": "Arif Mohammad Khan sworn in as Governor of poll-bound Bihar",
+  "summary": "Arif Mohammad Khan, a former union minister who has held several portfolios ranging from energy to civil aviation, arrived in Patna on December 30",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-01-02T08:37:31.000Z",
+  "modified_at": "2025-01-02T08:37:32.000Z",
+  "word_count": 439,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "Patna High Court",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/arif-mohammad-khan-sworn-in-as-governor-of-poll-bound-bihar-101735807052137.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/arif-mohammad-khan-sworn-in-as-governor-of-poll-bound-bihar-101735807052137.html",
+      "original_article_id": "101735807052137",
+      "published_at": "2025-01-02T08:37:31.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1874751445825896864",
+      "tweet_commentary": "Arif Mohammad Khan sworn in as Governor of poll-bound Bihar, appointment of VCs in state universities 1st challenge \nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/arif-mohammad-khan-sworn-in-as-governor-of-poll-bound-bihar-101735807052137.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "44b9c573181a60093dae9d128286c16ae71f36a52b57441bfb9437602a66d9f4",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

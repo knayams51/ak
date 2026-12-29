@@ -1,0 +1,13 @@
+# Now demand for Bharat Ratna to former Bihar deputy CM Sushil Modi
+
+**Patna** — Former Bihar deputy chief minister and Rajya Sabha member late Sushil Kumar Modi & the latest leader from the state for wham demand for Bharat Ratna & being raised.
+
+Patna witnessed posters at many places on the birth anniversary of Sushal Modi, who & credited with working with Chief Minister Nitish Kumar to kickstart state's developmental pourney.
+
+The demand was also made by Sushal Kumar Modi Memo rial Research Institute president Sanjay Gupta, which organised a function on Sumday to mark the first birth anneversary since the death of Sushil Mods last year. He also sought renamang of Patna's Moana! Hag Stadium, whach is being reconstructed, after Sushil Modi and recognise his rich legacy.
+
+"Modi epétonatsed hunadlity, integrity, scholarship and dedication. That is sonmsething that makes him stand apart. He had the rare privilege of representing im all the four Houses - Lok Satha, Hajya Sabha, Legis lative Assembly and Legsslatve Council - besides being the leader of the opposition twice" he added.
+
+At the berth anmversary function, CM Naish Kamar, Depary CMs Samrat Choudhary and
+
+a SE ESS Wile Jezel Modi pays tribute te late Sushil Kumar Medi during Jayanti Samaroh in Patna, on Sunday. SANTOSH KUMAR Vay Kumar Sinha, ParamenThe RJD has also been raistary Affairs Minister Vijay imedemand for Bharat Ratna to Kumar Choudhary amd several = party chief Ladu Prassd. Several others were present. The posters wah such demand had demand for Bharat Ratna to come up on the occasion of Sushil Modi was also raised by = Prasad's turthday, describeng the BJP Yuwa Morcha at the ham as the messiah of the poor function. Interestingly, all the three Early morning, several post leaders emerged from the revo ers came up in different partsof — tion to soctalist leader Jawara the city, underimang the invalue Kash Narayan, who was able comtribation of Sushil awarded India's haghes civilian Modi, who passed awayon May award Bharat Ratna postu: 13, 2024 at the age af 72. mously in (999. There has also Earlier, demand of Bharat Seen demand from the LJP for Rama wasalsomadeinasimiBharat Ratna to late Ramwilas lar fashion for Nitish Kumar Paswan and later senior leaders in 2024, Sormer Bihar CM late described itas a demand of Karpoori Thakur was awarded party workers and whichthe Bharat Ratna. Paswan was CM richty deserved @ue tothe awarded Padma Bheshan post way he turned around Bahar humousty m 2021.

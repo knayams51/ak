@@ -1,0 +1,59 @@
+{
+  "id": "x_1886626816926081315",
+  "slug": "land-survey-success-bihar-govt-identifies-over-178l-acres-of-081315",
+  "title": "Land survey success: Bihar govt identifies over 17.8L acres of land",
+  "summary": "Land survey success: Bihar govt identifies over 17.8L acres of land",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-04T04:04:19.643Z",
+  "modified_at": "2025-02-04T04:04:19.643Z",
+  "word_count": 628,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1886626816926081315",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1886626816926081315",
+      "original_article_id": "x_1886626816926081315",
+      "published_at": "2025-02-04T04:04:19.643Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1886626816926081315",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/land-survey-success-bihar-govt-identifies-over-178l-acres-of-081315.jpg",
+      "clipping_asset_path": "documents/clippings/land-survey-success-bihar-govt-identifies-over-178l-acres-of-081315.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "88341e87c995564115c6ab96cf76bee997d5abbb711107c7ff32696c5778de6a",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

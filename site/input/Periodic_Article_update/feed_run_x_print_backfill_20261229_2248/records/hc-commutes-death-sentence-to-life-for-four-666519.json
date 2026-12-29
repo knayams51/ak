@@ -1,0 +1,60 @@
+{
+  "id": "x_1834066955537666519",
+  "slug": "hc-commutes-death-sentence-to-life-for-four-666519",
+  "title": "HC commutes death sentence to life for four",
+  "summary": "Blasts at 2013 BJP Hunkar rally: HC commuted death sentence to 30-year jail for four convicts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-12T03:10:12.173Z",
+  "modified_at": "2024-09-12T03:10:12.173Z",
+  "word_count": 416,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "political-leadership-profiles",
+    "slug": "political-leadership-profiles",
+    "title": "Leadership Profiles & Analysis"
+  },
+  "tags": [
+    "Patna High Court",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1834066955537666519",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1834066955537666519",
+      "original_article_id": "x_1834066955537666519",
+      "published_at": "2024-09-12T03:10:12.173Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1834066955537666519",
+      "tweet_commentary": "Blasts at 2013 BJP Hunkar rally: HC commuted death sentence to 30-year jail for four convicts",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-commutes-death-sentence-to-life-for-four-666519.jpg",
+      "clipping_asset_path": "documents/clippings/hc-commutes-death-sentence-to-life-for-four-666519.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "02712855477789b85493051ae84aad64424780af114d04e0f122dc8897cb0eab",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

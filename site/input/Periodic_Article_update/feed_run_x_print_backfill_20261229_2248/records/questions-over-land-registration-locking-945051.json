@@ -1,0 +1,60 @@
+{
+  "id": "x_1858710400742945051",
+  "slug": "questions-over-land-registration-locking-945051",
+  "title": "Questions over land registration locking",
+  "summary": "Questions over land registration locking amid Bihar survey",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-19T03:14:27.363Z",
+  "modified_at": "2024-11-19T03:14:27.363Z",
+  "word_count": 832,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1858710400742945051",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1858710400742945051",
+      "original_article_id": "x_1858710400742945051",
+      "published_at": "2024-11-19T03:14:27.363Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1858710400742945051",
+      "tweet_commentary": "Questions over land registration locking amid Bihar survey",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/questions-over-land-registration-locking-945051.jpg",
+      "clipping_asset_path": "documents/clippings/questions-over-land-registration-locking-945051.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b03f02c5930d0ce1bb4e9291841eb5f8c37b869363e6768673a87dbfe032cd1a",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

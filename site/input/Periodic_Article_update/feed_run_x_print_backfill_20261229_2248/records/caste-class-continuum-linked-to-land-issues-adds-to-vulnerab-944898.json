@@ -1,0 +1,60 @@
+{
+  "id": "x_1836962234179944898",
+  "slug": "caste-class-continuum-linked-to-land-issues-adds-to-vulnerab-944898",
+  "title": "Caste-class continuum linked to land issues adds to vulnerability of Dalits in Bihar",
+  "summary": "Don’t be mistaken, land sharks can snag anyone’s food, come in any guise and strike the vulnerable at will. Poor are often at the receiving end.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-20T02:55:00.393Z",
+  "modified_at": "2024-09-20T02:55:00.393Z",
+  "word_count": 830,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "Patna High Court",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1836962234179944898",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1836962234179944898",
+      "original_article_id": "x_1836962234179944898",
+      "published_at": "2024-09-20T02:55:00.393Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1836962234179944898",
+      "tweet_commentary": "Don’t be mistaken, land sharks can snag anyone’s food, come in any guise and strike the vulnerable at will. Poor are often at the receiving end.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/caste-class-continuum-linked-to-land-issues-adds-to-vulnerab-944898.jpg",
+      "clipping_asset_path": "documents/clippings/caste-class-continuum-linked-to-land-issues-adds-to-vulnerab-944898.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4635acba97cd38067491c8618bbe4684e002f245fc22d58ac58c81de4480e254",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

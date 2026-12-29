@@ -1,0 +1,63 @@
+{
+  "id": "x_1895323323229516249",
+  "slug": "as-rjd-raises-quota-bogie-post-cabinet-expansion-jdu-asks-it-516249",
+  "title": "As RJD raises quota bogie post cabinet expansion; JD(U) asks it to move ahead",
+  "summary": "RJD raises quota bogie, JD-U asks it to move on in new Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-28T04:01:08.319Z",
+  "modified_at": "2025-02-28T04:01:08.319Z",
+  "word_count": 775,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1895323323229516249",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1895323323229516249",
+      "original_article_id": "x_1895323323229516249",
+      "published_at": "2025-02-28T04:01:08.319Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1895323323229516249",
+      "tweet_commentary": "RJD raises quota bogie, JD-U asks it to move on in new Bihar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/as-rjd-raises-quota-bogie-post-cabinet-expansion-jdu-asks-it-516249.jpg",
+      "clipping_asset_path": "documents/clippings/as-rjd-raises-quota-bogie-post-cabinet-expansion-jdu-asks-it-516249.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a83eba07cea2b2663c52664db3d4ad4314ffaa298ea896e0c882329ee0aca014",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

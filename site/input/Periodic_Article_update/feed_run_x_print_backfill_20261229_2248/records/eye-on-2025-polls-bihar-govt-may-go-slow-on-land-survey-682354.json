@@ -1,0 +1,61 @@
+{
+  "id": "x_1833740644583682354",
+  "slug": "eye-on-2025-polls-bihar-govt-may-go-slow-on-land-survey-682354",
+  "title": "Eye on 2025 polls, Bihar govt may go slow on land survey",
+  "summary": "Bihar Land Survey: Poll compulsions may slow down the process, but it will go on",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-11T05:33:33.579Z",
+  "modified_at": "2024-09-11T05:33:33.579Z",
+  "word_count": 596,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1833740644583682354",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1833740644583682354",
+      "original_article_id": "x_1833740644583682354",
+      "published_at": "2024-09-11T05:33:33.579Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1833740644583682354",
+      "tweet_commentary": "Bihar Land Survey: Poll compulsions may slow down the process, but it will go on",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/eye-on-2025-polls-bihar-govt-may-go-slow-on-land-survey-682354.jpg",
+      "clipping_asset_path": "documents/clippings/eye-on-2025-polls-bihar-govt-may-go-slow-on-land-survey-682354.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f502cbfeafc4a286feca0580e1219a9c60016de5fbd6d4b3b4c62a675bff5a69",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

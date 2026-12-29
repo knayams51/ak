@@ -1,0 +1,61 @@
+{
+  "id": "x_1853338617504243779",
+  "slug": "90-more-teachers-pass-headmaster-test-in-2-yrs-243779",
+  "title": "90% more teachers pass headmaster test in 2 yrs",
+  "summary": "Big jump in HMs clearing test in Bihar within two years",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-04T07:28:54.436Z",
+  "modified_at": "2024-11-04T07:28:54.436Z",
+  "word_count": 510,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1853338617504243779",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1853338617504243779",
+      "original_article_id": "x_1853338617504243779",
+      "published_at": "2024-11-04T07:28:54.436Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1853338617504243779",
+      "tweet_commentary": "Big jump in HMs clearing test in Bihar within two years",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/90-more-teachers-pass-headmaster-test-in-2-yrs-243779.jpg",
+      "clipping_asset_path": "documents/clippings/90-more-teachers-pass-headmaster-test-in-2-yrs-243779.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a6aad36e2fedb489c866bd58294f26eecb42e87ad2923b092ef4136e5800dfa0",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

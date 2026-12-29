@@ -1,0 +1,61 @@
+{
+  "id": "x_1846386623845749238",
+  "slug": "poor-in-bihar-face-higher-med-expenses-749238",
+  "title": "‘Poor in Bihar face higher med expenses’",
+  "summary": "The average medical expenditure per household for hospitalised treatment in Bihar was recorded at Rs 2907 in rural areas and Rs 5765 in urban areas during the one year ending June 2023, says the CAMS, 2022-23 conducted by the NSSO",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-16T03:04:09.986Z",
+  "modified_at": "2024-10-16T03:04:09.986Z",
+  "word_count": 683,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1846386623845749238",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1846386623845749238",
+      "original_article_id": "x_1846386623845749238",
+      "published_at": "2024-10-16T03:04:09.986Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1846386623845749238",
+      "tweet_commentary": "The average medical expenditure per household for hospitalised treatment in Bihar was recorded at Rs 2907 in rural areas and Rs 5765 in urban areas during the one year ending June 2023, says the CAMS, 2022-23 conducted by the NSSO",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/poor-in-bihar-face-higher-med-expenses-749238.jpg",
+      "clipping_asset_path": "documents/clippings/poor-in-bihar-face-higher-med-expenses-749238.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8ed3c8e2193aa4c2b29de60c2fa958a7944ef773212421d69ec95473ef68471f",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

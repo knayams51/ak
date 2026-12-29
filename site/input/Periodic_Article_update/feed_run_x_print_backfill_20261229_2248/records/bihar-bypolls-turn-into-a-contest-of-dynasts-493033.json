@@ -1,0 +1,61 @@
+{
+  "id": "x_1848556669082493033",
+  "slug": "bihar-bypolls-turn-into-a-contest-of-dynasts-493033",
+  "title": "Bihar bypolls turn into a contest of dynasts",
+  "summary": "When democracy and dynasty go hand in hand and with such amazing command, one recalls Mark Twain quote on what must be changed often.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-22T02:47:09.088Z",
+  "modified_at": "2024-10-22T02:47:09.088Z",
+  "word_count": 521,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1848556669082493033",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1848556669082493033",
+      "original_article_id": "x_1848556669082493033",
+      "published_at": "2024-10-22T02:47:09.088Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1848556669082493033",
+      "tweet_commentary": "When democracy and dynasty go hand in hand and with such amazing command, one recalls Mark Twain quote on what must be changed often.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-bypolls-turn-into-a-contest-of-dynasts-493033.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-bypolls-turn-into-a-contest-of-dynasts-493033.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bc3451243229caf12baf0faa692adc38d4e2ba8d90ec92391235c5b62585d899",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

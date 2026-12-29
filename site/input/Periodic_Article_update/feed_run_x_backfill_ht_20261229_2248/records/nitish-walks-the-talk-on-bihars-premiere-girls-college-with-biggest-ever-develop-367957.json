@@ -1,0 +1,61 @@
+{
+  "id": "101739536367957",
+  "slug": "nitish-walks-the-talk-on-bihars-premiere-girls-college-with-biggest-ever-develop-367957",
+  "title": "Nitish walks the talk on Bihar's premiere girls' college with biggest ever development plan",
+  "summary": "Nitish Kumar government on Thursday gave administration approval of ₹47.23-crore to Bihar's premiere Magadh Mahila College. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-14T12:39:03.000Z",
+  "modified_at": "2025-02-14T12:39:03.000Z",
+  "word_count": 610,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/nitish-walks-the-talk-on-bihar-s-premiere-girls-college-with-biggest-ever-development-plan-101739536367957.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/nitish-walks-the-talk-on-bihar-s-premiere-girls-college-with-biggest-ever-development-plan-101739536367957.html",
+      "original_article_id": "101739536367957",
+      "published_at": "2025-02-14T12:39:03.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1890390214809620655",
+      "tweet_commentary": "Nitish walks the talk on Bihar’s premiere girls’ college with biggest ever development plan\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/nitish-walks-the-talk-on-bihar-s-premiere-girls-college-with-biggest-ever-development-plan-101739536367957.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "89313f39ffaec5f08f464a422e8db66f97bd8b60a9b7a091ae5581d1faababf3",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

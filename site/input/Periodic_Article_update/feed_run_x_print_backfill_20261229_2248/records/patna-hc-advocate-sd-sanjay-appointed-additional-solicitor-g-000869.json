@@ -1,0 +1,59 @@
+{
+  "id": "x_1833699378865000869",
+  "slug": "patna-hc-advocate-sd-sanjay-appointed-additional-solicitor-g-000869",
+  "title": "Patna HC advocate SD Sanjay appointed additional solicitor general in apex court",
+  "summary": "SD Sanjay appointed ASG, Supreme Court",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-11T02:49:35.065Z",
+  "modified_at": "2024-09-11T02:49:35.065Z",
+  "word_count": 154,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1833699378865000869",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1833699378865000869",
+      "original_article_id": "x_1833699378865000869",
+      "published_at": "2024-09-11T02:49:35.065Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1833699378865000869",
+      "tweet_commentary": "SD Sanjay appointed ASG, Supreme Court",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-hc-advocate-sd-sanjay-appointed-additional-solicitor-g-000869.jpg",
+      "clipping_asset_path": "documents/clippings/patna-hc-advocate-sd-sanjay-appointed-additional-solicitor-g-000869.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "30eaa9998074f3f59c02108caafb99119baa3eaa626f91fc01fa817152ffae6a",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

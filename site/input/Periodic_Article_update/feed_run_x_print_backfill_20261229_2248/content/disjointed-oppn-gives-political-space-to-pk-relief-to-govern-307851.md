@@ -1,0 +1,23 @@
+# Disjointed Oppn gives political space to PK, relief to government
+
+**Patna** — arenkr @tndustantimes.com
+
+The way the ruling National Democratic Alliance (NDA) handled a potentially big issue like the alleged problems in combined exam of the Bihar Public Service Commission (BPSC) has clearly demonstrated how the government manocuvred an Opposition disjointed over poll strategist Prashant Kishor to its advantage and snatched from them a rife political narrative in the poll-bound state.
+
+Experts feel that despite the BPSC landing the government in a soup due to inept handling from the outset, starting with delayed start of the exam at Patna's Bapu centre, sealed box having lesser number of question papers and allegations of several questions similar to those from the test series of a coaching institution, the Opposition could not speak in one voice and got engaged in one-upmanship to kill the very issue that had. brought thousands of students on the streets spontaneously.
+
+"The students got beaten up. They sat on dharna. But due to unbridled politicisation of the students' demands, the entire agitation derailed. It is strange that despite all the Opposition parties racing against one another to take the lead, none could make an impact in the eyes of the government for any decision. The government stuck to its stand and ultimately got away with it due to poor show of the Opposition parties," said Ansari, a BPSC aspirant.
+
+Former professor and dean, Tata Institute of Social Sciences
+
+Ebvo? FUSNPeNEs Sah Vie thing striking during the students' protest was the immaturity of the Opposition to get along well with one another on a major issue, which squandered the opportunity in a bid to settle personal scores against Kishor. efited in the long run due to the agitation was largely unknown, but now the Opposition has made him a leader and given him the space he was looking for. If all forces connive against one individual, it only makes the latter stronger. Kishor stuck to the issue and even extended an invitation to Congress MP Rahul Gandhi and leader of Opposition Tejashwi Prasad Yadav to lead the agitation, and that way he showed maturity. It is a fact that the credibility of institutions has witnessed significant erosion and the Opposition should have lapped it up, forgetting personal differences for the time being. Personal insecurity of Opposition leaders came in the way as it happened in the past also," he added.
+
+Former director, AN Sinha Institute of Social Studies DM Diwakar said Kishor's entry and his arrest on Monday after four days of strike caused the only major political turbulence worth note during the agitation.
+
+"For an aspiring leader, the arrest could not have come ata better time, especially when the entire Opposition tried to corner him. This was one big opportunity that could have united the Opposition for a students' cause to corner the government, but they ended up speaking in different voices to corner one another and squandered a golden chance in the election year. As expected,
+
+BESHIUE SV BU) Us OPPULLUbiny, but he refused it on the ground that he would give an undertaking of not resorting to dharna. His party leaders say he would challenge the conditions in the high court. He knows the importance of his arrest to resurrect his political fortune. He is making headlines in the media. Even JD-U leaders are saying that after arrest and police action, Kishor has become a leader," he added.
+
+Diwakar said with yatras becoming a fad for politicians,Kishor's yatra despite being different could not achieve what he expected of it. "After the bypolls, he needed a trigger. Such opportunities work as a catalyst to catapult a leader. He can now brandish his arrest as a medal for championing the cause of the youth. No opposition leader can claim of being arrested or manhadled, but Kishor can. Such arrests have wider political connotations. He is now in the firing line of ruling dispensation also," he added.
+
+Political analyst Nawal Kishore Choudhary said the way Kishor handied the students' agitation despite being a late entrant might augur well for him and further demoralise the Opposition. "The vanity van taking precedence over BPSC issues showed that the agitation has derailed. In fact, it became rudderless, as none of the political parties dared taking up the reins. Kishor tried, but he was cornered. And once he realised he was being cornered. he played his cards well, leading to his arrest. Now he can flaunt he was manhandled and arrested for the cause of the youth and that is on record," he added.

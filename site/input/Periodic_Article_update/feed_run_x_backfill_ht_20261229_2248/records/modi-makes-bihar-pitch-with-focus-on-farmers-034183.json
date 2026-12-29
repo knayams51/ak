@@ -1,0 +1,64 @@
+{
+  "id": "101740421034183",
+  "slug": "modi-makes-bihar-pitch-with-focus-on-farmers-034183",
+  "title": "Modi makes Bihar pitch with focus on farmers",
+  "summary": "Modi criticized RJD's \"jungle rule\" in Bihar, praised NDA's turnaround, launched ₹22,000 crore for farmers, and began assembly election campaigning.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-25T00:52:00.000Z",
+  "modified_at": "2025-02-25T00:52:00.000Z",
+  "word_count": 1109,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/modi-makes-bihar-pitch-with-focus-on-farmers-101740421034183.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/modi-makes-bihar-pitch-with-focus-on-farmers-101740421034183.html",
+      "original_article_id": "101740421034183",
+      "published_at": "2025-02-25T00:52:00.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1894204862579253367",
+      "tweet_commentary": "Modi makes Bihar pitch with focus on farmers\nhindustantimes.com/india-news/mod…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/modi-makes-bihar-pitch-with-focus-on-farmers-101740421034183.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cca57e06102f408a355772bc8787fa2a2e59e413d0e3a91b4d54f79b0f9242b2",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

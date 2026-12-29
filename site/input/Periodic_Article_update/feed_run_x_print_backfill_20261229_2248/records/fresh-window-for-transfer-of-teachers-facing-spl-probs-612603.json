@@ -1,0 +1,60 @@
+{
+  "id": "x_1859790977042612603",
+  "slug": "fresh-window-for-transfer-of-teachers-facing-spl-probs-612603",
+  "title": "Fresh window for transfer of teachers facing spl probs",
+  "summary": "It is never over: Fresh window for transfer of teachers. Keep fingers crossed.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-22T02:48:16.829Z",
+  "modified_at": "2024-11-22T02:48:16.829Z",
+  "word_count": 411,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "bureaucratic-appointments-policy",
+    "slug": "bureaucratic-appointments-policy",
+    "title": "Bureaucratic Transfers & Policy"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1859790977042612603",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1859790977042612603",
+      "original_article_id": "x_1859790977042612603",
+      "published_at": "2024-11-22T02:48:16.829Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1859790977042612603",
+      "tweet_commentary": "It is never over: Fresh window for transfer of teachers. Keep fingers crossed.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/fresh-window-for-transfer-of-teachers-facing-spl-probs-612603.jpg",
+      "clipping_asset_path": "documents/clippings/fresh-window-for-transfer-of-teachers-facing-spl-probs-612603.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6f339277d4f95fc984f2916ebd3c8b2b12cf631b97c18be4d43c530808511a2f",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

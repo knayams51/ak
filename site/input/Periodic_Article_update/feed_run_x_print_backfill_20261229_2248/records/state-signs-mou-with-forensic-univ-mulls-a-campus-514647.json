@@ -1,0 +1,59 @@
+{
+  "id": "x_1830802332860514647",
+  "slug": "state-signs-mou-with-forensic-univ-mulls-a-campus-514647",
+  "title": "State signs MoU with forensic univ, mulls a campus",
+  "summary": "Bihar mulls NFSU campus to improve forensic training",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-03T02:57:45.473Z",
+  "modified_at": "2024-09-03T02:57:45.473Z",
+  "word_count": 148,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1830802332860514647",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1830802332860514647",
+      "original_article_id": "x_1830802332860514647",
+      "published_at": "2024-09-03T02:57:45.473Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1830802332860514647",
+      "tweet_commentary": "Bihar mulls NFSU campus to improve forensic training",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/state-signs-mou-with-forensic-univ-mulls-a-campus-514647.jpg",
+      "clipping_asset_path": "documents/clippings/state-signs-mou-with-forensic-univ-mulls-a-campus-514647.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b0c6cbf7d9fb4cf415b11705e14993b369c935e31bdae85e37b4f3dace6a05d6",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

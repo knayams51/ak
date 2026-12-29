@@ -1,0 +1,61 @@
+{
+  "id": "101736419212223",
+  "slug": "bihar-gets-four-new-vice-chancellors-after-cms-consultation-with-governor-212223",
+  "title": "Bihar gets four new vice chancellors after CM's consultation with governor",
+  "summary": "Nalanda Open University Pro-VC Sanjoy Kumar has been appointed in Munger University, while Prof Vivekanand Singh has been given charge of Purnea University.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-09T11:07:29.000Z",
+  "modified_at": "2025-01-10T02:22:55.000Z",
+  "word_count": 419,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/employment-news/bihar-gets-four-new-vice-chancellors-after-cm-s-consultation-with-governor-101736419212223.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/employment-news/bihar-gets-four-new-vice-chancellors-after-cm-s-consultation-with-governor-101736419212223.html",
+      "original_article_id": "101736419212223",
+      "published_at": "2025-01-09T11:07:29.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1877321914399731993",
+      "tweet_commentary": "Bihar gets four new vice chancellors after CM’s consultation with governor\nhindustantimes.com/education/empl…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/employment-news/bihar-gets-four-new-vice-chancellors-after-cm-s-consultation-with-governor-101736419212223.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "88b361be77295af41ccbb49e9b56c7789d4308bcd6f948db52b7b0b5c2b967c3",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

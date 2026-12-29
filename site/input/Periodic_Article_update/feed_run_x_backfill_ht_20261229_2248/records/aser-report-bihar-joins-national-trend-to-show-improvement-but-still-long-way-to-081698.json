@@ -1,0 +1,62 @@
+{
+  "id": "101738070081698",
+  "slug": "aser-report-bihar-joins-national-trend-to-show-improvement-but-still-long-way-to-081698",
+  "title": "ASER Report: Bihar joins national trend to show improvement, but still long way to go",
+  "summary": "Bihar has also witnessed improvement in the learning outcome, but the pace of progress is slower, says the Annual Status of Education Report (ASER) - 2024.&nbsp; | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-28T13:27:15.000Z",
+  "modified_at": "2025-01-28T13:27:15.000Z",
+  "word_count": 645,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/aser-report-bihar-joins-national-trend-to-show-improvement-but-still-long-way-to-go-101738070081698.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/aser-report-bihar-joins-national-trend-to-show-improvement-but-still-long-way-to-go-101738070081698.html",
+      "original_article_id": "101738070081698",
+      "published_at": "2025-01-28T13:27:15.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1884286249822986399",
+      "tweet_commentary": "ASER Report: Bihar joins national trend to show improvement, but still long way to go\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/aser-report-bihar-joins-national-trend-to-show-improvement-but-still-long-way-to-go-101738070081698.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "39929f52bbe62cec68e6f448f68cf405b95a41e9950c2d58799c3c4af95da3e3",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

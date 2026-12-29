@@ -1,0 +1,62 @@
+{
+  "id": "x_1861248312680333403",
+  "slug": "house-winter-session-kicks-in-333403",
+  "title": "House winter session kicks in",
+  "summary": "Bihar Vidhan Sabha winter session: Ist day cool inside, hot outside",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-11-26T03:19:12.721Z",
+  "modified_at": "2024-11-26T03:19:12.721Z",
+  "word_count": 575,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1861248312680333403",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1861248312680333403",
+      "original_article_id": "x_1861248312680333403",
+      "published_at": "2024-11-26T03:19:12.721Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1861248312680333403",
+      "tweet_commentary": "Bihar Vidhan Sabha winter session: Ist day cool inside, hot outside",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/house-winter-session-kicks-in-333403.jpg",
+      "clipping_asset_path": "documents/clippings/house-winter-session-kicks-in-333403.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f89105a0d0b3d996b48a232de5064f5bb18899c0549b43e798fd08b6205b8ff0",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,33 +1,36 @@
 {
   "screen_name": "ArunkrHt",
-  "checkpoint_created_at": "2026-12-29T16:54:00.000Z",
+  "checkpoint_created_at": "2026-12-29T17:18:00.000Z",
   "source_window": {
     "newest_post_at": "2026-12-28T00:47:01.142Z",
-    "oldest_chronological_timeline_label": "Mar 4, 2025",
-    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1896770978962948191",
+    "oldest_chronological_timeline_label": "Aug 31, 2024",
+    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1829777163295604971",
     "media_tab_scanned": false,
-    "next_search_until": "2025-03-05"
+    "next_search_until": "2024-09-01"
   },
   "counts": {
-    "total_unique_posts_scanned": 1110,
-    "previous_wave_posts_scanned": 614,
-    "current_wave_posts_scanned": 496,
-    "current_wave_outer_posts": 344,
-    "current_wave_nested_self_quotes": 152,
-    "new_ht_digital_articles_ingested": 107,
-    "new_print_clippings_ingested": 260,
-    "current_wave_ht_digital_articles": 35,
-    "current_wave_print_clippings": 100,
-    "total_new_articles_ingested": 367,
-    "projected_archive_total": 743
+    "total_unique_posts_scanned": 1545,
+    "wave_1_posts_scanned": 614,
+    "wave_2_posts_scanned": 496,
+    "wave_3_posts_scanned": 435,
+    "wave_3_outer_posts": 314,
+    "wave_3_nested_self_quotes": 121,
+    "new_ht_digital_articles_ingested": 147,
+    "new_print_clippings_ingested": 314,
+    "wave_3_ht_digital_articles": 40,
+    "wave_3_print_clippings": 54,
+    "total_new_articles_ingested": 461,
+    "projected_archive_total": 837
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
     "feed_run_x_print_backfill_20261228_2254",
     "feed_run_x_backfill_ht_20261229_2224",
-    "feed_run_x_print_backfill_20261229_2224"
+    "feed_run_x_print_backfill_20261229_2224",
+    "feed_run_x_backfill_ht_20261229_2248",
+    "feed_run_x_print_backfill_20261229_2248"
   ],
-  "notes": "Wave 2 covered Mar 4, 2025 - Sep 1, 2025 strictly before tweet 1962694126799053015 (zero outer gaps > 5 days). Stopped cleanly when X showed a soft Retry prompt at until:2025-03-09. Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2025-03-05&src=typed_query&f=live (and optionally scan /ArunkrHt/media) for pre-March 2025 backfill. Note: wave 2 also captured 4 older nested self-quotes (Jun-Nov 2024, Feb 2025) including 3 print clippings and 1 older HT article (Oct 16, 2021).",
+  "notes": "Wave 3 covered Aug 31, 2024 - Mar 3, 2025 strictly before tweet 1896770978962948191 (max outer gap 5.0 days: Dec 4-9, 2024; 0 rate limits). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2024-09-01&src=typed_query&f=live (and optionally scan /ArunkrHt/media) for pre-September 2024 backfill. Wave 3 also captured 2 older HT articles (Mar 13, 2024 & Oct 10, 2023) and 1 older print clipping (Jul 19, 2024) via nested self-quotes.",
   "vision_ocr_cleanup": {
     "wave_1": {
       "applied_at": "2026-12-28T17:39:40.526Z",
@@ -44,6 +47,16 @@
       "bodies_retranscribed_or_isolated_with_vision": 8,
       "summaries_backfilled_from_x": 4,
       "ht_typo_byline_recovered": "101742304825140 (Arun Kunar)"
+    },
+    "wave_3": {
+      "applied_at": "2026-12-29T17:18:00.000Z",
+      "false_positives_or_duplicates_removed": 3,
+      "recovered_print_exclusives": 4,
+      "headlines_cleaned_with_vision": 18,
+      "bodies_retranscribed_verbatim_with_vision": 7,
+      "rotated_upright_scan": "GgAoXPzaEAAo0NQ (Mahavir Mandir Trust secy & Ram temple stalwart Kishor dies)",
+      "summaries_backfilled_from_x": 3,
+      "ht_thinspace_byline_recovered": "101739544525374 (Arun\\u2009Kumar)"
     }
   }
 }

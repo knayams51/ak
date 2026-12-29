@@ -1,0 +1,61 @@
+{
+  "id": "101740564392300",
+  "slug": "7-new-ministers-likely-to-take-oath-in-expanded-nitish-cabinet-today-392300",
+  "title": "7 new ministers likely to take oath in expanded Nitish cabinet today",
+  "summary": "This will be the second Cabinet expansion, following the first in March 2024, just before the Lok Sabha election announcement, when 21 ministers were inducted, adding to the nine already in place",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2025-02-26T10:06:31.000Z",
+  "modified_at": "2025-02-26T10:06:32.000Z",
+  "word_count": 559,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/7-new-ministers-likely-to-take-oath-in-expanded-nitish-cabinet-today-101740564392300.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/7-new-ministers-likely-to-take-oath-in-expanded-nitish-cabinet-today-101740564392300.html",
+      "original_article_id": "101740564392300",
+      "published_at": "2025-02-26T10:06:31.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1894692502621552985",
+      "tweet_commentary": "7 new ministers likely to take oath in expanded Nitish cabinet today\nhindustantimes.com/india-news/7-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/7-new-ministers-likely-to-take-oath-in-expanded-nitish-cabinet-today-101740564392300.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "70ca9bf39164cdc19a1c9ffea70616ebfcbfc6d1db032c6261e480adbba0a905",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

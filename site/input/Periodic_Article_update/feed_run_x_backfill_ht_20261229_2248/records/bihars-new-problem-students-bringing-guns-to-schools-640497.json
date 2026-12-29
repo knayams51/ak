@@ -1,0 +1,62 @@
+{
+  "id": "101726068640497",
+  "slug": "bihars-new-problem-students-bringing-guns-to-schools-640497",
+  "title": "Bihar's new problem: Students bringing guns to schools",
+  "summary": "Psychiatrists and psychologists say the dangerous inclination points to the decaying environment, quest for quick fame through short-cuts and eroding family and social values that earlier worked as a big deterrent.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-11T15:30:40.000Z",
+  "modified_at": "2024-09-11T15:30:40.000Z",
+  "word_count": 769,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihars-new-problem-students-bringing-guns-to-schools-101726068640497.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihars-new-problem-students-bringing-guns-to-schools-101726068640497.html",
+      "original_article_id": "101726068640497",
+      "published_at": "2024-09-11T15:30:40.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1834214400955486208",
+      "tweet_commentary": "Bihar’s new problem: Students bringing guns to schools",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihars-new-problem-students-bringing-guns-to-schools-101726068640497.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3ee1d7160345e6414466713d6e80f8c81fccb1f21a8da2a507a8812670f126a2",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_1886980163428344307",
+  "slug": "cm-nitish-hands-out-job-letters-to-6837-selectees-344307",
+  "title": "CM Nitish hands out job letters to 6,837 selectees",
+  "summary": "CM Nitish steps up recruitments, 6873 Jr engineers get job letters; Govt eyeing 12-lakh jobs by 2025 state polls to seize the initiative",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-05T03:28:24.014Z",
+  "modified_at": "2025-02-05T03:28:24.014Z",
+  "word_count": 582,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1886980163428344307",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1886980163428344307",
+      "original_article_id": "x_1886980163428344307",
+      "published_at": "2025-02-05T03:28:24.014Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1886980163428344307",
+      "tweet_commentary": "CM Nitish steps up recruitments, 6873 Jr engineers get job letters; Govt eyeing 12-lakh jobs by 2025 state polls to seize the initiative",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cm-nitish-hands-out-job-letters-to-6837-selectees-344307.jpg",
+      "clipping_asset_path": "documents/clippings/cm-nitish-hands-out-job-letters-to-6837-selectees-344307.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "73ec1146f361684acba24823d26d7a19830928c336e177aedb439a9f83deea57",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

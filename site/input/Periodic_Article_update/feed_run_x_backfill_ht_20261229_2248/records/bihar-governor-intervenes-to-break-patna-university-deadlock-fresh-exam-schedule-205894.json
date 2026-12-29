@@ -1,0 +1,60 @@
+{
+  "id": "101734087205894",
+  "slug": "bihar-governor-intervenes-to-break-patna-university-deadlock-fresh-exam-schedule-205894",
+  "title": "Bihar Governor intervenes to break Patna University deadlock, fresh exam schedule to be announced",
+  "summary": "The association today signed an agreement with the university on the lines of what was agreed at the Raj Bhawan, and later opened the gates of the institutions. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-12-13T11:13:23.000Z",
+  "modified_at": "2024-12-13T11:13:23.000Z",
+  "word_count": 532,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/bihar-governor-intervenes-to-break-patna-university-deadlock-fresh-exam-schedule-to-be-announced-101734087205894.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/bihar-governor-intervenes-to-break-patna-university-deadlock-fresh-exam-schedule-to-be-announced-101734087205894.html",
+      "original_article_id": "101734087205894",
+      "published_at": "2024-12-13T11:13:23.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1867530670274490561",
+      "tweet_commentary": "Bihar Governor intervenes to break Patna University deadlock, fresh exam schedule to be announced\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/bihar-governor-intervenes-to-break-patna-university-deadlock-fresh-exam-schedule-to-be-announced-101734087205894.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "00cf37dc6288b30ad4ee029eb23037f329976ec6248e5584c9761d0ca6103fb9",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

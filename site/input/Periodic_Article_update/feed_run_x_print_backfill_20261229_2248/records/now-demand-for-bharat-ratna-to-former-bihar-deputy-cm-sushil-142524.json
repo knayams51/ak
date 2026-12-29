@@ -1,0 +1,61 @@
+{
+  "id": "x_1876199566544142524",
+  "slug": "now-demand-for-bharat-ratna-to-former-bihar-deputy-cm-sushil-142524",
+  "title": "Now demand for Bharat Ratna to former Bihar deputy CM Sushil Modi",
+  "summary": "Now demand for Bharat Ratna to former Bihar Deputy CM Sushil Modi",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-06T09:30:09.423Z",
+  "modified_at": "2025-01-06T09:30:09.423Z",
+  "word_count": 399,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1876199566544142524",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1876199566544142524",
+      "original_article_id": "x_1876199566544142524",
+      "published_at": "2025-01-06T09:30:09.423Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1876199566544142524",
+      "tweet_commentary": "Now demand for Bharat Ratna to former Bihar Deputy CM Sushil Modi",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/now-demand-for-bharat-ratna-to-former-bihar-deputy-cm-sushil-142524.jpg",
+      "clipping_asset_path": "documents/clippings/now-demand-for-bharat-ratna-to-former-bihar-deputy-cm-sushil-142524.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e57e3724306df03d5a20c1d2ade36015b7f2d428734d110ab2e14f1fbab76292",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

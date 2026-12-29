@@ -1,0 +1,60 @@
+{
+  "id": "x_1840275733484319227",
+  "slug": "govt-clears-grant-for-varsities-for-salary-pension-319227",
+  "title": "Govt clears grant for varsities for salary, pension",
+  "summary": "Hope of salary, pension ahead of festivals for varsity staff, teachers not paid since July as govt clears grant",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-29T06:21:40.189Z",
+  "modified_at": "2024-09-29T06:21:40.189Z",
+  "word_count": 410,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1840275733484319227",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1840275733484319227",
+      "original_article_id": "x_1840275733484319227",
+      "published_at": "2024-09-29T06:21:40.189Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1840275733484319227",
+      "tweet_commentary": "Hope of salary, pension ahead of festivals for varsity staff, teachers not paid since July as govt clears grant",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-clears-grant-for-varsities-for-salary-pension-319227.jpg",
+      "clipping_asset_path": "documents/clippings/govt-clears-grant-for-varsities-for-salary-pension-319227.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5ca14dce80a5d8ec6ca7337f29a3626eb03891190a9b64e36a6662ede45d38c5",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

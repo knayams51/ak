@@ -1,0 +1,62 @@
+{
+  "id": "x_1851102782960615497",
+  "slug": "nitish-sets-poll-tune-cash-ndas-growth-story-dark-period-of-615497",
+  "title": "Nitish sets poll tune: Cash NDA’s growth story, dark period of RJD",
+  "summary": "Cohesion, coordination, comparison & conveying - Nitish mantra to NDA leaders for elections",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-29T03:24:29.941Z",
+  "modified_at": "2024-10-29T03:24:29.941Z",
+  "word_count": 725,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1851102782960615497",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1851102782960615497",
+      "original_article_id": "x_1851102782960615497",
+      "published_at": "2024-10-29T03:24:29.941Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1851102782960615497",
+      "tweet_commentary": "Cohesion, coordination, comparison & conveying - Nitish mantra to NDA leaders for elections",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-sets-poll-tune-cash-ndas-growth-story-dark-period-of-615497.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-sets-poll-tune-cash-ndas-growth-story-dark-period-of-615497.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cc255d2500ac1e5bae69951d701952e1fa3136deac1763fb2e36601affae809a",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

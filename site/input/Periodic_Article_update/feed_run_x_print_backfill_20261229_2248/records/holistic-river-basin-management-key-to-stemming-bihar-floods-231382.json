@@ -1,0 +1,61 @@
+{
+  "id": "x_1838810080139231382",
+  "slug": "holistic-river-basin-management-key-to-stemming-bihar-floods-231382",
+  "title": "‘Holistic river basin management key to stemming Bihar floods’",
+  "summary": "Bihar floods: Paper underlines need for river basin management, integrated approach",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-25T05:17:41.201Z",
+  "modified_at": "2024-09-25T05:17:41.201Z",
+  "word_count": 565,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1838810080139231382",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1838810080139231382",
+      "original_article_id": "x_1838810080139231382",
+      "published_at": "2024-09-25T05:17:41.201Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1838810080139231382",
+      "tweet_commentary": "Bihar floods: Paper underlines need for river basin management, integrated approach",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/holistic-river-basin-management-key-to-stemming-bihar-floods-231382.jpg",
+      "clipping_asset_path": "documents/clippings/holistic-river-basin-management-key-to-stemming-bihar-floods-231382.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d68566efd62609e554609add8fdf6b5c7542eef368f471863a3e0ba6825ef6bb",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

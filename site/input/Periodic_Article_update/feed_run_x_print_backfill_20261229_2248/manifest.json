@@ -1,0 +1,332 @@
+{
+  "package_name": "feed_run_x_print_backfill_20261229_2248",
+  "generated_at": "2026-12-29T17:18:17.834Z",
+  "article_count": 54,
+  "source_type": "x_print_clippings_backfill",
+  "articles": [
+    {
+      "id": "x_1895323323229516249",
+      "slug": "as-rjd-raises-quota-bogie-post-cabinet-expansion-jdu-asks-it-516249",
+      "title": "As RJD raises quota bogie post cabinet expansion; JD(U) asks it to move ahead",
+      "sha256": "a83eba07cea2b2663c52664db3d4ad4314ffaa298ea896e0c882329ee0aca014"
+    },
+    {
+      "id": "x_1895138079830364381",
+      "slug": "in-poll-year-crucial-bihar-budget-session-from-feb-28-opposi-364381",
+      "title": "In poll year, crucial Bihar budget session from Feb 28; Opposition readies ammo",
+      "sha256": "604b67f87f6905daa3ae80b5d845cdd5219d26ce0d040c79ea2343b9abc75318"
+    },
+    {
+      "id": "x_1892604225604980737",
+      "slug": "deos-divested-of-fin-power-for-civil-work-980737",
+      "title": "DEOs divested of fin power for civil work",
+      "sha256": "a6da0c298e9a209cb71a74fde7198e4593cd62f3f57e3918622d3af0a9b42953"
+    },
+    {
+      "id": "x_1891698649996124387",
+      "slug": "tejashwi-compares-lalu-to-karpoori-thakur-124387",
+      "title": "Tejashwi compares Lalu to Karpoori Thakur",
+      "sha256": "a631c6e224424612de1e61ce46516203dac4c060aef07aecb82df5d1848044dd"
+    },
+    {
+      "id": "x_1891318908575174998",
+      "slug": "bihar-needs-15l-crore-package-for-turnaround-174998",
+      "title": "‘Bihar needs ₹15L-crore package for turnaround’",
+      "sha256": "f5188c65efeafbe534e7b9525daf432a34678ab5ff0fe733f423f8578e433e16"
+    },
+    {
+      "id": "x_1890976599392276812",
+      "slug": "be-multifaceted-think-out-of-the-box-jayant-to-iitans-276812",
+      "title": "Be multifaceted, think out of the box, Jayant to IITans",
+      "sha256": "a3ba1ee7f5d470a86e509a31c5fb4a75d6297d7bb75f645d6be4a6729311a29b"
+    },
+    {
+      "id": "x_1888785956452675812",
+      "slug": "nda-upbeat-rjd-terms-it-episodic-cong-calls-for-unity-675812",
+      "title": "NDA upbeat, RJD terms it ‘episodic’, Cong calls for unity",
+      "sha256": "8d77f3b2231f7905efe5b3b4f5a62d1c2e06911b3cccc50f4026557bb21d7a0f"
+    },
+    {
+      "id": "x_1888090054037487999",
+      "slug": "kameshwar-chaupal-who-laid-first-stone-of-ayodhya-ram-temple-487999",
+      "title": "Kameshwar Chaupal, who laid first stone of Ayodhya Ram Temple, dies",
+      "sha256": "299db57129d19565429774d9767a1062c2d826f70e8569f6d04fc01359a257f4"
+    },
+    {
+      "id": "x_1886980163428344307",
+      "slug": "cm-nitish-hands-out-job-letters-to-6837-selectees-344307",
+      "title": "CM Nitish hands out job letters to 6,837 selectees",
+      "sha256": "73ec1146f361684acba24823d26d7a19830928c336e177aedb439a9f83deea57"
+    },
+    {
+      "id": "x_1886626816926081315",
+      "slug": "land-survey-success-bihar-govt-identifies-over-178l-acres-of-081315",
+      "title": "Land survey success: Bihar govt identifies over 17.8L acres of land",
+      "sha256": "88341e87c995564115c6ab96cf76bee997d5abbb711107c7ff32696c5778de6a"
+    },
+    {
+      "id": "x_1881902478654136486",
+      "slug": "aipoc-to-help-make-legislative-bodies-more-accountable-birla-136486",
+      "title": "AIPOC to help make legislative bodies more accountable: Birla",
+      "sha256": "0b64c1bef3c11c1f4bafb5ddf412f83b3a4f9eff55a9647e0a3a86e23da66214"
+    },
+    {
+      "id": "x_1881221219111805192",
+      "slug": "ls-speaker-om-birla-to-inaugurate-aipoc-today-805192",
+      "title": "LS Speaker Om Birla to inaugurate AIPOC today",
+      "sha256": "6d1ca29c6e57b463cbf49894c19f834dbe237b40142813684262f8aaa914b9d2"
+    },
+    {
+      "id": "x_1879126873499959519",
+      "slug": "guv-meets-bpsc-hopefuls-to-end-stalemate-asks-pk-to-call-off-959519",
+      "title": "Guv meets BPSC hopefuls to end stalemate, asks PK to call off fast",
+      "sha256": "13efafbb4032d59289eaf3fae56a88bc39ca3d98f03df27e807769178a49abe4"
+    },
+    {
+      "id": "x_1878810511506329705",
+      "slug": "pre-poll-cabinet-expansion-looms-329705",
+      "title": "Pre-poll Cabinet expansion looms",
+      "sha256": "7f7728efd33ea242bb5462f98ce6f3700cadac447570f42e3fe0efea740056ad"
+    },
+    {
+      "id": "x_1876500410204307851",
+      "slug": "disjointed-oppn-gives-political-space-to-pk-relief-to-govern-307851",
+      "title": "Disjointed Oppn gives political space to PK, relief to government",
+      "sha256": "6d93b657322bf6f6d7126c9aaafd6f95f29136d78964dcdf810f3a524288433d"
+    },
+    {
+      "id": "x_1876199566544142524",
+      "slug": "now-demand-for-bharat-ratna-to-former-bihar-deputy-cm-sushil-142524",
+      "title": "Now demand for Bharat Ratna to former Bihar deputy CM Sushil Modi",
+      "sha256": "e57e3724306df03d5a20c1d2ade36015b7f2d428734d110ab2e14f1fbab76292"
+    },
+    {
+      "id": "x_1874332837115289805",
+      "slug": "25-fateful-yr-for-bihar-nitish-289805",
+      "title": "’25: Fateful yr for Bihar & Nitish",
+      "sha256": "fd6033a7c0b0c542b17215f994cd77373b4cfc9a223e5c0970bdab59e2e8212c"
+    },
+    {
+      "id": "x_1873541832585707882-p3",
+      "slug": "mahavir-mandir-trust-secy-ram-temple-stalwart-kishor-dies-707882-p3",
+      "title": "Mahavir Mandir Trust secy & Ram temple stalwart Kishor dies",
+      "sha256": "b248cf05e64ba43d3a3c5c49ac45645440349eb0781aad68edaf9f25b30dddad"
+    },
+    {
+      "id": "x_1864189995583721872",
+      "slug": "traitor-tag-if-muslims-dont-vote-for-jd-u-says-baliyawi-721872",
+      "title": "Traitor tag if Muslims don’t vote for JD-U, says Baliyawi",
+      "sha256": "cbb0667d9325aae5b851a4253f545a18373ff20848813640641840888be57349"
+    },
+    {
+      "id": "x_1863068673860370599",
+      "slug": "univs-to-have-entrepreneurship-cells-to-guide-students-bihar-370599",
+      "title": "Univs to have entrepreneurship cells to guide students: Bihar guv",
+      "sha256": "f6aee12c33931651fc3d6a1185c84f5c91f09e8a1b9c0c7fb73729f671dc46ae"
+    },
+    {
+      "id": "x_1861980187409461449",
+      "slug": "bedlam-in-bihar-assembly-over-waqf-461449",
+      "title": "Bedlam in Bihar Assembly over Waqf",
+      "sha256": "100d3fbd0655e13a646f0dc14ae33fa18d47d80939902f5ea4bfec3d4be750b3"
+    },
+    {
+      "id": "x_1861248312680333403",
+      "slug": "house-winter-session-kicks-in-333403",
+      "title": "House winter session kicks in",
+      "sha256": "f89105a0d0b3d996b48a232de5064f5bb18899c0549b43e798fd08b6205b8ff0"
+    },
+    {
+      "id": "x_1859790977042612603",
+      "slug": "fresh-window-for-transfer-of-teachers-facing-spl-probs-612603",
+      "title": "Fresh window for transfer of teachers facing spl probs",
+      "sha256": "6f339277d4f95fc984f2916ebd3c8b2b12cf631b97c18be4d43c530808511a2f"
+    },
+    {
+      "id": "x_1859496777738600845",
+      "slug": "nitishs-no-shifting-balm-to-old-teachers-getting-govt-employ-600845",
+      "title": "Nitish’s ‘no shifting’ balm to old teachers getting govt employee status",
+      "sha256": "6b540626c8202ded658e3ed85b68f5f3dde234941b8fb9c33063fef2fdbfa2d2"
+    },
+    {
+      "id": "x_1859057457752142154",
+      "slug": "bihar-asks-shah-to-give-classical-label-to-maithili-142154",
+      "title": "Bihar asks Shah to give classical label to Maithili",
+      "sha256": "99ff49ee497aa8ff3cc2bd6dd6cacf6a6c88ebc1a3e1bad61127bc419512e94c"
+    },
+    {
+      "id": "x_1858710400742945051",
+      "slug": "questions-over-land-registration-locking-945051",
+      "title": "Questions over land registration locking",
+      "sha256": "b03f02c5930d0ce1bb4e9291841eb5f8c37b869363e6768673a87dbfe032cd1a"
+    },
+    {
+      "id": "x_1857823538482434154",
+      "slug": "nitish-reiterates-loyalty-to-nda-in-front-of-modi-434154",
+      "title": "Nitish reiterates loyalty to NDA in front of Modi",
+      "sha256": "90b2c7522e6dad5d2092c86a459f265c10e619d696aa49bc3f1241177bfc19e1"
+    },
+    {
+      "id": "x_1854346286084108654",
+      "slug": "as-govt-prepares-for-transfer-and-posting-teachers-reps-demu-108654",
+      "title": "As govt prepares for transfer and posting, teachers’ reps demur",
+      "sha256": "07d533c5f9e263c00fa5b4dff8ec4a427c7501b246bfea379edb74c76c051b41"
+    },
+    {
+      "id": "x_1853338617504243779",
+      "slug": "90-more-teachers-pass-headmaster-test-in-2-yrs-243779",
+      "title": "90% more teachers pass headmaster test in 2 yrs",
+      "sha256": "a6aad36e2fedb489c866bd58294f26eecb42e87ad2923b092ef4136e5800dfa0"
+    },
+    {
+      "id": "x_1852549060500279332",
+      "slug": "rcp-floats-new-party-ahead-of-2025-bihar-assembly-polls-279332",
+      "title": "RCP floats new party ahead of 2025 Bihar assembly polls",
+      "sha256": "b9baf9355cc438d59a244ea74cbd502eec5688ad27ac1785637213768fb7c0b8"
+    },
+    {
+      "id": "x_1851102782960615497",
+      "slug": "nitish-sets-poll-tune-cash-ndas-growth-story-dark-period-of-615497",
+      "title": "Nitish sets poll tune: Cash NDA’s growth story, dark period of RJD",
+      "sha256": "cc255d2500ac1e5bae69951d701952e1fa3136deac1763fb2e36601affae809a"
+    },
+    {
+      "id": "x_1850762200748838930",
+      "slug": "nitish-to-hold-pre-poll-meet-today-in-bid-to-re-invigorate-n-838930",
+      "title": "Nitish to hold pre-poll meet today in bid to re-invigorate NDA",
+      "sha256": "343931ae84b4ddddd3c90dcf6fd02aa0ab9c63fa9d4262bbcd3b071535259b7b"
+    },
+    {
+      "id": "x_1850012331570495627",
+      "slug": "lalu-jumps-into-bjp-mps-remark-row-questions-nitishs-silence-495627",
+      "title": "Lalu jumps into BJP MP’s remark row, questions Nitish’s silence",
+      "sha256": "f98f9de9260124d9ef0186fa23f431eab15dcbce9dcb190d1c0d5b77149cb529"
+    },
+    {
+      "id": "x_1849641493570650454",
+      "slug": "political-yatras-to-test-voters-mood-take-centre-stage-in-bi-650454",
+      "title": "Political ‘yatras’ to test voters’ mood take centre stage in Bihar poll season",
+      "sha256": "5d731709d6a858f90f4543076ff7faf1bd777f201625c963c02b21b06776324a"
+    },
+    {
+      "id": "x_1849329595260301535",
+      "slug": "bihar-bypoll-results-may-juggle-house-arithmetic-301535",
+      "title": "Bihar bypoll results may juggle House arithmetic",
+      "sha256": "20b0a70dfcb7f18e0641ce147a14761d89a014944848a0ce922adfe5e96e9371"
+    },
+    {
+      "id": "x_1848556669082493033",
+      "slug": "bihar-bypolls-turn-into-a-contest-of-dynasts-493033",
+      "title": "Bihar bypolls turn into a contest of dynasts",
+      "sha256": "bc3451243229caf12baf0faa692adc38d4e2ba8d90ec92391235c5b62585d899"
+    },
+    {
+      "id": "x_1847125279409688912-p1",
+      "slug": "oppn-takes-nitish-govt-to-task-calls-hooch-deaths-murders-688912-p1",
+      "title": "Oppn takes Nitish govt to task, calls hooch deaths ‘murders’",
+      "sha256": "1c3334d9ed5b9bf54c03da74d9f5b1cb101622e31648667cd069dd691088ffa8"
+    },
+    {
+      "id": "x_1847125279409688912-p2",
+      "slug": "bihar-hooch-toll-rises-to-25-oppn-hits-out-at-nda-688912-p2",
+      "title": "Bihar hooch toll rises to 25, Oppn hits out at NDA",
+      "sha256": "83a28e6a95acab97a7f54eb10fb40b9e3c975bcb3e13993912ed239a548db592"
+    },
+    {
+      "id": "x_1846741994305212560",
+      "slug": "319-bihar-people-in-productive-age-group-not-into-jobs-educa-212560",
+      "title": "‘31.9% Bihar people in productive age group not into jobs, education’",
+      "sha256": "d1bc32ac33b06c535865e5643d7231e568b9ef94631c4b802983e7658a661bc2"
+    },
+    {
+      "id": "x_1846386623845749238",
+      "slug": "poor-in-bihar-face-higher-med-expenses-749238",
+      "title": "‘Poor in Bihar face higher med expenses’",
+      "sha256": "8ed3c8e2193aa4c2b29de60c2fa958a7944ef773212421d69ec95473ef68471f"
+    },
+    {
+      "id": "x_1841306027477836054",
+      "slug": "land-survey-bihar-govt-acts-against-37-cos-836054",
+      "title": "LAND SURVEY: BIHAR GOVT ACTS AGAINST 37 COS",
+      "sha256": "00c2ab097211e8d41e2d6c980054f7a74b625db4f42921d47d9aaaab23d7b153"
+    },
+    {
+      "id": "x_1840962673330294965",
+      "slug": "jan-suraj-will-have-right-to-recall-candidates-says-pk-as-pa-294965",
+      "title": "Jan Suraj will have ‘right to recall’ candidates, says PK as party set to make debut on Oct. 2",
+      "sha256": "53001f6be00fc1ccbc3d7e4d24e1f5500656a5703d9400cd6bf6711e13676214"
+    },
+    {
+      "id": "x_1840275733484319227",
+      "slug": "govt-clears-grant-for-varsities-for-salary-pension-319227",
+      "title": "Govt clears grant for varsities for salary, pension",
+      "sha256": "5ca14dce80a5d8ec6ca7337f29a3626eb03891190a9b64e36a6662ede45d38c5"
+    },
+    {
+      "id": "x_1838810080139231382",
+      "slug": "holistic-river-basin-management-key-to-stemming-bihar-floods-231382",
+      "title": "‘Holistic river basin management key to stemming Bihar floods’",
+      "sha256": "d68566efd62609e554609add8fdf6b5c7542eef368f471863a3e0ba6825ef6bb"
+    },
+    {
+      "id": "x_1837690478839689312",
+      "slug": "bihar-on-high-growth-trajectory-says-central-quick-estimate-689312",
+      "title": "Bihar on high growth trajectory, says Central quick estimate data",
+      "sha256": "8573e7c54502c9411e5d2a0059af8f69938a48a178993ac8f382e8699d456e53"
+    },
+    {
+      "id": "x_1836962234179944898",
+      "slug": "caste-class-continuum-linked-to-land-issues-adds-to-vulnerab-944898",
+      "title": "Caste-class continuum linked to land issues adds to vulnerability of Dalits in Bihar",
+      "sha256": "4635acba97cd38067491c8618bbe4684e002f245fc22d58ac58c81de4480e254"
+    },
+    {
+      "id": "x_1834066955537666519",
+      "slug": "hc-commutes-death-sentence-to-life-for-four-666519",
+      "title": "HC commutes death sentence to life for four",
+      "sha256": "02712855477789b85493051ae84aad64424780af114d04e0f122dc8897cb0eab"
+    },
+    {
+      "id": "x_1833740644583682354",
+      "slug": "eye-on-2025-polls-bihar-govt-may-go-slow-on-land-survey-682354",
+      "title": "Eye on 2025 polls, Bihar govt may go slow on land survey",
+      "sha256": "f502cbfeafc4a286feca0580e1219a9c60016de5fbd6d4b3b4c62a675bff5a69"
+    },
+    {
+      "id": "x_1833699378865000869",
+      "slug": "patna-hc-advocate-sd-sanjay-appointed-additional-solicitor-g-000869",
+      "title": "Patna HC advocate SD Sanjay appointed additional solicitor general in apex court",
+      "sha256": "30eaa9998074f3f59c02108caafb99119baa3eaa626f91fc01fa817152ffae6a"
+    },
+    {
+      "id": "x_1832972739734642965",
+      "slug": "playing-both-ends-against-the-middle-buzz-around-nitish-kuma-642965",
+      "title": "Playing both ends against the middle, buzz around Nitish Kumar never stops",
+      "sha256": "998919f839179763b7d9ac4183d4a7a70d7d9dd40ac50bff89bc1553e03a7b65"
+    },
+    {
+      "id": "x_1831920458180219380",
+      "slug": "from-awards-to-protest-with-begging-bowls-on-teachers-day-in-219380",
+      "title": "From awards to protest with begging bowls on Teacher’s Day in Bihar",
+      "sha256": "113d55d9512ba44f9e37ccda824ba25e5d73b3431e9568474a6ed5e6e9e280d7"
+    },
+    {
+      "id": "x_1830802332860514647",
+      "slug": "state-signs-mou-with-forensic-univ-mulls-a-campus-514647",
+      "title": "State signs MoU with forensic univ, mulls a campus",
+      "sha256": "b0c6cbf7d9fb4cf415b11705e14993b369c935e31bdae85e37b4f3dace6a05d6"
+    },
+    {
+      "id": "x_1830458418135719990",
+      "slug": "bjp-minister-bats-for-dalit-cm-in-bihar-719990",
+      "title": "BJP minister bats for Dalit CM in Bihar",
+      "sha256": "e39034bc95671386026f269d6d33cba1ecaa517793ae32c7695dc391b71a4a11"
+    },
+    {
+      "id": "x_1814128077074833664",
+      "slug": "hc-orders-tre-1-suppl-list-as-tre-3-starts-today-833664",
+      "title": "HC orders TRE-1 suppl list as TRE-3 starts today",
+      "sha256": "3576d31e041d770963f8b4a2d496c24a74af8f91cd27874900b0f0cf8336e758"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1841306027477836054",
+  "slug": "land-survey-bihar-govt-acts-against-37-cos-836054",
+  "title": "LAND SURVEY: BIHAR GOVT ACTS AGAINST 37 COS",
+  "summary": "Waking up to corruption in land survey, govt acts against COs, Ameens and staff",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-02T02:35:41.419Z",
+  "modified_at": "2024-10-02T02:35:41.419Z",
+  "word_count": 387,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "vigilance-anti-corruption",
+    "slug": "vigilance-anti-corruption",
+    "title": "Vigilance & Anti-Corruption Inquiries"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1841306027477836054",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1841306027477836054",
+      "original_article_id": "x_1841306027477836054",
+      "published_at": "2024-10-02T02:35:41.419Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1841306027477836054",
+      "tweet_commentary": "Waking up to corruption in land survey, govt acts against COs, Ameens and staff",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/land-survey-bihar-govt-acts-against-37-cos-836054.jpg",
+      "clipping_asset_path": "documents/clippings/land-survey-bihar-govt-acts-against-37-cos-836054.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "00c2ab097211e8d41e2d6c980054f7a74b625db4f42921d47d9aaaab23d7b153",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

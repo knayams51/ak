@@ -1,0 +1,62 @@
+{
+  "id": "101739866174463",
+  "slug": "technical-glitch-halts-salaries-of-teachers-employees-of-universities-in-bihar-174463",
+  "title": "Technical glitch halts salaries of teachers, employees of universities in Bihar",
+  "summary": "A senior official of the department of education said that the salary up to December had been released around 15 days ago, but due to a snag money could not be processed",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-18T08:09:34.000Z",
+  "modified_at": "2025-02-18T08:09:34.000Z",
+  "word_count": 417,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/technical-glitch-halts-salaries-of-teachers-employees-of-universities-in-bihar-101739866174463.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/technical-glitch-halts-salaries-of-teachers-employees-of-universities-in-bihar-101739866174463.html",
+      "original_article_id": "101739866174463",
+      "published_at": "2025-02-18T08:09:34.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1891796597828354322",
+      "tweet_commentary": "Technical glitch halts salaries of teachers, employees of universities, pensioners for 3 months, not the 1st time though. Last year also, they had for bulk payment with backlog, as timely payment has remained a big ask.",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/technical-glitch-halts-salaries-of-teachers-employees-of-universities-in-bihar-101739866174463.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e9d10eb658d40cffa090e49bb8a3651c338744f67c1455e8a5215f7a5a3a2458",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

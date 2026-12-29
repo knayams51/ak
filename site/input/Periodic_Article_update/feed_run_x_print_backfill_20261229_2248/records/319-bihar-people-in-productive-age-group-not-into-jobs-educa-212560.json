@@ -1,0 +1,61 @@
+{
+  "id": "x_1846741994305212560",
+  "slug": "319-bihar-people-in-productive-age-group-not-into-jobs-educa-212560",
+  "title": "‘31.9% Bihar people in productive age group not into jobs, education’",
+  "summary": "The percentage of persons able to read and write short simple statements in their everyday life with understanding and also able to perform simple arithmetic calculations in the age group of 15-29 was 91.9 in Bihar (Male 94.7 Female 88.7) against the national average of 95.9.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-17T02:36:16.906Z",
+  "modified_at": "2024-10-17T02:36:16.906Z",
+  "word_count": 270,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1846741994305212560",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1846741994305212560",
+      "original_article_id": "x_1846741994305212560",
+      "published_at": "2024-10-17T02:36:16.906Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1846741994305212560",
+      "tweet_commentary": "The percentage of persons able to read and write short simple statements in their everyday life with understanding and also able to perform simple arithmetic calculations in the age group of 15-29 was 91.9 in Bihar (Male 94.7 Female 88.7) against the national average of 95.9.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/319-bihar-people-in-productive-age-group-not-into-jobs-educa-212560.jpg",
+      "clipping_asset_path": "documents/clippings/319-bihar-people-in-productive-age-group-not-into-jobs-educa-212560.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d1bc32ac33b06c535865e5643d7231e568b9ef94631c4b802983e7658a661bc2",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

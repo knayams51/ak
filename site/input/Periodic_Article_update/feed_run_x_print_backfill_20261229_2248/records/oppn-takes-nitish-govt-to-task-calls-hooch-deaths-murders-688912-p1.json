@@ -1,0 +1,60 @@
+{
+  "id": "x_1847125279409688912-p1",
+  "slug": "oppn-takes-nitish-govt-to-task-calls-hooch-deaths-murders-688912-p1",
+  "title": "Oppn takes Nitish govt to task, calls hooch deaths ‘murders’",
+  "summary": "Yet another hooch tragedy in Bihar gives ammunition to Opp",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-18T03:59:19.196Z",
+  "modified_at": "2024-10-18T03:59:19.196Z",
+  "word_count": 496,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "prohibition-seizure-jurisprudence",
+    "slug": "prohibition-seizure-jurisprudence",
+    "title": "Prohibition & Law Enforcement Rulings"
+  },
+  "tags": [
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1847125279409688912",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1847125279409688912",
+      "original_article_id": "x_1847125279409688912-p1",
+      "published_at": "2024-10-18T03:59:19.196Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1847125279409688912",
+      "tweet_commentary": "Yet another hooch tragedy in Bihar gives ammunition to Opp",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/oppn-takes-nitish-govt-to-task-calls-hooch-deaths-murders-688912-p1.jpg",
+      "clipping_asset_path": "documents/clippings/oppn-takes-nitish-govt-to-task-calls-hooch-deaths-murders-688912-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c3334d9ed5b9bf54c03da74d9f5b1cb101622e31648667cd069dd691088ffa8",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

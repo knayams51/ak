@@ -1,0 +1,62 @@
+{
+  "id": "x_1888785956452675812",
+  "slug": "nda-upbeat-rjd-terms-it-episodic-cong-calls-for-unity-675812",
+  "title": "NDA upbeat, RJD terms it ‘episodic’, Cong calls for unity",
+  "summary": "Different strokes of Delhi poll verdict in poll-bound Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-10T03:03:58.621Z",
+  "modified_at": "2025-02-10T03:03:58.621Z",
+  "word_count": 867,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1888785956452675812",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1888785956452675812",
+      "original_article_id": "x_1888785956452675812",
+      "published_at": "2025-02-10T03:03:58.621Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1888785956452675812",
+      "tweet_commentary": "Different strokes of Delhi poll verdict in poll-bound Bihar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nda-upbeat-rjd-terms-it-episodic-cong-calls-for-unity-675812.jpg",
+      "clipping_asset_path": "documents/clippings/nda-upbeat-rjd-terms-it-episodic-cong-calls-for-unity-675812.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8d77f3b2231f7905efe5b3b4f5a62d1c2e06911b3cccc50f4026557bb21d7a0f",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

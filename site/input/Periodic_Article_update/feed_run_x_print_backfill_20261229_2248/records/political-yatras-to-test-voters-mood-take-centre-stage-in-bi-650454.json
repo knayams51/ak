@@ -1,0 +1,60 @@
+{
+  "id": "x_1849641493570650454",
+  "slug": "political-yatras-to-test-voters-mood-take-centre-stage-in-bi-650454",
+  "title": "Political ‘yatras’ to test voters’ mood take centre stage in Bihar poll season",
+  "summary": "Season of political yatras in Bihar to test political waters",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-25T02:37:51.401Z",
+  "modified_at": "2024-10-25T02:37:51.401Z",
+  "word_count": 914,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1849641493570650454",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1849641493570650454",
+      "original_article_id": "x_1849641493570650454",
+      "published_at": "2024-10-25T02:37:51.401Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1849641493570650454",
+      "tweet_commentary": "Season of political yatras in Bihar to test political waters",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/political-yatras-to-test-voters-mood-take-centre-stage-in-bi-650454.jpg",
+      "clipping_asset_path": "documents/clippings/political-yatras-to-test-voters-mood-take-centre-stage-in-bi-650454.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5d731709d6a858f90f4543076ff7faf1bd777f201625c963c02b21b06776324a",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

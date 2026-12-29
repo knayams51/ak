@@ -1,0 +1,59 @@
+{
+  "id": "x_1831920458180219380",
+  "slug": "from-awards-to-protest-with-begging-bowls-on-teachers-day-in-219380",
+  "title": "From awards to protest with begging bowls on Teacher’s Day in Bihar",
+  "summary": "Teacher’s Day in Bihar: Different tunes and contrasting ways",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-09-06T05:00:47.323Z",
+  "modified_at": "2024-09-06T05:00:47.323Z",
+  "word_count": 420,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1831920458180219380",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1831920458180219380",
+      "original_article_id": "x_1831920458180219380",
+      "published_at": "2024-09-06T05:00:47.323Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1831920458180219380",
+      "tweet_commentary": "Teacher’s Day in Bihar: Different tunes and contrasting ways",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/from-awards-to-protest-with-begging-bowls-on-teachers-day-in-219380.jpg",
+      "clipping_asset_path": "documents/clippings/from-awards-to-protest-with-begging-bowls-on-teachers-day-in-219380.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "113d55d9512ba44f9e37ccda824ba25e5d73b3431e9568474a6ed5e6e9e280d7",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

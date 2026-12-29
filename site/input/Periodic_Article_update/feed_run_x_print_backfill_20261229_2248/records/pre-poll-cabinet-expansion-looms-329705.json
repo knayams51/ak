@@ -1,0 +1,61 @@
+{
+  "id": "x_1878810511506329705",
+  "slug": "pre-poll-cabinet-expansion-looms-329705",
+  "title": "Pre-poll Cabinet expansion looms",
+  "summary": "Pre-poll cabinet expansion looms in Bihar, six berths vacant",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-01-13T14:25:07.211Z",
+  "modified_at": "2025-01-13T14:25:07.211Z",
+  "word_count": 567,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1878810511506329705",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1878810511506329705",
+      "original_article_id": "x_1878810511506329705",
+      "published_at": "2025-01-13T14:25:07.211Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1878810511506329705",
+      "tweet_commentary": "Pre-poll cabinet expansion looms in Bihar, six berths vacant",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pre-poll-cabinet-expansion-looms-329705.jpg",
+      "clipping_asset_path": "documents/clippings/pre-poll-cabinet-expansion-looms-329705.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7f7728efd33ea242bb5462f98ce6f3700cadac447570f42e3fe0efea740056ad",
+      "last_verified_at": "2026-12-29T17:18:17.834Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
