@@ -1,0 +1,61 @@
+{
+  "id": "x_1937400724494672143-p3",
+  "slug": "garbage-dump-row-raises-its-head-in-east-champaran-ahead-of-672143-p3",
+  "title": "Garbage dump row raises its head in East Champaran ahead of polls",
+  "summary": "A garbage dump closer to water body that has triggered protest",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-06-24T06:41:42.541Z",
+  "modified_at": "2025-06-24T06:41:42.541Z",
+  "word_count": 906,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1937400724494672143",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1937400724494672143",
+      "original_article_id": "x_1937400724494672143-p3",
+      "published_at": "2025-06-24T06:41:42.541Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1937400724494672143",
+      "tweet_commentary": "A garbage dump closer to water body that has triggered protest",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/garbage-dump-row-raises-its-head-in-east-champaran-ahead-of-672143-p3.jpg",
+      "clipping_asset_path": "documents/clippings/garbage-dump-row-raises-its-head-in-east-champaran-ahead-of-672143-p3.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1afb1cf0045697d1cde47722cfddbd53f17fa67a7197673257756f7e0f6205cd",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

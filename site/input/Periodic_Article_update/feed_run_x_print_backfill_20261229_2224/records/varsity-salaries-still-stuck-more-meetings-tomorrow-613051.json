@@ -1,0 +1,61 @@
+{
+  "id": "x_1800368928721613051",
+  "slug": "varsity-salaries-still-stuck-more-meetings-tomorrow-613051",
+  "title": "Varsity salaries still stuck, more meetings tomorrow",
+  "summary": "Mind game, mindless outcome: Salary, pension remain stuck for teachers, staff & retired persons despite HC order, while edu deptt, Raj Bhawan call more meetings",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-06-11T03:26:16.501Z",
+  "modified_at": "2024-06-11T03:26:16.501Z",
+  "word_count": 667,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1800368928721613051",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1800368928721613051",
+      "original_article_id": "x_1800368928721613051",
+      "published_at": "2024-06-11T03:26:16.501Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1800368928721613051",
+      "tweet_commentary": "Mind game, mindless outcome: Salary, pension remain stuck for teachers, staff & retired persons despite HC order, while edu deptt, Raj Bhawan call more meetings",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/varsity-salaries-still-stuck-more-meetings-tomorrow-613051.jpg",
+      "clipping_asset_path": "documents/clippings/varsity-salaries-still-stuck-more-meetings-tomorrow-613051.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e2dd65e48e41ff9ac7634ce4f231932554e63827231d7102cf13eba95d2b84d2",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

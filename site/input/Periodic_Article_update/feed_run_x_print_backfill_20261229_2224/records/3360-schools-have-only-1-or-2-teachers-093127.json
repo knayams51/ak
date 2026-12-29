@@ -1,0 +1,61 @@
+{
+  "id": "x_1952759982950093127-mid",
+  "slug": "3360-schools-have-only-1-or-2-teachers-093127",
+  "title": "3,360 schools have only 1 or 2 teachers",
+  "summary": "Bihar has 3,331 schools with just one or two teachers and 29 schools without any teacher, while 14,213 schools have a parent-teacher ratio above 40, says the education department report.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-05T15:53:55.118Z",
+  "modified_at": "2025-08-05T15:53:55.118Z",
+  "word_count": 444,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1952759982950093127",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1952759982950093127",
+      "original_article_id": "x_1952759982950093127-mid",
+      "published_at": "2025-08-05T15:53:55.118Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1952759982950093127",
+      "tweet_commentary": "Bihar brings domicile policy in teachers’ recruitment amid growing demand",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/3360-schools-have-only-1-or-2-teachers-093127.jpg",
+      "clipping_asset_path": "documents/clippings/3360-schools-have-only-1-or-2-teachers-093127.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c1322bee2b4da90c07fada04bd142554db5e7f70a4619ad3a7e997674b9b3b40",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

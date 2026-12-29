@@ -1,0 +1,59 @@
+{
+  "id": "x_1949651156839412031",
+  "slug": "cag-flags-states-rising-public-debt-412031",
+  "title": "CAG flags state’s rising public debt",
+  "summary": "CAG flags rising public debt, emerging fiscal challenges for Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-28T02:00:33.214Z",
+  "modified_at": "2025-07-28T02:00:33.214Z",
+  "word_count": 540,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1949651156839412031",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1949651156839412031",
+      "original_article_id": "x_1949651156839412031",
+      "published_at": "2025-07-28T02:00:33.214Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1949651156839412031",
+      "tweet_commentary": "CAG flags rising public debt, emerging fiscal challenges for Bihar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cag-flags-states-rising-public-debt-412031.jpg",
+      "clipping_asset_path": "documents/clippings/cag-flags-states-rising-public-debt-412031.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "48d721fbccf86c8602489004ae9e19b8c96a9909c0ce4265aaec42fe81d6191e",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

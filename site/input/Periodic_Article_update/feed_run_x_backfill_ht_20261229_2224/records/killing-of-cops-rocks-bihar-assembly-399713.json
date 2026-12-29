@@ -1,0 +1,62 @@
+{
+  "id": "101742213399713",
+  "slug": "killing-of-cops-rocks-bihar-assembly-399713",
+  "title": "Killing of cops rocks Bihar assembly",
+  "summary": "As incidents of attacks on policemen allegedly by liquor mafia in Bihar are rising, the Opposition is targeting the Nitish govt over deteriorating law and order",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-17T12:09:59.000Z",
+  "modified_at": "2025-03-17T12:09:59.000Z",
+  "word_count": 479,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/killing-of-cops-rocks-bihar-assembly-101742213399713.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/killing-of-cops-rocks-bihar-assembly-101742213399713.html",
+      "original_article_id": "101742213399713",
+      "published_at": "2025-03-17T12:09:59.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1901654224603398451",
+      "tweet_commentary": "Killing of cops rocks Bihar assembly\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/killing-of-cops-rocks-bihar-assembly-101742213399713.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5ba40e5f7d35b706f8db37df2d5e0221351a58d658627f70acdee52a9a6a228c",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

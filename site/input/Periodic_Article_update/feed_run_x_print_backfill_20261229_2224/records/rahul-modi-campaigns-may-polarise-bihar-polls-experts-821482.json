@@ -1,0 +1,64 @@
+{
+  "id": "x_1959804109600821482",
+  "slug": "rahul-modi-campaigns-may-polarise-bihar-polls-experts-821482",
+  "title": "Rahul-Modi campaigns may polarise Bihar polls: Experts",
+  "summary": "Modi’s ‘infiltrators’ barb and Rahul’s ‘vote theft’ swipe set the stage for a polarised Bihar election, feel experts",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-25T02:24:45.785Z",
+  "modified_at": "2025-08-25T02:24:45.785Z",
+  "word_count": 1173,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1959804109600821482",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1959804109600821482",
+      "original_article_id": "x_1959804109600821482",
+      "published_at": "2025-08-25T02:24:45.785Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1959804109600821482",
+      "tweet_commentary": "Modi’s ‘infiltrators’ barb and Rahul’s ‘vote theft’ swipe set the stage for a polarised Bihar election, feel experts",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/rahul-modi-campaigns-may-polarise-bihar-polls-experts-821482.jpg",
+      "clipping_asset_path": "documents/clippings/rahul-modi-campaigns-may-polarise-bihar-polls-experts-821482.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7fe58b62b8b39ed164c66865ba0efbbbec043b566f21139c1d61b15c9b2611f9",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

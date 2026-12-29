@@ -1,0 +1,65 @@
+{
+  "id": "101743312063113",
+  "slug": "pusu-polls-women-independents-steal-the-show-nsui-makes-strong-statement-abvp-wi-063113",
+  "title": "PUSU polls: Women, independents steal the show; NSUI makes strong statement, ABVP wins president's post",
+  "summary": "NSUI made a strong presence, with its candidates winning 2 seats for the first time after a very long period and runners up in for president, VP posts.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-30T05:43:18.000Z",
+  "modified_at": "2025-03-30T08:37:50.000Z",
+  "word_count": 579,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "Patna University",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/pusu-polls-women-independents-steal-the-show-nsui-makes-strong-statement-abvp-wins-president-s-post-101743312063113.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/pusu-polls-women-independents-steal-the-show-nsui-makes-strong-statement-abvp-wins-president-s-post-101743312063113.html",
+      "original_article_id": "101743312063113",
+      "published_at": "2025-03-30T05:43:18.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1906224298869891535",
+      "tweet_commentary": "PUSU polls: Women, independents steal the show; NSUI makes strong statement, ABVP wins president’s post\nhindustantimes.com/education/pusu…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/pusu-polls-women-independents-steal-the-show-nsui-makes-strong-statement-abvp-wins-president-s-post-101743312063113.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "22a0a8c00f7de80fff2d860ab857e0149be5f4453f76bcc70e89d7bd7ce764d6",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

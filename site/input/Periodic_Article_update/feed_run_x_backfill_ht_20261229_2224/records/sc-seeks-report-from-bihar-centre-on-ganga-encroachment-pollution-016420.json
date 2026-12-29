@@ -1,0 +1,62 @@
+{
+  "id": "101744216016420",
+  "slug": "sc-seeks-report-from-bihar-centre-on-ganga-encroachment-pollution-016420",
+  "title": "SC seeks report from Bihar, Centre on Ganga encroachment, pollution",
+  "summary": "The court has earlier observed that 'the state shall ensure no further illegal construction or unauthorised encroachment takes place adjacent to the river Ganga, particularly in and around the city of Patna'",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-09T16:26:55.000Z",
+  "modified_at": "2025-04-09T16:26:56.000Z",
+  "word_count": 646,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/sc-seeks-report-from-bihar-centre-on-ganga-encroachment-pollution-101744216016420.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/sc-seeks-report-from-bihar-centre-on-ganga-encroachment-pollution-101744216016420.html",
+      "original_article_id": "101744216016420",
+      "published_at": "2025-04-09T16:26:55.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1910011812206039124",
+      "tweet_commentary": "SC seeks report from Bihar, Centre on Ganga encroachment, pollution\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/sc-seeks-report-from-bihar-centre-on-ganga-encroachment-pollution-101744216016420.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1b9851a9684c0399a1a4558498ad61bcbb1eacc156950b76baaf7b0c003c7038",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

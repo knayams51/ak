@@ -1,0 +1,60 @@
+{
+  "id": "101742304825140",
+  "slug": "nitish-to-address-indian-students-at-harvard-kennedy-school-online-825140",
+  "title": "Nitish to address Indian students at Harvard Kennedy School online",
+  "summary": "JD-U working president Sanjay Jha said that the CM would virtually share his vision for Bihar in the next 10 years and how he has transformed it into an emerging hub from a sick state by putting the state on the development path.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-18T13:33:44.000Z",
+  "modified_at": "2025-03-18T13:33:44.000Z",
+  "word_count": 332,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/nitish-to-address-indian-students-at-harvard-kennedy-school-online-101742304825140.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-to-address-indian-students-at-harvard-kennedy-school-online-101742304825140.html",
+      "original_article_id": "101742304825140",
+      "published_at": "2025-03-18T13:33:44.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1902255238419247455",
+      "tweet_commentary": "Nitish to address Indian students at Harvard Kennedy School\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-to-address-indian-students-at-harvard-kennedy-school-online-101742304825140.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ae42432a652f8842b26571314ee0919e33286923ba4c89c932cfa579c7b7fe00",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

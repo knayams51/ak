@@ -1,0 +1,60 @@
+{
+  "id": "x_1960171723942146118",
+  "slug": "priyanka-visit-coinciding-with-teej-fest-aims-to-focus-on-bi-146118",
+  "title": "Priyanka visit coinciding with Teej fest aims to focus on Bihar women",
+  "summary": "Priyanka Gandhi in Mithilanchal today amid festivity to lend strength to Rahul Yatra with focus on women",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-26T02:45:31.874Z",
+  "modified_at": "2025-08-26T02:45:31.874Z",
+  "word_count": 366,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1960171723942146118",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1960171723942146118",
+      "original_article_id": "x_1960171723942146118",
+      "published_at": "2025-08-26T02:45:31.874Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1960171723942146118",
+      "tweet_commentary": "Priyanka Gandhi in Mithilanchal today amid festivity to lend strength to Rahul Yatra with focus on women",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/priyanka-visit-coinciding-with-teej-fest-aims-to-focus-on-bi-146118.jpg",
+      "clipping_asset_path": "documents/clippings/priyanka-visit-coinciding-with-teej-fest-aims-to-focus-on-bi-146118.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "31b2f6ce740fbd8e7fc9c0a93aaee9d0ecb996bc2dc808c69c960a1e5b2ae1e3",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

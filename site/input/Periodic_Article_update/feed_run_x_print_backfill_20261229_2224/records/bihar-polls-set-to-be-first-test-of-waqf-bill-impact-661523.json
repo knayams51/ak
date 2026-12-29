@@ -1,0 +1,62 @@
+{
+  "id": "x_1907998045259661523",
+  "slug": "bihar-polls-set-to-be-first-test-of-waqf-bill-impact-661523",
+  "title": "Bihar polls set to be first test of Waqf Bill impact",
+  "summary": "Waqf Bill impact: Bihar polls to be first test",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-04T03:25:57.536Z",
+  "modified_at": "2025-04-04T03:25:57.536Z",
+  "word_count": 1053,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1907998045259661523",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1907998045259661523",
+      "original_article_id": "x_1907998045259661523",
+      "published_at": "2025-04-04T03:25:57.536Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1907998045259661523",
+      "tweet_commentary": "Waqf Bill impact: Bihar polls to be first test",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-polls-set-to-be-first-test-of-waqf-bill-impact-661523.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-polls-set-to-be-first-test-of-waqf-bill-impact-661523.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1765867442476e2710e24a5fc8843e1cf0f0268abaeb93b63335fafacb5e1874",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

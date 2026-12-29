@@ -1,0 +1,60 @@
+{
+  "id": "x_1944583958861365396-p1",
+  "slug": "ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-365396-p1",
+  "title": "Ahead of elections, CM promises jobs for 10mn in Bihar",
+  "summary": "Nitish’s job plan for next five years as parties prepares for Bihar election later this year",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-14T02:25:19.072Z",
+  "modified_at": "2025-07-14T02:25:19.072Z",
+  "word_count": 597,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+      "original_article_id": "x_1944583958861365396-p1",
+      "published_at": "2025-07-14T02:25:19.072Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+      "tweet_commentary": "Nitish’s job plan for next five years as parties prepares for Bihar election later this year",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-365396-p1.jpg",
+      "clipping_asset_path": "documents/clippings/ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-365396-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0044e620834cd8ec25bdc591f373093ab35d7c69e766b3bd8466c5bfbe7757fd",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

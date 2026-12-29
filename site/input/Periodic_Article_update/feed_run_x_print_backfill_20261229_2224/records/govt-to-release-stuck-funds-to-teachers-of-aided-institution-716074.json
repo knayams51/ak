@@ -1,0 +1,61 @@
+{
+  "id": "x_1905115850270716074",
+  "slug": "govt-to-release-stuck-funds-to-teachers-of-aided-institution-716074",
+  "title": "Govt to release stuck funds to teachers of aided institutions: Min",
+  "summary": "Parliamentary Affairs Minister Vijay Choudhary’s assurance to agitating unpaid teachers, staff of aided institutions: Govt concerned, making necessary arrangements",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-27T04:33:08.702Z",
+  "modified_at": "2025-03-27T04:33:08.702Z",
+  "word_count": 333,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1905115850270716074",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1905115850270716074",
+      "original_article_id": "x_1905115850270716074",
+      "published_at": "2025-03-27T04:33:08.702Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1905115850270716074",
+      "tweet_commentary": "Parliamentary Affairs Minister Vijay Choudhary’s assurance to agitating unpaid teachers, staff of aided institutions: Govt concerned, making  necessary arrangements",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-to-release-stuck-funds-to-teachers-of-aided-institution-716074.jpg",
+      "clipping_asset_path": "documents/clippings/govt-to-release-stuck-funds-to-teachers-of-aided-institution-716074.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2d9f4871e40287dc890e6f656c7e471f7a98b5227f90d2c022bc13ff91b39adf",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

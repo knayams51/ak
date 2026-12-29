@@ -1,0 +1,61 @@
+{
+  "id": "x_1946818235992809603",
+  "slug": "nitish-showers-sops-ahead-of-polls-sparks-populism-buzz-809603",
+  "title": "Nitish showers sops ahead of polls, sparks ‘populism’ buzz",
+  "summary": "Competitive populism: Nitish rains sops having big financial implications to be one up",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-20T06:23:32.251Z",
+  "modified_at": "2025-07-20T06:23:32.251Z",
+  "word_count": 229,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1946818235992809603",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1946818235992809603",
+      "original_article_id": "x_1946818235992809603",
+      "published_at": "2025-07-20T06:23:32.251Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1946818235992809603",
+      "tweet_commentary": "Competitive populism: Nitish rains sops having big financial implications to be one up",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-showers-sops-ahead-of-polls-sparks-populism-buzz-809603.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-showers-sops-ahead-of-polls-sparks-populism-buzz-809603.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0f83bf4479c66c7acb77c599802a4608b9d60067bf60d530098a6f27eacc5678",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

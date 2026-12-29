@@ -1,0 +1,60 @@
+{
+  "id": "x_1901466589322715468",
+  "slug": "rjd-mp-meets-cm-guv-roots-for-inquiry-into-faulty-appointmen-715468",
+  "title": "RJD MP meets CM, Guv; roots for inquiry into ‘faulty’ appointments",
+  "summary": "RJD MP meets CM, Guv; seeks probe into ‘conflict of interest’ charges, ‘arbitrary’ appointment of consultants by departments",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-17T02:52:17.092Z",
+  "modified_at": "2025-03-17T02:52:17.092Z",
+  "word_count": 307,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1901466589322715468",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1901466589322715468",
+      "original_article_id": "x_1901466589322715468",
+      "published_at": "2025-03-17T02:52:17.092Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1901466589322715468",
+      "tweet_commentary": "RJD MP meets CM, Guv; seeks probe into ‘conflict of interest’ charges, ‘arbitrary’ appointment of consultants by departments",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/rjd-mp-meets-cm-guv-roots-for-inquiry-into-faulty-appointmen-715468.jpg",
+      "clipping_asset_path": "documents/clippings/rjd-mp-meets-cm-guv-roots-for-inquiry-into-faulty-appointmen-715468.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "33a020c2b38bccecee24ffab1d35772f58a7ac9da74a9ff63ff6a0ad3cf80edd",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

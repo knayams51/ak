@@ -1,0 +1,62 @@
+{
+  "id": "101749645878611",
+  "slug": "funds-released-long-wait-for-salary-pension-over-govt-teachers-and-retirees-878611",
+  "title": "Funds released, long wait for salary, pension over govt teachers and retirees",
+  "summary": "The government had approved the release of the grant last week and now the funds have been released to the universities",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-06-11T12:44:38.000Z",
+  "modified_at": "2025-06-11T12:44:38.000Z",
+  "word_count": 516,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/funds-released-long-wait-for-salary-pension-over-govt-teachers-and-retirees-101749645878611.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/funds-released-long-wait-for-salary-pension-over-govt-teachers-and-retirees-101749645878611.html",
+      "original_article_id": "101749645878611",
+      "published_at": "2025-06-11T12:44:38.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1932977414306406763",
+      "tweet_commentary": "Funds released, long wait for salary, pension over govt teachers and retirees\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/funds-released-long-wait-for-salary-pension-over-govt-teachers-and-retirees-101749645878611.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "391fabc0c454e32e8627849e47bf856cfde23429d4dad880f11722187f6aa6d2",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

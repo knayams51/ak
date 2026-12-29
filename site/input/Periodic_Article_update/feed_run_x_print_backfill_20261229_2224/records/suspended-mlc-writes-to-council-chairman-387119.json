@@ -1,0 +1,59 @@
+{
+  "id": "x_1897137079236387119",
+  "slug": "suspended-mlc-writes-to-council-chairman-387119",
+  "title": "Suspended MLC writes to Council chairman",
+  "summary": "After Apex Court order, RJD MLC waits for being reinstated as MLC",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-05T04:08:21.449Z",
+  "modified_at": "2025-03-05T04:08:21.449Z",
+  "word_count": 84,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1897137079236387119",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1897137079236387119",
+      "original_article_id": "x_1897137079236387119",
+      "published_at": "2025-03-05T04:08:21.449Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1897137079236387119",
+      "tweet_commentary": "After Apex Court order, RJD MLC waits for being reinstated as MLC",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/suspended-mlc-writes-to-council-chairman-387119.jpg",
+      "clipping_asset_path": "documents/clippings/suspended-mlc-writes-to-council-chairman-387119.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3037904c628c86a567ffb1f0971fe8f738482d1808fccd075f36cc0d1812239c",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

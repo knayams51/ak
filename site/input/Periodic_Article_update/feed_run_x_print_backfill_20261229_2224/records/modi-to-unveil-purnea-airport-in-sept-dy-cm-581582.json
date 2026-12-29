@@ -1,0 +1,61 @@
+{
+  "id": "x_1959804771172581582",
+  "slug": "modi-to-unveil-purnea-airport-in-sept-dy-cm-581582",
+  "title": "Modi to unveil Purnea airport in Sept: Dy CM",
+  "summary": "Yet another Modi visit to Bihar on cards for Purnea airport inauguration & other mega projects",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-25T02:27:23.516Z",
+  "modified_at": "2025-08-25T02:27:23.516Z",
+  "word_count": 514,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1959804771172581582",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1959804771172581582",
+      "original_article_id": "x_1959804771172581582",
+      "published_at": "2025-08-25T02:27:23.516Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1959804771172581582",
+      "tweet_commentary": "Yet another Modi visit to Bihar on cards for Purnea airport inauguration & other mega projects",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/modi-to-unveil-purnea-airport-in-sept-dy-cm-581582.jpg",
+      "clipping_asset_path": "documents/clippings/modi-to-unveil-purnea-airport-in-sept-dy-cm-581582.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "dcb660255ca049885176c3f85170a1859a60fdfe80e864b8fca5e61273d62ae5",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

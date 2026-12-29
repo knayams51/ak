@@ -1,0 +1,60 @@
+{
+  "id": "x_1897131253633310879",
+  "slug": "tejashwi-nitish-spar-over-pre-and-post-2005-govts-in-bihar-310879",
+  "title": "Tejashwi, Nitish spar over ‘pre and post 2005’ govts in Bihar",
+  "summary": "As Nitish narrates Bihar ‘turnaround journey’ since 2005, Tejashwi says ‘to move ahead one needs to move out of the past’",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-05T03:45:12.517Z",
+  "modified_at": "2025-03-05T03:45:12.517Z",
+  "word_count": 296,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1897131253633310879",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1897131253633310879",
+      "original_article_id": "x_1897131253633310879",
+      "published_at": "2025-03-05T03:45:12.517Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1897131253633310879",
+      "tweet_commentary": "As Nitish narrates Bihar ‘turnaround journey’ since 2005, Tejashwi says ‘to move ahead one needs to move out of the past’",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/tejashwi-nitish-spar-over-pre-and-post-2005-govts-in-bihar-310879.jpg",
+      "clipping_asset_path": "documents/clippings/tejashwi-nitish-spar-over-pre-and-post-2005-govts-in-bihar-310879.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5d22ad926dd6ff9a704bc11e0a9fa664705ccbe8cd60ba447260dd094388861a",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

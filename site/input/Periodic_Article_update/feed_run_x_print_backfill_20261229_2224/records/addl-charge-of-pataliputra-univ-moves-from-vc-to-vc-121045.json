@@ -1,0 +1,59 @@
+{
+  "id": "x_1917450727456121045",
+  "slug": "addl-charge-of-pataliputra-univ-moves-from-vc-to-vc-121045",
+  "title": "Addl charge of Pataliputra Univ moves from VC to VC",
+  "summary": "Additional charge of ‘discharged’ university moves from VC to VC",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-30T05:27:32.594Z",
+  "modified_at": "2025-04-30T05:27:32.594Z",
+  "word_count": 420,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1917450727456121045",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1917450727456121045",
+      "original_article_id": "x_1917450727456121045",
+      "published_at": "2025-04-30T05:27:32.594Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1917450727456121045",
+      "tweet_commentary": "Additional charge of ‘discharged’ university moves from VC to VC",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/addl-charge-of-pataliputra-univ-moves-from-vc-to-vc-121045.jpg",
+      "clipping_asset_path": "documents/clippings/addl-charge-of-pataliputra-univ-moves-from-vc-to-vc-121045.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1f0838a6e822cd2d05d431f4ab67aadd40de9559a5707dd7de3c2de28a385b62",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

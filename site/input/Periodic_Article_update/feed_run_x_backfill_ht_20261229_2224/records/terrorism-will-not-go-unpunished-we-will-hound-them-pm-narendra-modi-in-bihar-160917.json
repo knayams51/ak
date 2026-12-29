@@ -1,0 +1,62 @@
+{
+  "id": "101745484160917",
+  "slug": "terrorism-will-not-go-unpunished-we-will-hound-them-pm-narendra-modi-in-bihar-160917",
+  "title": "Terrorism will not go unpunished, we will hound them: PM Narendra Modi in Bihar",
+  "summary": "Prime Minister Narendra Modi said on Thursday said that India will identify, track and punish every terrorist and their backers",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-24T08:42:40.000Z",
+  "modified_at": "2025-04-24T08:42:40.000Z",
+  "word_count": 444,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "political-leadership-profiles",
+    "slug": "political-leadership-profiles",
+    "title": "Leadership Profiles & Analysis"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/terrorism-will-not-go-unpunished-we-will-hound-them-pm-narendra-modi-in-bihar-101745484160917.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/terrorism-will-not-go-unpunished-we-will-hound-them-pm-narendra-modi-in-bihar-101745484160917.html",
+      "original_article_id": "101745484160917",
+      "published_at": "2025-04-24T08:42:40.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1915326625689866574",
+      "tweet_commentary": "Terrorism will not go unpunished, we will hound them: PM Narendra Modi in Bihar\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/terrorism-will-not-go-unpunished-we-will-hound-them-pm-narendra-modi-in-bihar-101745484160917.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4881b8da3854448c512c172da242e23ae964b5e2404c43647d407147928c1abf",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

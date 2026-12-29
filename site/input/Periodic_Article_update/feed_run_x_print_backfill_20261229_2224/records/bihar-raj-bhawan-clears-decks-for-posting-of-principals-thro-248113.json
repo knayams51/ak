@@ -1,0 +1,60 @@
+{
+  "id": "x_1923602603801248113",
+  "slug": "bihar-raj-bhawan-clears-decks-for-posting-of-principals-thro-248113",
+  "title": "Bihar Raj Bhawan clears decks for posting of principals through lottery",
+  "summary": "Bihar’s First: The Principal Lottery & all-woman nominees of Chancellor in the quest for fair play",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-17T04:52:54.211Z",
+  "modified_at": "2025-05-17T04:52:54.211Z",
+  "word_count": 471,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1923602603801248113",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1923602603801248113",
+      "original_article_id": "x_1923602603801248113",
+      "published_at": "2025-05-17T04:52:54.211Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1923602603801248113",
+      "tweet_commentary": "Bihar’s First: The Principal Lottery & all-woman nominees of Chancellor in the quest for fair play",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-raj-bhawan-clears-decks-for-posting-of-principals-thro-248113.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-raj-bhawan-clears-decks-for-posting-of-principals-thro-248113.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c7fddbec446356bdaccfc9e8596abd8fd94ece8c0ee4967f3cbb29bcd031219",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

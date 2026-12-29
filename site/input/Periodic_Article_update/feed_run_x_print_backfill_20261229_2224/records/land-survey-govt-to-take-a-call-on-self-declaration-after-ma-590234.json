@@ -1,0 +1,61 @@
+{
+  "id": "x_1900041788800590234",
+  "slug": "land-survey-govt-to-take-a-call-on-self-declaration-after-ma-590234",
+  "title": "Land Survey: Govt to take a call on self-declaration after March 31",
+  "summary": "Bihar Land Survey: Govt to take a call on self declaration after March 31 deadline",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-13T04:30:38.176Z",
+  "modified_at": "2025-03-13T04:30:38.176Z",
+  "word_count": 151,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1900041788800590234",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1900041788800590234",
+      "original_article_id": "x_1900041788800590234",
+      "published_at": "2025-03-13T04:30:38.176Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1900041788800590234",
+      "tweet_commentary": "Bihar Land Survey: Govt to take a call on self declaration after March 31 deadline",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/land-survey-govt-to-take-a-call-on-self-declaration-after-ma-590234.jpg",
+      "clipping_asset_path": "documents/clippings/land-survey-govt-to-take-a-call-on-self-declaration-after-ma-590234.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5038b3dfe22063bf3a26e878b33711564251ad9aa13f9eedeef7f9a6643890d2",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

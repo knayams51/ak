@@ -1,0 +1,60 @@
+{
+  "id": "x_1938054366671548766",
+  "slug": "rise-in-call-for-changing-name-of-bakhtiarpur-548766",
+  "title": "Rise in call for changing name of Bakhtiarpur",
+  "summary": "Demand for changing Bakhtiarpur’s name again surfaces ahead of polls",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-06-26T01:59:02.980Z",
+  "modified_at": "2025-06-26T01:59:02.980Z",
+  "word_count": 569,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1938054366671548766",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1938054366671548766",
+      "original_article_id": "x_1938054366671548766",
+      "published_at": "2025-06-26T01:59:02.980Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1938054366671548766",
+      "tweet_commentary": "Demand for changing Bakhtiarpur’s name again surfaces ahead of polls",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/rise-in-call-for-changing-name-of-bakhtiarpur-548766.jpg",
+      "clipping_asset_path": "documents/clippings/rise-in-call-for-changing-name-of-bakhtiarpur-548766.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1bfce43c4563b6dbf5c4c9f165a901a1adef92f9e28e899827b7deed4f6fc242",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

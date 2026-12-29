@@ -1,0 +1,64 @@
+{
+  "id": "x_1841687013197861144",
+  "slug": "cheers-sneers-for-outfit-861144",
+  "title": "Cheers, sneers for outfit",
+  "summary": "Away from mainstream politics, which has a set of political parties occupying the space for a long time in Bihar, PK’s Jan Suraj throws a new option, but time will tell if he becomes the choice of the people and to what extent in his first go. But he has certainly timed it well",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-10-03T03:49:35.493Z",
+  "modified_at": "2024-10-03T03:49:35.493Z",
+  "word_count": 487,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1841687013197861144",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1841687013197861144",
+      "original_article_id": "x_1841687013197861144",
+      "published_at": "2024-10-03T03:49:35.493Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1841687013197861144",
+      "tweet_commentary": "Away from mainstream politics, which has a set of political parties occupying the space for a long time in Bihar, PK’s Jan Suraj throws a new option, but time will tell if he becomes the choice of the people and to what extent in his first go. But he has certainly timed it well",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cheers-sneers-for-outfit-861144.jpg",
+      "clipping_asset_path": "documents/clippings/cheers-sneers-for-outfit-861144.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3c2f27311801319f6588e3441c8757b11e47b0784e7f527d254dd48baba008b3",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

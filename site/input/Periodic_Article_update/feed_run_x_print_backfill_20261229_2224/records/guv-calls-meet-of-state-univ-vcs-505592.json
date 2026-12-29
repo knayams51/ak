@@ -1,0 +1,60 @@
+{
+  "id": "x_1933725745391505592",
+  "slug": "guv-calls-meet-of-state-univ-vcs-505592",
+  "title": "Guv calls meet of state univ VCs",
+  "summary": "Raj Bhawan calls meeting with VCs to discuss vexed issues plaging state universities, seeks status report",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-06-14T03:18:39.245Z",
+  "modified_at": "2025-06-14T03:18:39.245Z",
+  "word_count": 564,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1933725745391505592",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1933725745391505592",
+      "original_article_id": "x_1933725745391505592",
+      "published_at": "2025-06-14T03:18:39.245Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1933725745391505592",
+      "tweet_commentary": "Raj Bhawan calls meeting with VCs to discuss vexed issues plaging state universities, seeks status report",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guv-calls-meet-of-state-univ-vcs-505592.jpg",
+      "clipping_asset_path": "documents/clippings/guv-calls-meet-of-state-univ-vcs-505592.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "883a1cfac2b4bda5b2e783a71e91a915ce47ff55c0843961415270f0fd097f17",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

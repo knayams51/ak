@@ -1,0 +1,61 @@
+{
+  "id": "x_1925815386206835016",
+  "slug": "nalanda-university-gets-regular-v-c-835016",
+  "title": "Nalanda University gets regular V-C",
+  "summary": "Nalanda Univ gets regular VC, Sachin Chaturvedi assumes charge",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-23T07:25:42.648Z",
+  "modified_at": "2025-05-23T07:25:42.648Z",
+  "word_count": 457,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1925815386206835016",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1925815386206835016",
+      "original_article_id": "x_1925815386206835016",
+      "published_at": "2025-05-23T07:25:42.648Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1925815386206835016",
+      "tweet_commentary": "Nalanda Univ gets regular VC, Sachin Chaturvedi assumes charge",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nalanda-university-gets-regular-v-c-835016.jpg",
+      "clipping_asset_path": "documents/clippings/nalanda-university-gets-regular-v-c-835016.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "289da00ec751e198939de20776230d0fec3e4ead01f20e290ed3f2927445de34",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

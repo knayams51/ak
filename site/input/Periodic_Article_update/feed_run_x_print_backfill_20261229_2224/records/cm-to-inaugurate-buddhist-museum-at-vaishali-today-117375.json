@@ -1,0 +1,61 @@
+{
+  "id": "x_1950015578741117375",
+  "slug": "cm-to-inaugurate-buddhist-museum-at-vaishali-today-117375",
+  "title": "CM to inaugurate Buddhist museum at Vaishali today",
+  "summary": "Bihar Buddhist Circuit encompasses several key locations related to Buddha’s life. Vaishali is one of them, where Buddha Samyak Darshan Museum-cum-Memorial Stupa has been developed.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-29T02:08:38.166Z",
+  "modified_at": "2025-07-29T02:08:38.166Z",
+  "word_count": 428,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "heritage-history-patna",
+    "slug": "heritage-history-patna",
+    "title": "Heritage, History & Patna Life"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1950015578741117375",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1950015578741117375",
+      "original_article_id": "x_1950015578741117375",
+      "published_at": "2025-07-29T02:08:38.166Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1950015578741117375",
+      "tweet_commentary": "Bihar Buddhist Circuit encompasses several key locations related to Buddha’s life. Vaishali is one of them, where Buddha Samyak Darshan Museum-cum-Memorial Stupa has been developed.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cm-to-inaugurate-buddhist-museum-at-vaishali-today-117375.jpg",
+      "clipping_asset_path": "documents/clippings/cm-to-inaugurate-buddhist-museum-at-vaishali-today-117375.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4e07ab8c52c12089d61e6ed6ae5dc90c45aad402f02dbc54ebf879b720b14cea",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

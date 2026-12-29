@@ -1,0 +1,60 @@
+{
+  "id": "x_1897843452286845011",
+  "slug": "samrat-attacks-lop-tejashwi-says-nitish-rebuilding-devastate-845011",
+  "title": "Samrat attacks LoP Tejashwi, says Nitish rebuilding devastated Bihar of Lalu era",
+  "summary": "Samrat returns fire to Tejashwi in Vidhan Sabha",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-07T02:55:13.908Z",
+  "modified_at": "2025-03-07T02:55:13.908Z",
+  "word_count": 559,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1897843452286845011",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1897843452286845011",
+      "original_article_id": "x_1897843452286845011",
+      "published_at": "2025-03-07T02:55:13.908Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1897843452286845011",
+      "tweet_commentary": "Samrat returns fire to Tejashwi in Vidhan Sabha",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/samrat-attacks-lop-tejashwi-says-nitish-rebuilding-devastate-845011.jpg",
+      "clipping_asset_path": "documents/clippings/samrat-attacks-lop-tejashwi-says-nitish-rebuilding-devastate-845011.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7b7cf4adf4daa20ca342d816503bc33daef187e2c6b091747a15e45816551511",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

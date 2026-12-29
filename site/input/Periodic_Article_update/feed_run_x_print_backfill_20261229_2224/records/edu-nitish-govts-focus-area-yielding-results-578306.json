@@ -1,0 +1,60 @@
+{
+  "id": "x_1899315067327578306",
+  "slug": "edu-nitish-govts-focus-area-yielding-results-578306",
+  "title": "‘Edu Nitish govt’s focus area, yielding results’",
+  "summary": "Govt says education Nitish govt’s focus area, Opp attacks for corruption, lack of direction",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-11T04:22:54.275Z",
+  "modified_at": "2025-03-11T04:22:54.275Z",
+  "word_count": 398,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1899315067327578306",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1899315067327578306",
+      "original_article_id": "x_1899315067327578306",
+      "published_at": "2025-03-11T04:22:54.275Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1899315067327578306",
+      "tweet_commentary": "Govt says education Nitish govt’s focus area, Opp attacks for corruption, lack of direction",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/edu-nitish-govts-focus-area-yielding-results-578306.jpg",
+      "clipping_asset_path": "documents/clippings/edu-nitish-govts-focus-area-yielding-results-578306.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b69c468eccca1467118f8c7a4c24eb7a6e89b1be68126ce30e841ac88e9e1b1b",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

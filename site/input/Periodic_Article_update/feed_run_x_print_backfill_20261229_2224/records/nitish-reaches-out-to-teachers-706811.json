@@ -1,0 +1,59 @@
+{
+  "id": "x_1953645607563706811",
+  "slug": "nitish-reaches-out-to-teachers-706811",
+  "title": "Nitish reaches out to teachers",
+  "summary": "Nitish intervenes in vexed issue of teachers’ transfer, asks deptt to seek 3 choices in inter-district cases",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-08T02:33:04.480Z",
+  "modified_at": "2025-08-08T02:33:04.480Z",
+  "word_count": 418,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "bureaucratic-appointments-policy",
+    "slug": "bureaucratic-appointments-policy",
+    "title": "Bureaucratic Transfers & Policy"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1953645607563706811",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1953645607563706811",
+      "original_article_id": "x_1953645607563706811",
+      "published_at": "2025-08-08T02:33:04.480Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1953645607563706811",
+      "tweet_commentary": "Nitish intervenes in vexed issue of teachers’ transfer, asks deptt to seek 3 choices in inter-district cases",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-reaches-out-to-teachers-706811.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-reaches-out-to-teachers-706811.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1311ce0e992d2fd56e195cafed32b5caf8928b68b63c41627743ab9282185a99",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101742476448955",
+  "slug": "cusb-convocation-governor-tells-students-to-take-care-of-deprived-sections-educa-448955",
+  "title": "CUSB convocation: Governor tells students to take care of deprived sections",
+  "summary": "Bihar Governor said that the students should look beyond degrees &amp; jobs &amp; also take care of those who have never seen the face of school, college or university. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-20T13:18:09.000Z",
+  "modified_at": "2025-03-20T13:18:09.000Z",
+  "word_count": 335,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/cusb-convocation-governor-tells-students-to-take-care-of-deprived-sections-101742476448955.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/cusb-convocation-governor-tells-students-to-take-care-of-deprived-sections-101742476448955.html",
+      "original_article_id": "101742476448955",
+      "published_at": "2025-03-20T13:18:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1902720448863035647",
+      "tweet_commentary": "CUSB convocation: Governor tells students to take care of deprived sections\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/cusb-convocation-governor-tells-students-to-take-care-of-deprived-sections-101742476448955.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ac18c2f9855544169558626a7c0cd42907e9704b17aea15c98633fc51b3bbd5c",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1928267344452694331",
+  "slug": "salary-pension-blues-for-varsity-staff-for-months-694331",
+  "title": "Salary, pension blues for varsity staff for months",
+  "summary": "Three months without salary and pension, thousands of teachers, employees and retired persons of Bihar state universities are threatening protests in the election-bound state.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-30T01:48:55.049Z",
+  "modified_at": "2025-05-30T01:48:55.049Z",
+  "word_count": 486,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1928267344452694331",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1928267344452694331",
+      "original_article_id": "x_1928267344452694331",
+      "published_at": "2025-05-30T01:48:55.049Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1928267344452694331",
+      "tweet_commentary": "Yet another excruciating wait for thousands of college, university teachers, employees and pensioners for salary, pension; school teachers also face problems and one of them recited an old saying: भूखे पेट भजन नहीं होय गोपाला ले तेरी कंठी ले तेरी माला!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/salary-pension-blues-for-varsity-staff-for-months-694331.jpg",
+      "clipping_asset_path": "documents/clippings/salary-pension-blues-for-varsity-staff-for-months-694331.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6817f61f8a785bc62b8140db7ecb2ff6e8998e3e5bc6fa339add3012d0acb253",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

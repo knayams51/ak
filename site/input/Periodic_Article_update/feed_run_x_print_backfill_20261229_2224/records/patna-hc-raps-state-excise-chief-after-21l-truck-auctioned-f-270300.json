@@ -1,0 +1,59 @@
+{
+  "id": "x_1905114923279270300",
+  "slug": "patna-hc-raps-state-excise-chief-after-21l-truck-auctioned-f-270300",
+  "title": "Patna HC raps state excise chief after ₹21L truck auctioned for ₹2L",
+  "summary": "Prohibition truth HC wants to know: How seized vehicle auctioned at throwaway price without knowledge of owner",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-27T04:29:27.690Z",
+  "modified_at": "2025-03-27T04:29:27.690Z",
+  "word_count": 306,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1905114923279270300",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1905114923279270300",
+      "original_article_id": "x_1905114923279270300",
+      "published_at": "2025-03-27T04:29:27.690Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1905114923279270300",
+      "tweet_commentary": "Prohibition truth HC wants to know: How seized vehicle auctioned at throwaway price without knowledge of owner",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-hc-raps-state-excise-chief-after-21l-truck-auctioned-f-270300.jpg",
+      "clipping_asset_path": "documents/clippings/patna-hc-raps-state-excise-chief-after-21l-truck-auctioned-f-270300.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "be6b44217f4604cd22344f6610aa31296cc5a4d11cf5735c1a4cafa4b06fc393",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

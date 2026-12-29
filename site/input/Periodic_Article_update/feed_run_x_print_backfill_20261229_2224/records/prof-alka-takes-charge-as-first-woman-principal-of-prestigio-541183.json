@@ -1,0 +1,60 @@
+{
+  "id": "x_1943511922688541183",
+  "slug": "prof-alka-takes-charge-as-first-woman-principal-of-prestigio-541183",
+  "title": "Prof Alka takes charge as first woman principal of prestigious Patna Sc College",
+  "summary": "Patna Science College: More at home now",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-11T03:25:25.731Z",
+  "modified_at": "2025-07-11T03:25:25.731Z",
+  "word_count": 415,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1943511922688541183",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1943511922688541183",
+      "original_article_id": "x_1943511922688541183",
+      "published_at": "2025-07-11T03:25:25.731Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1943511922688541183",
+      "tweet_commentary": "Patna Science College: More at home now",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/prof-alka-takes-charge-as-first-woman-principal-of-prestigio-541183.jpg",
+      "clipping_asset_path": "documents/clippings/prof-alka-takes-charge-as-first-woman-principal-of-prestigio-541183.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4c615257a5fcf2f7b846dc7ef77ceaf5d28b220f5a0f260a24b32eea4addd1d2",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "x_1940589491124830521",
+  "slug": "many-firsts-in-pu-postings-as-5-colleges-get-new-principals-830521",
+  "title": "Many firsts in PU postings as 5 colleges get new principals",
+  "summary": "Many firsts in PU posting as 5 colleges get new principals; no vacancy in BN College having the longest serving principal",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-03T01:52:43.750Z",
+  "modified_at": "2025-07-03T01:52:43.750Z",
+  "word_count": 458,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1940589491124830521",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1940589491124830521",
+      "original_article_id": "x_1940589491124830521",
+      "published_at": "2025-07-03T01:52:43.750Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1940589491124830521",
+      "tweet_commentary": "Many firsts in PU posting as 5 colleges get new principals; no vacancy in BN College having the longest serving principal",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/many-firsts-in-pu-postings-as-5-colleges-get-new-principals-830521.jpg",
+      "clipping_asset_path": "documents/clippings/many-firsts-in-pu-postings-as-5-colleges-get-new-principals-830521.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9eb6520ab6bf6d723575bbfdf0db31893cf1772b962f1e77892318b72b478e63",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

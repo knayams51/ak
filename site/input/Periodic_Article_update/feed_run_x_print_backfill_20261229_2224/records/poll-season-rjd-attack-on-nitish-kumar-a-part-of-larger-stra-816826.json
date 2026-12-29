@@ -1,0 +1,61 @@
+{
+  "id": "x_1900369866856816826",
+  "slug": "poll-season-rjd-attack-on-nitish-kumar-a-part-of-larger-stra-816826",
+  "title": "Poll season: RJD attack on Nitish Kumar a part of larger strategy to seize initiative",
+  "summary": "RJD’s multi-pronged attack on Nitish part of strategy to seize initiative, JD-U terms it reflection of frustration",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-14T02:14:18.080Z",
+  "modified_at": "2025-03-14T02:14:18.080Z",
+  "word_count": 739,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1900369866856816826",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1900369866856816826",
+      "original_article_id": "x_1900369866856816826",
+      "published_at": "2025-03-14T02:14:18.080Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1900369866856816826",
+      "tweet_commentary": "RJD’s multi-pronged attack on Nitish part of strategy to seize initiative, JD-U terms it reflection of frustration",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/poll-season-rjd-attack-on-nitish-kumar-a-part-of-larger-stra-816826.jpg",
+      "clipping_asset_path": "documents/clippings/poll-season-rjd-attack-on-nitish-kumar-a-part-of-larger-stra-816826.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c8f28f1f4606b13377d6caa792f1af4a508f0f76a56b5daca9b69f23f52ac62b",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

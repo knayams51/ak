@@ -1,0 +1,59 @@
+{
+  "id": "x_1955862424269025552",
+  "slug": "nda-upbeat-as-pm-modi-set-to-visit-magadh-univ-in-gaya-ji-on-025552",
+  "title": "NDA upbeat as PM Modi set to visit Magadh Univ in Gaya Ji on Aug 22",
+  "summary": "NDA upbeat for Modi’s Gaya ji visit on Aug 22",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-14T05:21:54.769Z",
+  "modified_at": "2025-08-14T05:21:54.769Z",
+  "word_count": 390,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1955862424269025552",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1955862424269025552",
+      "original_article_id": "x_1955862424269025552",
+      "published_at": "2025-08-14T05:21:54.769Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1955862424269025552",
+      "tweet_commentary": "NDA upbeat for Modi’s Gaya ji visit on Aug 22",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nda-upbeat-as-pm-modi-set-to-visit-magadh-univ-in-gaya-ji-on-025552.jpg",
+      "clipping_asset_path": "documents/clippings/nda-upbeat-as-pm-modi-set-to-visit-magadh-univ-in-gaya-ji-on-025552.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "41a25e23ebc53b2d96440fb9e58b09c40abd4a99eb648b8f16e84e3eeeb680ba",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

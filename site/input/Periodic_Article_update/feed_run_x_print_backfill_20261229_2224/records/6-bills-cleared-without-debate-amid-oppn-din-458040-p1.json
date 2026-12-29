@@ -1,0 +1,62 @@
+{
+  "id": "x_1947844892681458040-p1",
+  "slug": "6-bills-cleared-without-debate-amid-oppn-din-458040-p1",
+  "title": "6 bills cleared without debate amid Oppn din",
+  "summary": "Opp protest over SIR in Bihar Vidhan Sabha pushes legislative business in fast lane - 6 Bills passed amid din before adjournment",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-23T02:23:06.280Z",
+  "modified_at": "2025-07-23T02:23:06.280Z",
+  "word_count": 458,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1947844892681458040",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1947844892681458040",
+      "original_article_id": "x_1947844892681458040-p1",
+      "published_at": "2025-07-23T02:23:06.280Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1947844892681458040",
+      "tweet_commentary": "Opp protest over SIR in Bihar Vidhan Sabha pushes legislative business in fast lane - 6 Bills passed amid din before adjournment",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/6-bills-cleared-without-debate-amid-oppn-din-458040-p1.jpg",
+      "clipping_asset_path": "documents/clippings/6-bills-cleared-without-debate-amid-oppn-din-458040-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0ed7e5c5448d823680f40450a29b7dad547619bb77b17ca29e45f7a2703c7451",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

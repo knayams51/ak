@@ -1,0 +1,11 @@
+# ‘Nitishji made the universe after 2005’: CM-Tejashwi spat echoes in Assembly
+
+**Patna** — ws Nitishji made the universe after 2005. Forget about Lalu the reality is that made him the CM twice. Laluji became MLA twice and MP once before him. TEJASHWI YADAV, Leader of Opposition, Bihar Assembly he was instrumental behind the making of Lalu Prasad as CM, saying he was instrumental in saving his party and making him Bihar CM twice.
+
+"Nitishji made the universe after 2005. Forget about Laluji,
+
+MARE PCY BS EE 2 EETIO SEtees Le MULES HOMO CAC AEReS CM twice. Laluji became MLA between the opposition and treatwice and MP once before him. sury benches, Parliamentary No point talking about how Affairs Minister Vijay Kumar many PMs or leaders Laluji Choudhary told Speaker Nand made, the truth isI saved Nitish Kishor Yadav that the personal Kumar's party and made him attacks or allegations without CM twice," he said outside the —_ proof should be expunged from Assembly. the proceedings.
+
+The opposition had made its "There is a rule that the intentions clear when several unsubstantiated allegations or members came with rattle toys, personal attacks should not be posters to criticise the budget made on the floor of the House having nothing concretetohelp without permission of the the poor. Inside the House they Speaker," he said, on which also raised the issue of Smart Yadav replied that he would look meters and demanded increase into them. in pension for old age and DiwyOn Tuesday, Nitish Kumar ang people. and Tejashwi were engaged in a
+
+te will continue on —- verbal duel. While Kumar said Thursday and at the end the govhow his government had built ernment will give its reply. How- —_ Bihar virtually from the scratch ever, it was the after-effect of Nit_to pull it out of hopelessness and ish-Tejashwi slugfest over"who —_ lawlessness, Tejashwi described made whomand who madeand RJD tenure as the period when destroyed Bihar" thatthe House _ the voiceless for voice and the manifested yet another day. deprived got justice.

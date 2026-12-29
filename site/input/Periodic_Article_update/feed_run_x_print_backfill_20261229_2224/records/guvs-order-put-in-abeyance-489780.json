@@ -1,0 +1,59 @@
+{
+  "id": "x_1925373610677489780",
+  "slug": "guvs-order-put-in-abeyance-489780",
+  "title": "Guv's order put in abeyance",
+  "summary": "Vexed issue: Principals’ posting in Bihar’s constituent colleges set for delay as HC puts Raj Bhawan order in abeyance",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-22T02:10:15.154Z",
+  "modified_at": "2025-05-22T02:10:15.154Z",
+  "word_count": 217,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BSUSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1925373610677489780",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1925373610677489780",
+      "original_article_id": "x_1925373610677489780",
+      "published_at": "2025-05-22T02:10:15.154Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1925373610677489780",
+      "tweet_commentary": "Vexed issue: Principals’ posting in Bihar’s constituent colleges set for delay as HC puts Raj Bhawan order in abeyance",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guvs-order-put-in-abeyance-489780.jpg",
+      "clipping_asset_path": "documents/clippings/guvs-order-put-in-abeyance-489780.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "36af6891fbbcac15802134f3fc00845d7b249149af2eca4f3a0d04829f70a2d6",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

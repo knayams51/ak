@@ -1,0 +1,60 @@
+{
+  "id": "101754301899095",
+  "slug": "teacher-appointed-by-court-order-reinstated-again-by-patna-hc-after-removal-899095",
+  "title": "Teacher appointed by court order reinstated again by Patna HC after removal",
+  "summary": "In 2017, Virendra Kumar again filed an appeal challenging his appointment in 2017 before the District Appellate Authority",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-04T10:04:58.000Z",
+  "modified_at": "2025-08-04T10:04:58.000Z",
+  "word_count": 432,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/teacher-appointed-by-court-order-reinstated-again-by-patna-hc-after-removal-101754301899095.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/teacher-appointed-by-court-order-reinstated-again-by-patna-hc-after-removal-101754301899095.html",
+      "original_article_id": "101754301899095",
+      "published_at": "2025-08-04T10:04:58.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1952325294129324312",
+      "tweet_commentary": "Teacher appointed by court order reinstated again by Patna HC after removal\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/teacher-appointed-by-court-order-reinstated-again-by-patna-hc-after-removal-101754301899095.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "19a083cb196d315763f50b942db4b9832acc2527971adb006226cfc1d8910750",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

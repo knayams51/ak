@@ -1,0 +1,61 @@
+{
+  "id": "x_1940957309783732691",
+  "slug": "india-bloc-seat-sharing-talks-rjd-cong-may-settle-for-less-t-732691",
+  "title": "INDIA bloc seat-sharing talks: RJD, Cong may settle for less to accommodate VIP",
+  "summary": "INDIA bloc seat-sharing talks: RJD, Cong may settle for less to accommodate VIP",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-04T02:14:18.552Z",
+  "modified_at": "2025-07-04T02:14:18.552Z",
+  "word_count": 514,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1940957309783732691",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1940957309783732691",
+      "original_article_id": "x_1940957309783732691",
+      "published_at": "2025-07-04T02:14:18.552Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1940957309783732691",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/india-bloc-seat-sharing-talks-rjd-cong-may-settle-for-less-t-732691.jpg",
+      "clipping_asset_path": "documents/clippings/india-bloc-seat-sharing-talks-rjd-cong-may-settle-for-less-t-732691.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3ac62414fe8c9f5bd6f24d30e4f98af3cf50801284a432bf50efdb012f2e20e6",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

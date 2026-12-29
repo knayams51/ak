@@ -1,0 +1,21 @@
+# Bihar Dy CM, LoP engage in verbal duel in Assembly
+
+**Patna** — The heightened clash between the Nitish Kumar government and the Opposition led by the Rashtriya Janata Dal (RJD) continues to see new eruption every day. In the state assembly during the ongoing Budget Session on Monday, deputy chief minister Samrat Choudhary and Leader of Opposition (LoP) Tejashwi Prasad Yadav engaged in a heated arguments in the Bihar Legislative Assembly during the discussion on the Bihar Appropriation Bill (2), 2025.
+
+Deputy Chief Minister Samrat Choudhary and Leader of Opposition Tejashwi Prasad Yadav were on Monday engaged in heated arguments in the Bihar Legislative Assembly during the discussion on the Bihar Approriation Bill (2), 2025.
+
+The Bill was passed by voice vote after walkout by the Opposition, which kept interrupting the Deputy CM as he went on countering Tejashwi's arguments.
+
+Choudhary hit out at Tejashwi, who earlier accused the Bihar government of not being able to spend over 60% of
+
+MIS DUUSES, BUS BONES FS facts wrong" and said that the ppendinnce was 98% in 2022-23, 98% in 2023-24. 84% till March 3 for 2024-25 and would be 99% in the new fiscal, while it was meagre 23% in 2001-02.
+
+On Tejashwi's sarcasm that Choudhary could win the election 2010 on the RJD ueket and the BJP should dare fighting the RJD directly, the Deputy CM said it was true, but what was equally true was: the fact that he won the seat when none from the Lalu family could enter the Assembly.
+
+"You fought the Lok Sabha alone 2014 and got the measure of your support base with just four seats and in 2025 Assembly polls you will meet the same fate and NDA will win 225 seats," he added,
+
+Choudhary said that the line of development drawn by CM Nitish Kumar was too big to match with sheer rhetoric and the people know it because they have experienced the change.
+
+"In 2025, the people will again show RJD its right place, as everyone shudders to think of the dark age unleashed on Bihar after 1990 and it took a committed man like Nitish
+
+INU WY Pll 1 OU OF pe MIC Gini sUCials Wilh US Utdit | lessness. If below poverty line — with sternly and the police has people in Bihar have come made it clear that anyone dardown from 54 per cent to 33 _ ing to point gun at police would per cent, itis a result of the — face billets. development with justice Earlier, Tejashwi hit out at model of Nitish Kumar," he — the government to pushing the added. state in debt trap and resorting The Deputy CM also lashed to comparisons with RJD out at Tejashwi for accusing the period two decades ago with BJP of implicating Laluji and inflated statistics to hide its his family membersincorrupfailures. tion cases. "The fact is that the Accusing the Centre of stepBJP was never in picture, as — motherly treatment with Bihar, Laluji was the first sitting CM = Tejashwi said that Bihar to go to jail when Janata Dal was witnessing unprecedented government was there atthe rise in crime and corruption, Centre. The court gave punish- —_ while it was still at the bottom ment, but some peoplehavea of the ladder in per capita habit of playing victim card." income, per capita expenditure he added. and human development indiOn Tejashwi's remark as to ces. "But it is the top ranking why Bihar was dependent on state in taking loan, with Centre and unable toimprove total debt standing at %319,618its own revenue generation crore in 2024-25, which puts despite remaining 20 years 225,000 debt on every Bihari," under Nitish rule, Samrat said he added. that Bihar's internal revenue He also questioned the huge generation had increased to increase of %39,000-crore in %68,000-crore and would go this year's Budget, asking by further up, while it would get how much the state's own gen2193,000-crore from the Centre eration has increased and why in the new fiscal through differBihar was still reliant on the ent channels. Centre. "The government On spurt in crime and trumpets economic growth, but Tejashwi's allegation of Samrat __ the reality is that the teachers trying to find the caste of crimi_ and professors have to struggle nals, the Deputy CM said that for even monthly salary," he irrespective of caste or creed, added.

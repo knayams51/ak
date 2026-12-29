@@ -1,0 +1,61 @@
+{
+  "id": "x_1943863457813500352",
+  "slug": "guv-defends-lottery-system-for-state-college-principals-post-500352",
+  "title": "Guv defends lottery system for state college principals’ posting",
+  "summary": "As Bihar Governor terms principals as administrative posts, it brings into spotlight the Patna HC’s 2021 order ruling that they are teaching cadre In a first, varsities in Bihar retire college principals with ‘retrospective’ effect hindustantimes.com/india-news/in-…",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-12T02:42:18.236Z",
+  "modified_at": "2025-07-12T02:42:18.236Z",
+  "word_count": 629,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BPSC",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1943863457813500352",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1943863457813500352",
+      "original_article_id": "x_1943863457813500352",
+      "published_at": "2025-07-12T02:42:18.236Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1943863457813500352",
+      "tweet_commentary": "As Bihar Governor terms principals as administrative posts, it brings into spotlight the Patna HC’s 2021 order ruling that they are teaching cadre In a first, varsities in Bihar retire college principals with ‘retrospective’ effect\nhindustantimes.com/india-news/in-…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guv-defends-lottery-system-for-state-college-principals-post-500352.jpg",
+      "clipping_asset_path": "documents/clippings/guv-defends-lottery-system-for-state-college-principals-post-500352.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c461cdf82aff19fb104c7ceabc18156ef741634814b9fe8a852dd69ac130f512",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_1916683782251274322",
+  "slug": "search-for-pataliputra-university-v-c-begins-274322",
+  "title": "Search for Pataliputra University V-C begins",
+  "summary": "Plenty to choose from for one VC post in Bihar’s struggling univ",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-28T02:39:58.608Z",
+  "modified_at": "2025-04-28T02:39:58.608Z",
+  "word_count": 427,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1916683782251274322",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1916683782251274322",
+      "original_article_id": "x_1916683782251274322",
+      "published_at": "2025-04-28T02:39:58.608Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1916683782251274322",
+      "tweet_commentary": "Plenty to choose from for one VC post in Bihar’s struggling univ",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/search-for-pataliputra-university-v-c-begins-274322.jpg",
+      "clipping_asset_path": "documents/clippings/search-for-pataliputra-university-v-c-begins-274322.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "83801c78173796b027f0e45d3afd624bf69b9c0222bbb2c3689b1398ab7eddf1",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

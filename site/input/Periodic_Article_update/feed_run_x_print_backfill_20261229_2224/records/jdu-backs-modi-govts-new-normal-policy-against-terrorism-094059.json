@@ -1,0 +1,59 @@
+{
+  "id": "x_1922516349391094059",
+  "slug": "jdu-backs-modi-govts-new-normal-policy-against-terrorism-094059",
+  "title": "JD(U) backs Modi govt’s ‘new normal’ policy against terrorism",
+  "summary": "JD-U backs India’s ‘new normal’ against terror",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-14T04:56:30.978Z",
+  "modified_at": "2025-05-14T04:56:30.978Z",
+  "word_count": 254,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "JD(U)"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1922516349391094059",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1922516349391094059",
+      "original_article_id": "x_1922516349391094059",
+      "published_at": "2025-05-14T04:56:30.978Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1922516349391094059",
+      "tweet_commentary": "JD-U backs India’s ‘new normal’ against terror",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/jdu-backs-modi-govts-new-normal-policy-against-terrorism-094059.jpg",
+      "clipping_asset_path": "documents/clippings/jdu-backs-modi-govts-new-normal-policy-against-terrorism-094059.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1122fd72c28aa06ac9ba986b387a54927fa374dfa8a6940f0481240f5092916d",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

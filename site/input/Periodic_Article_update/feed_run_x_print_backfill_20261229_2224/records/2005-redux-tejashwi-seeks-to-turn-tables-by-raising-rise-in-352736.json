@@ -1,0 +1,61 @@
+{
+  "id": "x_1885525995463352736",
+  "slug": "2005-redux-tejashwi-seeks-to-turn-tables-by-raising-rise-in-352736",
+  "title": "2005 redux: Tejashwi seeks to turn tables by raising rise in crime cases",
+  "summary": "RJD trying to make law & order a big poll issue against the ruling dispensation in Bihar in a role reversal after two decades",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-02-01T03:10:03.354Z",
+  "modified_at": "2025-02-01T03:10:03.354Z",
+  "word_count": 689,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1885525995463352736",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1885525995463352736",
+      "original_article_id": "x_1885525995463352736",
+      "published_at": "2025-02-01T03:10:03.354Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1885525995463352736",
+      "tweet_commentary": "RJD trying to make law & order a big poll issue against the ruling dispensation in Bihar in a role reversal after two decades",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/2005-redux-tejashwi-seeks-to-turn-tables-by-raising-rise-in-352736.jpg",
+      "clipping_asset_path": "documents/clippings/2005-redux-tejashwi-seeks-to-turn-tables-by-raising-rise-in-352736.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c40f2cc55931ce9af55b476d1bb53bde5d95d5c2a41a1ac18970e4d6b5422994",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

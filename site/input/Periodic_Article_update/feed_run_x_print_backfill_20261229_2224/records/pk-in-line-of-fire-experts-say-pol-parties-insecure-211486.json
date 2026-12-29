@@ -1,0 +1,62 @@
+{
+  "id": "x_1925771331452211486",
+  "slug": "pk-in-line-of-fire-experts-say-pol-parties-insecure-211486",
+  "title": "PK in line of fire: Experts say pol parties ‘insecure’",
+  "summary": "PK in line of fire of mainstream political parties, experts term it insecurity due to unknown impact",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-23T04:30:39.176Z",
+  "modified_at": "2025-05-23T04:30:39.176Z",
+  "word_count": 428,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1925771331452211486",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1925771331452211486",
+      "original_article_id": "x_1925771331452211486",
+      "published_at": "2025-05-23T04:30:39.176Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1925771331452211486",
+      "tweet_commentary": "PK in line of fire of mainstream political parties, experts term it insecurity due to unknown impact",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pk-in-line-of-fire-experts-say-pol-parties-insecure-211486.jpg",
+      "clipping_asset_path": "documents/clippings/pk-in-line-of-fire-experts-say-pol-parties-insecure-211486.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "64f8fd99382fffc1f2d5b95d2975987816aa32d1c92656773872e69cd1ab8e6b",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

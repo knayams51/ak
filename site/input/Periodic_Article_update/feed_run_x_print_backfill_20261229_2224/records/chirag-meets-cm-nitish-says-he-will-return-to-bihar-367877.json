@@ -1,0 +1,60 @@
+{
+  "id": "x_1924655954903367877",
+  "slug": "chirag-meets-cm-nitish-says-he-will-return-to-bihar-367877",
+  "title": "Chirag meets CM Nitish, says he will return to Bihar",
+  "summary": "Cards are power, in politics as well as other spheres, and Chirag wants to harness that power by playing his cards well to prepare himself for the opportunity should the destiny reshuffle the political deck. Interesting manoeuvres from a weather scientist’s son!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-20T02:38:32.684Z",
+  "modified_at": "2025-05-20T02:38:32.684Z",
+  "word_count": 634,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1924655954903367877",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1924655954903367877",
+      "original_article_id": "x_1924655954903367877",
+      "published_at": "2025-05-20T02:38:32.684Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1924655954903367877",
+      "tweet_commentary": "Cards are power, in politics as well as other spheres, and Chirag wants to harness that power by playing his cards well to prepare himself for the opportunity should the destiny reshuffle the political deck. Interesting manoeuvres from a weather scientist’s son!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/chirag-meets-cm-nitish-says-he-will-return-to-bihar-367877.jpg",
+      "clipping_asset_path": "documents/clippings/chirag-meets-cm-nitish-says-he-will-return-to-bihar-367877.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f4c7ff423499b5c1979acca8995d57bdfff8d483b687e892b0a33d2234d060d2",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

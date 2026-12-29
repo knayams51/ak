@@ -1,0 +1,61 @@
+{
+  "id": "x_1947507814257086702-p1",
+  "slug": "first-day-of-session-ends-in-chaos-amid-oppn-stir-086702-p1",
+  "title": "First day of session ends in chaos amid Oppn stir",
+  "summary": "Bihar Monsoon Session: Dozen bills on agenda amidst attack and counter-attack",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-22T04:03:40.521Z",
+  "modified_at": "2025-07-22T04:03:40.521Z",
+  "word_count": 442,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1947507814257086702",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1947507814257086702",
+      "original_article_id": "x_1947507814257086702-p1",
+      "published_at": "2025-07-22T04:03:40.521Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1947507814257086702",
+      "tweet_commentary": "Bihar Monsoon Session: Dozen bills on agenda amidst attack and counter-attack",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/first-day-of-session-ends-in-chaos-amid-oppn-stir-086702-p1.jpg",
+      "clipping_asset_path": "documents/clippings/first-day-of-session-ends-in-chaos-amid-oppn-stir-086702-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "02cff4c7860da24a7827ee6fd165e1fd225918ebce6fa87ed895b2b40567b55f",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

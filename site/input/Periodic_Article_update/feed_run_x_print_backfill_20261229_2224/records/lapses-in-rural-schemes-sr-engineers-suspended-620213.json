@@ -1,0 +1,61 @@
+{
+  "id": "x_1923227954550620213",
+  "slug": "lapses-in-rural-schemes-sr-engineers-suspended-620213",
+  "title": "Lapses in rural schemes: Sr engineers suspended",
+  "summary": "Bihar govt crackdown on engineers, revenue service officials for serious lapses in rural schemes",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-16T04:04:10.869Z",
+  "modified_at": "2025-05-16T04:04:10.869Z",
+  "word_count": 563,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "vigilance-anti-corruption",
+    "slug": "vigilance-anti-corruption",
+    "title": "Vigilance & Anti-Corruption Inquiries"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1923227954550620213",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1923227954550620213",
+      "original_article_id": "x_1923227954550620213",
+      "published_at": "2025-05-16T04:04:10.869Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1923227954550620213",
+      "tweet_commentary": "Bihar govt crackdown on engineers, revenue service officials for serious lapses in rural schemes",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/lapses-in-rural-schemes-sr-engineers-suspended-620213.jpg",
+      "clipping_asset_path": "documents/clippings/lapses-in-rural-schemes-sr-engineers-suspended-620213.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5fb4a4b6244a1c57fe6aeda8ca16160ce5b7cd49776e40f85f180bcb5fb275fa",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

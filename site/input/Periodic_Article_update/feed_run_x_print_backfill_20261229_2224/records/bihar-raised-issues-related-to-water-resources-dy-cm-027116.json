@@ -1,0 +1,61 @@
+{
+  "id": "x_1943513642307027116",
+  "slug": "bihar-raised-issues-related-to-water-resources-dy-cm-027116",
+  "title": "Bihar raised issues related to water resources: Dy CM",
+  "summary": "27th EZ Council meet: Bihar raises water issues, agreement on the need for a comprehensive silt management policy",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-11T03:32:15.720Z",
+  "modified_at": "2025-07-11T03:32:15.720Z",
+  "word_count": 577,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1943513642307027116",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1943513642307027116",
+      "original_article_id": "x_1943513642307027116",
+      "published_at": "2025-07-11T03:32:15.720Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1943513642307027116",
+      "tweet_commentary": "27th EZ Council meet: Bihar raises water issues, agreement on the need for a comprehensive silt management policy",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-raised-issues-related-to-water-resources-dy-cm-027116.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-raised-issues-related-to-water-resources-dy-cm-027116.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1c16913cd87da940e51eae33c640145784a4f39478b0c75d029a9371d80f2f71",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

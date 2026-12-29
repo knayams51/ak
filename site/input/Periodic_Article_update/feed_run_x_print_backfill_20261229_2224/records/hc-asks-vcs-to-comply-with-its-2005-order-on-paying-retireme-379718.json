@@ -1,0 +1,59 @@
+{
+  "id": "x_1955079206993379718",
+  "slug": "hc-asks-vcs-to-comply-with-its-2005-order-on-paying-retireme-379718",
+  "title": "HC asks VCs to comply with its 2005 order on paying retirement dues",
+  "summary": "Patna HC direction to 3 VCs over non-compliance of 2005 order, holds their inaction responsible for deteriorating education and delay in pay-fixation of an employee who superannuated waiting for it and now has problems in availing retirement benefits",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-08-12T01:29:41.219Z",
+  "modified_at": "2025-08-12T01:29:41.219Z",
+  "word_count": 585,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1955079206993379718",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1955079206993379718",
+      "original_article_id": "x_1955079206993379718",
+      "published_at": "2025-08-12T01:29:41.219Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1955079206993379718",
+      "tweet_commentary": "Patna HC direction to 3 VCs over non-compliance of 2005 order, holds their inaction responsible for deteriorating education and delay in pay-fixation of an employee who superannuated waiting for it and now has problems in availing retirement benefits",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-asks-vcs-to-comply-with-its-2005-order-on-paying-retireme-379718.jpg",
+      "clipping_asset_path": "documents/clippings/hc-asks-vcs-to-comply-with-its-2005-order-on-paying-retireme-379718.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "316f759f1d08b5526e8da031280baf4ed93e6ef6ec6953a6b4deab7731de745c",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

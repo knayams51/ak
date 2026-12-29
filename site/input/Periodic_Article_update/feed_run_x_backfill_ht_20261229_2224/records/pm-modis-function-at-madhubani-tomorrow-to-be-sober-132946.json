@@ -1,0 +1,60 @@
+{
+  "id": "101745415132946",
+  "slug": "pm-modis-function-at-madhubani-tomorrow-to-be-sober-132946",
+  "title": "PM Modi's function at Madhubani tomorrow to be sober",
+  "summary": "PM Modi's visit to Madhubani on National Panchayati Raj Day will include addressing PRIs, inaugurating projects, and responding to recent terror attacks.",
+  "byline": "Arun Kumar, Bishnu K Jha",
+  "dateline": "Patna",
+  "published_at": "2025-04-23T13:32:12.000Z",
+  "modified_at": "2025-04-23T13:32:13.000Z",
+  "word_count": 515,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/pm-modi-s-function-at-madhubani-tomorrow-to-be-sober-101745415132946.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/pm-modi-s-function-at-madhubani-tomorrow-to-be-sober-101745415132946.html",
+      "original_article_id": "101745415132946",
+      "published_at": "2025-04-23T13:32:12.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1915053153256349718",
+      "tweet_commentary": "PM Modi’s function at Madhubani tomorrow to be sober\nhindustantimes.com/cities/others/…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/pm-modi-s-function-at-madhubani-tomorrow-to-be-sober-101745415132946.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0f6a92a6dcf6311ce327592e3dd185f5ae59a1d22f20fb2fd96f1fad19f69519",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

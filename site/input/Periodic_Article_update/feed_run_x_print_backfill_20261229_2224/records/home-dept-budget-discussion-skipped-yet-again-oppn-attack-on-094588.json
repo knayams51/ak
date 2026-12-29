@@ -1,0 +1,61 @@
+{
+  "id": "x_1902978354674094588",
+  "slug": "home-dept-budget-discussion-skipped-yet-again-oppn-attack-on-094588",
+  "title": "Home dept budget discussion skipped yet again, Oppn attack on law & order continues",
+  "summary": "Home truth!!!",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-03-21T06:59:30.039Z",
+  "modified_at": "2025-03-21T06:59:30.039Z",
+  "word_count": 370,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1902978354674094588",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1902978354674094588",
+      "original_article_id": "x_1902978354674094588",
+      "published_at": "2025-03-21T06:59:30.039Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1902978354674094588",
+      "tweet_commentary": "Home truth!!!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/home-dept-budget-discussion-skipped-yet-again-oppn-attack-on-094588.jpg",
+      "clipping_asset_path": "documents/clippings/home-dept-budget-discussion-skipped-yet-again-oppn-attack-on-094588.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c07282ea5a8cbcb591f24557620c991abc6131d81232cdb4dfa116f0518beb65",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

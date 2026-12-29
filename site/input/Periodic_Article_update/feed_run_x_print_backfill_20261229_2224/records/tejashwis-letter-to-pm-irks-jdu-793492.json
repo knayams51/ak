@@ -1,0 +1,63 @@
+{
+  "id": "x_1919229341784793492",
+  "slug": "tejashwis-letter-to-pm-irks-jdu-793492",
+  "title": "Tejashwi's letter to PM irks JD(U)",
+  "summary": "War of words between ruling dispensation, opposition with an eye on OBC, EBC votes",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-05T03:15:07.295Z",
+  "modified_at": "2025-05-05T03:15:07.295Z",
+  "word_count": 571,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1919229341784793492",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1919229341784793492",
+      "original_article_id": "x_1919229341784793492",
+      "published_at": "2025-05-05T03:15:07.295Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1919229341784793492",
+      "tweet_commentary": "War of words between ruling dispensation, opposition with an eye on OBC, EBC votes",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/tejashwis-letter-to-pm-irks-jdu-793492.jpg",
+      "clipping_asset_path": "documents/clippings/tejashwis-letter-to-pm-irks-jdu-793492.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cc26b71c44ea5951159a27d9b1339295de235fd22cc27f698955729f02c5c2f7",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

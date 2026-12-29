@@ -1,0 +1,61 @@
+{
+  "id": "x_1944583958861365396-p2",
+  "slug": "ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-from-p-365396-p2",
+  "title": "Ahead of elections, CM promises jobs for 10mn in Bihar (From Page 1)",
+  "summary": "Nitish’s job plan for next five years as parties prepares for Bihar election later this year",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-14T02:25:19.072Z",
+  "modified_at": "2025-07-14T02:25:19.072Z",
+  "word_count": 161,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+      "original_article_id": "x_1944583958861365396-p2",
+      "published_at": "2025-07-14T02:25:19.072Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1944583958861365396",
+      "tweet_commentary": "Nitish’s job plan for next five years as parties prepares for Bihar election later this year",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-from-p-365396-p2.jpg",
+      "clipping_asset_path": "documents/clippings/ahead-of-elections-cm-promises-jobs-for-10mn-in-bihar-from-p-365396-p2.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9a379504cb2005d6b0a1fba049d377f2813c370b8315661e10f70ca78ac44784",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

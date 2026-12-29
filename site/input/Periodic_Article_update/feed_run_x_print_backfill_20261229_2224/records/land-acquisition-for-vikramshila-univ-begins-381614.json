@@ -1,0 +1,61 @@
+{
+  "id": "x_1907287670264381614",
+  "slug": "land-acquisition-for-vikramshila-univ-begins-381614",
+  "title": "Land acquisition for Vikramshila Univ begins",
+  "summary": "Vikramshila Univ gets closer to reality to add to Bihar’s growing list of central institutions",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-04-02T04:23:10.939Z",
+  "modified_at": "2025-04-02T04:23:10.939Z",
+  "word_count": 401,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1907287670264381614",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1907287670264381614",
+      "original_article_id": "x_1907287670264381614",
+      "published_at": "2025-04-02T04:23:10.939Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1907287670264381614",
+      "tweet_commentary": "Vikramshila Univ gets closer to reality to add to Bihar’s growing list of central institutions",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/land-acquisition-for-vikramshila-univ-begins-381614.jpg",
+      "clipping_asset_path": "documents/clippings/land-acquisition-for-vikramshila-univ-begins-381614.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f8eb78cb5e4e7c4d305cc8b46ab3ded56ef5717d9085eb12e1561d44e025bfb8",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

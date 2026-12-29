@@ -1,0 +1,59 @@
+{
+  "id": "x_1920659174335410569",
+  "slug": "cm-nitish-takes-stock-of-high-alert-on-india-nepal-border-410569",
+  "title": "CM Nitish takes stock of high alert on India & Nepal border",
+  "summary": "CM Nitish reviews security in border areas. Bihar shares 729 kms border with Nepal across 7 districts - West Champaran, East Champaran, Sitamarhi, Madhubani, Supaul, Araria and Kishanganj. Kishanganj is also close to Bangladesh border, though not directly connected.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-05-09T01:56:45.940Z",
+  "modified_at": "2025-05-09T01:56:45.940Z",
+  "word_count": 187,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1920659174335410569",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1920659174335410569",
+      "original_article_id": "x_1920659174335410569",
+      "published_at": "2025-05-09T01:56:45.940Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1920659174335410569",
+      "tweet_commentary": "CM Nitish reviews security in border areas. Bihar shares 729 kms border with Nepal across 7 districts - West Champaran, East Champaran, Sitamarhi, Madhubani, Supaul, Araria and Kishanganj.  Kishanganj is also close to Bangladesh border, though not directly connected.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cm-nitish-takes-stock-of-high-alert-on-india-nepal-border-410569.jpg",
+      "clipping_asset_path": "documents/clippings/cm-nitish-takes-stock-of-high-alert-on-india-nepal-border-410569.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b6b74b656747090bea1d6c42c1e24c11f4b53a05cebf27a47065152bbbe535c0",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

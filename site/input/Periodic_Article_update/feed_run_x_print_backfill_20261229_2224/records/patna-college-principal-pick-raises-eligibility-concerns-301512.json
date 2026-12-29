@@ -1,0 +1,60 @@
+{
+  "id": "x_1941850324270301512",
+  "slug": "patna-college-principal-pick-raises-eligibility-concerns-301512",
+  "title": "Patna College principal pick raises ‘eligibility concerns’",
+  "summary": "Patna College principal pick raises ‘eligibility concerns’",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-06T13:22:49.797Z",
+  "modified_at": "2025-07-06T13:22:49.797Z",
+  "word_count": 860,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1941850324270301512",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1941850324270301512",
+      "original_article_id": "x_1941850324270301512",
+      "published_at": "2025-07-06T13:22:49.797Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1941850324270301512",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/patna-college-principal-pick-raises-eligibility-concerns-301512.jpg",
+      "clipping_asset_path": "documents/clippings/patna-college-principal-pick-raises-eligibility-concerns-301512.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "328a2c1df876db0e99e08f716ab2d2103f9a2c35e37cd7df599db9899f622870",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

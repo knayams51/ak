@@ -1,0 +1,61 @@
+{
+  "id": "x_1945327327073685929",
+  "slug": "bjp-upbeat-as-pm-modi-to-unveil-7k-cr-projects-685929",
+  "title": "BJP upbeat as PM Modi to unveil ₹7k-cr projects",
+  "summary": "PM’s 5th visit to poll-bound Bihar: BJP upbeat, Opp not impressed",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2025-07-16T03:39:11.865Z",
+  "modified_at": "2025-07-16T03:39:11.865Z",
+  "word_count": 187,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Tejashwi Yadav",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1945327327073685929",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1945327327073685929",
+      "original_article_id": "x_1945327327073685929",
+      "published_at": "2025-07-16T03:39:11.865Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1945327327073685929",
+      "tweet_commentary": "PM’s 5th visit to poll-bound Bihar: BJP upbeat, Opp not impressed",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bjp-upbeat-as-pm-modi-to-unveil-7k-cr-projects-685929.jpg",
+      "clipping_asset_path": "documents/clippings/bjp-upbeat-as-pm-modi-to-unveil-7k-cr-projects-685929.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "af5944c72b924a9993807f8a22d16a03b7ceba88373813190edae3329e3ed3df",
+      "last_verified_at": "2026-12-29T16:54:21.568Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
