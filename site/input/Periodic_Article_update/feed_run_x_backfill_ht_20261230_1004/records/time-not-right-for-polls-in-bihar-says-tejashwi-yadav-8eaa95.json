@@ -1,0 +1,64 @@
+{
+  "id": "8a5c0bc1d08eaa95",
+  "slug": "time-not-right-for-polls-in-bihar-says-tejashwi-yadav-8eaa95",
+  "title": "Time not right for polls in Bihar, says Tejashwi Yadav",
+  "summary": "The RJD leader said the situation was just not right for election at this stage in Bihar and that the government needed to focus on the pandemic.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-07-07T18:48:09.000Z",
+  "modified_at": "2020-07-07T20:48:55.000Z",
+  "word_count": 463,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/time-not-right-for-polls-in-bihar-says-tejashwi/story-QANzKBGCHCyemvqPGLsfiM.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/time-not-right-for-polls-in-bihar-says-tejashwi/story-QANzKBGCHCyemvqPGLsfiM.html",
+      "original_article_id": "8a5c0bc1d08eaa95",
+      "published_at": "2020-07-07T18:48:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1280673684970037248",
+      "tweet_commentary": "Time not right for polls in Bihar, says Tejashwi Yadav\nhindustantimes.com/india-news/tim…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/time-not-right-for-polls-in-bihar-says-tejashwi/story-QANzKBGCHCyemvqPGLsfiM.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "56d7882d2b56037273f98206ee046206ef4e512b61b2ab6fa44823d0a818b249",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

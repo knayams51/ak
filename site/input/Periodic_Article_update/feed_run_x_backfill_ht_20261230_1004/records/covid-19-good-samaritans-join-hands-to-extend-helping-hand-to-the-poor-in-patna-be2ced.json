@@ -1,0 +1,60 @@
+{
+  "id": "1a52f81c84be2ced",
+  "slug": "covid-19-good-samaritans-join-hands-to-extend-helping-hand-to-the-poor-in-patna-be2ced",
+  "title": "Covid-19: Good Samaritans join hands to extend helping hand to the poor in Patna",
+  "summary": "While the Bihar government has made arrangement for poor people at different places, these are often not enough due to the magnitude of the problem. This has brought in some good Samaritans to provide much needed help to the needy as part of their social responsibility.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-04-07T10:18:45.000Z",
+  "modified_at": "2020-04-07T12:09:38.000Z",
+  "word_count": 450,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/patna-good-samaritans-join-hands-to-extend-a-helping-hand-to-the-poor/story-2EFJysfotsSytF3avsHM8L.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/patna-good-samaritans-join-hands-to-extend-a-helping-hand-to-the-poor/story-2EFJysfotsSytF3avsHM8L.html",
+      "original_article_id": "1a52f81c84be2ced",
+      "published_at": "2020-04-07T10:18:45.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1247741844814884864",
+      "tweet_commentary": "Covid-19: Good Samaritans join hands to extend helping hand to the poor in Patna - india news - Hindustan Times hindustantimes.com/india-news/pat…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/patna-good-samaritans-join-hands-to-extend-a-helping-hand-to-the-poor/story-2EFJysfotsSytF3avsHM8L.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "353cf24b78fa42874b9d300761a7f200e8992214fb5f36822279b42bba7adc66",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "9874689333fc98ac",
+  "slug": "nitish-busy-launching-schemes-with-eye-on-rural-bihar-as-poll-announcement-nears-fc98ac",
+  "title": "Nitish busy launching schemes with eye on rural Bihar as poll announcement nears",
+  "summary": "Bihar polls are likely to be announced in the first week of September after which the model code of conduct will come into effect.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-30T05:57:04.000Z",
+  "modified_at": "2020-09-02T07:17:20.000Z",
+  "word_count": 869,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/patna/nitish-busy-launching-schemes-with-eye-on-rural-bihar-as-poll-announcement-nears/story-xDgkMAmVIX7eOBvuaMjxsL.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/patna/nitish-busy-launching-schemes-with-eye-on-rural-bihar-as-poll-announcement-nears/story-xDgkMAmVIX7eOBvuaMjxsL.html",
+      "original_article_id": "9874689333fc98ac",
+      "published_at": "2020-08-30T05:57:04.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1300130029104365568",
+      "tweet_commentary": "Nitish busy launching schemes with eye on rural Bihar as poll announcement nears\nhindustantimes.com/patna/nitish-b…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/nitish-busy-launching-schemes-with-eye-on-rural-bihar-as-poll-announcement-nears/story-xDgkMAmVIX7eOBvuaMjxsL.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0134b399153680254958482728029a50d585af21e2da6f65a4bddefb70eb45fc",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

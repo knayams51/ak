@@ -1,0 +1,61 @@
+{
+  "id": "30b6eb30d297c642",
+  "slug": "covid-19-lockdown-bihar-feast-stirs-political-row-fir-filed-97c642",
+  "title": "Covid-19 lockdown: Bihar feast stirs political row, FIR filed",
+  "summary": "Chief minister Nitish Kumar has repeatedly urged people to follow the lockdown guidelines and turned down requests from opposition parties to bring back Bihar residents, including students and workers, stranded in other parts of the country.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-04-19T16:02:35.000Z",
+  "modified_at": "2020-04-19T17:00:58.000Z",
+  "word_count": 433,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/covid-19-lockdown-bihar-feast-stirs-political-row-fir-filed/story-go0Px4xz5oEtYUzdZ8ejeO.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/covid-19-lockdown-bihar-feast-stirs-political-row-fir-filed/story-go0Px4xz5oEtYUzdZ8ejeO.html",
+      "original_article_id": "30b6eb30d297c642",
+      "published_at": "2020-04-19T16:02:35.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1252076481083330566",
+      "tweet_commentary": "Covid-19 lockdown: Bihar feast stirs political row, FIR filed\nhindustantimes.com/india-news/cov…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/covid-19-lockdown-bihar-feast-stirs-political-row-fir-filed/story-go0Px4xz5oEtYUzdZ8ejeO.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "11cc20602458c54a93c20adb55fb92bb89c1a78ea51d458aa0e27c472db4b2b3",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

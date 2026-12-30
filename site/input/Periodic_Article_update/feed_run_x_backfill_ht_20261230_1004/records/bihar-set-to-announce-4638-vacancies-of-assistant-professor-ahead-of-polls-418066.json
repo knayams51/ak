@@ -1,0 +1,62 @@
+{
+  "id": "ffd7735617418066",
+  "slug": "bihar-set-to-announce-4638-vacancies-of-assistant-professor-ahead-of-polls-418066",
+  "title": "Bihar set to announce 4638 vacancies of Assistant Professor ahead of polls",
+  "summary": "Around 19 months later, just before the notification of assembly election, Bihar is set to announce 4638 vacancies of assistant professors in 52 subjects for various subjects in State's seriously understaffed universities and colleges. Many colleges and departments in the state continue to run without any teacher or just one or two.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-09-22T03:49:37.000Z",
+  "modified_at": "2020-09-22T04:04:48.000Z",
+  "word_count": 593,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/bihar-set-to-announce-4638-vacancies-of-assistant-professor-on-poll-eve/story-e7wsEwE2oQKUiYmpadULZO.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/bihar-set-to-announce-4638-vacancies-of-assistant-professor-on-poll-eve/story-e7wsEwE2oQKUiYmpadULZO.html",
+      "original_article_id": "ffd7735617418066",
+      "published_at": "2020-09-22T03:49:37.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1308304856260571136",
+      "tweet_commentary": "Bihar set to announce 4638 vacancies of Assistant Professor ahead of polls - education - Hindustan Times hindustantimes.com/education/biha…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/bihar-set-to-announce-4638-vacancies-of-assistant-professor-on-poll-eve/story-e7wsEwE2oQKUiYmpadULZO.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "52c3182cbd08c29fe367bad1241c019e274d9f86a32a7197fc06ff0d0dae6d03",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

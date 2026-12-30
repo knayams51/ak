@@ -1,0 +1,59 @@
+{
+  "id": "x_1178871815378100224",
+  "slug": "modi-ends-fast-on-cms-assurance-modi-threatens-to-resume-agi-100224",
+  "title": "Modi ends fast on CM’s assurance / Modi threatens to resume agitation",
+  "summary": "Archival Hindustan Times print throwback (Sep 24, early 1990s) shared on X after 2019 Rajendra Nagar waterlogging: BJP MLA Sushil Kumar Modi ended his indefinite fast following CM Laloo Prasad Yadav’s assurance on drainage.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2019-10-01T03:18:37.822Z",
+  "modified_at": "2019-10-01T03:18:37.822Z",
+  "word_count": 941,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1178871815378100224",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1178871815378100224",
+      "original_article_id": "x_1178871815378100224",
+      "published_at": "2019-10-01T03:18:37.822Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1178871815378100224",
+      "tweet_commentary": "After yesterday’s rescue mission in Rajendra Nagar, a friend sent this picture of 2005.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/modi-ends-fast-on-cms-assurance-modi-threatens-to-resume-agi-100224.jpg",
+      "clipping_asset_path": "documents/clippings/modi-ends-fast-on-cms-assurance-modi-threatens-to-resume-agi-100224.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "076574909c7862fce6e6ed4aacd0a86c26877fcb063277e4040380a31f43fa69",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,15 +1,15 @@
 {
   "screen_name": "ArunkrHt",
-  "checkpoint_created_at": "2026-12-30T04:19:00.000Z",
+  "checkpoint_created_at": "2026-12-30T04:34:00.000Z",
   "source_window": {
     "newest_post_at": "2026-12-28T00:47:01.142Z",
-    "oldest_chronological_timeline_label": "Sep 24, 2020",
-    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1309048201132085249",
+    "oldest_chronological_timeline_label": "Aug 24, 2019",
+    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1165135176789155842",
     "media_tab_scanned": false,
-    "next_search_until": "2020-09-25"
+    "next_search_until": "2019-08-25"
   },
   "counts": {
-    "total_unique_posts_scanned": 4483,
+    "total_unique_posts_scanned": 4832,
     "wave_1_posts_scanned": 614,
     "wave_2_posts_scanned": 496,
     "wave_3_posts_scanned": 435,
@@ -33,8 +33,11 @@
     "wave_9_posts_scanned": 432,
     "wave_9_outer_posts": 351,
     "wave_9_nested_self_quotes": 81,
-    "new_ht_digital_articles_ingested": 376,
-    "new_print_clippings_ingested": 463,
+    "wave_10_posts_scanned": 349,
+    "wave_10_outer_posts": 237,
+    "wave_10_nested_self_quotes": 112,
+    "new_ht_digital_articles_ingested": 397,
+    "new_print_clippings_ingested": 476,
     "wave_3_ht_digital_articles": 40,
     "wave_3_print_clippings": 54,
     "wave_4_ht_digital_articles": 34,
@@ -49,8 +52,10 @@
     "wave_8_print_clippings": 6,
     "wave_9_ht_digital_articles": 90,
     "wave_9_print_clippings": 38,
-    "total_new_articles_ingested": 839,
-    "projected_archive_total": 1216
+    "wave_10_ht_digital_articles": 21,
+    "wave_10_print_clippings": 13,
+    "total_new_articles_ingested": 873,
+    "projected_archive_total": 1250
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
@@ -70,9 +75,11 @@
     "feed_run_x_backfill_ht_20261230_0925",
     "feed_run_x_print_backfill_20261230_0925",
     "feed_run_x_backfill_ht_20261230_0948",
-    "feed_run_x_print_backfill_20261230_0948"
+    "feed_run_x_print_backfill_20261230_0948",
+    "feed_run_x_backfill_ht_20261230_1004",
+    "feed_run_x_print_backfill_20261230_1004"
   ],
-  "notes": "Wave 9 covered Sep 24, 2020 - Sep 14, 2021 strictly before tweet 1438149566872756228 (432 new tweets: 351 outer + 81 nested self-quotes; oldest nested self-quote 1294613404666093569 on Aug 15, 2020; outer gaps >10d: Nov 24-Dec 8, 2020 (14.0d); stopped cleanly on soft Retry at until:2020-10-18). Added legacy pre-2021 HT story-*.html URL support, recovering 9 HT digital articles (Oct 2020-Jan 2021). Retired epaper.hindustantimes.com/Home/ShareArticle links returned HTTP 404, but 38/40 carried attached broadsheet images. Three low-res epaper crops flagged for future upgrade (EwkcKJUVIAgE_o6_p1, EwZZ3tjVIAIGptV, EqslwAMVEAEGopH). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2020-09-25&src=typed_query&f=live (and run /ArunkrHt/media + optional Nov 2020 / Aug 2022 gap checks once search ends).",
+  "notes": "Wave 10 covered Aug 24, 2019 - Sep 22, 2020 strictly before tweet 1309048201132085249 (349 new tweets: 237 outer + 112 nested self-quotes; oldest nested 1142281501662273536 on Jun 22, 2019; completed all 5 windows with no rate limit). Window until:2020-06-14 returned 0 results (check May 12-Jul 2, 2020 gap later, plus Oct 24-Nov 18, 2019 and Dec 17, 2019-Jan 6, 2020 gaps). 140 tweets carried retired epaper.hindustantimes.com (404) or defunct hindustantimes.newspaperdirect.com (NXDOMAIN) links without attached images. Included two historic archival HT throwbacks (Sep 29, 2007 Gutter Patna special and early-1990s Sep 24 report). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2019-08-25&src=typed_query&f=live (and run /ArunkrHt/media + gap checks once search ends).",
   "vision_ocr_cleanup": {
     "wave_1": {
       "applied_at": "2026-12-28T17:39:40.526Z",
@@ -172,6 +179,22 @@
         "EqslwAMVEAEGopH"
       ],
       "summaries_backfilled": 38
+    },
+    "wave_10": {
+      "applied_at": "2026-12-30T04:34:00.000Z",
+      "false_positives_removed": 1,
+      "false_positives_removed_ids": [
+        "EFm96S6VAAABzzf (Jyotindra, July 14, 2008)"
+      ],
+      "recovered_print_exclusives": 2,
+      "historic_throwbacks_preserved": [
+        "EFuTSEcU0AAQVMz (Gutter Patna, Sep 29, 2007, co-byline Arun Kumar, Amitabh Jha and Jyotindra)",
+        "EFwxqJwUcAAIUTc (Sep 24 early-1990s archival report, rotated lead stitched)"
+      ],
+      "local_column_ocr_repaired": 13,
+      "min_stopword_ratio": 0.289,
+      "ad_cropped": "EhsAGVHUwAAioev (GNDU ad removed)",
+      "summaries_backfilled": 13
     }
   }
 }

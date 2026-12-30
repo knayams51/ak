@@ -1,0 +1,86 @@
+{
+  "package_name": "feed_run_x_print_backfill_20261230_1004",
+  "generated_at": "2026-12-30T04:34:31.721Z",
+  "article_count": 13,
+  "source_type": "x_print_clippings_backfill",
+  "articles": [
+    {
+      "id": "x_1306022863665680384",
+      "slug": "nda-hopes-for-a-shot-in-the-arm-as-aimim-bids-for-a-bigger-f-680384",
+      "title": "NDA hopes for a shot in the arm as AIMIM bids for a bigger footprint",
+      "sha256": "968250e25d80dedd9c00c8086a96d4f604a6bac3f46fc6a8c89b1a3a49ea537c"
+    },
+    {
+      "id": "x_1304636637289144321",
+      "slug": "rjds-jha-files-papers-invokes-regional-pride-for-support-144321",
+      "title": "RJD’s Jha files papers, invokes regional pride for support",
+      "sha256": "dcdc799e9093f97c90538ad2788b7eddd9f3aba2077ba4c2c9364dbfe8da6f24"
+    },
+    {
+      "id": "x_1300610469896413184",
+      "slug": "state-asks-centre-to-fix-issues-with-nepal-413184",
+      "title": "State asks Centre to fix issues with Nepal",
+      "sha256": "96ddf796fb381765c4482e702c2656cd3ad42eb17e1c56df4c7c066303ec35c0"
+    },
+    {
+      "id": "x_1297030765725679616",
+      "slug": "work-on-to-ramp-up-testing-in-a-big-way-bihar-tells-hc-679616",
+      "title": "Work on to ramp up testing in a big way, Bihar tells HC",
+      "sha256": "bd633512ea572ad292e992c89d41d37aed403bacb8e19a0c6347175aa595ccae"
+    },
+    {
+      "id": "x_1293734985795620864",
+      "slug": "ima-sends-a-list-of-demands-to-state-govt-620864",
+      "title": "IMA sends a list of demands to state govt",
+      "sha256": "2f9866365351ffae0ca2831272d50eff4d955ca2433c91b18818240b0347268a"
+    },
+    {
+      "id": "x_1293734681024724992",
+      "slug": "bihar-extends-rs-50-lakh-cover-to-pvt-medicos-in-covid-fight-724992",
+      "title": "Bihar extends Rs 50-lakh cover to pvt medicos in Covid fight",
+      "sha256": "91e6e1c61550bf6192bb7fd1312e02c2765f1fe310bb94a621f05b96323339b8"
+    },
+    {
+      "id": "x_1293470917578780672",
+      "slug": "unauthorised-news-portals-youtube-channels-on-police-radar-780672",
+      "title": "Unauthorised news portals, YouTube channels on police radar",
+      "sha256": "1e1b540e87ddfccceaa75f77107b9c254246d8a5c93373292dd673fd81137bd1"
+    },
+    {
+      "id": "x_1292994367297220610",
+      "slug": "governor-clears-statute-for-appointment-of-assistant-profess-220610",
+      "title": "Governor clears statute for appointment of assistant professors",
+      "sha256": "2a07069ae9d7b7bcbe54df0f0f5dfe8441801b7c6a7ddefde4c435326dd0d1d3"
+    },
+    {
+      "id": "x_1290487146059452423",
+      "slug": "nitish-for-all-party-panel-on-covid-19-floods-as-tejashwi-le-452423",
+      "title": "Nitish for all-party panel on Covid-19, floods as Tejashwi leads Oppn charge",
+      "sha256": "7292b650ec35a2cc8b02dea7ede25e028d92037f2057dc47d63d95904245c982"
+    },
+    {
+      "id": "x_1290093208064557056",
+      "slug": "ima-raises-concern-over-covid-fatalities-infection-in-medico-557056",
+      "title": "IMA raises concern over Covid fatalities, infection in medicos",
+      "sha256": "977aee9123b3fe1e494f68524dfa4a740b53bb81e32ade88e43031a0065ee4a5"
+    },
+    {
+      "id": "x_1289555212282163200",
+      "slug": "bihar-to-account-for-145-of-indias-population-hike-during-20-163200",
+      "title": "Bihar to account for 14.5% of India’s population hike during 2011-36, says report",
+      "sha256": "d6180b74494d60ac9f47eff360b09a336e5c991d2dd19602b5e898044a6c489f"
+    },
+    {
+      "id": "x_1178871815378100224",
+      "slug": "modi-ends-fast-on-cms-assurance-modi-threatens-to-resume-agi-100224",
+      "title": "Modi ends fast on CM’s assurance / Modi threatens to resume agitation",
+      "sha256": "076574909c7862fce6e6ed4aacd0a86c26877fcb063277e4040380a31f43fa69"
+    },
+    {
+      "id": "x_1178697687278841856",
+      "slug": "gutter-patna-priorities-change-when-in-power-841856",
+      "title": "Gutter Patna: Priorities change when in power",
+      "sha256": "ad8bc9c76e2be17970e1eca018f79d313ec724bb0c3dc3bf2266bf57a87ede0a"
+    }
+  ]
+}

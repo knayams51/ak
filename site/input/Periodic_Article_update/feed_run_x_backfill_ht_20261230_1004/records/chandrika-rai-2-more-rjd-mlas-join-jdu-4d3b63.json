@@ -1,0 +1,65 @@
+{
+  "id": "f7a3f6078c4d3b63",
+  "slug": "chandrika-rai-2-more-rjd-mlas-join-jdu-4d3b63",
+  "title": "Chandrika Rai, 2 more RJD MLAs join JD(U)",
+  "summary": "PATNA",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-20T14:44:27.000Z",
+  "modified_at": "2020-08-20T14:44:27.000Z",
+  "word_count": 349,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/chandrika-rai-2-more-rjd-mlas-join-jd-u/story-wnsecB2l9klewmWiWx1uvI.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/chandrika-rai-2-more-rjd-mlas-join-jd-u/story-wnsecB2l9klewmWiWx1uvI.html",
+      "original_article_id": "f7a3f6078c4d3b63",
+      "published_at": "2020-08-20T14:44:27.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1296623078928048128",
+      "tweet_commentary": "Chandrika Rai, 2 more RJD MLAs join JD(U)\nhindustantimes.com/cities/chandri…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/chandrika-rai-2-more-rjd-mlas-join-jd-u/story-wnsecB2l9klewmWiWx1uvI.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8717a66ba084c73de69756ff1057cfc3feb5ae4bfcba1841745c8b7eb9cc0319",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

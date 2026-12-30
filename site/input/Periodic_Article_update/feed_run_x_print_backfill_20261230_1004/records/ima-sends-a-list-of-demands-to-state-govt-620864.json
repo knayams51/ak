@@ -1,0 +1,61 @@
+{
+  "id": "x_1293734985795620864",
+  "slug": "ima-sends-a-list-of-demands-to-state-govt-620864",
+  "title": "IMA sends a list of demands to state govt",
+  "summary": "IMA charter of demands to Bihar govt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-13T02:23:51.704Z",
+  "modified_at": "2020-08-13T02:23:51.704Z",
+  "word_count": 325,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1293734985795620864",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1293734985795620864",
+      "original_article_id": "x_1293734985795620864",
+      "published_at": "2020-08-13T02:23:51.704Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1293734985795620864",
+      "tweet_commentary": "IMA charter of demands to Bihar govt",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ima-sends-a-list-of-demands-to-state-govt-620864.jpg",
+      "clipping_asset_path": "documents/clippings/ima-sends-a-list-of-demands-to-state-govt-620864.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2f9866365351ffae0ca2831272d50eff4d955ca2433c91b18818240b0347268a",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

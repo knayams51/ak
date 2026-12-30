@@ -1,0 +1,61 @@
+{
+  "id": "x_1300610469896413184",
+  "slug": "state-asks-centre-to-fix-issues-with-nepal-413184",
+  "title": "State asks Centre to fix issues with Nepal",
+  "summary": "Bihar’s perennial flood woes: State WRD minister meets Jaishankar, asks Centre to fix issues with Nepal",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-09-01T01:44:34.854Z",
+  "modified_at": "2020-09-01T01:44:34.854Z",
+  "word_count": 356,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1300610469896413184",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1300610469896413184",
+      "original_article_id": "x_1300610469896413184",
+      "published_at": "2020-09-01T01:44:34.854Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1300610469896413184",
+      "tweet_commentary": "Bihar’s perennial flood woes: State WRD minister meets Jaishankar, asks Centre to fix issues with Nepal ⁦@htTweets⁩ epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/state-asks-centre-to-fix-issues-with-nepal-413184.jpg",
+      "clipping_asset_path": "documents/clippings/state-asks-centre-to-fix-issues-with-nepal-413184.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "96ddf796fb381765c4482e702c2656cd3ad42eb17e1c56df4c7c066303ec35c0",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

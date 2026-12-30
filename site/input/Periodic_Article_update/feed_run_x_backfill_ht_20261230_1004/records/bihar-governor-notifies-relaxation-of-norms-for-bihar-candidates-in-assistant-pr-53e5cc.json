@@ -1,0 +1,61 @@
+{
+  "id": "81bb10157553e5cc",
+  "slug": "bihar-governor-notifies-relaxation-of-norms-for-bihar-candidates-in-assistant-pr-53e5cc",
+  "title": "Bihar governor notifies relaxation of norms for Bihar candidates in assistant professor recruitment",
+  "summary": "Bihar is likely to advertise for over 5,000 vacancies of assistant professors in its seriously understaffed universities and colleges.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-30T05:27:57.000Z",
+  "modified_at": "2020-08-30T05:27:57.000Z",
+  "word_count": 491,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/bihar-governor-notifies-relaxation-of-norms-for-bihar-candidates-in-assistant-professor-recruitment/story-zmtwlbsvsyaqIaCdfIvIKN.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/bihar-governor-notifies-relaxation-of-norms-for-bihar-candidates-in-assistant-professor-recruitment/story-zmtwlbsvsyaqIaCdfIvIKN.html",
+      "original_article_id": "81bb10157553e5cc",
+      "published_at": "2020-08-30T05:27:57.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1300032437531992066",
+      "tweet_commentary": "Bihar governor notifies relaxation of norms for Bihar candidates in assistant professor recruitment\nhindustantimes.com/education/biha…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/bihar-governor-notifies-relaxation-of-norms-for-bihar-candidates-in-assistant-professor-recruitment/story-zmtwlbsvsyaqIaCdfIvIKN.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "214a83bb158e88dbf34822c11fe04bb56ea5dda3c02e4764edea1f32c2633f61",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

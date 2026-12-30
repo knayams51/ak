@@ -1,0 +1,62 @@
+{
+  "id": "f825e7b1c4153c36",
+  "slug": "bihar-board-gives-grace-marks-to-avoid-compartment-exam-214-lakh-failed-10th-12t-153c36",
+  "title": "Bihar board gives grace marks to avoid compartment exam, 2.14 lakh failed 10th, 12th students pass",
+  "summary": "The Bihar board was the first to publish intermediate results on March 24 itself, while the matriculation results were published in the midst of lockdown on May 26.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-06T15:17:21.000Z",
+  "modified_at": "2020-08-06T15:17:21.000Z",
+  "word_count": 416,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/bihar-board-gives-grace-marks-to-avoid-compartment-exam-2-14-lakh-failed-10th-12th-students-pass/story-18U7YLu8eaxfKQwqmib6VP.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/bihar-board-gives-grace-marks-to-avoid-compartment-exam-2-14-lakh-failed-10th-12th-students-pass/story-18U7YLu8eaxfKQwqmib6VP.html",
+      "original_article_id": "f825e7b1c4153c36",
+      "published_at": "2020-08-06T15:17:21.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1291547048735457283",
+      "tweet_commentary": "Bihar board gives grace marks to avoid compartment exam, 2.14 lakh failed 10th, 12th students pass\nhindustantimes.com/education/biha…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/bihar-board-gives-grace-marks-to-avoid-compartment-exam-2-14-lakh-failed-10th-12th-students-pass/story-18U7YLu8eaxfKQwqmib6VP.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8cee348cc605fad56893298fbad0465f5db34732222d37af5e94f2b146da0e84",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

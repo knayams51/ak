@@ -1,0 +1,11 @@
+# IMA raises concern over Covid fatalities, infection in medicos
+
+**Patna** — increasing fatalities and infoceee Patna, which has four medical college hospitakk, remains the worst hit, IMA: Bihar honorary secretary Dr Sunil Kumar sabd the growing viral load requires protection of medical personnel, “Nearly a doen doctors died inJuly itselfdwctoCovid-19amd over Aha ve get infected so far. Around 30.33.arv still actnitied to the All India Institute of Modical Sclences (AIMS), Patna. Threefour of them are serious and we arcarranging plasma for thern. In Bihta, five doctors were infected, Out of them, one was admitted to AIIMS, while others remained in home isolation. Same thing happened in Bahagpur and other places,” hesasd, He sald the government shouki provide high <juality PPE kits, N-S6 masks and other neors sary equipment for medicos to instil confidence about safety in them, “The PPE kits should be the same quality ast hose used by Officers. There arereports of substandard PPE kits being supplied in hospitals. Even antiviral drwes are unavailable in adequate quatity,~ headdod. Kumar said out of the sanc: tioned strength of | AXOdoctors in Bihar, around 6,500 are working. There are 11,500 posts of basic doctors, but only around 4500 are posted, In medical colleges, against the sanctioned Mrength of 4000, arely 2,(00are
+
+won't be enough. Youngdoctors heed 10 be recruited, while those above @ years need to be relicved fra Covid duty,” he addext.
+
+Mostly civil surgeons in Bihar arvaround60or above andthey are tnost exposed as they have to vist prenary healthcarecentres and other hospitals, he sad.
+
+“The government has asked the private hospitals to chig in, bat there is no clear guideline like the one Centre has in Bihar, the main strength of doctors is in the private sector, Over all, fihar has around 0,(00doctors, while inthe government sector it is barely 20-25%, We haveurged the government to make arrangement for socialsecurity of private practitioners so that they come forwant,” be addad.
+
+Even on the front of testing, witile the povernment claims signéficant increase, axeniordoctor sid the numberod RT-PCR tests is still far below other states, though over all the number of tests had reached 20,000.

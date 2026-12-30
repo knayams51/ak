@@ -1,0 +1,61 @@
+{
+  "id": "x_1178697687278841856",
+  "slug": "gutter-patna-priorities-change-when-in-power-841856",
+  "title": "Gutter Patna: Priorities change when in power",
+  "summary": "Hindustan Times Special (September 29, 2007) investigating chronic Patna waterlogging, stalled drainage projects, and unimplemented court orders across Kankarbagh, Rajendra Nagar, and Kadam Kuan.",
+  "byline": "Arun Kumar, Amitabh Jha and Jyotindra",
+  "dateline": "Patna",
+  "published_at": "2007-09-29T00:00:00.000Z",
+  "modified_at": "2007-09-29T00:00:00.000Z",
+  "word_count": 437,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1178697687278841856",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1178697687278841856",
+      "original_article_id": "x_1178697687278841856",
+      "published_at": "2007-09-29T00:00:00.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1178697687278841856",
+      "tweet_commentary": "Just stumbled upon this writeup I had done with my colleagues way back in 2007 after Patna inundations for three consecutive years. Time to ponder how far we have travelled since then!!!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/gutter-patna-priorities-change-when-in-power-841856.jpg",
+      "clipping_asset_path": "documents/clippings/gutter-patna-priorities-change-when-in-power-841856.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ad8bc9c76e2be17970e1eca018f79d313ec724bb0c3dc3bf2266bf57a87ede0a",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

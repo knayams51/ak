@@ -1,0 +1,63 @@
+{
+  "id": "3986a7f98db80b13",
+  "slug": "corona-attack-on-bihar-jdu-leader-slams-migrant-workers-exodus-b80b13",
+  "title": "'Corona attack on Bihar': JD(U) leader slams migrant workers' exodus",
+  "summary": "Migrant workers rushing back home have raised fears in Bihar of the higher transmission of coronavirus.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-03-29T10:50:56.000Z",
+  "modified_at": "2020-03-29T11:30:21.000Z",
+  "word_count": 658,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/corona-attack-on-bihar-jd-u-leader-slams-migrant-workers-exodus/story-8LZ1VWgIZh7E7lXlIW5sXL.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/corona-attack-on-bihar-jd-u-leader-slams-migrant-workers-exodus/story-8LZ1VWgIZh7E7lXlIW5sXL.html",
+      "original_article_id": "3986a7f98db80b13",
+      "published_at": "2020-03-29T10:50:56.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1244218228340998144",
+      "tweet_commentary": "‘Corona attack on Bihar’: JD(U) leader slams migrant workers’ exodus\nhindustantimes.com/india-news/cor…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/corona-attack-on-bihar-jd-u-leader-slams-migrant-workers-exodus/story-8LZ1VWgIZh7E7lXlIW5sXL.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "da82c21705bada044072a3e722579f4ecf260d50698b7675b9189280103f7e69",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

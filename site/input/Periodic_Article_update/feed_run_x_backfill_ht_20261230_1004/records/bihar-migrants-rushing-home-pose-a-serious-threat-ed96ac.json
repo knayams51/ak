@@ -1,0 +1,62 @@
+{
+  "id": "36d2d1928aed96ac",
+  "slug": "bihar-migrants-rushing-home-pose-a-serious-threat-ed96ac",
+  "title": "Bihar migrants rushing home pose a serious threat",
+  "summary": "PATNA: Bihar has been relatively better off so far amid the raging fear of novel coronavirus (Covid-19) outbreak and the growing threat perception over potential",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2020-03-21T13:05:02.000Z",
+  "modified_at": "2020-03-21T13:05:02.000Z",
+  "word_count": 415,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/bihar-migrants-rushing-home-pose-a-serious-threat/story-SF5FEsbLrKcZWjIRUpDuLJ.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/bihar-migrants-rushing-home-pose-a-serious-threat/story-SF5FEsbLrKcZWjIRUpDuLJ.html",
+      "original_article_id": "36d2d1928aed96ac",
+      "published_at": "2020-03-21T13:05:02.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1241542975013834752",
+      "tweet_commentary": "Bihar migrants rushing home pose a serious threat\nhindustantimes.com/cities/bihar-m…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/bihar-migrants-rushing-home-pose-a-serious-threat/story-SF5FEsbLrKcZWjIRUpDuLJ.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "13049771a87e035f7c224c5a7a54f7ed03f85e235fa7bdb7c27fc0deb4f2c479",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "71f48441c5e9ba7b",
+  "slug": "bihar-to-promote-students-of-class-1-to-9-and-class-11-without-exam-e9ba7b",
+  "title": "Bihar to promote students of class 1 to 9 and class 11 without exam",
+  "summary": "In Bihar, education in government schools has been badly hit since Durga Puja last year due to sent-up examinations, closure due to cold wave and later due to board examinations. Since February 17, the teachers have also been on strike and the government also released their salary only for the month of January and rest of the non-strike period.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-04-09T03:05:20.000Z",
+  "modified_at": "2020-04-09T07:27:18.000Z",
+  "word_count": 493,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "legal-bar-affairs",
+    "slug": "legal-bar-affairs",
+    "title": "Legal Profession & Bar Affairs"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/bihar-to-promote-class-1-to-11-students-without-exam-rs-802-cr-released-for-salary-to-teachers/story-2K4F4iZVKHTIWIuHCPv02J.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/bihar-to-promote-class-1-to-11-students-without-exam-rs-802-cr-released-for-salary-to-teachers/story-2K4F4iZVKHTIWIuHCPv02J.html",
+      "original_article_id": "71f48441c5e9ba7b",
+      "published_at": "2020-04-09T03:05:20.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1248094449575399424",
+      "tweet_commentary": "Bihar to promote class 1 to 11 students without exam, Rs 802 cr released for salary to teachers\nhindustantimes.com/education/biha…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/bihar-to-promote-class-1-to-11-students-without-exam-rs-802-cr-released-for-salary-to-teachers/story-2K4F4iZVKHTIWIuHCPv02J.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a40eee930a523b3066f0a1561e4d895a5b2e087665452a5e5a406dd3d87cb7a3",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

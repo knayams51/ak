@@ -1,0 +1,60 @@
+{
+  "id": "50ab3ea0848d4f2e",
+  "slug": "covid-19-most-patients-in-bihar-recover-without-critical-care-govt-keeps-fingers-8d4f2e",
+  "title": "Covid-19: Most patients in Bihar recover without critical care, govt keeps fingers crossed",
+  "summary": "Out of the 72 people who tested positive for Covid-19 in Bihar, only one has died at the All India Institute of Medical Science (AIIMS), Patna. The man had kidney ailment.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-04-16T14:34:37.000Z",
+  "modified_at": "2020-04-16T14:42:13.000Z",
+  "word_count": 628,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "NMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/covid-19-most-patients-in-bihar-recover-without-critical-care-govt-keeps-fingers-crossed/story-MhTgEX9eC8qeLBtBfmCOeM.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/covid-19-most-patients-in-bihar-recover-without-critical-care-govt-keeps-fingers-crossed/story-MhTgEX9eC8qeLBtBfmCOeM.html",
+      "original_article_id": "50ab3ea0848d4f2e",
+      "published_at": "2020-04-16T14:34:37.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1250973780823826433",
+      "tweet_commentary": "Covid-19: Most patients in Bihar recover without critical care, govt keeps fingers crossed",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/covid-19-most-patients-in-bihar-recover-without-critical-care-govt-keeps-fingers-crossed/story-MhTgEX9eC8qeLBtBfmCOeM.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8b2b51876da020cf0f7706e4e53afbd8658bb57fb2ce5d7f240bd02dff7cbfb4",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

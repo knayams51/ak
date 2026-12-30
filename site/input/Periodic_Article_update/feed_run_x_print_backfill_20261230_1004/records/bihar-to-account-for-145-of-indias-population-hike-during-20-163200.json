@@ -1,0 +1,61 @@
+{
+  "id": "x_1289555212282163200",
+  "slug": "bihar-to-account-for-145-of-indias-population-hike-during-20-163200",
+  "title": "Bihar to account for 14.5% of India’s population hike during 2011-36, says report",
+  "summary": "Bihar to account for 14.5% of India’s population hike during 2011-36, says report",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-01T13:34:56.042Z",
+  "modified_at": "2020-08-01T13:34:56.042Z",
+  "word_count": 425,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1289555212282163200",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1289555212282163200",
+      "original_article_id": "x_1289555212282163200",
+      "published_at": "2020-08-01T13:34:56.042Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1289555212282163200",
+      "tweet_commentary": "",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-to-account-for-145-of-indias-population-hike-during-20-163200.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-to-account-for-145-of-indias-population-hike-during-20-163200.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d6180b74494d60ac9f47eff360b09a336e5c991d2dd19602b5e898044a6c489f",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

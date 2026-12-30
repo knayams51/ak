@@ -1,0 +1,59 @@
+{
+  "id": "x_1293470917578780672",
+  "slug": "unauthorised-news-portals-youtube-channels-on-police-radar-780672",
+  "title": "Unauthorised news portals, YouTube channels on police radar",
+  "summary": "Nitish Kumar says some social media doing unsocial world, asks IPRD principal secretary to highlight actual work done by the Bihar govt and compare it with the situation 15 years ago to educate the new generation about where the state has reached and from where",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-12T08:54:32.935Z",
+  "modified_at": "2020-08-12T08:54:32.935Z",
+  "word_count": 425,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1293470917578780672",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1293470917578780672",
+      "original_article_id": "x_1293470917578780672",
+      "published_at": "2020-08-12T08:54:32.935Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1293470917578780672",
+      "tweet_commentary": "Nitish Kumar says some social media doing unsocial world, asks IPRD principal secretary to highlight actual work done by the Bihar govt and compare it with the situation 15 years ago to educate the new generation about where the state has reached and from where",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/unauthorised-news-portals-youtube-channels-on-police-radar-780672.jpg",
+      "clipping_asset_path": "documents/clippings/unauthorised-news-portals-youtube-channels-on-police-radar-780672.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1e1b540e87ddfccceaa75f77107b9c254246d8a5c93373292dd673fd81137bd1",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

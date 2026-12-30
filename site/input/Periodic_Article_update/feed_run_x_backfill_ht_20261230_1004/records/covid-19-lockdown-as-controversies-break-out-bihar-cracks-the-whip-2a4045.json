@@ -1,0 +1,62 @@
+{
+  "id": "b78375a5e02a4045",
+  "slug": "covid-19-lockdown-as-controversies-break-out-bihar-cracks-the-whip-2a4045",
+  "title": "Covid-19 lockdown: As controversies break out, Bihar cracks the whip",
+  "summary": "The Bihar government has sought an explanation from officials of the Nawada district administration allegedly responsible for issuing an inter-state pass to BJP",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-04-20T12:05:27.000Z",
+  "modified_at": "2020-04-20T12:29:18.000Z",
+  "word_count": 476,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/covid-19-lockdown-after-political-row-bihar-cracks-the-whip/story-07Lxx5S1Lu91skwkxqXinN.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/covid-19-lockdown-after-political-row-bihar-cracks-the-whip/story-07Lxx5S1Lu91skwkxqXinN.html",
+      "original_article_id": "b78375a5e02a4045",
+      "published_at": "2020-04-20T12:05:27.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1252295652895272961",
+      "tweet_commentary": "Covid-19 lockdown: As controversies break out, Bihar cracks the whip\nhindustantimes.com/india-news/cov…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/covid-19-lockdown-after-political-row-bihar-cracks-the-whip/story-07Lxx5S1Lu91skwkxqXinN.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f9a48ad5202833a8f7614047ec9471df4a8356510317750cff34daf0438c0a9e",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

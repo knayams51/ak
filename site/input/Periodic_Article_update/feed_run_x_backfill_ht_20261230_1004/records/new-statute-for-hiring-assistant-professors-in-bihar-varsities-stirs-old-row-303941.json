@@ -1,0 +1,63 @@
+{
+  "id": "afbf9eb2aa303941",
+  "slug": "new-statute-for-hiring-assistant-professors-in-bihar-varsities-stirs-old-row-303941",
+  "title": "New statute for hiring assistant professors in Bihar varsities stirs old row",
+  "summary": "In 2015, there was massive protest over the statute framed for appointment of assistant professors through the Bihar Public Service Commission (BPSC) and the matter went to the court.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-08-13T14:57:55.000Z",
+  "modified_at": "2020-08-13T14:57:55.000Z",
+  "word_count": 497,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/new-statute-for-hiring-assistant-professors-in-bihar-varsities-stirs-old-row/story-CGC042rTf2porow2cyRn5K.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/new-statute-for-hiring-assistant-professors-in-bihar-varsities-stirs-old-row/story-CGC042rTf2porow2cyRn5K.html",
+      "original_article_id": "afbf9eb2aa303941",
+      "published_at": "2020-08-13T14:57:55.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1294144828314284032",
+      "tweet_commentary": "New statute for hiring assistant professors in Bihar varsities stirs old row\nhindustantimes.com/education/new-…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/new-statute-for-hiring-assistant-professors-in-bihar-varsities-stirs-old-row/story-CGC042rTf2porow2cyRn5K.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "33f7761816c94fa15407a8ccd3ce10c7a654a0a918efd29b5984168453c733ca",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

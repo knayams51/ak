@@ -1,0 +1,61 @@
+{
+  "id": "282edbcafec2ccdc",
+  "slug": "ahead-of-elections-bihar-gets-six-v-cs-seven-p-vcs-c2ccdc",
+  "title": "Ahead of elections, Bihar gets six V-Cs, seven P-VCs",
+  "summary": "Governor Phagu Chauhan and CM Nitish Kumar consulted over the panel of names submitted by the search committee.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-09-20T03:01:04.000Z",
+  "modified_at": "2020-09-20T03:01:04.000Z",
+  "word_count": 434,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/ahead-of-elections-bihar-gets-six-v-cs-seven-p-vcs/story-qZpC5XSNpVG89ywfh79AMP.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/ahead-of-elections-bihar-gets-six-v-cs-seven-p-vcs/story-qZpC5XSNpVG89ywfh79AMP.html",
+      "original_article_id": "282edbcafec2ccdc",
+      "published_at": "2020-09-20T03:01:04.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1307526147152863234",
+      "tweet_commentary": "Ahead of elections, Bihar gets six V-Cs, seven P-VCs\nhindustantimes.com/education/ahea…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/ahead-of-elections-bihar-gets-six-v-cs-seven-p-vcs/story-qZpC5XSNpVG89ywfh79AMP.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "db651ef2b0474bf852db2b5d21f5778a17c7f119e5aa499cbd2252b9f9c5fe9e",
+      "last_verified_at": "2026-12-30T04:34:31.721Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
