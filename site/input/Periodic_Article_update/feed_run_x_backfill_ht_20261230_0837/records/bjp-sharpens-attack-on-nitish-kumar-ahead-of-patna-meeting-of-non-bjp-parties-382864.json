@@ -1,0 +1,64 @@
+{
+  "id": "101687156382864",
+  "slug": "bjp-sharpens-attack-on-nitish-kumar-ahead-of-patna-meeting-of-non-bjp-parties-382864",
+  "title": "BJP sharpens attack on Nitish Kumar ahead of Patna meeting of non-BJP parties",
+  "summary": "Bihar chief minister Nitish Kumar has convened the meeting of non-Bharatiya Janata Party (BJP) on Friday to prepare a common ground ahead of the 2024 national polls",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-06-19T06:33:02.000Z",
+  "modified_at": "2023-06-19T06:48:05.000Z",
+  "word_count": 640,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bjp-intensifies-attack-on-nitish-kumar-ahead-of-non-bjp-parties-meeting-in-patna-for-2024-national-polls-101687156382864.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bjp-intensifies-attack-on-nitish-kumar-ahead-of-non-bjp-parties-meeting-in-patna-for-2024-national-polls-101687156382864.html",
+      "original_article_id": "101687156382864",
+      "published_at": "2023-06-19T06:33:02.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1670715554498514944",
+      "tweet_commentary": "BJP sharpens attack on Nitish Kumar ahead of Patna meeting of non-BJP parties\nhindustantimes.com/india-news/bjp…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bjp-intensifies-attack-on-nitish-kumar-ahead-of-non-bjp-parties-meeting-in-patna-for-2024-national-polls-101687156382864.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7d3e8c087386f224174ad7d8198092950f51eb800a9b64630dd1c977d2c9e6da",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

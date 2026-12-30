@@ -1,0 +1,61 @@
+{
+  "id": "101692981733497",
+  "slug": "standoff-ends-edu-dept-withdraws-its-ads-for-vcs-appointment-after-cm-guv-talks-733497",
+  "title": "Standoff ends: Edu Dept withdraws its ads for VCs' appointment after CM-Guv talks",
+  "summary": "The Bihar Department of Education has withdrawn advertisements for the appointment of vice chancellors of state universities, following a standoff with the Chancellor's office. The move comes after Bihar's Department of Education issued separate advertisements for the positions, causing confusion over the application process. The process for appointing VCs will now involve screening applications and interaction with the search committee. The incumbent VCs in several universities will complete their terms in September, and the last date for submitting applications is 27 August. This process was initiated to comply with a 2013 Supreme Court directive.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-25T16:42:13.000Z",
+  "modified_at": "2023-08-25T16:42:18.000Z",
+  "word_count": 715,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-withdraws-advertisements-for-vice-chancellor-appointments-amid-standoff-101692981733497.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-withdraws-advertisements-for-vice-chancellor-appointments-amid-standoff-101692981733497.html",
+      "original_article_id": "101692981733497",
+      "published_at": "2023-08-25T16:42:13.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1695223300061024724",
+      "tweet_commentary": "Standoff ends: Edu Dept withdraws its ads for VCs’ appointment after CM-Guv talks\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-government-withdraws-advertisements-for-vice-chancellor-appointments-amid-standoff-101692981733497.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8b6fa7064907cf31ef0067e722bbfa21d417d5043fcff82c823a23c358b8afbd",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

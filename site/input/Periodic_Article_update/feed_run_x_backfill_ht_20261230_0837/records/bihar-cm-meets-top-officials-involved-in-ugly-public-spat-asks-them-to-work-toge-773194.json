@@ -1,0 +1,61 @@
+{
+  "id": "101694506773194",
+  "slug": "bihar-cm-meets-top-officials-involved-in-ugly-public-spat-asks-them-to-work-toge-773194",
+  "title": "Bihar CM meets top officials involved in ugly public spat, asks them to work together",
+  "summary": "This is the first time top bureaucrats in the Bihar government have been publicly involved in a letter war during the Nitish Kumar regime",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-12T08:19:32.000Z",
+  "modified_at": "2023-09-12T08:19:32.000Z",
+  "word_count": 501,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-cm-meets-top-officials-involved-in-ugly-public-spat-asks-them-to-work-together-101694506773194.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-cm-meets-top-officials-involved-in-ugly-public-spat-asks-them-to-work-together-101694506773194.html",
+      "original_article_id": "101694506773194",
+      "published_at": "2023-09-12T08:19:32.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1701511449686974736",
+      "tweet_commentary": "Bihar CM meets top officials involved in ugly public spat, asks them to work together\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-cm-meets-top-officials-involved-in-ugly-public-spat-asks-them-to-work-together-101694506773194.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ed60875042fdb1a890c5de90fc0e45a93931f49ef84e16828859dad5e77b3b53",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

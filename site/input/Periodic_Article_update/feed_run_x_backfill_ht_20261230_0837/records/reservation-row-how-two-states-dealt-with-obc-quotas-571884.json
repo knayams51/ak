@@ -1,0 +1,64 @@
+{
+  "id": "101692283571884",
+  "slug": "reservation-row-how-two-states-dealt-with-obc-quotas-571884",
+  "title": "Reservation row: How two states dealt with OBC quotas",
+  "summary": "Despite quota availability in all entitled categories, OBCs in Bihar and Madhya Pradesh are demanding a caste census and proportional representation. Here's why",
+  "byline": "Arun Kumar, Shruti Tomar",
+  "dateline": "Patna",
+  "published_at": "2023-08-17T15:23:48.000Z",
+  "modified_at": "2023-08-17T15:23:48.000Z",
+  "word_count": 1755,
+  "reading_time_minutes": 9,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/reservation-row-how-two-states-dealt-with-obc-quotas-101692283571884.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/reservation-row-how-two-states-dealt-with-obc-quotas-101692283571884.html",
+      "original_article_id": "101692283571884",
+      "published_at": "2023-08-17T15:23:48.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1692394162715500794",
+      "tweet_commentary": "Reservation row: How two states dealt with OBC quotas\nhindustantimes.com/india-news/res…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/res…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/reservation-row-how-two-states-dealt-with-obc-quotas-101692283571884.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e1ce3cc9e7790ff979bf2309ae3c1d148b806ce9378cb8e300d9858aebd0f2ee",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

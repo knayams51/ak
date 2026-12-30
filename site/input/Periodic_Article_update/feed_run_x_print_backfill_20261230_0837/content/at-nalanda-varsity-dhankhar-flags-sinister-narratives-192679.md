@@ -1,0 +1,9 @@
+# At Nalanda varsity, Dhankhar flags ‘sinister narratives’
+
+**Patna** — Vice President Jagdeep Dhankhar on Friday said that some people have a habit of making inappropriate comments against Constitutional institutions, cultural legacy and the pride of Bhartiyata just to derive political mileage or score a few browny points, but it should not happen and it should not be acceptable.
+
+“It is a matter of concern and contemplation and the society needs to mull over it. People criticising their own culture and Constitutional institutions should know that they are knowingly or unknowingly doing big damage to their country. They should refrain from it. We should resolve to conserve our cultural legacy and nationalistic pride. Higher the position a person holds, more dignified his/her behaviour should be. The youth of today need to take proactive steps to neutralise sinister narratives against India,” he said in his address before an interactive session with the Nalanda University students and faculty members.
+
+Referring to the disruptions in the Rajya Sabha, he said as the Chairman he would like the discourse and debate to improve there for important legislations. “We just had a historic and game-changing Nari Shakti Vandan Vidheyak, 2023, the 128th Constitutional amendment, and I signed it only Thursday. Rajya Sabha is the place for debates and discussions to contribute constructively and members have some duties,” he said.
+
+Reflecting upon the international connects and age-old civilizational ethos of ancient Nalanda, the Vice President said it is a unique and powerful brand unrivalled in the field of education and therefore, it formed the backdrop at the historic G-20 summit and its new incarnation has a huge responsibility.

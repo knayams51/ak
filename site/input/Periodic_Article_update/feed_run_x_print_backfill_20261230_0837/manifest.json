@@ -1,0 +1,50 @@
+{
+  "package_name": "feed_run_x_print_backfill_20261230_0837",
+  "generated_at": "2026-12-30T03:07:07.440Z",
+  "article_count": 7,
+  "source_type": "x_print_clippings_backfill",
+  "articles": [
+    {
+      "id": "x_1684429209366835201",
+      "slug": "ad-for-aku-vc-cancelled-for-3rd-time-in-3-yrs-835201",
+      "title": "Ad for AKU VC cancelled for 3rd time in 3 yrs",
+      "sha256": "a7dd23b7e0e06ae21efccef0aa9571820d69f3de489c9ceb4413b6bcdc93d628"
+    },
+    {
+      "id": "x_1692094374891729260",
+      "slug": "tributes-pour-in-for-sulabh-intl-founder-bindeshwar-pathak-729260",
+      "title": "Tributes pour in for Sulabh Int’l founder Bindeshwar Pathak",
+      "sha256": "2749e6fea1cfdc6d44e1c74d7671a19ea281bea93d92d35beb1fb7341760ff10"
+    },
+    {
+      "id": "x_1693587031228858473",
+      "slug": "coaching-institutes-demand-referred-to-edu-dept-says-dm-858473",
+      "title": "Coaching institutes’ demand referred to edu dept, says DM",
+      "sha256": "93961c7eff9c3ab181692ad983f3d05de6c316a1c9bfb93b9b686406e8dd4437"
+    },
+    {
+      "id": "x_1698256250969170034",
+      "slug": "aku-vc-next-in-raj-bhawans-line-of-fire-170034",
+      "title": "AKU VC next in Raj Bhawan’s line of fire",
+      "sha256": "17eb222c9fb2595a50eca7070e723e1c15ffc642a0c7b0f8d2ad93c162bec9ae"
+    },
+    {
+      "id": "x_1705016777355538678",
+      "slug": "bihar-pacs-to-work-as-multi-purpose-centres-538678",
+      "title": "Bihar: PACS to work as multi-purpose centres",
+      "sha256": "9df03a88061fc406ad0f829a9ad779e50ab1d51614adcf2b266f79b5752913e0"
+    },
+    {
+      "id": "x_1705044566456537240",
+      "slug": "pu-vc-among-3-to-get-extension-537240",
+      "title": "PU VC among 3 to get extension",
+      "sha256": "f799076a4961794e0e5f092148919b5f83c84131fc9864278ec1ffbcd984b795"
+    },
+    {
+      "id": "x_1708009117959192679",
+      "slug": "at-nalanda-varsity-dhankhar-flags-sinister-narratives-192679",
+      "title": "At Nalanda varsity, Dhankhar flags ‘sinister narratives’",
+      "sha256": "2bba0e1e56776cc6cd4696ff44ad34d64901e52b1a6da0b530a7b57eaef79193"
+    }
+  ]
+}

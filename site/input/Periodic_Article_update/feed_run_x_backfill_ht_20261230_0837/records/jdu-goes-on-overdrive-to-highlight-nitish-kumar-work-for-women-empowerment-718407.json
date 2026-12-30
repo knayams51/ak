@@ -1,0 +1,61 @@
+{
+  "id": "101695197718407",
+  "slug": "jdu-goes-on-overdrive-to-highlight-nitish-kumar-work-for-women-empowerment-718407",
+  "title": "JD(U) goes on overdrive to highlight Nitish Kumar work for women empowerment",
+  "summary": "JD(U) leaders have been highlighting Kumar's initiatives amid a battle for credit for the legislation to reserve a third of seats in Lok Sabha and state assemblies for women",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-20T08:15:18.000Z",
+  "modified_at": "2023-09-20T08:15:18.000Z",
+  "word_count": 586,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/jdu-goes-on-overdrive-to-highlight-nitish-kumar-work-for-women-empowerment-101695197718407.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/jdu-goes-on-overdrive-to-highlight-nitish-kumar-work-for-women-empowerment-101695197718407.html",
+      "original_article_id": "101695197718407",
+      "published_at": "2023-09-20T08:15:18.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1704450216576110657",
+      "tweet_commentary": "JD(U) goes on overdrive to highlight Nitish Kumar work for women empowerment\nhindustantimes.com/india-news/jdu…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/jdu…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jdu-goes-on-overdrive-to-highlight-nitish-kumar-work-for-women-empowerment-101695197718407.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "232af6dac659ff734bd2a5cdfc2a3d2a161cd8d5433895b97636d30e2c505f06",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

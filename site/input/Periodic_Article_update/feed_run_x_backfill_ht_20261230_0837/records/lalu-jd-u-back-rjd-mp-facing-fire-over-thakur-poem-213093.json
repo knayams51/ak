@@ -1,0 +1,63 @@
+{
+  "id": "101695918213093",
+  "slug": "lalu-jd-u-back-rjd-mp-facing-fire-over-thakur-poem-213093",
+  "title": "Lalu, JD-U back RJD MP facing fire over 'Thakur' poem",
+  "summary": "Jha, a Rajya Sabha member and academician, had recited a poem that referred the society's dominant class as \"Thakur\", triggering belligerent reactions from one of his own party MLAs, besides others, who claim it as an affront to the Rajput community.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-28T16:23:32.000Z",
+  "modified_at": "2023-09-28T16:23:32.000Z",
+  "word_count": 715,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/lalu-jd-u-back-rjd-mp-facing-fire-over-thakur-poem-101695918213093.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/lalu-jd-u-back-rjd-mp-facing-fire-over-thakur-poem-101695918213093.html",
+      "original_article_id": "101695918213093",
+      "published_at": "2023-09-28T16:23:32.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1707574600807358764",
+      "tweet_commentary": "Lalu, JD-U back RJD MP facing fire over ‘Thakur’ poem\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/lalu-jd-u-back-rjd-mp-facing-fire-over-thakur-poem-101695918213093.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "72c914ee33d38ad159e5fce079b3fb6fdc815f4172bc7f6b094f19ec325c2c2c",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

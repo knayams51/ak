@@ -1,0 +1,59 @@
+{
+  "id": "x_1705016777355538678",
+  "slug": "bihar-pacs-to-work-as-multi-purpose-centres-538678",
+  "title": "Bihar: PACS to work as multi-purpose centres",
+  "summary": "Bihar moved to diversify 8,481 Primary Agricultural Credit Societies (PACS) into multi-purpose village service centres under new model bye-laws.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-22T00:30:52.058Z",
+  "modified_at": "2023-09-22T00:30:52.058Z",
+  "word_count": 486,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "rural-development-panchayat",
+    "slug": "rural-development-panchayat",
+    "title": "Rural Development & Panchayati Raj"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1705016777355538678",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1705016777355538678",
+      "original_article_id": "x_1705016777355538678",
+      "published_at": "2023-09-22T00:30:52.058Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1705016777355538678",
+      "tweet_commentary": "Bihar move to develop PACS as multi-purpose centres",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-pacs-to-work-as-multi-purpose-centres-538678.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-pacs-to-work-as-multi-purpose-centres-538678.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9df03a88061fc406ad0f829a9ad779e50ab1d51614adcf2b266f79b5752913e0",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

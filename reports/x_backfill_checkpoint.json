@@ -1,15 +1,15 @@
 {
   "screen_name": "ArunkrHt",
-  "checkpoint_created_at": "2026-12-30T02:38:00.000Z",
+  "checkpoint_created_at": "2026-12-30T03:07:00.000Z",
   "source_window": {
     "newest_post_at": "2026-12-28T00:47:01.142Z",
-    "oldest_chronological_timeline_label": "Oct 4, 2023",
-    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1709404308922573221",
+    "oldest_chronological_timeline_label": "Apr 25, 2023",
+    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1650867542725115904",
     "media_tab_scanned": false,
-    "next_search_until": "2023-10-05"
+    "next_search_until": "2023-04-26"
   },
   "counts": {
-    "total_unique_posts_scanned": 2562,
+    "total_unique_posts_scanned": 3054,
     "wave_1_posts_scanned": 614,
     "wave_2_posts_scanned": 496,
     "wave_3_posts_scanned": 435,
@@ -21,16 +21,21 @@
     "wave_5_posts_scanned": 620,
     "wave_5_outer_posts": 504,
     "wave_5_nested_self_quotes": 116,
-    "new_ht_digital_articles_ingested": 206,
-    "new_print_clippings_ingested": 400,
+    "wave_6_posts_scanned": 492,
+    "wave_6_outer_posts": 416,
+    "wave_6_nested_self_quotes": 76,
+    "new_ht_digital_articles_ingested": 239,
+    "new_print_clippings_ingested": 407,
     "wave_3_ht_digital_articles": 40,
     "wave_3_print_clippings": 54,
     "wave_4_ht_digital_articles": 34,
     "wave_4_print_clippings": 58,
     "wave_5_ht_digital_articles": 25,
     "wave_5_print_clippings": 28,
-    "total_new_articles_ingested": 606,
-    "projected_archive_total": 983
+    "wave_6_ht_digital_articles": 33,
+    "wave_6_print_clippings": 7,
+    "total_new_articles_ingested": 646,
+    "projected_archive_total": 1023
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
@@ -42,9 +47,11 @@
     "feed_run_x_backfill_ht_20261229_2335",
     "feed_run_x_print_backfill_20261229_2335",
     "feed_run_x_backfill_ht_20261230_0808",
-    "feed_run_x_print_backfill_20261230_0808"
+    "feed_run_x_print_backfill_20261230_0808",
+    "feed_run_x_backfill_ht_20261230_0837",
+    "feed_run_x_print_backfill_20261230_0837"
   ],
-  "notes": "Wave 5 covered Oct 4, 2023 - Feb 29, 2024 strictly before tweet 1763049060653736415 (620 new tweets: 504 outer + 116 nested self-quotes; zero outer gaps >5 days; stopped cleanly on soft Retry at until:2023-10-12). Archive total 983 includes +1 broadsheet from automated sync commit 4f182a8 (2026-12-30 07:38). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2023-10-05&src=typed_query&f=live (and optionally scan /ArunkrHt/media) for pre-October 2023 backfill. Four low-res print exclusives in Wave 5 (F7-E0vGbsAAcJUQ, F-iqB5saYAABmxN, F-oBY4pbcAAUa3k, GCvxzqaaQAA3n9d) retained best local column-crop OCR (stopword ratio 0.199-0.236) with original broadsheet JPG scans attached for reader inspection.",
+  "notes": "Wave 6 covered Apr 25, 2023 - Oct 3, 2023 strictly before tweet 1709404308922573221 (492 new tweets: 416 outer + 76 nested self-quotes; outer gaps >5d: May 23-30 (7.4d) and Jun 4-15 (10.8d); stopped cleanly on soft Retry at until:2023-07-07). Also captured 1 older HT article (Jul 24, 2022) via nested self-quote. Crossed 1,000-article milestone (1,023 total). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2023-04-26&src=typed_query&f=live (and optionally scan /ArunkrHt/media) for pre-May 2023 backfill.",
   "vision_ocr_cleanup": {
     "wave_1": {
       "applied_at": "2026-12-28T17:39:40.526Z",
@@ -96,6 +103,15 @@
         "GCvxzqaaQAA3n9d"
       ],
       "summaries_backfilled": 21
+    },
+    "wave_6": {
+      "applied_at": "2026-12-30T03:07:00.000Z",
+      "false_positives_or_duplicates_removed": 0,
+      "recovered_print_exclusives": 0,
+      "headlines_cleaned_with_vision": 3,
+      "bodies_retranscribed_verbatim_with_vision": 2,
+      "co_byline_preserved": "101692241630079 (Arun Kumar, Shruti Tomar)",
+      "summaries_backfilled": 7
     }
   }
 }

@@ -1,0 +1,62 @@
+{
+  "id": "101684400467461",
+  "slug": "prof-abhay-kumar-singh-appointed-interim-vice-chancellor-at-nalanda-university-467461",
+  "title": "Prof Abhay Kumar Singh appointed interim vice chancellor at Nalanda University",
+  "summary": "The appointment of a regular VC in NU is likely after the reconstitution of the governing board, which has also completed its three-year tenure",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-05-18T09:01:06.000Z",
+  "modified_at": "2023-05-18T09:01:10.000Z",
+  "word_count": 332,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/prof-abhay-kumar-singh-takes-over-as-acting-vc-of-nalanda-university-regular-vc-appointment-expected-after-governing-board-reconstitution-101684400467461.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/prof-abhay-kumar-singh-takes-over-as-acting-vc-of-nalanda-university-regular-vc-appointment-expected-after-governing-board-reconstitution-101684400467461.html",
+      "original_article_id": "101684400467461",
+      "published_at": "2023-05-18T09:01:06.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1659200684414345216",
+      "tweet_commentary": "Prof Abhay Kumar Singh appointed interim vice chancellor at Nalanda University\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/prof-abhay-kumar-singh-takes-over-as-acting-vc-of-nalanda-university-regular-vc-appointment-expected-after-governing-board-reconstitution-101684400467461.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "94e7b000ff67aa343199718cde0e610defec244a77db82ef3e63f2fcc14ec5c9",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

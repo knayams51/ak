@@ -1,0 +1,62 @@
+{
+  "id": "101692357637376",
+  "slug": "no-salary-orders-bihar-official-after-vice-chancellor-skips-meeting-guv-steps-in-637376",
+  "title": "No salary, orders Bihar official after vice-chancellor skips meeting. Guv steps in",
+  "summary": "Raj Bhavan rebuked education department officials for their order stopping salary of Bhimrao Ambedkar University vice chancellor and Pro VC",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2023-08-18T11:20:36.000Z",
+  "modified_at": "2023-08-18T11:20:38.000Z",
+  "word_count": 655,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-slams-education-department-for-freezing-university-s-bank-accounts-and-stopping-vc-s-salary-101692357637376.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-slams-education-department-for-freezing-university-s-bank-accounts-and-stopping-vc-s-salary-101692357637376.html",
+      "original_article_id": "101692357637376",
+      "published_at": "2023-08-18T11:20:36.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1692551044759502854",
+      "tweet_commentary": "No salary, orders Bihar official after vice-chancellor skips meeting. Guv steps in\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-slams-education-department-for-freezing-university-s-bank-accounts-and-stopping-vc-s-salary-101692357637376.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ea5e8e27e1c1410a10799b6ca1bb4150014115d473fb039d7c5232d8ebcaecaa",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

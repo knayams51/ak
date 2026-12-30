@@ -1,0 +1,60 @@
+{
+  "id": "101694093057504",
+  "slug": "stop-deploying-teachers-for-recruitment-process-bihar-chief-secy-to-districts-057504",
+  "title": "Stop deploying teachers for recruitment process: Bihar chief secy to districts",
+  "summary": "BPSC responded to the missive from the state's top bureaucrat and issued instructions to pause the verification of documents of candidates.",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2023-09-07T13:24:16.000Z",
+  "modified_at": "2023-09-07T13:25:18.000Z",
+  "word_count": 354,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-chief-secretary-stops-deployment-of-teachers-for-document-verification-in-teacher-recruitment-process-101694093057504.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-chief-secretary-stops-deployment-of-teachers-for-document-verification-in-teacher-recruitment-process-101694093057504.html",
+      "original_article_id": "101694093057504",
+      "published_at": "2023-09-07T13:24:16.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1699797274950590655",
+      "tweet_commentary": "Stop deploying teachers for recruitment process: Bihar chief secy to districts\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-chief-secretary-stops-deployment-of-teachers-for-document-verification-in-teacher-recruitment-process-101694093057504.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4c5342634060bbb56a183047bd9c86d030c3788205d38417262478c00d529de0",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

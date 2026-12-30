@@ -1,0 +1,62 @@
+{
+  "id": "101691313132296",
+  "slug": "bihar-govt-mulls-separate-screening-for-working-teachers-beyond-bpsc-exam-132296",
+  "title": "Bihar govt mulls separate screening for working teachers beyond BPSC exam",
+  "summary": "The teachers working for years would not have to go through the BPSC exam, but a new mechanism would be evolved for them to ensure that there was no discrimination against the deserving ones in the old system",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-06T09:12:11.000Z",
+  "modified_at": "2023-08-06T09:12:14.000Z",
+  "word_count": 645,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-to-consider-demands-of-working-teachers-but-no-guarantee-of-government-employee-status-without-screening-101691313132296.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-to-consider-demands-of-working-teachers-but-no-guarantee-of-government-employee-status-without-screening-101691313132296.html",
+      "original_article_id": "101691313132296",
+      "published_at": "2023-08-06T09:12:11.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1688191760021987328",
+      "tweet_commentary": "Bihar govt mulls separate screening for working teachers beyond BPSC exam - Hindustan Times hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-govt-to-consider-demands-of-working-teachers-but-no-guarantee-of-government-employee-status-without-screening-101691313132296.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4d30153a999901228402075e6c52a00bb6dcb1b91e891dcdde90c03bb8644fb7",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

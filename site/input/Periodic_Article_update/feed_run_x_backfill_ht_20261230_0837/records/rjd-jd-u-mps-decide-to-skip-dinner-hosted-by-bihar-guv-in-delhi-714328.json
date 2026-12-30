@@ -1,0 +1,62 @@
+{
+  "id": "101690474714328",
+  "slug": "rjd-jd-u-mps-decide-to-skip-dinner-hosted-by-bihar-guv-in-delhi-714328",
+  "title": "RJD, JD-U MPs decide to skip dinner hosted by Bihar Guv in Delhi",
+  "summary": "MPs from Bihar's ruling alliance, the Mahagathbandhan, have decided to skip a dinner hosted by the state's governor in protest of the government's silence on the situation in Manipur. The MPs argue that they need to be present in Parliament during the specified period and have no time for the dinner. The governor had invited all Bihar MPs to discuss public interest issues and have dinner.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-07-27T16:18:33.000Z",
+  "modified_at": "2023-07-27T16:18:41.000Z",
+  "word_count": 369,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/mps-from-ruling-alliance-in-bihar-boycott-dinner-hosted-by-governor-over-government-s-silence-on-manipur-horror-101690474714328.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/mps-from-ruling-alliance-in-bihar-boycott-dinner-hosted-by-governor-over-government-s-silence-on-manipur-horror-101690474714328.html",
+      "original_article_id": "101690474714328",
+      "published_at": "2023-07-27T16:18:33.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1684728975871115264",
+      "tweet_commentary": "RJD, JD-U MPs decide to skip dinner hosted by Bihar Guv in Delhi\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/mps-from-ruling-alliance-in-bihar-boycott-dinner-hosted-by-governor-over-government-s-silence-on-manipur-horror-101690474714328.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d3ee70636b051fb8247a0e27885823b9123f0a1986b12f127ce01063e52ae0b1",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

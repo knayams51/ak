@@ -1,0 +1,62 @@
+{
+  "id": "101690474534086",
+  "slug": "logjam-in-bihar-edu-dept-as-minister-stays-off-office-534086",
+  "title": "Logjam in Bihar edu dept as minister stays off office",
+  "summary": "Chandrashekhar and additional chief secretary (education) K K Pathak had entered into a turf war that eventually led to a heated exchange through letters last month. RJD chief Lalu Prasad sent Chandrashekhar to meet chief minister Nitish Kumar on July 6 to resolve the matter, but nothing has changed since then.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-07-27T16:15:33.000Z",
+  "modified_at": "2023-07-27T16:15:35.000Z",
+  "word_count": 594,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihars-education-minister-absent-as-bureaucrat-takes-charge-turf-war-ensues-101690474534086.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihars-education-minister-absent-as-bureaucrat-takes-charge-turf-war-ensues-101690474534086.html",
+      "original_article_id": "101690474534086",
+      "published_at": "2023-07-27T16:15:33.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1684729030086688768",
+      "tweet_commentary": "Logjam in Bihar edu dept as minister stays off office\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihars-education-minister-absent-as-bureaucrat-takes-charge-turf-war-ensues-101690474534086.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1484aecc4d16ab9e603b7f1f9412048b803190f5aebe852bc996d6a0143a0902",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

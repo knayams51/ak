@@ -1,0 +1,60 @@
+{
+  "id": "x_1705044566456537240",
+  "slug": "pu-vc-among-3-to-get-extension-537240",
+  "title": "PU VC among 3 to get extension",
+  "summary": "Governor Rajendra Vishwanath Arlekar extended Patna University VC Girish Kumar Choudhary and two other Bihar VCs until regular appointments are completed.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-22T02:21:17.496Z",
+  "modified_at": "2023-09-22T02:21:17.496Z",
+  "word_count": 486,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1705044566456537240",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1705044566456537240",
+      "original_article_id": "x_1705044566456537240",
+      "published_at": "2023-09-22T02:21:17.496Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1705044566456537240",
+      "tweet_commentary": "VCs’ session also late in Bihar: Interim arrangement in 7 varsities; 3 get extension till further orders, 3 others not so lucky & 1 under additional charge for 3 yrs.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pu-vc-among-3-to-get-extension-537240.jpg",
+      "clipping_asset_path": "documents/clippings/pu-vc-among-3-to-get-extension-537240.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f799076a4961794e0e5f092148919b5f83c84131fc9864278ec1ffbcd984b795",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

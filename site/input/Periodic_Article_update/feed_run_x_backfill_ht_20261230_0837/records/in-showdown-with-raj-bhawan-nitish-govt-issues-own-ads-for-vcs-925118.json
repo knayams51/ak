@@ -1,0 +1,60 @@
+{
+  "id": "101692720925118",
+  "slug": "in-showdown-with-raj-bhawan-nitish-govt-issues-own-ads-for-vcs-925118",
+  "title": "In showdown with Raj Bhawan, Nitish govt issues own ads for VCs",
+  "summary": "The department's advertisement has come at a time when several candidates have already applied in response to the Raj Bhawan advertisement and the process of screening is set to start to fill the position of VCs in six universities, which will fall vacant next month.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-22T16:15:24.000Z",
+  "modified_at": "2023-08-22T16:15:25.000Z",
+  "word_count": 1108,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/in-showdown-with-raj-bhawan-nitish-govt-issues-own-ads-for-vcs-101692720925118.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/in-showdown-with-raj-bhawan-nitish-govt-issues-own-ads-for-vcs-101692720925118.html",
+      "original_article_id": "101692720925118",
+      "published_at": "2023-08-22T16:15:24.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1694028030983987600",
+      "tweet_commentary": "In showdown with Raj Bhawan, Nitish govt issues own ads for VCs\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/in-showdown-with-raj-bhawan-nitish-govt-issues-own-ads-for-vcs-101692720925118.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "23c7a301922fcaa2cfbec87275e5c34680deb9ae3b83df0a9839566b52b7a6a5",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

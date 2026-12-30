@@ -1,0 +1,59 @@
+{
+  "id": "x_1684429209366835201",
+  "slug": "ad-for-aku-vc-cancelled-for-3rd-time-in-3-yrs-835201",
+  "title": "Ad for AKU VC cancelled for 3rd time in 3 yrs",
+  "summary": "Raj Bhawan cancelled the third advertisement in three years for appointing a regular vice chancellor at Aryabhatt Knowledge University (AKU) in Patna.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-07-27T05:03:13.351Z",
+  "modified_at": "2023-07-27T05:03:13.351Z",
+  "word_count": 438,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1684429209366835201",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1684429209366835201",
+      "original_article_id": "x_1684429209366835201",
+      "published_at": "2023-07-27T05:03:13.351Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1684429209366835201",
+      "tweet_commentary": "Education Truth: The government changed, governor changed, but VC for AKU could not be found in Bihar in three years despite three advertisements. Now 4th is awaited",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ad-for-aku-vc-cancelled-for-3rd-time-in-3-yrs-835201.jpg",
+      "clipping_asset_path": "documents/clippings/ad-for-aku-vc-cancelled-for-3rd-time-in-3-yrs-835201.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a7dd23b7e0e06ae21efccef0aa9571820d69f3de489c9ceb4413b6bcdc93d628",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

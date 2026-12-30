@@ -1,0 +1,61 @@
+{
+  "id": "x_1692094374891729260",
+  "slug": "tributes-pour-in-for-sulabh-intl-founder-bindeshwar-pathak-729260",
+  "title": "Tributes pour in for Sulabh Int’l founder Bindeshwar Pathak",
+  "summary": "CM Nitish Kumar, Governor Arlekar, and Bihar leaders paid tribute to Sulabh International founder Bindeshwar Pathak following his passing.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-17T08:41:51.224Z",
+  "modified_at": "2023-08-17T08:41:51.224Z",
+  "word_count": 373,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1692094374891729260",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1692094374891729260",
+      "original_article_id": "x_1692094374891729260",
+      "published_at": "2023-08-17T08:41:51.224Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1692094374891729260",
+      "tweet_commentary": "Tributes to Bindeshwar Pathak",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/tributes-pour-in-for-sulabh-intl-founder-bindeshwar-pathak-729260.jpg",
+      "clipping_asset_path": "documents/clippings/tributes-pour-in-for-sulabh-intl-founder-bindeshwar-pathak-729260.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2749e6fea1cfdc6d44e1c74d7671a19ea281bea93d92d35beb1fb7341760ff10",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101686902901880",
+  "slug": "bihar-government-opposes-4-yr-degree-programme-under-cbcs-proposed-by-governor-901880",
+  "title": "Bihar government opposes 4-yr degree programme under CBCS proposed by governor",
+  "summary": "Governor Arlekar, who is also the chancellor of state universities, had approved the Ordinance and Regulations for the Bachelor of Arts/Science/Commerce (Honours) 4-year programme under CBCS as per University Grant Commission (UGC) Regulation",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-06-16T08:08:21.000Z",
+  "modified_at": "2023-06-16T08:08:22.000Z",
+  "word_count": 795,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-opposes-introduction-of-four-year-bachelor-s-degree-courses-under-cbcs-system-in-state-universities-101686902901880.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-opposes-introduction-of-four-year-bachelor-s-degree-courses-under-cbcs-system-in-state-universities-101686902901880.html",
+      "original_article_id": "101686902901880",
+      "published_at": "2023-06-16T08:08:21.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1669996351801933824",
+      "tweet_commentary": "Bihar government opposes 4-yr degree programme under CBCS proposed by governor\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-government-opposes-introduction-of-four-year-bachelor-s-degree-courses-under-cbcs-system-in-state-universities-101686902901880.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3ceb03a745515c72b4bcd7e7c00654ed6ff68ef1f61bf6dc19e69f957fb51d94",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

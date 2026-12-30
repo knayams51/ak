@@ -1,0 +1,62 @@
+{
+  "id": "101692621977111",
+  "slug": "haphazard-constructions-at-schools-bihar-education-dept-asks-for-drone-videos-977111",
+  "title": "'Haphazard constructions at schools': Bihar education dept asks for drone videos",
+  "summary": "The instruction was communicated by the Bihar Education Project Council on Sunday, following feedback from additional chief secretary KK Pathak",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-21T12:46:16.000Z",
+  "modified_at": "2023-08-21T12:46:18.000Z",
+  "word_count": 674,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-education-project-council-bepc-to-use-drones-to-monitor-school-infrastructure-developments-101692621977111.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-education-project-council-bepc-to-use-drones-to-monitor-school-infrastructure-developments-101692621977111.html",
+      "original_article_id": "101692621977111",
+      "published_at": "2023-08-21T12:46:16.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1702147234731794479",
+      "tweet_commentary": "‘Haphazard constructions at schools’: Bihar education dept asks for drone videos, laments poor facilities \nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-education-project-council-bepc-to-use-drones-to-monitor-school-infrastructure-developments-101692621977111.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1e1ccac9a7e99e54fa9eec64c5f15eee4f7eb5d3ba2c6bf2f174ea3d79f1dbf7",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

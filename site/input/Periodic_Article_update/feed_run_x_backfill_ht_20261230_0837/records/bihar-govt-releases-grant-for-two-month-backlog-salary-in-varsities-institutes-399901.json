@@ -1,0 +1,60 @@
+{
+  "id": "101693030399901",
+  "slug": "bihar-govt-releases-grant-for-two-month-backlog-salary-in-varsities-institutes-399901",
+  "title": "Bihar govt releases grant for two-month backlog salary in varsities, institutes",
+  "summary": "Pataliputra University has got the maximum allocation of Rs.38.64 crore for two months, followed by Babasaheb Bhimrao Ambedkar Bihar University (Muzaffarpur)- Rs.31.17 crore",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-08-26T06:13:19.000Z",
+  "modified_at": "2023-08-26T06:13:20.000Z",
+  "word_count": 352,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-releases-rs-251-56-crore-grant-for-salary-of-teachers-and-employees-in-state-universities-and-colleges-101693030399901.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-releases-rs-251-56-crore-grant-for-salary-of-teachers-and-employees-in-state-universities-and-colleges-101693030399901.html",
+      "original_article_id": "101693030399901",
+      "published_at": "2023-08-26T06:13:19.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1695435591918502140",
+      "tweet_commentary": "Bihar govt releases grant for two-month backlog salary in varsities, institutes\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-government-releases-rs-251-56-crore-grant-for-salary-of-teachers-and-employees-in-state-universities-and-colleges-101693030399901.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fdd2be46a5ae988eea7b70966720103a19f59173ab08a10c13e0a84c3e4bf95e",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

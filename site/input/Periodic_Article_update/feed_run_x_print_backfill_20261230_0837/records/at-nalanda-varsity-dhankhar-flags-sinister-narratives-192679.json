@@ -1,0 +1,61 @@
+{
+  "id": "x_1708009117959192679",
+  "slug": "at-nalanda-varsity-dhankhar-flags-sinister-narratives-192679",
+  "title": "At Nalanda varsity, Dhankhar flags ‘sinister narratives’",
+  "summary": "Vice President Jagdeep Dhankhar urged Nalanda University students and faculty to counter inappropriate comments against constitutional institutions and cultural legacy.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-09-30T06:41:21.653Z",
+  "modified_at": "2023-09-30T06:41:21.653Z",
+  "word_count": 262,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1708009117959192679",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1708009117959192679",
+      "original_article_id": "x_1708009117959192679",
+      "published_at": "2023-09-30T06:41:21.653Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1708009117959192679",
+      "tweet_commentary": "Dhankar highlights country’s rapid strides in the field of Sc & tech, digital economy, transition from Fragile-5 to Top-5 economies, New Education Policy (NEP), G-20 summit, development of India-Middle East-European corridor etc.. he said it was all due to a conducive ecosystem",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/at-nalanda-varsity-dhankhar-flags-sinister-narratives-192679.jpg",
+      "clipping_asset_path": "documents/clippings/at-nalanda-varsity-dhankhar-flags-sinister-narratives-192679.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2bba0e1e56776cc6cd4696ff44ad34d64901e52b1a6da0b530a7b57eaef79193",
+      "last_verified_at": "2026-12-30T03:07:07.440Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
