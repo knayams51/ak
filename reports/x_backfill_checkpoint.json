@@ -1,15 +1,15 @@
 {
   "screen_name": "ArunkrHt",
-  "checkpoint_created_at": "2026-12-30T03:55:00.000Z",
+  "checkpoint_created_at": "2026-12-30T04:19:00.000Z",
   "source_window": {
     "newest_post_at": "2026-12-28T00:47:01.142Z",
-    "oldest_chronological_timeline_label": "Sep 15, 2021",
-    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1438149566872756228",
+    "oldest_chronological_timeline_label": "Sep 24, 2020",
+    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1309048201132085249",
     "media_tab_scanned": false,
-    "next_search_until": "2021-09-16"
+    "next_search_until": "2020-09-25"
   },
   "counts": {
-    "total_unique_posts_scanned": 4051,
+    "total_unique_posts_scanned": 4483,
     "wave_1_posts_scanned": 614,
     "wave_2_posts_scanned": 496,
     "wave_3_posts_scanned": 435,
@@ -30,8 +30,11 @@
     "wave_8_posts_scanned": 495,
     "wave_8_outer_posts": 428,
     "wave_8_nested_self_quotes": 67,
-    "new_ht_digital_articles_ingested": 286,
-    "new_print_clippings_ingested": 425,
+    "wave_9_posts_scanned": 432,
+    "wave_9_outer_posts": 351,
+    "wave_9_nested_self_quotes": 81,
+    "new_ht_digital_articles_ingested": 376,
+    "new_print_clippings_ingested": 463,
     "wave_3_ht_digital_articles": 40,
     "wave_3_print_clippings": 54,
     "wave_4_ht_digital_articles": 34,
@@ -44,8 +47,10 @@
     "wave_7_print_clippings": 12,
     "wave_8_ht_digital_articles": 30,
     "wave_8_print_clippings": 6,
-    "total_new_articles_ingested": 711,
-    "projected_archive_total": 1088
+    "wave_9_ht_digital_articles": 90,
+    "wave_9_print_clippings": 38,
+    "total_new_articles_ingested": 839,
+    "projected_archive_total": 1216
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
@@ -63,9 +68,11 @@
     "feed_run_x_backfill_ht_20261230_0904",
     "feed_run_x_print_backfill_20261230_0904",
     "feed_run_x_backfill_ht_20261230_0925",
-    "feed_run_x_print_backfill_20261230_0925"
+    "feed_run_x_print_backfill_20261230_0925",
+    "feed_run_x_backfill_ht_20261230_0948",
+    "feed_run_x_print_backfill_20261230_0948"
   ],
-  "notes": "Wave 8 covered Sep 15, 2021 - Sep 10, 2022 strictly before tweet 1568653718417207297 (495 new tweets: 428 outer + 67 nested self-quotes; outer gaps >10d: Feb 22-Mar 5, 2022 (11.0d) and Jul 30-Aug 26, 2022 (26.8d); stopped cleanly on soft Retry at until:2022-01-07). One media URL (FEUq3vYVQAMwIFa) returned HTTP 404. Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2021-09-16&src=typed_query&f=live (and run /ArunkrHt/media + optional Aug 2022 gap-check once search ends).",
+  "notes": "Wave 9 covered Sep 24, 2020 - Sep 14, 2021 strictly before tweet 1438149566872756228 (432 new tweets: 351 outer + 81 nested self-quotes; oldest nested self-quote 1294613404666093569 on Aug 15, 2020; outer gaps >10d: Nov 24-Dec 8, 2020 (14.0d); stopped cleanly on soft Retry at until:2020-10-18). Added legacy pre-2021 HT story-*.html URL support, recovering 9 HT digital articles (Oct 2020-Jan 2021). Retired epaper.hindustantimes.com/Home/ShareArticle links returned HTTP 404, but 38/40 carried attached broadsheet images. Three low-res epaper crops flagged for future upgrade (EwkcKJUVIAgE_o6_p1, EwZZ3tjVIAIGptV, EqslwAMVEAEGopH). Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2020-09-25&src=typed_query&f=live (and run /ArunkrHt/media + optional Nov 2020 / Aug 2022 gap checks once search ends).",
   "vision_ocr_cleanup": {
     "wave_1": {
       "applied_at": "2026-12-28T17:39:40.526Z",
@@ -143,6 +150,28 @@
       "local_column_ocr_repaired": 3,
       "co_byline_preserved": "101656432710980 (Arun Kumar and Anirban Guha Roy)",
       "summaries_backfilled": 6
+    },
+    "wave_9": {
+      "applied_at": "2026-12-30T04:19:00.000Z",
+      "legacy_story_ht_recovered": 9,
+      "false_positives_or_duplicates_removed": 3,
+      "false_positives_removed_ids": [
+        "E3ha638VcAADZX4 (IMA Hindi circular)",
+        "EmWVCuMVoAA9ntC (Abhay Mohan Jha)",
+        "Ez3p2xOVIAIwFoZ (dup of HT 101619420890405)"
+      ],
+      "recovered_print_exclusives": 7,
+      "split_multi_story_pages": [
+        "EwLFAa-VEAUVqDN (p1: All-party meet on Prohibition; p2: Five new state highways)"
+      ],
+      "local_column_ocr_repaired": 38,
+      "headlines_cleaned": 20,
+      "low_res_ocr_flagged_for_future_upgrade": [
+        "EwkcKJUVIAgE_o6_p1",
+        "EwZZ3tjVIAIGptV",
+        "EqslwAMVEAEGopH"
+      ],
+      "summaries_backfilled": 38
     }
   }
 }

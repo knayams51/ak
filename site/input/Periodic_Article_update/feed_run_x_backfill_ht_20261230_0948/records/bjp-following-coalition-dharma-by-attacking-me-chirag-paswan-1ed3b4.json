@@ -1,0 +1,63 @@
+{
+  "id": "0369b3ac801ed3b4",
+  "slug": "bjp-following-coalition-dharma-by-attacking-me-chirag-paswan-1ed3b4",
+  "title": "BJP following 'coalition dharma' by attacking me: Chirag Paswan",
+  "summary": "His statement comes a day after Union home minister Amit Shah said in an interview to a TV news channel that the LJP had left the National Democratic Alliance (NDA) in Bihar on its own accord.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-10-18T09:59:30.000Z",
+  "modified_at": "2020-10-18T09:59:30.000Z",
+  "word_count": 543,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bjp-following-coalition-dharma-by-attacking-me-chirag-paswan/story-GG258NsezUvVxBGMjyfniN.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bjp-following-coalition-dharma-by-attacking-me-chirag-paswan/story-GG258NsezUvVxBGMjyfniN.html",
+      "original_article_id": "0369b3ac801ed3b4",
+      "published_at": "2020-10-18T09:59:30.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1317784819082784768",
+      "tweet_commentary": "BJP following ‘coalition dharma’ by attacking me: Chirag Paswan\nhindustantimes.com/india-news/bjp…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bjp-following-coalition-dharma-by-attacking-me-chirag-paswan/story-GG258NsezUvVxBGMjyfniN.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "44ea291ed90ea6e49dbee0432d6f662ffa447b96405c43d0938350cd9fcb783c",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

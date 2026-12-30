@@ -1,0 +1,60 @@
+{
+  "id": "101619798568241",
+  "slug": "summer-vacation-in-universities-colleges-from-today-568241",
+  "title": "Summer vacation in universities, colleges from today",
+  "summary": "PATNA In view of unprecedented surge in Coronavirus cases, the summer vacation in Bihar's universities and colleges has been advanced by a month and will now begin from Saturday (May 1)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-30T16:02:47.000Z",
+  "modified_at": "2021-04-30T16:02:47.000Z",
+  "word_count": 227,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/summer-vacation-in-universities-colleges-from-today-101619798568241.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/summer-vacation-in-universities-colleges-from-today-101619798568241.html",
+      "original_article_id": "101619798568241",
+      "published_at": "2021-04-30T16:02:47.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1388302010840018944",
+      "tweet_commentary": "Summer vacation in universities, colleges from today\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/summer-vacation-in-universities-colleges-from-today-101619798568241.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3264c2df7bed0933332de4cc28eea2894e17dba8f5658a91785a69895c8afa06",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101615999329740",
+  "slug": "kushwaha-among-12-picked-for-legislative-council-329740",
+  "title": "Kushwaha among 12 picked for Legislative Council",
+  "summary": "PATNA A day after the Bihar Cabinet authorised chief minister Nitish Kumar for shortlisting names for nomination to the state's Legislative Council, the long pending decision was promptly taken on Wednesday with the announcement of 12 names",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-17T16:42:09.000Z",
+  "modified_at": "2021-03-17T16:42:09.000Z",
+  "word_count": 507,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/kushwaha-among-12-picked-for-legislative-council-101615999329740.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/kushwaha-among-12-picked-for-legislative-council-101615999329740.html",
+      "original_article_id": "101615999329740",
+      "published_at": "2021-03-17T16:42:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1372231301395140609",
+      "tweet_commentary": "Kushwaha among 12 picked for Legislative Council\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/kushwaha-among-12-picked-for-legislative-council-101615999329740.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4896b945568d2812a09670641fabad42b427c2257d8c46b6a875dc6e5e4aa2df",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

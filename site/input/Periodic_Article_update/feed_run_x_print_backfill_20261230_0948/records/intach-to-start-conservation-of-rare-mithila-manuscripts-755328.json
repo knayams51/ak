@@ -1,0 +1,61 @@
+{
+  "id": "x_1361873680758755328",
+  "slug": "intach-to-start-conservation-of-rare-mithila-manuscripts-755328",
+  "title": "INTACH to start conservation of rare Mithila manuscripts",
+  "summary": "Move to conserve rare Mithila manuscripts. A lot has been lost or stolen. But there still remains a treasure.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-17T03:02:42.539Z",
+  "modified_at": "2021-02-17T03:02:42.539Z",
+  "word_count": 469,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1361873680758755328",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1361873680758755328",
+      "original_article_id": "x_1361873680758755328",
+      "published_at": "2021-02-17T03:02:42.539Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1361873680758755328",
+      "tweet_commentary": "Move to conserve rare Mithila manuscripts. A lot has been lost or stolen. But there still remains a treasure. epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/intach-to-start-conservation-of-rare-mithila-manuscripts-755328.jpg",
+      "clipping_asset_path": "documents/clippings/intach-to-start-conservation-of-rare-mithila-manuscripts-755328.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1b23e2c3b9f6bb3d0a4a652f691b9fb387e3193fa4cc80501c745450137480f0",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

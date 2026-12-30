@@ -1,0 +1,62 @@
+{
+  "id": "101616686163495",
+  "slug": "speaker-seeks-report-on-indecency-with-mlas-163495",
+  "title": "Speaker seeks report on 'indecency' with MLAs",
+  "summary": "Bihar Legislative Assembly Speaker Vijay Kumar Sinha on Thursday asked the additional chief secretary (home) and director general of police (DGP) SK Singhal to identify the police officials who resorted to indecent behaviour with the legislators and submit a report in this regard so that action could be taken against them",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-25T15:29:23.000Z",
+  "modified_at": "2021-03-25T15:29:23.000Z",
+  "word_count": 360,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/speaker-seeks-report-on-indecency-with-mlas-101616686163495.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/speaker-seeks-report-on-indecency-with-mlas-101616686163495.html",
+      "original_article_id": "101616686163495",
+      "published_at": "2021-03-25T15:29:23.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1375265142225563649",
+      "tweet_commentary": "Speaker seeks report on ‘indecency’ with MLAs\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/speaker-seeks-report-on-indecency-with-mlas-101616686163495.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d6aa2dbd911d3fb6269ccc64346bf52f6a563523dbef6ab46f1cf08d0f731ca1",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

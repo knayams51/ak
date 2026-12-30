@@ -1,0 +1,60 @@
+{
+  "id": "x_1348472615661277184",
+  "slug": "soon-after-elections-bjp-gets-down-to-organisational-strengt-277184",
+  "title": "Soon after elections, BJP gets down to organisational strengthening to match JD-U",
+  "summary": "BJP gets down to organisational strengthening to match JD-U, both sides maintain all is well but Opp remains interested",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-01-11T03:31:39.640Z",
+  "modified_at": "2021-01-11T03:31:39.640Z",
+  "word_count": 320,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1348472615661277184",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1348472615661277184",
+      "original_article_id": "x_1348472615661277184",
+      "published_at": "2021-01-11T03:31:39.640Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1348472615661277184",
+      "tweet_commentary": "BJP gets down to organisational strengthening to match JD-U, both sides maintain all is well but Opp remains interested epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/soon-after-elections-bjp-gets-down-to-organisational-strengt-277184.jpg",
+      "clipping_asset_path": "documents/clippings/soon-after-elections-bjp-gets-down-to-organisational-strengt-277184.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f5144f93c577c0f96db1482a47209582003f3a0142181c1437e82240bef1118b",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

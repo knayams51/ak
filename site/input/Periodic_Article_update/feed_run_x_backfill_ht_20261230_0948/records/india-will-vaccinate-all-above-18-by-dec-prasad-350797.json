@@ -1,0 +1,60 @@
+{
+  "id": "101624120350797",
+  "slug": "india-will-vaccinate-all-above-18-by-dec-prasad-350797",
+  "title": "India will vaccinate all above 18 by Dec: Prasad",
+  "summary": "PATNA Union law minister Ravi Shankar Prasad on Saturday said it was the first time India was vaccinating its people with countrymade vaccines along with the developed world and claimed the country would be in a position to vaccinate all its people above 18 years of age by this year-end",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-06-19T16:32:30.000Z",
+  "modified_at": "2021-06-19T16:54:29.000Z",
+  "word_count": 495,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/india-will-vaccinate-all-above-18-by-dec-prasad-101624120350797.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/india-will-vaccinate-all-above-18-by-dec-prasad-101624120350797.html",
+      "original_article_id": "101624120350797",
+      "published_at": "2021-06-19T16:32:30.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1406442504631635968",
+      "tweet_commentary": "India will vaccinate all above 18 by Dec: Prasad\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/india-will-vaccinate-all-above-18-by-dec-prasad-101624120350797.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bade148e20a309dc725280cf41fe98ec8a8d4c64ac1f2b11eedaa8ffb3a20c4e",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

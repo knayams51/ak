@@ -1,0 +1,60 @@
+{
+  "id": "x_1370599772487254019",
+  "slug": "bridge-course-after-board-exams-a-bit-late-254019",
+  "title": "‘Bridge course after Board exams a bit late’",
+  "summary": "Board exams are over in Bihar and evaluation underway to make Bihar the first state to publish results, but benefits of bridge course to bridge the huge learning gap due to Covid disruption eluded the students",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-13T04:57:04.930Z",
+  "modified_at": "2021-03-13T04:57:04.930Z",
+  "word_count": 397,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "public-works-infrastructure",
+    "slug": "public-works-infrastructure",
+    "title": "Public Works & Infrastructure"
+  },
+  "tags": [
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1370599772487254019",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1370599772487254019",
+      "original_article_id": "x_1370599772487254019",
+      "published_at": "2021-03-13T04:57:04.930Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1370599772487254019",
+      "tweet_commentary": "Board exams are over in Bihar and evaluation underway to make Bihar the first state to publish results, but benefits of bridge course to bridge the huge learning gap due to Covid disruption eluded the students epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bridge-course-after-board-exams-a-bit-late-254019.jpg",
+      "clipping_asset_path": "documents/clippings/bridge-course-after-board-exams-a-bit-late-254019.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0b05da7c9b7c5e6580a73fb07ec226e201c84cd57535c31df2eeebd4aa965443",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101622043614243",
+  "slug": "teachers-recruitment-bihar-moves-hc-for-lifting-stay-614243",
+  "title": "Teachers' recruitment: Bihar moves HC for lifting stay",
+  "summary": "PATNA The Bihar government has moved the Patna High Court seeking removal of its stay on recruitment of 1",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-05-26T15:40:13.000Z",
+  "modified_at": "2021-05-26T15:40:14.000Z",
+  "word_count": 308,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/teachers-recruitment-bihar-moves-hc-for-lifting-stay-101622043614243.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/teachers-recruitment-bihar-moves-hc-for-lifting-stay-101622043614243.html",
+      "original_article_id": "101622043614243",
+      "published_at": "2021-05-26T15:40:13.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1397716586379706368",
+      "tweet_commentary": "Teachers’ recruitment: Bihar moves HC for lifting stay | Hindustan Times hindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/teachers-recruitment-bihar-moves-hc-for-lifting-stay-101622043614243.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b0a760124101c3c5b769a38dca27a9122d14770c2a9f4d6c1a1683fe120ea57c",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

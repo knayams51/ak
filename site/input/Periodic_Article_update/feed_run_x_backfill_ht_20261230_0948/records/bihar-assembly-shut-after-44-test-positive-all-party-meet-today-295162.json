@@ -1,0 +1,60 @@
+{
+  "id": "101618583295162",
+  "slug": "bihar-assembly-shut-after-44-test-positive-all-party-meet-today-295162",
+  "title": "Bihar Assembly shut after 44 test positive; all-party meet today",
+  "summary": "With continuing surge in Covid-19 pandemic in Bihar in general and in Patna in particular, Speaker Vijay Kumar Sinha on Friday ordered complete closure of the Bihar Legislative Assembly secretariat from April 17 to April 25",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-16T14:28:14.000Z",
+  "modified_at": "2021-04-16T16:39:16.000Z",
+  "word_count": 335,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/speaker-orders-closure-of-assembly-after-44-test-positive-in-3-days-101618583295162.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/speaker-orders-closure-of-assembly-after-44-test-positive-in-3-days-101618583295162.html",
+      "original_article_id": "101618583295162",
+      "published_at": "2021-04-16T14:28:14.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1383076968866877442",
+      "tweet_commentary": "Speaker orders closure of Assembly secretariat after 44 test positive in 3 days | Hindustan Times hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/speaker-orders-closure-of-assembly-after-44-test-positive-in-3-days-101618583295162.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9190d1212e2a61a5b6d44fe4e2a888ab0842067ae0be9b3e0cf20c604a464eef",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

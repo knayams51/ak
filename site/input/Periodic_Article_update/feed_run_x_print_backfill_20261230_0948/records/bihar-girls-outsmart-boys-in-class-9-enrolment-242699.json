@@ -1,0 +1,59 @@
+{
+  "id": "x_1371482378544242699",
+  "slug": "bihar-girls-outsmart-boys-in-class-9-enrolment-242699",
+  "title": "Bihar girls outsmart boys in Class 9 enrolment",
+  "summary": "Bihar’s cycle scheme adds wings to girls, more beneficiaries than boys in 2020-21",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-15T15:24:14.612Z",
+  "modified_at": "2021-03-15T15:24:14.612Z",
+  "word_count": 768,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1371482378544242699",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1371482378544242699",
+      "original_article_id": "x_1371482378544242699",
+      "published_at": "2021-03-15T15:24:14.612Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1371482378544242699",
+      "tweet_commentary": "Bihar’s cycle scheme adds wings to girls, more beneficiaries than boys in 2020-21 epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-girls-outsmart-boys-in-class-9-enrolment-242699.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-girls-outsmart-boys-in-class-9-enrolment-242699.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7f091126d95e716d54b4ea60946a1ae35f039ba3dce043f929fbcaaaf2a4e0d5",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

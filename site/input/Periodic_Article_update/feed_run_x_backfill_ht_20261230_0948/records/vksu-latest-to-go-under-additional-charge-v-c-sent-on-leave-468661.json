@@ -1,0 +1,60 @@
+{
+  "id": "101622693468661",
+  "slug": "vksu-latest-to-go-under-additional-charge-v-c-sent-on-leave-468661",
+  "title": "VKSU latest to go under additional charge, V-C sent on leave",
+  "summary": "Most of the universities are currently without a full-time vice-chancellor, and the latest to go under additional charge of a serving vice-chancellor is the Veer Kunwar Singh University (VKSU), Ara, whose incumbent V-C Devi Prasad Tiwari to proceed on compulsory leave by the Governor's office on the charges of preventing inquiry into alleged financial irregularities ordered by the Raj Bhawan and till the completion of inquiry",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-06-03T04:11:08.000Z",
+  "modified_at": "2021-06-03T05:03:09.000Z",
+  "word_count": 349,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/vksu-latest-to-go-under-additional-charge-v-c-sent-on-leave-101622693468661.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/vksu-latest-to-go-under-additional-charge-v-c-sent-on-leave-101622693468661.html",
+      "original_article_id": "101622693468661",
+      "published_at": "2021-06-03T04:11:08.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1400314848869683200",
+      "tweet_commentary": "VKSU latest to go under additional charge, V-C sent on leave\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/vksu-latest-to-go-under-additional-charge-v-c-sent-on-leave-101622693468661.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "80a07446fa88005fc4e4cfc8efad995e105da6937a7f81eccab499aa4e632516",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

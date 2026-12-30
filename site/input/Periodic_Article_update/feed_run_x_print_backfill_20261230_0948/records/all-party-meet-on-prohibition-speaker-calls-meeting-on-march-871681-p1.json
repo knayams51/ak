@@ -1,0 +1,60 @@
+{
+  "id": "x_1369873861420871681-p1",
+  "slug": "all-party-meet-on-prohibition-speaker-calls-meeting-on-march-871681-p1",
+  "title": "All-party meet on Prohibition: Speaker calls meeting on March 15",
+  "summary": "Prohibition: Speakers calls meeting with party leaders on Monday as Opp insists on CM’s reply",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-11T04:52:34.245Z",
+  "modified_at": "2021-03-11T04:52:34.245Z",
+  "word_count": 408,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1369873861420871681",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1369873861420871681",
+      "original_article_id": "x_1369873861420871681-p1",
+      "published_at": "2021-03-11T04:52:34.245Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1369873861420871681",
+      "tweet_commentary": "Prohibition: Speakers calls meeting with party leaders on Monday as Opp insists on CM’s reply epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/all-party-meet-on-prohibition-speaker-calls-meeting-on-march-871681-p1.jpg",
+      "clipping_asset_path": "documents/clippings/all-party-meet-on-prohibition-speaker-calls-meeting-on-march-871681-p1.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6c36633efeba74843ffc12199e3ff0acc7fe71e96812e330b2d55f3c77acbd11",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

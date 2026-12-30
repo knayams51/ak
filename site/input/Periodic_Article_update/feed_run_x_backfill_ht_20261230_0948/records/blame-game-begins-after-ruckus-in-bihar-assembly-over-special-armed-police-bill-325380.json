@@ -1,0 +1,60 @@
+{
+  "id": "101616566325380",
+  "slug": "blame-game-begins-after-ruckus-in-bihar-assembly-over-special-armed-police-bill-325380",
+  "title": "Blame game begins after ruckus in Bihar assembly over Special Armed Police Bill",
+  "summary": "Parliamentary affairs minister Vijay Kumar Choudhary said the dignity of the chair and the House was undermined, the opposition was upset over the lack of debate on the bill",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-24T06:12:05.000Z",
+  "modified_at": "2021-03-24T06:12:05.000Z",
+  "word_count": 482,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/blame-game-begins-after-ruckus-in-bihar-assembly-over-special-armed-police-bill-101616566325380.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/blame-game-begins-after-ruckus-in-bihar-assembly-over-special-armed-police-bill-101616566325380.html",
+      "original_article_id": "101616566325380",
+      "published_at": "2021-03-24T06:12:05.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1374616335812988931",
+      "tweet_commentary": "Blame game begins after ruckus in Bihar assembly over Special Armed Police Bill\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/blame-game-begins-after-ruckus-in-bihar-assembly-over-special-armed-police-bill-101616566325380.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "aead363e4f621d00c57dc0a284f5c2dc84d8760dfe71360805b5f5374bbcec08",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

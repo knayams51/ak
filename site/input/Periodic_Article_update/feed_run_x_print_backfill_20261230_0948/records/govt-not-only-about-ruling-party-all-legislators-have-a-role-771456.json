@@ -1,0 +1,59 @@
+{
+  "id": "x_1358622066010771456",
+  "slug": "govt-not-only-about-ruling-party-all-legislators-have-a-role-771456",
+  "title": "‘Govt not only about ruling party, all legislators have a role’",
+  "summary": "Govt not about ruling party, all legislators have a role: Nitish",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-08T03:41:57.171Z",
+  "modified_at": "2021-02-08T03:41:57.171Z",
+  "word_count": 298,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1358622066010771456",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1358622066010771456",
+      "original_article_id": "x_1358622066010771456",
+      "published_at": "2021-02-08T03:41:57.171Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1358622066010771456",
+      "tweet_commentary": "Govt not about ruling party, all legislators have a role: Nitish epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-not-only-about-ruling-party-all-legislators-have-a-role-771456.jpg",
+      "clipping_asset_path": "documents/clippings/govt-not-only-about-ruling-party-all-legislators-have-a-role-771456.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "dabd4afe927ea67b3477a15a3308cc1ccb2dfea9372977075ecad045cbe094ea",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

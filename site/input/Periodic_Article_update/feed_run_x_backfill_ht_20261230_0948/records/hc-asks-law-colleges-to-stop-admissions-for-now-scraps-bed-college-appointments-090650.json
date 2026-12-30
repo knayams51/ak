@@ -1,0 +1,60 @@
+{
+  "id": "101616429090650",
+  "slug": "hc-asks-law-colleges-to-stop-admissions-for-now-scraps-bed-college-appointments-090650",
+  "title": "HC asks law colleges to stop admissions for now, scraps B.Ed college appointments",
+  "summary": "PATNA The Patna High Court on Monday stopped all the government and private law colleges in Bihar from taking admission for the time being due infrastructure deficiencies and lack of teachers, which, it said, were hampering proper education",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-22T16:04:50.000Z",
+  "modified_at": "2021-03-22T16:04:50.000Z",
+  "word_count": 474,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/hc-asks-law-colleges-to-stop-admissions-for-now-scraps-b-ed-college-appointments-101616429090650.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/hc-asks-law-colleges-to-stop-admissions-for-now-scraps-b-ed-college-appointments-101616429090650.html",
+      "original_article_id": "101616429090650",
+      "published_at": "2021-03-22T16:04:50.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1374209865673928706",
+      "tweet_commentary": "HC asks law colleges to stop admissions for now, scraps B.Ed college appointments\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/hc-asks-law-colleges-to-stop-admissions-for-now-scraps-b-ed-college-appointments-101616429090650.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bafd9ce988a8f860d595d57c9ba14245282d418f7131c6a4d156936b2d9bd7a6",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

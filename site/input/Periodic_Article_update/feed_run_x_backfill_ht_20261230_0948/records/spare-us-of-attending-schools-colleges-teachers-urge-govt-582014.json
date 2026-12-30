@@ -1,0 +1,60 @@
+{
+  "id": "101619282582014",
+  "slug": "spare-us-of-attending-schools-colleges-teachers-urge-govt-582014",
+  "title": "Spare us of attending schools, colleges, teachers urge govt",
+  "summary": "PATNA With the Covid-19 surge unabated in Bihar and situation expected to worsen in the coming weeks, teachers' bodies have urged the state government and the Raj Bhawan to free them from the binding of one-third attendance so that all could remain indoors to break the fatal chain",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-24T16:43:01.000Z",
+  "modified_at": "2021-04-24T16:43:01.000Z",
+  "word_count": 570,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/spare-us-of-attending-schools-colleges-teachers-urge-govt-101619282582014.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/spare-us-of-attending-schools-colleges-teachers-urge-govt-101619282582014.html",
+      "original_article_id": "101619282582014",
+      "published_at": "2021-04-24T16:43:01.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1386143655455379460",
+      "tweet_commentary": "Spare us of attending schools, colleges, teachers urge govt\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/spare-us-of-attending-schools-colleges-teachers-urge-govt-101619282582014.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a15ed6c489803dcb4af2ce1aaf460242f5880dc5c30b782ddba323edb0d08711",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

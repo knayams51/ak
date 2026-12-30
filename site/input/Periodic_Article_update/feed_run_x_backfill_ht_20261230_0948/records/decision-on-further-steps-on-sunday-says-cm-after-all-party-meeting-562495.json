@@ -1,0 +1,63 @@
+{
+  "id": "101618677562495",
+  "slug": "decision-on-further-steps-on-sunday-says-cm-after-all-party-meeting-562495",
+  "title": "Decision on further steps on Sunday, says CM after all-party meeting",
+  "summary": "PATNA The Bihar government will announce further measures to contain the spread of coronavirus on Sunday after seeking reports from all the district magistrates, chief minister Nitish Kumar said on Saturday as he emerged from the all-party meeting called by Governor Phagu Chouhan to discuss the situation",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-17T16:39:22.000Z",
+  "modified_at": "2021-04-17T16:39:22.000Z",
+  "word_count": 603,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/decision-on-further-steps-on-sunday-says-cm-after-all-party-meeting-101618677562495.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/decision-on-further-steps-on-sunday-says-cm-after-all-party-meeting-101618677562495.html",
+      "original_article_id": "101618677562495",
+      "published_at": "2021-04-17T16:39:22.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1383470720575938563",
+      "tweet_commentary": "Decision on further steps on Sunday, says CM after all-party meeting\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/decision-on-further-steps-on-sunday-says-cm-after-all-party-meeting-101618677562495.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "736d085678b017a9b3df34d099d358580abace8566b7bf31392b0ee8a70eda77",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

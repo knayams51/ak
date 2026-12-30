@@ -1,0 +1,60 @@
+{
+  "id": "101621955350607",
+  "slug": "hc-keeps-lens-on-deaths-state-seeks-time-to-compile-350607",
+  "title": "HC keeps lens on deaths, state seeks time to compile",
+  "summary": "PATNA The Patna High Court, which has been hearing a suo motu public interest litigation (PIL) on Covid management in Bihar, on Tuesday said it was important that every death, Covid or non-Covid, was reported and documented, as it could go a long way in helping the state prepare for the third wave of the coronavirus pandemic",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-05-25T15:09:10.000Z",
+  "modified_at": "2021-05-25T15:09:10.000Z",
+  "word_count": 715,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/hc-keeps-lens-on-deaths-state-seeks-time-to-compile-101621955350607.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/hc-keeps-lens-on-deaths-state-seeks-time-to-compile-101621955350607.html",
+      "original_article_id": "101621955350607",
+      "published_at": "2021-05-25T15:09:10.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1397366980437450752",
+      "tweet_commentary": "HC keeps lens on deaths, state seeks time to compile\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/hc-keeps-lens-on-deaths-state-seeks-time-to-compile-101621955350607.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9cb79dc8d10d789cdb4934e9464ee87b2a0b28ede074bb10edc59f150ecfeb78",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

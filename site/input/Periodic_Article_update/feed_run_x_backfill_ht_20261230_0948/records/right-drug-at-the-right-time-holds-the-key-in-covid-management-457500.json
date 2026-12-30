@@ -1,0 +1,62 @@
+{
+  "id": "101619452457500",
+  "slug": "right-drug-at-the-right-time-holds-the-key-in-covid-management-457500",
+  "title": "'Right drug at the right time holds the key in Covid management'",
+  "summary": "PATNA Right drug at the right time in the right measure holds the key in the treatment of Covid-19 and every effort should be made to discourage self-medication and prevent unnecessary panic-buying of drugs like Remdesivir and others, according to Dr Dr Neeraj Nischal, associate professor at the All India Institute of Medical Sciences (AIIMS), New Delhi",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-26T15:54:17.000Z",
+  "modified_at": "2021-04-26T15:54:17.000Z",
+  "word_count": 434,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/right-drug-at-the-right-time-holds-the-key-in-covid-management-101619452457500.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/right-drug-at-the-right-time-holds-the-key-in-covid-management-101619452457500.html",
+      "original_article_id": "101619452457500",
+      "published_at": "2021-04-26T15:54:17.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1386736687678590981",
+      "tweet_commentary": "‘Right drug at the right time holds the key in Covid management’\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/right-drug-at-the-right-time-holds-the-key-in-covid-management-101619452457500.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "afdb44086c639b922dcd7d2127423fdb8e6d8292217201c02c4162b30535f71a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

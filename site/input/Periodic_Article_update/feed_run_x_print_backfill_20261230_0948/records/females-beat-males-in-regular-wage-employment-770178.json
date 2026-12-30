@@ -1,0 +1,61 @@
+{
+  "id": "x_1363325774862770178",
+  "slug": "females-beat-males-in-regular-wage-employment-770178",
+  "title": "Females beat males in regular wage employment",
+  "summary": "Bihar Eco Survey: Amidst gloomy job scenario, female do better than male in regular wage employment",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-21T03:12:48.752Z",
+  "modified_at": "2021-02-21T03:12:48.752Z",
+  "word_count": 431,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1363325774862770178",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1363325774862770178",
+      "original_article_id": "x_1363325774862770178",
+      "published_at": "2021-02-21T03:12:48.752Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1363325774862770178",
+      "tweet_commentary": "Bihar Eco Survey: Amidst gloomy job scenario, female do better than male in regular wage employment epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/females-beat-males-in-regular-wage-employment-770178.jpg",
+      "clipping_asset_path": "documents/clippings/females-beat-males-in-regular-wage-employment-770178.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fb9193667285c86518dd1147c8a529632b678f87a05140259d65a106fd44bb1a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101618505770222",
+  "slug": "bihar-after-long-wait-work-on-sav-campus-set-to-begin-770222",
+  "title": "Bihar: After long wait, work on SAV campus set to begin",
+  "summary": "Eleven years after its establishment, for Simultala Awasiya Vidyalay (SAV), billed as Bihar's answer to undivided state's pride Netarhat Vidyalay, things have finally started moving for the institution",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-15T16:56:09.000Z",
+  "modified_at": "2021-04-15T16:56:10.000Z",
+  "word_count": 405,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/biharafter-long-wait-work-on-sav-campus-set-to-begin-101618505770222.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/biharafter-long-wait-work-on-sav-campus-set-to-begin-101618505770222.html",
+      "original_article_id": "101618505770222",
+      "published_at": "2021-04-15T16:56:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1382890099948474369",
+      "tweet_commentary": "Bihar: After long wait, work on SAV campus set to begin\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/biharafter-long-wait-work-on-sav-campus-set-to-begin-101618505770222.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c002a4fa7a80eba9a7e5a60b6ed50b01158d02b6da3fcd27118476f19b38fdcf",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

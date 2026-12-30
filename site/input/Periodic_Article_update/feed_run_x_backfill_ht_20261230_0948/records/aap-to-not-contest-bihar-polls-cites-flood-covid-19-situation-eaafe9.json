@@ -1,0 +1,60 @@
+{
+  "id": "ada8632543eaafe9",
+  "slug": "aap-to-not-contest-bihar-polls-cites-flood-covid-19-situation-eaafe9",
+  "title": "AAP to not contest Bihar polls, cites flood, Covid-19 situation",
+  "summary": "Bihar AAP chief Sushil Kumar Singh said the decision to boycott elections had been taken after seeking the approval of Delhi CM Arvind Kejriwal.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-10-09T14:00:45.000Z",
+  "modified_at": "2020-10-12T08:55:35.000Z",
+  "word_count": 315,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/bihar-election/aap-to-not-contest-bihar-polls-cites-flood-covid-19-situation/story-mLbCAhbGHDfboaPeFWQzoI.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/bihar-election/aap-to-not-contest-bihar-polls-cites-flood-covid-19-situation/story-mLbCAhbGHDfboaPeFWQzoI.html",
+      "original_article_id": "ada8632543eaafe9",
+      "published_at": "2020-10-09T14:00:45.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1314583607264960513",
+      "tweet_commentary": "AAP to not contest Bihar polls, cites flood, Covid-19 situation\nhindustantimes.com/bihar-election…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/bihar-election/aap-to-not-contest-bihar-polls-cites-flood-covid-19-situation/story-mLbCAhbGHDfboaPeFWQzoI.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5bdc96d7d32bcc029b51dbdecbb66dda4fc320e7af641bebd4059bf4e2e5134c",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1361154616348483585",
+  "slug": "inflated-bills-of-poll-expenditure-invite-probe-483585",
+  "title": "Inflated bills of poll expenditure invite probe",
+  "summary": "Inflated poll expenditure bills take authorities by surprise, probe on",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-15T03:25:24.224Z",
+  "modified_at": "2021-02-15T03:25:24.224Z",
+  "word_count": 455,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1361154616348483585",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1361154616348483585",
+      "original_article_id": "x_1361154616348483585",
+      "published_at": "2021-02-15T03:25:24.224Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1361154616348483585",
+      "tweet_commentary": "Inflated poll expenditure bills take authorities by surprise, probe on epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/inflated-bills-of-poll-expenditure-invite-probe-483585.jpg",
+      "clipping_asset_path": "documents/clippings/inflated-bills-of-poll-expenditure-invite-probe-483585.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9aade6050372a97ce9f6ab3ed2be89c1c5467b9878d53b1e8e809d079a63111a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

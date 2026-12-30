@@ -1,0 +1,59 @@
+{
+  "id": "x_1387240319243014147",
+  "slug": "central-team-to-submit-report-to-hc-on-ways-to-ramp-up-facil-014147",
+  "title": "Central team to submit report to HC on ways to ramp up facilities",
+  "summary": "Bihar Covid spike: Central team to submit report to HC on ways to ramp up facilities",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-28T03:00:40.443Z",
+  "modified_at": "2021-04-28T03:00:40.443Z",
+  "word_count": 362,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1387240319243014147",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1387240319243014147",
+      "original_article_id": "x_1387240319243014147",
+      "published_at": "2021-04-28T03:00:40.443Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1387240319243014147",
+      "tweet_commentary": "Bihar Covid spike: Central team to submit report to HC on ways to ramp up facilities epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/central-team-to-submit-report-to-hc-on-ways-to-ramp-up-facil-014147.jpg",
+      "clipping_asset_path": "documents/clippings/central-team-to-submit-report-to-hc-on-ways-to-ramp-up-facil-014147.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "50edd150972bb88214e58da33096f07f61eff06e7c316dcd0c460937a119e17f",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

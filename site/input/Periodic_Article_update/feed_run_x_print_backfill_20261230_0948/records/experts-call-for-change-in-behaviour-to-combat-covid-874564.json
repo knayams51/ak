@@ -1,0 +1,61 @@
+{
+  "id": "x_1382534755367874564",
+  "slug": "experts-call-for-change-in-behaviour-to-combat-covid-874564",
+  "title": "Experts call for change in behaviour to combat Covid",
+  "summary": "'The kind of spurt in #Covid19 cases in Patna in the last seven days is alarming even in comparison to Mumbai and Delhi, as Patna’s population is much less' The #pandemic this time is affecting tier-2 cities more. My quote in @ArunkrHt report in @htTweets today @GeorgeInstIN",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-15T03:22:26.590Z",
+  "modified_at": "2021-04-15T03:22:26.590Z",
+  "word_count": 244,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1382534755367874564",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1382534755367874564",
+      "original_article_id": "x_1382534755367874564",
+      "published_at": "2021-04-15T03:22:26.590Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1382534755367874564",
+      "tweet_commentary": "'The kind of spurt in #Covid19 cases in Patna in the last seven days is alarming even in comparison to Mumbai and Delhi, as Patna’s population is much less'\nThe #pandemic this time is affecting tier-2 cities more. \nMy quote in @ArunkrHt report in @htTweets today @GeorgeInstIN",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/experts-call-for-change-in-behaviour-to-combat-covid-874564.jpg",
+      "clipping_asset_path": "documents/clippings/experts-call-for-change-in-behaviour-to-combat-covid-874564.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f9f81163a246bdd0047328081d78ba5b406e5f9435de98d2d26a9d8e8a3ba4d3",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

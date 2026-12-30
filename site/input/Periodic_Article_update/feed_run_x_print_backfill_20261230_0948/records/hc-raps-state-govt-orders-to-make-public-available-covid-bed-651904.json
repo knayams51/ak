@@ -1,0 +1,59 @@
+{
+  "id": "x_1385408197062651904",
+  "slug": "hc-raps-state-govt-orders-to-make-public-available-covid-bed-651904",
+  "title": "HC raps state govt, orders to make public available Covid beds at NMCH",
+  "summary": "If NMCH has 325 vacant Covid beds, make it public, Patna HC tells Bihar govt",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-23T01:40:28.476Z",
+  "modified_at": "2021-04-23T01:40:28.476Z",
+  "word_count": 516,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "NMCH"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1385408197062651904",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1385408197062651904",
+      "original_article_id": "x_1385408197062651904",
+      "published_at": "2021-04-23T01:40:28.476Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1385408197062651904",
+      "tweet_commentary": "If NMCH has 325 vacant Covid beds, make it public, Patna HC tells Bihar govt epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/hc-raps-state-govt-orders-to-make-public-available-covid-bed-651904.jpg",
+      "clipping_asset_path": "documents/clippings/hc-raps-state-govt-orders-to-make-public-available-covid-bed-651904.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "15b1f89004a7dec049369c6f2f1b27b21b4c9e19cd883cab6d5b0087aee4c5ea",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

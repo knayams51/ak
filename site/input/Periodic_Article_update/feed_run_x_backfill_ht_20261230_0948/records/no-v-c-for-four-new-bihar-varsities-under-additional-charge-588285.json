@@ -1,0 +1,62 @@
+{
+  "id": "101617814588285",
+  "slug": "no-v-c-for-four-new-bihar-varsities-under-additional-charge-588285",
+  "title": "No V-C for four new Bihar varsities, under additional charge",
+  "summary": "All the three new state universities, carved out of existing bigger universities in 2018, have slipped under ad hoc arrangement after the term of their vice-chancellors fell vacant",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-07T16:56:27.000Z",
+  "modified_at": "2021-04-07T16:56:28.000Z",
+  "word_count": 412,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/no-v-c-for-four-new-bihar-varsities-under-additional-charge-101617814588285.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/no-v-c-for-four-new-bihar-varsities-under-additional-charge-101617814588285.html",
+      "original_article_id": "101617814588285",
+      "published_at": "2021-04-07T16:56:27.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1379970450223030276",
+      "tweet_commentary": "No V-C for four new Bihar varsities, under additional charge\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/no-v-c-for-four-new-bihar-varsities-under-additional-charge-101617814588285.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d75592aaeb3ebbbfa1860c15e49d5e1686d6f826a6935cfbfd63b4afe366cf73",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101623946520306",
+  "slug": "teachers-in-dock-yet-to-submit-papers-for-verification-minister-warns-of-action-520306",
+  "title": "Teachers in dock yet to submit papers for verification, minister warns of action",
+  "summary": "PATNA Bihar's education minister Vijay Kumar Choudhary has warned that the teachers appointed between 2006 and 2015 upload their eligibility documents for verification on the online portal or be ready to face action, which could render their appointments illegal",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-06-17T16:15:19.000Z",
+  "modified_at": "2021-06-17T16:15:20.000Z",
+  "word_count": 507,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/teachers-in-dock-yet-to-submit-papers-for-verification-minister-warns-of-action-101623946520306.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/teachers-in-dock-yet-to-submit-papers-for-verification-minister-warns-of-action-101623946520306.html",
+      "original_article_id": "101623946520306",
+      "published_at": "2021-06-17T16:15:19.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1405695065855463424",
+      "tweet_commentary": "Teachers in dock yet to submit papers for verification, minister warns of action\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/teachers-in-dock-yet-to-submit-papers-for-verification-minister-warns-of-action-101623946520306.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0d0c0a5ee922f623eab0501085b293b5a117b2788955134a572e4e5e9213540c",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

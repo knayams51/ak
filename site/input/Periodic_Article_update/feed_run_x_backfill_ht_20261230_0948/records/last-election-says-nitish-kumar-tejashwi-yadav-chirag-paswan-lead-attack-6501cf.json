@@ -1,0 +1,64 @@
+{
+  "id": "ca6cfa96756501cf",
+  "slug": "last-election-says-nitish-kumar-tejashwi-yadav-chirag-paswan-lead-attack-6501cf",
+  "title": "Last election, says Nitish Kumar. Tejashwi Yadav, Chirag Paswan lead attack",
+  "summary": "Nitish Kumar's surprise announcement came on the last day of electioneering at the last public meeting and it immediately set off wide speculations about the reason behind this utterance and opposition lapped it up as a sign of weakness on seeing the writing on the wall.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-11-05T16:23:36.000Z",
+  "modified_at": "2020-11-05T22:38:29.000Z",
+  "word_count": 866,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/bihar-election/last-election-says-nitish-kumar-tejashwi-yadav-chirag-paswan-lead-attack/story-W5rvHYN4qgO99dss0AUuxI.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/bihar-election/last-election-says-nitish-kumar-tejashwi-yadav-chirag-paswan-lead-attack/story-W5rvHYN4qgO99dss0AUuxI.html",
+      "original_article_id": "ca6cfa96756501cf",
+      "published_at": "2020-11-05T16:23:36.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1324610733326303232",
+      "tweet_commentary": "Last election, says Nitish Kumar. Tejashwi Yadav, Chirag Paswan lead attack\nhindustantimes.com/bihar-election…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/bihar-election/last-election-says-nitish-kumar-tejashwi-yadav-chirag-paswan-lead-attack/story-W5rvHYN4qgO99dss0AUuxI.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "513ec57b5b8e66e5b9014975b0f66e39a03d0b20ece96fa196dfd5dbce37510e",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

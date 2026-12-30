@@ -1,0 +1,13 @@
+# Covid spurt galvanizes Bihar to prepare for annual flood scourge
+
+**Patna** — | soar arate baal era pniveniacd Oe Bihas goer trent into action for a different ssadeen Op gear unenry wanes the armas! challenge ia view of growing uncertaintics a Following instructions from chief minister (CM) Nitish Kumar to focus on and-<rosion werk on the Nepal front, where thee work tad hit a remfiock ket year after the authorities on the other side did net allow Indian workforce to vinit, water reser ces minister Sanjay Kumar Jha visited Birpur and adjoining areas in Nepal to take stock of the situation on the embankments “The and <renton work ts oxi, but now Ube engineers Pave boees a toconplete the Latent by May 15,0 — the 19 points along Ocpartment principal secre tary Sanjecy Ham anda team of ener rer The cagincers have bern asked todo weekly review of the work progress and — ae surge of water from Nepal side during peek momcoa season has often proved the bane of Bihar, 2s it happened in 2009 aged 2020 and also during the Kosi disaster, Though the WRD had fixed May 15 as the deadline for competion of antiTT ee delayed after Nepal stopped Indian workers fram going to the other side and tt could be
+
+Jha, who was on a two-day visit, said efforts were on to focws early on the Nepalese sie. as that ts where the iniial prow sure Guilds “Last your, there was lockdown om Doth sides. While on the Indiae shie, work contin wed even during lockdown, Nepal stopped It, Chough Bilar govemnment routinely carries Cut monitoring aad repair work on both sides. The uncertainty demands that we should be pre ect bcp at pee thse
+
+tora asked to camp on the $98 catty. This year. there has been no fesse.” he added
+
+in his first out of Patma visit post lockdown hast pear. chicf minister Nitish Kumar along with Jha had visierd Jainagaer in perp pr iy ped to take stock of the ue ptetoens Me tat pene tee conbenicnent on the ter at Jainagor and Naruar in Shargharpur, both places where breaches took place in 2089. and asked the authorities w 1pecd up work in coordination with the authorities of the arighboar ing country.
+
+Jha also reviewed the
+
+ero to pened vs | aero upin A which a ae artifictal iatelligence (Af) to forecast the water level of rivers 72 hours in advance to take timety action for preventing boss of life and prop: enty. “Last year, mathematical modciling and Al proved to be SON accurate in thets forecants about water level in rivers and helped the officials and engineers on ground to takx timety action,” be added.

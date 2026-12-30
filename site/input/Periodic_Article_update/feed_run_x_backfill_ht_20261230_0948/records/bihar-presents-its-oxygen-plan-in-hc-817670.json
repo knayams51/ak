@@ -1,0 +1,62 @@
+{
+  "id": "101619195817670",
+  "slug": "bihar-presents-its-oxygen-plan-in-hc-817670",
+  "title": "Bihar presents its oxygen plan in HC",
+  "summary": "The Bihar government said the state was also planning to augment oxygen availability, including by installing pressure swing absorption (PSA) oxygen plant and a proposal for this has also been sent to the Centre.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-23T16:36:57.000Z",
+  "modified_at": "2021-04-23T17:06:06.000Z",
+  "word_count": 505,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court",
+    "PMCH",
+    "NMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/bihar-presents-its-oxygen-plan-in-hc-101619195817670.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/bihar-presents-its-oxygen-plan-in-hc-101619195817670.html",
+      "original_article_id": "101619195817670",
+      "published_at": "2021-04-23T16:36:57.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1385767772085391361",
+      "tweet_commentary": "Bihar presents its oxygen plan in HC to ensure regular supply in hospitals\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/bihar-presents-its-oxygen-plan-in-hc-101619195817670.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a59df37bbae2c079f324ff97b9cdea3336253050d3941af2147d43c17318c6b6",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

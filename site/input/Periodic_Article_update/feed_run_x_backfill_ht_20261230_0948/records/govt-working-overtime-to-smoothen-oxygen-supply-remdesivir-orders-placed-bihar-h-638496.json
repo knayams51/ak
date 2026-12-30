@@ -1,0 +1,61 @@
+{
+  "id": "101618926638496",
+  "slug": "govt-working-overtime-to-smoothen-oxygen-supply-remdesivir-orders-placed-bihar-h-638496",
+  "title": "'Govt working overtime to smoothen oxygen supply, Remdesivir orders placed': Bihar health minister",
+  "summary": "The minister said that 1,200 vials of Remdesivir have been received while the government has already ordered 50,000 more.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-20T13:50:38.000Z",
+  "modified_at": "2021-04-20T14:30:38.000Z",
+  "word_count": 676,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "PMCH",
+    "NMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/govt-working-overtime-to-smoothen-oxygen-supply-remedesivir-orders-placed-bihar-health-minister-101618926638496.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/govt-working-overtime-to-smoothen-oxygen-supply-remedesivir-orders-placed-bihar-health-minister-101618926638496.html",
+      "original_article_id": "101618926638496",
+      "published_at": "2021-04-20T13:50:38.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1384505628777803784",
+      "tweet_commentary": "‘Govt working overtime to smoothen oxygen supply, Remedesivir orders placed’: Bihar health minister\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/govt-working-overtime-to-smoothen-oxygen-supply-remedesivir-orders-placed-bihar-health-minister-101618926638496.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8d5b5561ea2453d6528a488daec7fdd164f85b42d0eef66dca687361fe8999d6",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

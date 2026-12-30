@@ -1,0 +1,59 @@
+{
+  "id": "x_1369721650762027011",
+  "slug": "focus-now-on-separate-agri-connections-smart-meters-minister-027011",
+  "title": "Focus now on separate agri connections, smart meters: Minister",
+  "summary": "Bihar govt to focus on separate power connection for agriculture, smart meters",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-10T18:47:44.396Z",
+  "modified_at": "2021-03-10T18:47:44.396Z",
+  "word_count": 478,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "prohibition-seizure-jurisprudence",
+    "slug": "prohibition-seizure-jurisprudence",
+    "title": "Prohibition & Law Enforcement Rulings"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1369721650762027011",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1369721650762027011",
+      "original_article_id": "x_1369721650762027011",
+      "published_at": "2021-03-10T18:47:44.396Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1369721650762027011",
+      "tweet_commentary": "Bihar govt to focus on separate power connection for agriculture, smart meters epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/focus-now-on-separate-agri-connections-smart-meters-minister-027011.jpg",
+      "clipping_asset_path": "documents/clippings/focus-now-on-separate-agri-connections-smart-meters-minister-027011.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e7935357953be6fd205d491727e7a1d2352e3a6fdda4fe17e997ad0d71d13193",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

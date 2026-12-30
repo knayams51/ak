@@ -1,0 +1,60 @@
+{
+  "id": "101616530858499",
+  "slug": "bihars-new-police-bill-explained-and-why-it-has-evoked-protests-858499",
+  "title": "Bihar's new police bill explained and why it has evoked protests",
+  "summary": "Once enacted, the Bihar Military Police will be called Bihar Special Armed Police and it will give such powers to the Bihar Special Armed Police that the Opposition feels would usher in 'police raj'. There have been widespread protests against it both within the House and outside.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-23T20:20:58.000Z",
+  "modified_at": "2021-03-23T20:20:58.000Z",
+  "word_count": 1354,
+  "reading_time_minutes": 7,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihars-new-police-bill-explained-and-why-it-has-evoked-protests-101616530858499.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihars-new-police-bill-explained-and-why-it-has-evoked-protests-101616530858499.html",
+      "original_article_id": "101616530858499",
+      "published_at": "2021-03-23T20:20:58.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1374539230588792832",
+      "tweet_commentary": "Bihar’s new police bill explained and why it has evoked protests\nhindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihars-new-police-bill-explained-and-why-it-has-evoked-protests-101616530858499.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bfcfd815009b0a1da99f4d13c00ce4665b4f8229ee483c2840aec9aeddaead35",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

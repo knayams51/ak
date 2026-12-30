@@ -1,0 +1,61 @@
+{
+  "id": "x_1362596329415843842",
+  "slug": "budget-session-begins-speaker-appeals-for-a-smooth-run-843842",
+  "title": "Budget session begins, Speaker appeals for a smooth run",
+  "summary": "Bihar Budget session from today, Speaker seeks all-party cooperation for smooth run",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-19T02:54:15.405Z",
+  "modified_at": "2021-02-19T02:54:15.405Z",
+  "word_count": 608,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Tejashwi Yadav",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1362596329415843842",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1362596329415843842",
+      "original_article_id": "x_1362596329415843842",
+      "published_at": "2021-02-19T02:54:15.405Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1362596329415843842",
+      "tweet_commentary": "Bihar Budget session from today, Speaker seeks all-party cooperation for smooth run epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/budget-session-begins-speaker-appeals-for-a-smooth-run-843842.jpg",
+      "clipping_asset_path": "documents/clippings/budget-session-begins-speaker-appeals-for-a-smooth-run-843842.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2318f55ad670cfddb8b2cede52c8cf242522c52a933832d0f844312abdfa38c0",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

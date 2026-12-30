@@ -1,0 +1,61 @@
+{
+  "id": "101621614350718",
+  "slug": "hc-seeks-status-report-on-esic-hospital-says-buxar-a-test-case-350718",
+  "title": "HC seeks status report on ESIC Hospital, says Buxar a test case",
+  "summary": "PATNA The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Friday sought to know if the issues confronting the ESIC Hospital in Bihta, as pointed out by the three-member expert committee constituted by its order, had been addressed and asked the authorities concerned, the Army Service Corp and the state government, to file separate affidavits in that regard",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-05-21T16:25:50.000Z",
+  "modified_at": "2021-05-21T16:25:50.000Z",
+  "word_count": 559,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court",
+    "PMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/hc-seeks-status-report-on-esic-hospital-says-buxar-a-test-case-101621614350718.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/hc-seeks-status-report-on-esic-hospital-says-buxar-a-test-case-101621614350718.html",
+      "original_article_id": "101621614350718",
+      "published_at": "2021-05-21T16:25:50.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1395905436960706567",
+      "tweet_commentary": "HC seeks status report on ESIC Hospital, says Buxar a test case\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/hc-seeks-status-report-on-esic-hospital-says-buxar-a-test-case-101621614350718.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ec2126f7742ec93c93a81f1440249c247e364d9cd54423c7d1de31bfc6d0bf60",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

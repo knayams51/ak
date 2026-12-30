@@ -1,0 +1,59 @@
+{
+  "id": "x_1372020534460911629",
+  "slug": "govt-opp-fling-figures-to-justify-their-stand-on-law-order-i-911629",
+  "title": "Govt, Opp fling figures to justify their stand on law & order in Bihar",
+  "summary": "Govt, Opp fling figures to justify their stand on law & order in Bihar Assembly on a day of storytelling",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-17T03:02:40.981Z",
+  "modified_at": "2021-03-17T03:02:40.981Z",
+  "word_count": 598,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1372020534460911629",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1372020534460911629",
+      "original_article_id": "x_1372020534460911629",
+      "published_at": "2021-03-17T03:02:40.981Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1372020534460911629",
+      "tweet_commentary": "Govt, Opp fling figures to justify their stand on law & order in Bihar Assembly on a day of storytelling epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/govt-opp-fling-figures-to-justify-their-stand-on-law-order-i-911629.jpg",
+      "clipping_asset_path": "documents/clippings/govt-opp-fling-figures-to-justify-their-stand-on-law-order-i-911629.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bb63ab2f4c5fca0f800d6211e7c0c15dedaa228cbf2f5fa294b0acaeb3ac40af",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

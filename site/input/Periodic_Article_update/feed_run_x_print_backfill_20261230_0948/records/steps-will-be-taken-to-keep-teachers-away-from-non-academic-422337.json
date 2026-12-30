@@ -1,0 +1,61 @@
+{
+  "id": "x_1361124469809422337",
+  "slug": "steps-will-be-taken-to-keep-teachers-away-from-non-academic-422337",
+  "title": "‘Steps will be taken to keep teachers away from non-academic work’",
+  "summary": "Bihar Edu minister says steps will be taken to keep teachers away from non-academic work and build an atmosphere for quality education",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-15T01:25:36.729Z",
+  "modified_at": "2021-02-15T01:25:36.729Z",
+  "word_count": 450,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1361124469809422337",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1361124469809422337",
+      "original_article_id": "x_1361124469809422337",
+      "published_at": "2021-02-15T01:25:36.729Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1361124469809422337",
+      "tweet_commentary": "Bihar Edu minister says steps will be taken to keep teachers away from non-academic work and build an atmosphere for quality education epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/steps-will-be-taken-to-keep-teachers-away-from-non-academic-422337.jpg",
+      "clipping_asset_path": "documents/clippings/steps-will-be-taken-to-keep-teachers-away-from-non-academic-422337.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4657909b98b1f196a573fe583f4088e091ed610b89e2ce95af4064b70d750e85",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101616095577052",
+  "slug": "bihar-assembly-clears-5-bills-fake-complaints-to-lokayukta-to-invite-penal-actio-577052",
+  "title": "Bihar assembly clears 5 bills, fake complaints to Lokayukta to invite penal action",
+  "summary": "Energy minister Bijendra Prasad Yadav, who was also in charge of the department, moved the Bihar Lokayukta (amendment) Bill, 2021, which proposes to restrict proclivity to file fabricated complaints against public servants. As per the bill, false complaints will lead to punitive action, including imprisonment up to three years and fine, against the compliant.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-18T19:26:16.000Z",
+  "modified_at": "2021-03-18T19:26:16.000Z",
+  "word_count": 413,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-assembly-clears-5-bills-fake-complaints-to-lokayukta-to-invite-penal-action-101616095577052.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-assembly-clears-5-bills-fake-complaints-to-lokayukta-to-invite-penal-action-101616095577052.html",
+      "original_article_id": "101616095577052",
+      "published_at": "2021-03-18T19:26:16.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1372736712477003777",
+      "tweet_commentary": "Bihar assembly clears 5 bills, fake complaints to Lokayukta to invite penal action\nhindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-assembly-clears-5-bills-fake-complaints-to-lokayukta-to-invite-penal-action-101616095577052.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fbf5057beaf460d05588299195935ace6591b268a62e985281a6f4c2a729f0b7",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

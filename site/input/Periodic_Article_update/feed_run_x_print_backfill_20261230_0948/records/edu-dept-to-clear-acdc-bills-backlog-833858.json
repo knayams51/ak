@@ -1,0 +1,59 @@
+{
+  "id": "x_1358621182979833858",
+  "slug": "edu-dept-to-clear-acdc-bills-backlog-833858",
+  "title": "Edu dept to clear AC/DC bills backlog",
+  "summary": "Edu deptt swings into action to clear AC/DC bills backlog, Patna HC says it will monitor weekly",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-08T03:38:26.640Z",
+  "modified_at": "2021-02-08T03:38:26.640Z",
+  "word_count": 456,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1358621182979833858",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1358621182979833858",
+      "original_article_id": "x_1358621182979833858",
+      "published_at": "2021-02-08T03:38:26.640Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1358621182979833858",
+      "tweet_commentary": "Edu deptt swings into action to clear AC/DC bills backlog, Patna HC says it will monitor weekly epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/edu-dept-to-clear-acdc-bills-backlog-833858.jpg",
+      "clipping_asset_path": "documents/clippings/edu-dept-to-clear-acdc-bills-backlog-833858.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "84af4101697e8e5ba2cc57612877139836d792080a93576155d88f1690670634",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

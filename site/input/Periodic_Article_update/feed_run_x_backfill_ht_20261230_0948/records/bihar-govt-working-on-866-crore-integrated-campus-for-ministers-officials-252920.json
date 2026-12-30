@@ -1,0 +1,60 @@
+{
+  "id": "101615882252920",
+  "slug": "bihar-govt-working-on-866-crore-integrated-campus-for-ministers-officials-252920",
+  "title": "Bihar govt working on ₹866 crore integrated campus for ministers, officials",
+  "summary": "Besides, the work on ₹186.42-crore new Collectorate building, ₹158-crore project for expansion and development of Patna museum and campus of animal science university has also started.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-16T08:10:52.000Z",
+  "modified_at": "2021-03-16T08:10:52.000Z",
+  "word_count": 324,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-govt-working-on-rs-866-crore-integrated-campus-for-ministers-officials-101615882252920.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-govt-working-on-rs-866-crore-integrated-campus-for-ministers-officials-101615882252920.html",
+      "original_article_id": "101615882252920",
+      "published_at": "2021-03-16T08:10:52.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1371737877629923331",
+      "tweet_commentary": "Bihar govt working on  ₹866 crore integrated campus for ministers, officials\nhindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-govt-working-on-rs-866-crore-integrated-campus-for-ministers-officials-101615882252920.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "aeae791ac1de4f47a559937e64d7a8c5b6e9731d778b9e78b898bdfecfa4f54d",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

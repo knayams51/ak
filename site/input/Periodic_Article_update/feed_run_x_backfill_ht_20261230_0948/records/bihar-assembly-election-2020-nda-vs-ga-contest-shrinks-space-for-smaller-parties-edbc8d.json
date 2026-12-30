@@ -1,0 +1,60 @@
+{
+  "id": "15e9e92c59edbc8d",
+  "slug": "bihar-assembly-election-2020-nda-vs-ga-contest-shrinks-space-for-smaller-parties-edbc8d",
+  "title": "Bihar Assembly Election 2020: NDA vs GA contest shrinks space for smaller parties, new alliances",
+  "summary": "Since 2000, over 80% of candidates in the Bihar assembly polls have lost their security deposits, according to the Election Commission. But this has not prevented smaller parties and independent candidates from contesting polls",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-10-02T06:33:36.000Z",
+  "modified_at": "2020-10-02T06:33:36.000Z",
+  "word_count": 395,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/bihar-election/bihar-assembly-election-2020-nda-vs-ga-contest-shrinks-space-for-smaller-parties-new-alliances/story-nuVs9BC9IbXhPro9pPhG5H.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/bihar-election/bihar-assembly-election-2020-nda-vs-ga-contest-shrinks-space-for-smaller-parties-new-alliances/story-nuVs9BC9IbXhPro9pPhG5H.html",
+      "original_article_id": "15e9e92c59edbc8d",
+      "published_at": "2020-10-02T06:33:36.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1312035429609213952",
+      "tweet_commentary": "Bihar Assembly Election 2020: NDA vs GA contest shrinks space for smaller parties, new alliances\nhindustantimes.com/bihar-election…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/bihar-election/bihar-assembly-election-2020-nda-vs-ga-contest-shrinks-space-for-smaller-parties-new-alliances/story-nuVs9BC9IbXhPro9pPhG5H.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "385fcc1d4ead62c862e2d9732832193975289dc47a093eaf71665fe75978a098",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

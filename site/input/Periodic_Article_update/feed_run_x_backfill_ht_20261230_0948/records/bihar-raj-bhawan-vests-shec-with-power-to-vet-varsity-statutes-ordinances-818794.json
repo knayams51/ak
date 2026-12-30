@@ -1,0 +1,62 @@
+{
+  "id": "101612518818794",
+  "slug": "bihar-raj-bhawan-vests-shec-with-power-to-vet-varsity-statutes-ordinances-818794",
+  "title": "Bihar Raj Bhawan vests SHEC with power to vet varsity statutes, ordinances",
+  "summary": "According to a senior official, around 73 ordinances, regulations and draft statutes, many related to distance education courses being run by different universities, are pending and would be referred to the SHEC for examination",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-02-05T09:58:57.000Z",
+  "modified_at": "2021-02-05T09:58:57.000Z",
+  "word_count": 285,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-raj-bhawan-vests-shec-with-power-to-vet-varsity-statutes-ordinances-101612518818794.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-raj-bhawan-vests-shec-with-power-to-vet-varsity-statutes-ordinances-101612518818794.html",
+      "original_article_id": "101612518818794",
+      "published_at": "2021-02-05T09:58:57.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1357666162402803712",
+      "tweet_commentary": "Bihar Raj Bhawan vests SHEC with power to vet varsity statutes, ordinances\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-raj-bhawan-vests-shec-with-power-to-vet-varsity-statutes-ordinances-101612518818794.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6ec938a120a80dd398bdfd9345055c27fbd26fba5ca2246584e55d2497df778a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

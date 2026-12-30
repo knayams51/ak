@@ -1,0 +1,61 @@
+{
+  "id": "x_1311197578323660801",
+  "slug": "chirag-fails-to-meet-shah-but-bjp-formula-may-calm-nerves-660801",
+  "title": "Chirag fails to meet Shah, but BJP formula may calm nerves",
+  "summary": "After BJP formula for LJP, it is now on nature of some seats, but insiders say things may be settled soon",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-09-30T06:53:58.202Z",
+  "modified_at": "2020-09-30T06:53:58.202Z",
+  "word_count": 337,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1311197578323660801",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1311197578323660801",
+      "original_article_id": "x_1311197578323660801",
+      "published_at": "2020-09-30T06:53:58.202Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1311197578323660801",
+      "tweet_commentary": "After BJP formula for LJP, it is now on nature of some seats, but insiders say things may be settled soon",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/chirag-fails-to-meet-shah-but-bjp-formula-may-calm-nerves-660801.jpg",
+      "clipping_asset_path": "documents/clippings/chirag-fails-to-meet-shah-but-bjp-formula-may-calm-nerves-660801.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "30821b78c94ec0ba2019f12618b8a38696aaeef404343d8c6fe50ff6d050e76a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101618419532051",
+  "slug": "modi-naidu-shah-urge-governors-to-create-mass-movement-against-pandemic-532051",
+  "title": "Modi, Naidu, Shah urge Governors to create mass movement against pandemic",
+  "summary": "In a first meeting of its kind, Vice President M Venkaiah Naidu, Prime Minister Narendra Modi, Home Minister Amit Shah and health minister Harshvardhan interacted with Governors, including Bihar governor Phagu Chouhan, on the Covid-19 pandemic situation on Wednesday and the need to involve all in the crucial fight against the surging virus",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-14T16:58:51.000Z",
+  "modified_at": "2021-04-14T16:58:51.000Z",
+  "word_count": 395,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/modi-naidu-shah-urge-governors-to-create-mass-movement-against-pandemic-101618419532051.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/modi-naidu-shah-urge-governors-to-create-mass-movement-against-pandemic-101618419532051.html",
+      "original_article_id": "101618419532051",
+      "published_at": "2021-04-14T16:58:51.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1382534950512062465",
+      "tweet_commentary": "Modi, Naidu, Shah urge Governors to create mass movement against pandemic\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/modi-naidu-shah-urge-governors-to-create-mass-movement-against-pandemic-101618419532051.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f700bce7b4aa757b7af8c522a086b741abaff0ec95defa937cb19a8df4f92c4b",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

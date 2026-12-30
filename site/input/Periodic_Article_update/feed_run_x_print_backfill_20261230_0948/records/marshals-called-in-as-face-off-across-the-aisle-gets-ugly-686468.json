@@ -1,0 +1,61 @@
+{
+  "id": "x_1370880499082686468",
+  "slug": "marshals-called-in-as-face-off-across-the-aisle-gets-ugly-686468",
+  "title": "Marshals called in as face-off across the aisle gets ugly",
+  "summary": "Marshals called in to prevent unprecedented commotion in Bihar Assembly, Speaker terms it shameful",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-13T23:32:35.366Z",
+  "modified_at": "2021-03-13T23:32:35.366Z",
+  "word_count": 402,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1370880499082686468",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1370880499082686468",
+      "original_article_id": "x_1370880499082686468",
+      "published_at": "2021-03-13T23:32:35.366Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1370880499082686468",
+      "tweet_commentary": "Marshals called in to prevent unprecedented commotion in Bihar Assembly, Speaker terms it shameful epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/marshals-called-in-as-face-off-across-the-aisle-gets-ugly-686468.jpg",
+      "clipping_asset_path": "documents/clippings/marshals-called-in-as-face-off-across-the-aisle-gets-ugly-686468.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e70b2d574a17102dae82373293343a789b5923a22ba7808012aafd184af493dc",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

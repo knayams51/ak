@@ -1,0 +1,60 @@
+{
+  "id": "101627403419361",
+  "slug": "patna-hc-seeks-details-of-vaccination-health-infra-419361",
+  "title": "Patna HC seeks details of vaccination, health infra",
+  "summary": "The Patna High Court has directed Principal Secretary (Health), Government of Bihar, to file a supplementary affidavit focusing broadly on two aspects i",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-07-27T16:30:19.000Z",
+  "modified_at": "2021-07-27T16:30:19.000Z",
+  "word_count": 440,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "administrative-accountability-orders",
+    "slug": "administrative-accountability-orders",
+    "title": "Administrative Accountability Orders"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-seeks-details-of-vaccination-health-infra-101627403419361.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-seeks-details-of-vaccination-health-infra-101627403419361.html",
+      "original_article_id": "101627403419361",
+      "published_at": "2021-07-27T16:30:19.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1420205908747972610",
+      "tweet_commentary": "Patna HC seeks details of vaccination, health infra\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-seeks-details-of-vaccination-health-infra-101627403419361.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "6a83b5719401f0230a80825d4e98196ab8e34165d8aa2571499acc3c84e1ac8d",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

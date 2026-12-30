@@ -1,0 +1,60 @@
+{
+  "id": "x_1345210427920191488",
+  "slug": "bihar-nda-enters-new-year-saddled-with-challenges-within-191488",
+  "title": "Bihar: NDA enters new year saddled with challenges within",
+  "summary": "NDA has to sort out several issues in Bihar to change the growing perception of lack of cohesion",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-01-02T03:28:53.474Z",
+  "modified_at": "2021-01-02T03:28:53.474Z",
+  "word_count": 621,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1345210427920191488",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1345210427920191488",
+      "original_article_id": "x_1345210427920191488",
+      "published_at": "2021-01-02T03:28:53.474Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1345210427920191488",
+      "tweet_commentary": "NDA has to sort out several issues in Bihar to change the growing perception of lack of cohesion",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-nda-enters-new-year-saddled-with-challenges-within-191488.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-nda-enters-new-year-saddled-with-challenges-within-191488.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4cf10c4b3b734bc9057246ba03048135b428873d10d22378b46b3f9bdc540d68",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

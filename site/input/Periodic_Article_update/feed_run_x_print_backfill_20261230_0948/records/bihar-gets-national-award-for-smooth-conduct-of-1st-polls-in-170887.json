@@ -1,0 +1,61 @@
+{
+  "id": "x_1352457596226170887",
+  "slug": "bihar-gets-national-award-for-smooth-conduct-of-1st-polls-in-170887",
+  "title": "Bihar gets national award for smooth conduct of 1st polls in Covid",
+  "summary": "Bihar gets honour for successfully holding 1st election in the midst of Covid pandemic",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-01-22T03:26:33.044Z",
+  "modified_at": "2021-01-22T03:26:33.044Z",
+  "word_count": 337,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1352457596226170887",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1352457596226170887",
+      "original_article_id": "x_1352457596226170887",
+      "published_at": "2021-01-22T03:26:33.044Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1352457596226170887",
+      "tweet_commentary": "Bihar gets honour for successfully holding 1st election in the midst of Covid pandemic epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-gets-national-award-for-smooth-conduct-of-1st-polls-in-170887.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-gets-national-award-for-smooth-conduct-of-1st-polls-in-170887.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8e3319409c6a275e72aa1427552fbc80dd3281d22030ae2aa66c95da8b08c06e",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

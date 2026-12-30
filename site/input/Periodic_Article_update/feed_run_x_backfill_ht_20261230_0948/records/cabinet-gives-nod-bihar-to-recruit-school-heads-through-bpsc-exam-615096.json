@@ -1,0 +1,62 @@
+{
+  "id": "101629260615096",
+  "slug": "cabinet-gives-nod-bihar-to-recruit-school-heads-through-bpsc-exam-615096",
+  "title": "Cabinet gives nod, Bihar to recruit school heads through BPSC exam",
+  "summary": "PATNA The Bihar cabinet on Tuesday cleared a proposal to create separate cadres of head teachers in primary schools and head masters in the higher secondary schools of the state, two days after chief minister Nitish Kumar made an announcement to this effect in his Independence Day address in Patna",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-08-18T04:23:34.000Z",
+  "modified_at": "2021-08-18T04:23:34.000Z",
+  "word_count": 618,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/cabinet-gives-nod-bihar-to-recruit-school-heads-through-bpsc-exam-101629260615096.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/cabinet-gives-nod-bihar-to-recruit-school-heads-through-bpsc-exam-101629260615096.html",
+      "original_article_id": "101629260615096",
+      "published_at": "2021-08-18T04:23:34.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1427850111309160448",
+      "tweet_commentary": "Cabinet gives nod, Bihar to recruit school heads through BPSC exam\nhindustantimes.com/cities/others/…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/cabinet-gives-nod-bihar-to-recruit-school-heads-through-bpsc-exam-101629260615096.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f3b0da2a4f68c235d2a147b62fab4b75bf5251733c54dff6081f5fc3e091e467",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "101618851034482",
+  "slug": "states-should-take-care-of-migrants-not-press-them-to-return-bihar-speaker-034482",
+  "title": "States should take care of migrants, not press them to return: Bihar Speaker",
+  "summary": "PATNA Bihar's Legislative Assembly Speaker Vijay Kumar Sinha on Monday said people from the state working elsewhere in the country as well as students should not be subjected to undue pressure to return to the state in the midst of the pandemic, which has acquired alarming proportions in the last one month across the country",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-19T16:50:34.000Z",
+  "modified_at": "2021-04-19T16:50:34.000Z",
+  "word_count": 265,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/states-should-take-care-of-migrants-not-press-them-to-return-bihar-speaker-101618851034482.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/states-should-take-care-of-migrants-not-press-them-to-return-bihar-speaker-101618851034482.html",
+      "original_article_id": "101618851034482",
+      "published_at": "2021-04-19T16:50:34.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1384334886589255689",
+      "tweet_commentary": "States should take care of migrants, not press them to return: Bihar Speaker\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/states-should-take-care-of-migrants-not-press-them-to-return-bihar-speaker-101618851034482.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9615a84ad6b4b8dd58005158c4974b22c871f618322fe0dfaee7bda8e703a701",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "101627834641713",
+  "slug": "jha-meets-ib-minister-bats-for-local-fms-641713",
+  "title": "Jha meets I&B minister, bats for local FMs",
+  "summary": "Bihar information and public relations minister Sanjay Kumar Jha on Sunday met union information and broadcasting minister Anurag Thakur and drew his attention towards the unregulated and unbridled round-the-clock programming from strong FM and other frequencies in Nepal, which is accessible in the adjoining districts of Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-08-01T16:17:21.000Z",
+  "modified_at": "2021-08-01T16:17:21.000Z",
+  "word_count": 408,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/jha-meets-i-b-minister-bats-for-local-fms-101627834641713.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/jha-meets-i-b-minister-bats-for-local-fms-101627834641713.html",
+      "original_article_id": "101627834641713",
+      "published_at": "2021-08-01T16:17:21.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1421886666562748419",
+      "tweet_commentary": "Jha meets I&B minister, bats for local FMs\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/jha-meets-i-b-minister-bats-for-local-fms-101627834641713.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "910244fc46931f27adcc7a60d30c0d0be58d18763b68346077dff4a1fae303c4",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101617280433433",
+  "slug": "bihar-mulls-appeal-against-hc-order-quashing-appointments-in-training-colleges-433433",
+  "title": "Bihar mulls appeal against HC order quashing appointments in training colleges",
+  "summary": "Bihar government is planning to go into appeal against the March 22 Patna High Court order quashing the appointment of 451 assistant professors in Bihar's government teachers' training colleges.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-01T12:47:20.000Z",
+  "modified_at": "2021-04-01T12:49:37.000Z",
+  "word_count": 540,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court",
+    "BPSC"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/employment-news/bihar-mulls-appeal-against-hc-order-quashing-appointments-in-training-colleges-101617280433433.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/employment-news/bihar-mulls-appeal-against-hc-order-quashing-appointments-in-training-colleges-101617280433433.html",
+      "original_article_id": "101617280433433",
+      "published_at": "2021-04-01T12:47:20.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1377650786545508354",
+      "tweet_commentary": "Bihar mulls appeal against HC order quashing appointments in training colleges | Hindustan Times hindustantimes.com/education/empl…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/employment-news/bihar-mulls-appeal-against-hc-order-quashing-appointments-in-training-colleges-101617280433433.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5c0cdd70117980a3d8d42187b04916bc68c69c3f716c7fd497e549b9359b7b7b",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

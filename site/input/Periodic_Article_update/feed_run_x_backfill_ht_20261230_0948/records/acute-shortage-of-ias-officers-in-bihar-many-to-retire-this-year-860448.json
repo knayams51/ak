@@ -1,0 +1,61 @@
+{
+  "id": "101614614860448",
+  "slug": "acute-shortage-of-ias-officers-in-bihar-many-to-retire-this-year-860448",
+  "title": "Acute shortage of IAS officers in Bihar, many to retire this year",
+  "summary": "Presently, the state has just 202 IAS officers against the sanctioned strength of 359.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-01T16:10:24.000Z",
+  "modified_at": "2021-03-01T16:14:24.000Z",
+  "word_count": 498,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "state-administration-vigilance",
+    "slug": "state-administration-vigilance",
+    "title": "State Administration & Vigilance"
+  },
+  "subtopic": {
+    "id": "bureaucratic-appointments-policy",
+    "slug": "bureaucratic-appointments-policy",
+    "title": "Bureaucratic Transfers & Policy"
+  },
+  "tags": [
+    "Patna High Court",
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/acute-shortage-of-ias-officers-in-bihar-many-to-retire-this-year-101614614860448.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/acute-shortage-of-ias-officers-in-bihar-many-to-retire-this-year-101614614860448.html",
+      "original_article_id": "101614614860448",
+      "published_at": "2021-03-01T16:10:24.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1366592148242505729",
+      "tweet_commentary": "Acute shortage of IAS officers in Bihar, many to retire this year\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/acute-shortage-of-ias-officers-in-bihar-many-to-retire-this-year-101614614860448.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c99a75d582660277b2dcf23976abefb37711434e5ae413cd2e7078395645dd89",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

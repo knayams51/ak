@@ -1,0 +1,61 @@
+{
+  "id": "101621526864194",
+  "slug": "pmc-faces-hcs-ire-over-biowaste-disposal-in-patna-864194",
+  "title": "PMC faces HC's ire over biowaste disposal in Patna",
+  "summary": "PATNA The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Thursday took up the matter of bio-waste disposal in Patna town and said it was an issue not confined to private and government hospitals only, but also labs and homes, where people were living in isolation",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-05-20T16:07:43.000Z",
+  "modified_at": "2021-05-20T16:07:44.000Z",
+  "word_count": 516,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court",
+    "PMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/pmc-faces-hc-s-ire-over-biowaste-disposal-in-patna-101621526864194.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/pmc-faces-hc-s-ire-over-biowaste-disposal-in-patna-101621526864194.html",
+      "original_article_id": "101621526864194",
+      "published_at": "2021-05-20T16:07:43.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1395554365511913472",
+      "tweet_commentary": "PMC faces HC’s ire over biowaste disposal in Patna\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/pmc-faces-hc-s-ire-over-biowaste-disposal-in-patna-101621526864194.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9d2a6889052cd4c80dbe0abf1e6134072b47030d3a2e57f51eb97e996a72e191",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

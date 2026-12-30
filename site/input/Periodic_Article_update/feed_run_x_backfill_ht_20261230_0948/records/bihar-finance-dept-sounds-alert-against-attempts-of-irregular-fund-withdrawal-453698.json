@@ -1,0 +1,62 @@
+{
+  "id": "101615055453698",
+  "slug": "bihar-finance-dept-sounds-alert-against-attempts-of-irregular-fund-withdrawal-453698",
+  "title": "Bihar finance dept sounds alert against attempts of irregular fund withdrawal",
+  "summary": "The finance department has written to the top brass of various departments, offices and administration to ensure strict compliance to the finance and treasury rules for maintaining fiscal discipline.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-06T18:48:57.000Z",
+  "modified_at": "2021-03-06T18:48:57.000Z",
+  "word_count": 613,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "administrative-accountability-orders",
+    "slug": "administrative-accountability-orders",
+    "title": "Administrative Accountability Orders"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-finance-dept-sounds-alert-against-attempts-of-irregular-fund-withdrawal-101615055453698.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-finance-dept-sounds-alert-against-attempts-of-irregular-fund-withdrawal-101615055453698.html",
+      "original_article_id": "101615055453698",
+      "published_at": "2021-03-06T18:48:57.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1368406970802208772",
+      "tweet_commentary": "Bihar finance dept sounds alert against attempts of irregular fund withdrawal\nhindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-finance-dept-sounds-alert-against-attempts-of-irregular-fund-withdrawal-101615055453698.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "786c8c63f781ce4b82fbb1549312e228e2a9ede93c2dc6e391a17a68cb805819",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

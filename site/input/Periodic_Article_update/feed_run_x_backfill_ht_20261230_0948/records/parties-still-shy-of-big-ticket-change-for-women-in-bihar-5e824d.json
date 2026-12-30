@@ -1,0 +1,63 @@
+{
+  "id": "668e2dad2f5e824d",
+  "slug": "parties-still-shy-of-big-ticket-change-for-women-in-bihar-5e824d",
+  "title": "Parties still shy of big 'ticket' change for women in Bihar",
+  "summary": "As Bihar's chief minister for 15 years, Nitish Kumar has indeed taken a slew of initiatives for women, but their political empowerment, particularly in the context",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-10-01T12:07:28.000Z",
+  "modified_at": "2020-10-01T12:07:28.000Z",
+  "word_count": 688,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University",
+    "RJD",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/patna/parties-still-shy-of-big-ticket-change-for-women-in-bihar/story-Xuqg9JsnHjaElmZw1po1qK.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/patna/parties-still-shy-of-big-ticket-change-for-women-in-bihar/story-Xuqg9JsnHjaElmZw1po1qK.html",
+      "original_article_id": "668e2dad2f5e824d",
+      "published_at": "2020-10-01T12:07:28.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1311645567198535680",
+      "tweet_commentary": "Parties still shy of big ‘ticket’ change for women in Bihar\nhindustantimes.com/patna/parties-…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/parties-still-shy-of-big-ticket-change-for-women-in-bihar/story-Xuqg9JsnHjaElmZw1po1qK.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "26c89aa9f8b378c5f332c3b07c6fb55db4b13076222e41da14d8a20b1f47437a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

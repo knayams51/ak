@@ -1,0 +1,60 @@
+{
+  "id": "101619420890405",
+  "slug": "testing-hub-rmri-battles-machine-snag-infected-staff-890405",
+  "title": "Testing hub RMRI battles machine snag, infected staff",
+  "summary": "PATNA The sudden upsurge in the Covid-19 cases has taken its toll not only on people, but also on the state's biggest RT-PCR testing facility at the Rajendra Memorial Research Institute (RMRI), a unit of the Indian Council of Medical Research (ICMR)",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-26T07:08:10.000Z",
+  "modified_at": "2021-04-26T07:08:10.000Z",
+  "word_count": 436,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "public-health-hospitals",
+    "slug": "public-health-hospitals",
+    "title": "Public Health & Hospital Infrastructure"
+  },
+  "tags": [
+    "PMCH"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/testing-hub-rmri-battles-machine-snag-infected-staff-101619420890405.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/testing-hub-rmri-battles-machine-snag-infected-staff-101619420890405.html",
+      "original_article_id": "101619420890405",
+      "published_at": "2021-04-26T07:08:10.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1386648929408745472",
+      "tweet_commentary": "Testing hub RMRI battles machine snag, infected staff\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/testing-hub-rmri-battles-machine-snag-infected-staff-101619420890405.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ab41767a16286c253a3baffb944ade7f3a6bbcfef6b67e5edbc09d317559df1a",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

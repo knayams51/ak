@@ -1,0 +1,62 @@
+{
+  "id": "101629303279207",
+  "slug": "bihar-links-funding-to-audited-accounts-for-aided-colleges-279207",
+  "title": "Bihar links funding to audited accounts for aided colleges",
+  "summary": "State's education minister Vijay Kumar Choudhary said Wednesday that the institutions needing performance grants would have to present audited accounts, indicating they have used previous grants to disburse salary to their teachers and staff through real time gross settlement (RTGS) or direct benefit transfer and spent 70% of their internal resources on it.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-08-18T16:14:38.000Z",
+  "modified_at": "2021-08-18T16:14:38.000Z",
+  "word_count": 560,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-links-funding-to-audited-accounts-for-aided-colleges-101629303279207.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-links-funding-to-audited-accounts-for-aided-colleges-101629303279207.html",
+      "original_article_id": "101629303279207",
+      "published_at": "2021-08-18T16:14:38.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1428047652843786244",
+      "tweet_commentary": "Bihar links funding to audited accounts for aided colleges\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-links-funding-to-audited-accounts-for-aided-colleges-101629303279207.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "397690de7d93960ad4cef7409fa3fe982fd06d2a183c01a1f3e0ae0631683808",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101628352425539",
+  "slug": "covid-impact-poor-attendance-of-students-teachers-in-schools-a-concern-for-bihar-425539",
+  "title": "Covid impact: Poor attendance of students, teachers in schools a concern for Bihar govt",
+  "summary": "The aftereffects of the extended closure of schools due to the Covid-19 pandemic for nearly a year and a half have started getting reflected following the government's order to reopen institutions",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-08-07T16:07:05.000Z",
+  "modified_at": "2021-08-07T16:07:05.000Z",
+  "word_count": 682,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Patna High Court",
+    "Mid-Day Meal"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/covid-impact-poor-attendance-of-students-teachers-in-schools-a-concern-for-bihar-govt-101628352425539.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/covid-impact-poor-attendance-of-students-teachers-in-schools-a-concern-for-bihar-govt-101628352425539.html",
+      "original_article_id": "101628352425539",
+      "published_at": "2021-08-07T16:07:05.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1424185617894633472",
+      "tweet_commentary": "Covid impact: Poor attendance of students, teachers in schools a concern for Bihar govt\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/covid-impact-poor-attendance-of-students-teachers-in-schools-a-concern-for-bihar-govt-101628352425539.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "50ab696b66063d23fb6ab494f6d330a30de1eb8a11b71ffae5b110fae4d95d52",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

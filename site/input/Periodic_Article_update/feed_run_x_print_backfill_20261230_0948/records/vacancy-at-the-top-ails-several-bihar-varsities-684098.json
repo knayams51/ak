@@ -1,0 +1,61 @@
+{
+  "id": "x_1349595206983684098",
+  "slug": "vacancy-at-the-top-ails-several-bihar-varsities-684098",
+  "title": "Vacancy at the top ails several Bihar varsities",
+  "summary": "Several Bihar varsities continue to run with ad hoc arrangement at the top",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-01-14T05:52:26.268Z",
+  "modified_at": "2021-01-14T05:52:26.268Z",
+  "word_count": 538,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1349595206983684098",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1349595206983684098",
+      "original_article_id": "x_1349595206983684098",
+      "published_at": "2021-01-14T05:52:26.268Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1349595206983684098",
+      "tweet_commentary": "Several Bihar varsities continue to run with ad hoc arrangement at the top epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/vacancy-at-the-top-ails-several-bihar-varsities-684098.jpg",
+      "clipping_asset_path": "documents/clippings/vacancy-at-the-top-ails-several-bihar-varsities-684098.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "36dcef027115f70d8fa3d401382bb47290104368c80597298db4d8bbb7829bb6",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

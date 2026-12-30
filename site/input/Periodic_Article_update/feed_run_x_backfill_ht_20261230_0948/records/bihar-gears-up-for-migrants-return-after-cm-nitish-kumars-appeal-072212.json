@@ -1,0 +1,61 @@
+{
+  "id": "101618844072212",
+  "slug": "bihar-gears-up-for-migrants-return-after-cm-nitish-kumars-appeal-072212",
+  "title": "Bihar gears up for migrants return after CM Nitish Kumar's appeal",
+  "summary": "With the number of Covid-19 active cases continuing to maintain an alarmingly high trend in the last one month with record number of infections getting reported almost every day, CM's appeal to migrants to return \"early\" is being viewed as a hint of tougher measures in the days to come if the situation fails to improve.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-19T14:54:31.000Z",
+  "modified_at": "2021-04-19T14:54:31.000Z",
+  "word_count": 664,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gears-up-for-migrants-return-after-cm-nitish-kumar-s-appeal-101618844072212.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gears-up-for-migrants-return-after-cm-nitish-kumar-s-appeal-101618844072212.html",
+      "original_article_id": "101618844072212",
+      "published_at": "2021-04-19T14:54:31.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1384331891436789762",
+      "tweet_commentary": "Bihar gears up for migrants return after CM Nitish Kumar’s appeal\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-gears-up-for-migrants-return-after-cm-nitish-kumar-s-appeal-101618844072212.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "d59e56fefb877db3273903d1d7842941de86736ec143e21af4a959184fd465e3",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

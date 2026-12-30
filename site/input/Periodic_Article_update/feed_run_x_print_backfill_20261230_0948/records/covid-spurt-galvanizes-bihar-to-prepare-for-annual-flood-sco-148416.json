@@ -1,0 +1,59 @@
+{
+  "id": "x_1378938408681148416",
+  "slug": "covid-spurt-galvanizes-bihar-to-prepare-for-annual-flood-sco-148416",
+  "title": "Covid spurt galvanizes Bihar to prepare for annual flood scourge",
+  "summary": "Covid spurt galvanizes Bihar to prepare for annual flood scourge, focus on Nepal areas",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-05T05:11:50.723Z",
+  "modified_at": "2021-04-05T05:11:50.723Z",
+  "word_count": 442,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1378938408681148416",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1378938408681148416",
+      "original_article_id": "x_1378938408681148416",
+      "published_at": "2021-04-05T05:11:50.723Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1378938408681148416",
+      "tweet_commentary": "Covid spurt galvanizes Bihar to prepare for annual flood scourge, focus on Nepal areas epaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/covid-spurt-galvanizes-bihar-to-prepare-for-annual-flood-sco-148416.jpg",
+      "clipping_asset_path": "documents/clippings/covid-spurt-galvanizes-bihar-to-prepare-for-annual-flood-sco-148416.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "c09b687904835583f9143db533cb6d9bf39e90e8f58b10510e0072e01c91c25d",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

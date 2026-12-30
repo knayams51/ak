@@ -1,0 +1,60 @@
+{
+  "id": "101616172326587",
+  "slug": "politics-plagues-academics-says-nacc-report-on-c-grade-bn-college-326587",
+  "title": "Politics plagues academics, says NACC report on 'C-grade' BN College",
+  "summary": "PATNA After the 156-year-old Patna College, the oldest institution under Patna University and once known as \"Oxford of the East\", was ranked 'C' in 2019 by the National Assessment and Accreditation Council (NAAC), another premier institution of Bihar, 132-year-old BN College has also slid significantly from 'B++' to be ranked 'C' two years later",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-03-19T16:45:26.000Z",
+  "modified_at": "2021-03-19T16:45:26.000Z",
+  "word_count": 793,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "patna-university-development",
+    "slug": "patna-university-development",
+    "title": "Patna University & Heritage Campuses"
+  },
+  "tags": [
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/others/politics-plagues-academics-says-nacc-report-on-c-grade-bncollege-101616172326587.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/others/politics-plagues-academics-says-nacc-report-on-c-grade-bncollege-101616172326587.html",
+      "original_article_id": "101616172326587",
+      "published_at": "2021-03-19T16:45:26.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1373084024713871361",
+      "tweet_commentary": "Politics plagues academics, says NACC report on ‘C-grade’ BN College\nhindustantimes.com/cities/others/…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/politics-plagues-academics-says-nacc-report-on-c-grade-bncollege-101616172326587.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "43dc9072689c3cb0d838854a9880f556721b5ef49e242c69d2ceca393a6caa2e",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

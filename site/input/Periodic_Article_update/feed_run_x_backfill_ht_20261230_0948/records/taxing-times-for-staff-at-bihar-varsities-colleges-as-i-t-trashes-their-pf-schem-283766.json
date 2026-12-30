@@ -1,0 +1,60 @@
+{
+  "id": "101617383283766",
+  "slug": "taxing-times-for-staff-at-bihar-varsities-colleges-as-i-t-trashes-their-pf-schem-283766",
+  "title": "Taxing times for staff at Bihar varsities, colleges as I-T trashes their PF scheme",
+  "summary": "Several university teachers in Bihar are in a fix after receiving notice from the income tax department regarding identification of \"high value information, which does not appear to be in line with their income tax returns filed for assessment year 2020-21 (relating to financial year 2019-20)\"",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-04-02T17:08:03.000Z",
+  "modified_at": "2021-04-02T17:10:04.000Z",
+  "word_count": 731,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Patna High Court"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/taxing-times-for-staff-at-bihar-varsities-colleges-as-i-t-trashes-their-pfscheme-101617383283766.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/taxing-times-for-staff-at-bihar-varsities-colleges-as-i-t-trashes-their-pfscheme-101617383283766.html",
+      "original_article_id": "101617383283766",
+      "published_at": "2021-04-02T17:08:03.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1378194870708264963",
+      "tweet_commentary": "Taxing times for staff at Bihar varsities, colleges as I-T trashes their PF scheme\nhindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/taxing-times-for-staff-at-bihar-varsities-colleges-as-i-t-trashes-their-pfscheme-101617383283766.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9f7c1700cf463712809d6b2d2555011373f25648718fe7e686bedf158d85cdbc",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

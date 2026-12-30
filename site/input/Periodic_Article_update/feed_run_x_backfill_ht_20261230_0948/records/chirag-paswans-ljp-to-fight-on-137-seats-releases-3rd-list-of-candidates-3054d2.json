@@ -1,0 +1,63 @@
+{
+  "id": "592804ef413054d2",
+  "slug": "chirag-paswans-ljp-to-fight-on-137-seats-releases-3rd-list-of-candidates-3054d2",
+  "title": "Chirag Paswan's LJP to fight on 137 seats, releases 3rd list of candidates",
+  "summary": "The LJP had earlier released two lists of 53 and 42 candidates on October 16 and 8, respectively. The third list has 42 candidates.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2020-10-20T14:47:20.000Z",
+  "modified_at": "2020-10-20T17:43:14.000Z",
+  "word_count": 423,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/bihar-election/chirag-paswan-s-ljp-to-fight-on-137-seats-releases-3rd-list-of-candidates/story-VUwcfYezEBQgKygBYNUmKK.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/bihar-election/chirag-paswan-s-ljp-to-fight-on-137-seats-releases-3rd-list-of-candidates/story-VUwcfYezEBQgKygBYNUmKK.html",
+      "original_article_id": "592804ef413054d2",
+      "published_at": "2020-10-20T14:47:20.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1318574407619538944",
+      "tweet_commentary": "Chirag Paswan’s LJP to fight on 137 seats, releases 3rd list of candidates\nhindustantimes.com/bihar-election…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/bihar-election/chirag-paswan-s-ljp-to-fight-on-137-seats-releases-3rd-list-of-candidates/story-VUwcfYezEBQgKygBYNUmKK.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "efeb33560caa1e678042f21d3ebd0c88d716f7907c3bd2f9a3b8a8e09aacf5ed",
+      "last_verified_at": "2026-12-30T04:18:53.765Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
