@@ -1,0 +1,63 @@
+{
+  "id": "x_2138094128936456572",
+  "slug": "samrat-invites-sikh-pilgrims-from-punjab-to-prakash-parv-456572",
+  "title": "Samrat invites Sikh pilgrims from Punjab to Prakash Parv",
+  "summary": "Samrat visits Golden Temple, invites Sikhs from poll-bound Punjab to recreate 2017 Prakash Parv splendour when Modi backed Nitish on prohibition in a striking bonhomie",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-30T02:05:38.863Z",
+  "modified_at": "2026-12-30T02:05:38.863Z",
+  "word_count": 708,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/2138094128936456572",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/2138094128936456572",
+      "original_article_id": "x_2138094128936456572",
+      "published_at": "2026-12-30T02:05:38.863Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/2138094128936456572",
+      "tweet_commentary": "Samrat visits Golden Temple, invites Sikhs from poll-bound Punjab to recreate 2017 Prakash Parv splendour when Modi backed Nitish on prohibition in a striking bonhomie",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/samrat-invites-sikh-pilgrims-from-punjab-to-prakash-parv-456572.jpg",
+      "clipping_asset_path": "documents/clippings/samrat-invites-sikh-pilgrims-from-punjab-to-prakash-parv-456572.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5956e01ea83d5026e9bcd7a9e40418b5f7ae88523d75bea3cc553184cdb48bdf",
+      "last_verified_at": "2026-12-30T02:07:53.865Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
