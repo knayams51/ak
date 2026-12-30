@@ -1,0 +1,62 @@
+{
+  "id": "101674666757604",
+  "slug": "three-people-from-bihar-including-super-30-founder-anand-kumar-to-receive-padma--757604",
+  "title": "Three people from Bihar, including Super 30 founder Anand Kumar, to receive Padma Shri",
+  "summary": "Other than Anand Kumar, the two others are Kapildeo Prasad, a weaver from Baswan Bigaha village in Nalanda, and Subhadra Devi, a Mithila artist.",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2023-01-25T17:12:37.000Z",
+  "modified_at": "2023-01-25T17:12:37.000Z",
+  "word_count": 285,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/three-people-from-bihar-including-super-30-founder-anand-kumar-to-receive-padma-shri-101674666757604.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/three-people-from-bihar-including-super-30-founder-anand-kumar-to-receive-padma-shri-101674666757604.html",
+      "original_article_id": "101674666757604",
+      "published_at": "2023-01-25T17:12:37.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1618297569163251713",
+      "tweet_commentary": "Three people from Bihar, including Super 30 founder Anand Kumar, to receive Padma Shri - Hindustan Times hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/three-people-from-bihar-including-super-30-founder-anand-kumar-to-receive-padma-shri-101674666757604.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "848aa8326283898ccada9790e93705a90892e9449cac8460e228f69638d020e3",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

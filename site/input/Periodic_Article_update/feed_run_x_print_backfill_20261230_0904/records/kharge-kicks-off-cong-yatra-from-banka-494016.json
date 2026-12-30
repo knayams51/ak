@@ -1,0 +1,62 @@
+{
+  "id": "x_1611180376017494016",
+  "slug": "kharge-kicks-off-cong-yatra-from-banka-494016",
+  "title": "Kharge kicks off Cong yatra from Banka",
+  "summary": "Congress president Mallikarjun Kharge flagged off the party’s Bihar yatra from Mandar Parwat in Banka, covering 1,200 km across 17 districts.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-01-06T01:58:30.583Z",
+  "modified_at": "2023-01-06T01:58:30.583Z",
+  "word_count": 475,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1611180376017494016",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1611180376017494016",
+      "original_article_id": "x_1611180376017494016",
+      "published_at": "2023-01-06T01:58:30.583Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1611180376017494016",
+      "tweet_commentary": "Kharge kicks off Cong yatra in Bihar, attacks BJP",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/kharge-kicks-off-cong-yatra-from-banka-494016.jpg",
+      "clipping_asset_path": "documents/clippings/kharge-kicks-off-cong-yatra-from-banka-494016.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b121df7d71329deb6ab773ed0df089a66854ede0145040418e04741293b62c29",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

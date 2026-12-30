@@ -1,0 +1,61 @@
+{
+  "id": "x_1642021795015557121",
+  "slug": "inflated-budget-provisions-undue-rush-in-march-to-spend-cag-557121",
+  "title": "Inflated budget provisions, undue rush in March to spend: CAG",
+  "summary": "A CAG report tabled in the Bihar Assembly flagged March spending rushes, ₹99,178.80 crore in pending utilisation certificates, and inflated budget provisions.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-01T04:31:17.878Z",
+  "modified_at": "2023-04-01T04:31:17.878Z",
+  "word_count": 344,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1642021795015557121",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1642021795015557121",
+      "original_article_id": "x_1642021795015557121",
+      "published_at": "2023-04-01T04:31:17.878Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1642021795015557121",
+      "tweet_commentary": "CAG report, tabled in Bihar Vidhan Sabha, flags inflated budget provisions, big pendency of UCs, March rush",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/inflated-budget-provisions-undue-rush-in-march-to-spend-cag-557121.jpg",
+      "clipping_asset_path": "documents/clippings/inflated-budget-provisions-undue-rush-in-march-to-spend-cag-557121.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "298c5a5aea147fa0634edbbdd19b83119525a2ec9c62c258bc6510d5cb27b0a7",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

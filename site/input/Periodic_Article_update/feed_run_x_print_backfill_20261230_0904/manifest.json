@@ -1,0 +1,80 @@
+{
+  "package_name": "feed_run_x_print_backfill_20261230_0904",
+  "generated_at": "2026-12-30T03:34:25.940Z",
+  "article_count": 12,
+  "source_type": "x_print_clippings_backfill",
+  "articles": [
+    {
+      "id": "x_1595264049624645632",
+      "slug": "bjp-threatens-to-stall-house-government-says-process-on-645632",
+      "title": "BJP threatens to stall House, government says process on",
+      "sha256": "3fa84c8dc5f5f9d1e1eff4cbbd9181d3abad0ddc417463db6a8050ea22003c71"
+    },
+    {
+      "id": "x_1605791901654716416",
+      "slug": "hc-stays-appointment-of-asst-profs-due-to-quota-ambiguity-716416",
+      "title": "HC stays appointment of asst profs due to quota ambiguity",
+      "sha256": "e65e7963f97391930a666e93368c0bbd780a908c8561d0b0256061aee23542e2"
+    },
+    {
+      "id": "x_1611180376017494016",
+      "slug": "kharge-kicks-off-cong-yatra-from-banka-494016",
+      "title": "Kharge kicks off Cong yatra from Banka",
+      "sha256": "b121df7d71329deb6ab773ed0df089a66854ede0145040418e04741293b62c29"
+    },
+    {
+      "id": "x_1612998774175174658",
+      "slug": "cm-to-unveil-mithila-haat-in-madhubani-district-today-174658",
+      "title": "CM to unveil Mithila Haat in Madhubani district today",
+      "sha256": "df09eb8566c513e7da9ae69b94065b7ed506cfee14876b1cc8395891ae7329bc"
+    },
+    {
+      "id": "x_1617716317519499266",
+      "slug": "cm-nitish-airs-concern-over-mu-chaos-to-take-up-matter-with-499266",
+      "title": "CM Nitish airs concern over MU chaos, to take up matter with Guv",
+      "sha256": "11a032b0460ac650d7c8d3905e30214c045541b8cd151cf256c1c6f32f531f9f"
+    },
+    {
+      "id": "x_1634926940623900675-p1",
+      "slug": "pu-legacy-an-inspiration-to-relive-the-past-900675-p1",
+      "title": "PU Legacy: An Inspiration to Relive the Past",
+      "sha256": "8c75cb3c585888433a76aaa955765c214cc474a7119fabe4c8e03ba2c44ddd30"
+    },
+    {
+      "id": "x_1640586959952441346",
+      "slug": "ruling-alliance-members-corner-govt-on-police-reluctance-in-441346",
+      "title": "Ruling alliance members corner govt on ‘police reluctance’ in lodging FIRs",
+      "sha256": "9bd1da97702a139af5ac6633a85ac4eb285c41bbd99fcd08fcdb79e21c62aa85"
+    },
+    {
+      "id": "x_1642021795015557121",
+      "slug": "inflated-budget-provisions-undue-rush-in-march-to-spend-cag-557121",
+      "title": "Inflated budget provisions, undue rush in March to spend: CAG",
+      "sha256": "298c5a5aea147fa0634edbbdd19b83119525a2ec9c62c258bc6510d5cb27b0a7"
+    },
+    {
+      "id": "x_1643083864884260865",
+      "slug": "governor-asks-vcs-to-regularise-exams-strive-for-uniform-cal-260865",
+      "title": "Governor asks VCs to regularise exams, strive for uniform calendar",
+      "sha256": "153b9518918853f748e3ef4a15f6c632ea946a5feda086cc787b307cdba04b05"
+    },
+    {
+      "id": "x_1643085727272685568",
+      "slug": "ram-navami-violence-rocks-assembly-council-685568",
+      "title": "Ram Navami violence rocks Assembly, Council",
+      "sha256": "016a697e0f32e80ec6e247eed393d48a6cd0dfa4c4ee879b5f84fc5187e24caa"
+    },
+    {
+      "id": "x_1643827810019196929",
+      "slug": "stormy-session-ends-196929",
+      "title": "Stormy session ends",
+      "sha256": "f41b3ea428baeff6cd31b456aec596c676921c1e38aec4268ed245967a413b96"
+    },
+    {
+      "id": "x_1649687240531136512",
+      "slug": "bihar-govt-challenges-high-court-order-on-assistant-professo-136512",
+      "title": "Bihar govt challenges high court order on assistant professor appointments",
+      "sha256": "394ea0d29fc4e1e8d617176124302a0d2949a07344e97632a22a498fef60f86e"
+    }
+  ]
+}

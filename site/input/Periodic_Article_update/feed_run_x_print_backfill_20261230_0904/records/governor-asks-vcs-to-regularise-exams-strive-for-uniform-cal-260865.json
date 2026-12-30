@@ -1,0 +1,61 @@
+{
+  "id": "x_1643083864884260865",
+  "slug": "governor-asks-vcs-to-regularise-exams-strive-for-uniform-cal-260865",
+  "title": "Governor asks VCs to regularise exams, strive for uniform calendar",
+  "summary": "Governor Rajendra Vishwanath Arlekar asked Bihar vice chancellors to adopt a uniform exam calendar and clear pending results and retirement dues.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-04T02:51:35.067Z",
+  "modified_at": "2023-04-04T02:51:35.067Z",
+  "word_count": 253,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1643083864884260865",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1643083864884260865",
+      "original_article_id": "x_1643083864884260865",
+      "published_at": "2023-04-04T02:51:35.067Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1643083864884260865",
+      "tweet_commentary": "Guv asks VCs of Bihar universities to regularise exams, strive for uniform calendar",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/governor-asks-vcs-to-regularise-exams-strive-for-uniform-cal-260865.jpg",
+      "clipping_asset_path": "documents/clippings/governor-asks-vcs-to-regularise-exams-strive-for-uniform-cal-260865.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "153b9518918853f748e3ef4a15f6c632ea946a5feda086cc787b307cdba04b05",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

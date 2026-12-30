@@ -1,0 +1,64 @@
+{
+  "id": "101672808856710",
+  "slug": "rjd-leader-defends-attacks-on-nitish-says-they-are-in-line-with-party-ideology-856710",
+  "title": "RJD leader defends attacks on Nitish, says they are in line with party ideology",
+  "summary": "He stuck to his guns hours after RJD leader and deputy chief minister Tejashwi Yadav dismissed Sudhakar Singh's criticism while calling the former minister an agent of the BJP",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-01-04T05:07:36.000Z",
+  "modified_at": "2023-01-04T05:07:36.000Z",
+  "word_count": 499,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/rjdleader-defends-attacks-on-nitish-says-they-are-in-line-with-party-ideology-101672808856710.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/rjdleader-defends-attacks-on-nitish-says-they-are-in-line-with-party-ideology-101672808856710.html",
+      "original_article_id": "101672808856710",
+      "published_at": "2023-01-04T05:07:36.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1610559361432309763",
+      "tweet_commentary": "RJD leader defends attacks on Nitish, says they are in line with party ideology\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/rjdleader-defends-attacks-on-nitish-says-they-are-in-line-with-party-ideology-101672808856710.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9200de323a40caecc59ae31e5fb0eb6cdc34463041bffbc0e244d6b911622294",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

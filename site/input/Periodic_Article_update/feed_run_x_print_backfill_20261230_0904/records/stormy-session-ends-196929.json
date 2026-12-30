@@ -1,0 +1,60 @@
+{
+  "id": "x_1643827810019196929",
+  "slug": "stormy-session-ends-196929",
+  "title": "Stormy session ends",
+  "summary": "The Bihar legislature’s month-long budget session ended amid BJP protests, marshalling out of MLA Jivesh Mishra, and four bills passed.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-06T04:07:45.409Z",
+  "modified_at": "2023-04-06T04:07:45.409Z",
+  "word_count": 410,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1643827810019196929",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1643827810019196929",
+      "original_article_id": "x_1643827810019196929",
+      "published_at": "2023-04-06T04:07:45.409Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1643827810019196929",
+      "tweet_commentary": "Stormy Budget session ends amid bedlam, BJP teams to visit Bihar Sharief, Sasaram today, seek judicial probe by sitting judge",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/stormy-session-ends-196929.jpg",
+      "clipping_asset_path": "documents/clippings/stormy-session-ends-196929.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f41b3ea428baeff6cd31b456aec596c676921c1e38aec4268ed245967a413b96",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "x_1612998774175174658",
+  "slug": "cm-to-unveil-mithila-haat-in-madhubani-district-today-174658",
+  "title": "CM to unveil Mithila Haat in Madhubani district today",
+  "summary": "CM Nitish Kumar was set to inaugurate Mithila Haat in Madhubani, built along the lines of Dilli Haat to showcase Mithila art, crafts, and cuisine.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-01-11T02:24:10.488Z",
+  "modified_at": "2023-01-11T02:24:10.488Z",
+  "word_count": 210,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1612998774175174658",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1612998774175174658",
+      "original_article_id": "x_1612998774175174658",
+      "published_at": "2023-01-11T02:24:10.488Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1612998774175174658",
+      "tweet_commentary": "CM to inaugurate ‘Mithila haat’ today",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/cm-to-unveil-mithila-haat-in-madhubani-district-today-174658.jpg",
+      "clipping_asset_path": "documents/clippings/cm-to-unveil-mithila-haat-in-madhubani-district-today-174658.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "df09eb8566c513e7da9ae69b94065b7ed506cfee14876b1cc8395891ae7329bc",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

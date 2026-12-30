@@ -1,0 +1,61 @@
+{
+  "id": "x_1643085727272685568",
+  "slug": "ram-navami-violence-rocks-assembly-council-685568",
+  "title": "Ram Navami violence rocks Assembly, Council",
+  "summary": "Both Houses of the Bihar legislature were adjourned amid uproar over Ram Navami communal violence in Bihar Sharif and Sasaram.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-04T02:58:59.095Z",
+  "modified_at": "2023-04-04T02:58:59.095Z",
+  "word_count": 492,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1643085727272685568",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1643085727272685568",
+      "original_article_id": "x_1643085727272685568",
+      "published_at": "2023-04-04T02:58:59.095Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1643085727272685568",
+      "tweet_commentary": "War of words over Bihar violence leads to adjournment of both houses of Bihar Legislature",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ram-navami-violence-rocks-assembly-council-685568.jpg",
+      "clipping_asset_path": "documents/clippings/ram-navami-violence-rocks-assembly-council-685568.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "016a697e0f32e80ec6e247eed393d48a6cd0dfa4c4ee879b5f84fc5187e24caa",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

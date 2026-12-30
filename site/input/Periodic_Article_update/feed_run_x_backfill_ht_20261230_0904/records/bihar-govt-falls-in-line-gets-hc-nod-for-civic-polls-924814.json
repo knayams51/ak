@@ -1,0 +1,63 @@
+{
+  "id": "101666195924814",
+  "slug": "bihar-govt-falls-in-line-gets-hc-nod-for-civic-polls-924814",
+  "title": "Bihar govt falls in line, gets HC nod for civic polls",
+  "summary": "On October 4, the HC had declared the quotas in the municipal polls \"illegal\" and held that fresh polls be held by \"re-notifying\" the reserved seats as those belonging to the general category.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-10-19T16:12:04.000Z",
+  "modified_at": "2022-10-19T16:12:04.000Z",
+  "word_count": 534,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-falls-in-line-gets-hc-nod-for-civic-polls-101666195924814.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-govt-falls-in-line-gets-hc-nod-for-civic-polls-101666195924814.html",
+      "original_article_id": "101666195924814",
+      "published_at": "2022-10-19T16:12:04.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1582779814880358400",
+      "tweet_commentary": "Bihar govt falls in line, gets HC nod for civic polls\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-govt-falls-in-line-gets-hc-nod-for-civic-polls-101666195924814.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "4243c33de3b9e29f967b6efe1010ab9c3ad11df5eb847857942c5d87946ae9ee",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1640586959952441346",
+  "slug": "ruling-alliance-members-corner-govt-on-police-reluctance-in-441346",
+  "title": "Ruling alliance members corner govt on ‘police reluctance’ in lodging FIRs",
+  "summary": "Ruling coalition MLAs questioned the Bihar government in the Assembly over police delays in registering FIRs and slow bank loan disbursal.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-03-28T05:29:46.541Z",
+  "modified_at": "2023-03-28T05:29:46.541Z",
+  "word_count": 518,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1640586959952441346",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1640586959952441346",
+      "original_article_id": "x_1640586959952441346",
+      "published_at": "2023-03-28T05:29:46.541Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1640586959952441346",
+      "tweet_commentary": "Ruling alliance members corner govt on police reluctance to lodge FIRs",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/ruling-alliance-members-corner-govt-on-police-reluctance-in-441346.jpg",
+      "clipping_asset_path": "documents/clippings/ruling-alliance-members-corner-govt-on-police-reluctance-in-441346.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9bd1da97702a139af5ac6633a85ac4eb285c41bbd99fcd08fcdb79e21c62aa85",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

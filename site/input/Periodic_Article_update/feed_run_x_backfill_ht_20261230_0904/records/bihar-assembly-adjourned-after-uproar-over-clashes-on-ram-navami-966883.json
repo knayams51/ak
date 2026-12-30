@@ -1,0 +1,63 @@
+{
+  "id": "101680505966883",
+  "slug": "bihar-assembly-adjourned-after-uproar-over-clashes-on-ram-navami-966883",
+  "title": "Bihar assembly adjourned after uproar over clashes on Ram Navami",
+  "summary": "Ram Navami violence in Bihar's Nalanda and Sasaram districts led to the death of one person and injuries to at least 10 people",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-03T07:12:46.000Z",
+  "modified_at": "2023-04-03T10:39:58.000Z",
+  "word_count": 364,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-adjourned-over-ram-navami-violence-opposition-blames-govt-s-appeasement-policy-biharviolence-ramnavami-biharassembly-101680505966883.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-adjourned-over-ram-navami-violence-opposition-blames-govt-s-appeasement-policy-biharviolence-ramnavami-biharassembly-101680505966883.html",
+      "original_article_id": "101680505966883",
+      "published_at": "2023-04-03T07:12:46.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1642813429537992705",
+      "tweet_commentary": "Bihar assembly adjourned after uproar over clashes on Ram Navami\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-assembly-adjourned-over-ram-navami-violence-opposition-blames-govt-s-appeasement-policy-biharviolence-ramnavami-biharassembly-101680505966883.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "1850c2905d8d4b231bac2ea64567d381e860b169ec5b7516ab7e3c5e383f0808",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

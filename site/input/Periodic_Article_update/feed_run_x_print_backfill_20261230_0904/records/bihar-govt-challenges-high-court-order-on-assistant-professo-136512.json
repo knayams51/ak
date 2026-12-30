@@ -1,0 +1,60 @@
+{
+  "id": "x_1649687240531136512",
+  "slug": "bihar-govt-challenges-high-court-order-on-assistant-professo-136512",
+  "title": "Bihar govt challenges high court order on assistant professor appointments",
+  "summary": "The Bihar government challenged the Patna High Court’s February 24 order directing a fresh advertisement for assistant professor appointments.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-04-22T08:11:02.506Z",
+  "modified_at": "2023-04-22T08:11:02.506Z",
+  "word_count": 403,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Patna High Court",
+    "BSUSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1649687240531136512",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1649687240531136512",
+      "original_article_id": "x_1649687240531136512",
+      "published_at": "2023-04-22T08:11:02.506Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1649687240531136512",
+      "tweet_commentary": "Asst Profs appointment: Bihar govt challenges HC order, hearing likely next week",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bihar-govt-challenges-high-court-order-on-assistant-professo-136512.jpg",
+      "clipping_asset_path": "documents/clippings/bihar-govt-challenges-high-court-order-on-assistant-professo-136512.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "394ea0d29fc4e1e8d617176124302a0d2949a07344e97632a22a498fef60f86e",
+      "last_verified_at": "2026-12-30T03:34:25.940Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}
