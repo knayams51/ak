@@ -1,0 +1,61 @@
+{
+  "id": "101631515946990",
+  "slug": "patna-hc-questions-mining-in-heritage-hillocks-without-environmental-clearance-946990",
+  "title": "Patna HC questions mining in heritage hillocks without environmental clearance",
+  "summary": "The matter of 'illegal' mining in Rajauli area of Bihar's Nawada district has been listed for next hearing on October 5, till then the cultural heritage and environment of the area will continue to receive protection under interim orders passed by the HC bench on July 20, 2021",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-09-13T06:52:26.000Z",
+  "modified_at": "2021-09-13T06:52:26.000Z",
+  "word_count": 510,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "heritage-history-patna",
+    "slug": "heritage-history-patna",
+    "title": "Heritage, History & Patna Life"
+  },
+  "tags": [
+    "Patna High Court",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-questions-mining-in-heritage-hillocks-without-environmental-clearance-101631515946990.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-questions-mining-in-heritage-hillocks-without-environmental-clearance-101631515946990.html",
+      "original_article_id": "101631515946990",
+      "published_at": "2021-09-13T06:52:26.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1437622218578542592",
+      "tweet_commentary": "Patna HC questions mining in heritage hillocks without environmental clearance\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-questions-mining-in-heritage-hillocks-without-environmental-clearance-101631515946990.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "22d82e7abfaa94f1f2c5ae70f5f198d62899d2de0ff4a06b1b40acb4175a7cd3",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101632281493802",
+  "slug": "non-teaching-staff-appointment-in-bihar-varsities-through-commission-minister-493802",
+  "title": "Non-teaching staff appointment in Bihar varsities through commission: Minister",
+  "summary": "All universities in Bihar have huge vacancies for teaching and non-teaching staff. Even Patna University is working at less than 50% of the sanctioned strength due to delayed appointment processes, which run for years",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-09-22T03:31:33.000Z",
+  "modified_at": "2021-09-22T03:31:33.000Z",
+  "word_count": 317,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "BPSC",
+    "Patna University"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/nonteaching-staff-appointment-in-bihar-varsities-through-commission-minister-101632281493802.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nonteaching-staff-appointment-in-bihar-varsities-through-commission-minister-101632281493802.html",
+      "original_article_id": "101632281493802",
+      "published_at": "2021-09-22T03:31:33.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1440687120541052940",
+      "tweet_commentary": "Non-teaching staff appointment in Bihar varsities through commission: Minister\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nonteaching-staff-appointment-in-bihar-varsities-through-commission-minister-101632281493802.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "489444d922693b7f334c5d284457a1f3b484678d9e4db86be7c4048f189bfb92",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

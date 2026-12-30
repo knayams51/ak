@@ -1,0 +1,61 @@
+{
+  "id": "x_1525744256438390784",
+  "slug": "phase-1-of-bihars-first-river-interlinking-project-near-comp-390784",
+  "title": "Phase 1 of Bihar’s first river interlinking project near complete in Sheohar",
+  "summary": "Bihar’s first phase of the Belwa Dhar river interlinking scheme in Sheohar neared completion, alongside Lakhandei river rejuvenation works.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-05-15T07:45:52.349Z",
+  "modified_at": "2022-05-15T07:45:52.349Z",
+  "word_count": 421,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1525744256438390784",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1525744256438390784",
+      "original_article_id": "x_1525744256438390784",
+      "published_at": "2022-05-15T07:45:52.349Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1525744256438390784",
+      "tweet_commentary": "Phase 1 of Bihar’s first river interlinking project near complete in Sheohar\nepaper.hindustantimes.com/Home/ShareArti…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/phase-1-of-bihars-first-river-interlinking-project-near-comp-390784.jpg",
+      "clipping_asset_path": "documents/clippings/phase-1-of-bihars-first-river-interlinking-project-near-comp-390784.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "9479e274fd8b33ba084d2f4890bc8915b61f5981b5335847a4c47c64537b2a4d",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

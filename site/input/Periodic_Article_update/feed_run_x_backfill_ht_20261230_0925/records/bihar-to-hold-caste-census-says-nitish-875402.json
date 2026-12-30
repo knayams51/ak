@@ -1,0 +1,63 @@
+{
+  "id": "101654111875402",
+  "slug": "bihar-to-hold-caste-census-says-nitish-875402",
+  "title": "Bihar to hold caste census, says Nitish",
+  "summary": "Kumar said the state Cabinet will soon finalise all modalities for holding a \"caste-based count\" but it wasn't clear whether the exercise would resemble more a statistical sample survey or a physical hand count, like the census.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-06-01T19:31:14.000Z",
+  "modified_at": "2022-06-02T01:15:22.000Z",
+  "word_count": 926,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-to-hold-caste-census-says-nitish-101654111875402.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-to-hold-caste-census-says-nitish-101654111875402.html",
+      "original_article_id": "101654111875402",
+      "published_at": "2022-06-01T19:31:14.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1532146748713742336",
+      "tweet_commentary": "Bihar to hold caste census, says Nitish\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-to-hold-caste-census-says-nitish-101654111875402.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b36ee8fc7a243a3264b25be46f6f77143aaa2e9f5168980286e2d7680cffd99a",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

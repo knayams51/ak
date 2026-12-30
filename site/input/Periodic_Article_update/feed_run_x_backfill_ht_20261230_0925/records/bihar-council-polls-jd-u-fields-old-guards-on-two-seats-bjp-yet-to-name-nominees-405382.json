@@ -1,0 +1,62 @@
+{
+  "id": "101654616405382",
+  "slug": "bihar-council-polls-jd-u-fields-old-guards-on-two-seats-bjp-yet-to-name-nominees-405382",
+  "title": "Bihar Council polls: JD-U fields old guards on two seats, BJP yet to name nominees",
+  "summary": "The ruling Janata Dal (United) on Tuesday announced the names of its two candidates for the Bihar Legislative Council elections to be held for seven seats in the state on June 20.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-06-07T15:40:04.000Z",
+  "modified_at": "2022-06-07T15:40:05.000Z",
+  "word_count": 339,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-council-polls-jd-u-fields-old-guards-on-two-seats-bjp-yet-to-name-nominees-101654616405382.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-council-polls-jd-u-fields-old-guards-on-two-seats-bjp-yet-to-name-nominees-101654616405382.html",
+      "original_article_id": "101654616405382",
+      "published_at": "2022-06-07T15:40:04.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1534332468781797378",
+      "tweet_commentary": "Bihar Council polls: JD-U fields old guards on two seats, BJP yet to name nominees\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-council-polls-jd-u-fields-old-guards-on-two-seats-bjp-yet-to-name-nominees-101654616405382.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "77ae5ae8a11391d51f3b1af2791e973047e67eea5c0ec89f227a7b7026195479",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

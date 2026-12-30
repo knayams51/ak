@@ -1,0 +1,62 @@
+{
+  "id": "101639552400335",
+  "slug": "corruption-or-diarchy-bihars-varsities-search-for-answers-400335",
+  "title": "Corruption or diarchy? Bihar's varsities search for answers",
+  "summary": "It is not the first time VCs have been accused of corruption, mostly related to purchase of books and answer-books or tenders and some of them were removed by the Raj Bhawan in the last one decade",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-12-15T07:13:20.000Z",
+  "modified_at": "2021-12-15T07:13:20.000Z",
+  "word_count": 1004,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University",
+    "Special Vigilance Unit"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/corruption-or-diarchy-bihar-s-varsities-search-for-answers-101639552400335.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/corruption-or-diarchy-bihar-s-varsities-search-for-answers-101639552400335.html",
+      "original_article_id": "101639552400335",
+      "published_at": "2021-12-15T07:13:20.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1471035928277704704",
+      "tweet_commentary": "Corruption or diarchy? Bihar’s varsities search for answers\nhindustantimes.com/india-news/cor…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/corruption-or-diarchy-bihar-s-varsities-search-for-answers-101639552400335.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f597174e754a997c0b6d61700f88c7d4b175bb7cfd41caf4b04786f3fa0b416f",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

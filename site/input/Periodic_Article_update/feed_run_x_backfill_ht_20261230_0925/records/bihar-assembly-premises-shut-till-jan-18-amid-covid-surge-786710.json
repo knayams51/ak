@@ -1,0 +1,62 @@
+{
+  "id": "101641571786710",
+  "slug": "bihar-assembly-premises-shut-till-jan-18-amid-covid-surge-786710",
+  "title": "Bihar Assembly premises shut till Jan 18 amid Covid surge",
+  "summary": "The decision was taken after nearly 30 staff members tested positive in the testing in the last three days.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-01-07T16:09:46.000Z",
+  "modified_at": "2022-01-07T16:09:46.000Z",
+  "word_count": 245,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-premises-shut-till-jan-18-amid-covid-surge-101641571786710.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-assembly-premises-shut-till-jan-18-amid-covid-surge-101641571786710.html",
+      "original_article_id": "101641571786710",
+      "published_at": "2022-01-07T16:09:46.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1479641296759234560",
+      "tweet_commentary": "Bihar Assembly premises shut till Jan 18 amid Covid surge\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-assembly-premises-shut-till-jan-18-amid-covid-surge-101641571786710.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e03b3cb3574173b021e369be82a646386c45293230cc1fb0e1c16d8908381966",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

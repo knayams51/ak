@@ -1,0 +1,64 @@
+{
+  "id": "101635872148587",
+  "slug": "bihar-bypolls-jd-u-win-redeems-nitish-148587",
+  "title": "Bihar bypolls: JD-U win redeems Nitish",
+  "summary": "In the Assembly, the NDA has 125 seats (BJP-74, JD-U-43, HAM-S-4 and VIP-4) and support of an independent candidate, which will increase to 128 with the addition of two more seats to the JD-U kitty, while the Opposition tally stands at 110 (RJD-75, CPI-ML-12, CPI-2, CPM-2, Congress-19). AIMIM has five seats.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-11-02T16:55:48.000Z",
+  "modified_at": "2021-11-02T16:55:48.000Z",
+  "word_count": 485,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-bypolls-jd-u-win-redeems-nitish-101635872148587.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-bypolls-jd-u-win-redeems-nitish-101635872148587.html",
+      "original_article_id": "101635872148587",
+      "published_at": "2021-11-02T16:55:48.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1455596097942921219",
+      "tweet_commentary": "Bihar bypolls: JD-U win redeems Nitish\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-bypolls-jd-u-win-redeems-nitish-101635872148587.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f2e78bd01816ad7210fff32810485c49ae52154720f3b68b3eaa6af917462e78",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "package_name": "feed_run_x_print_backfill_20261230_0925",
+  "generated_at": "2026-12-30T03:55:23.504Z",
+  "article_count": 6,
+  "source_type": "x_print_clippings_backfill",
+  "articles": [
+    {
+      "id": "x_1461224671907487744",
+      "slug": "pataliputra-univ-pro-vc-quits-in-three-months-487744",
+      "title": "Pataliputra Univ pro VC quits in three months",
+      "sha256": "e7c7fd02deede04b0f78aeb08341a8fbf678afc5f248fe0767a18f56e5f25ee8"
+    },
+    {
+      "id": "x_1468751643961294848",
+      "slug": "curious-tales-of-bihar-v-cs-amid-corruption-row-in-universit-294848",
+      "title": "Curious tales of Bihar V-Cs amid corruption row in universities",
+      "sha256": "69dfb35e6fc519fd497949b76f44327765ad694d69a1e19f23517e9d75039daa"
+    },
+    {
+      "id": "x_1479700189854064641",
+      "slug": "bjps-jaiswal-calls-rjd-a-parasitic-group-064641",
+      "title": "BJP’s Jaiswal calls RJD a ‘parasitic group’",
+      "sha256": "c1b6a305c029e38cc54b478ccd0f13544f82470d5133445c7698814f753a4829"
+    },
+    {
+      "id": "x_1525744256438390784",
+      "slug": "phase-1-of-bihars-first-river-interlinking-project-near-comp-390784",
+      "title": "Phase 1 of Bihar’s first river interlinking project near complete in Sheohar",
+      "sha256": "9479e274fd8b33ba084d2f4890bc8915b61f5981b5335847a4c47c64537b2a4d"
+    },
+    {
+      "id": "x_1531159921425027072",
+      "slug": "hounded-by-svu-tainted-mu-vc-finally-resigns-027072",
+      "title": "Hounded by SVU, tainted MU VC finally resigns",
+      "sha256": "820c2d21e580008f55b4bbf97fad4b94432ebe492aacda6c41390a6363e0ab44"
+    },
+    {
+      "id": "x_1545604100359737344",
+      "slug": "college-teacher-who-offered-to-return-salary-apologises-737344",
+      "title": "College teacher who offered to return salary apologises",
+      "sha256": "2e0f0b29b2cb4d0e03c6ed199561c4048ae3603e47999faf2c04c1e01a671a05"
+    }
+  ]
+}

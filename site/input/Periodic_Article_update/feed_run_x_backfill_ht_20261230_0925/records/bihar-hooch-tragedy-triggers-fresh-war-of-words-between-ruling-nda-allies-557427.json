@@ -1,0 +1,61 @@
+{
+  "id": "101642412557427",
+  "slug": "bihar-hooch-tragedy-triggers-fresh-war-of-words-between-ruling-nda-allies-557427",
+  "title": "Bihar Hooch tragedy triggers fresh war of words between ruling NDA allies",
+  "summary": "The Bharatiya Janata Party (BJP) hit out at ally Janata Dal (United) or JD (U) over poor implementation of prohibition in the state",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2022-01-17T09:42:37.000Z",
+  "modified_at": "2022-01-17T09:42:37.000Z",
+  "word_count": 472,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-hooch-tragedy-triggers-fresh-war-of-words-between-ruling-nda-allies-101642412557427.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-hooch-tragedy-triggers-fresh-war-of-words-between-ruling-nda-allies-101642412557427.html",
+      "original_article_id": "101642412557427",
+      "published_at": "2022-01-17T09:42:37.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1483049336812732417",
+      "tweet_commentary": "Bihar Hooch tragedy triggers fresh war of words between ruling NDA allies\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-hooch-tragedy-triggers-fresh-war-of-words-between-ruling-nda-allies-101642412557427.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f8dad1dcac9079d5f95f26be097a741ce468915288b010568e9279aa5ff1980b",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

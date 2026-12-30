@@ -1,0 +1,61 @@
+{
+  "id": "101657125629578",
+  "slug": "demolition-drive-stayed-hc-orders-status-quo-in-patnas-nepali-nagar-629578",
+  "title": "Demolition drive stayed, HC orders status quo in Patna's Nepali Nagar",
+  "summary": "On Sunday last, locals settled in the area for years had clashed with the police when the anti-encroachment drive was launched to free the land claimed by the Bihar State Housing Board.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-07-06T16:40:29.000Z",
+  "modified_at": "2022-07-06T16:40:29.000Z",
+  "word_count": 440,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "judiciary-law-patna-high-court",
+    "slug": "judiciary-law-patna-high-court",
+    "title": "Judiciary, Law & Patna High Court"
+  },
+  "subtopic": {
+    "id": "landmark-rulings-pils",
+    "slug": "landmark-rulings-pils",
+    "title": "Landmark Rulings & Suo Motu PILs"
+  },
+  "tags": [
+    "Patna High Court",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/demolition-drive-stayed-hc-orders-status-quo-in-patna-s-nepali-nagar-101657125629578.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/demolition-drive-stayed-hc-orders-status-quo-in-patna-s-nepali-nagar-101657125629578.html",
+      "original_article_id": "101657125629578",
+      "published_at": "2022-07-06T16:40:29.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1544747964232769536",
+      "tweet_commentary": "Demolition drive stayed, HC orders status quo in Patna’s Nepali Nagar\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/demolition-drive-stayed-hc-orders-status-quo-in-patna-s-nepali-nagar-101657125629578.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5a0d8862b9800372b497103766b9fb72454f6e4993ecdedfa6d9fdc9e44cbe8d",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "x_1545604100359737344",
+  "slug": "college-teacher-who-offered-to-return-salary-apologises-737344",
+  "title": "College teacher who offered to return salary apologises",
+  "summary": "BRA Bihar University assistant professor Lallan Kumar retracted his offer to return 33 months of salary and apologised to university officials.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2022-07-09T03:01:48.118Z",
+  "modified_at": "2022-07-09T03:01:48.118Z",
+  "word_count": 353,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1545604100359737344",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1545604100359737344",
+      "original_article_id": "x_1545604100359737344",
+      "published_at": "2022-07-09T03:01:48.118Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1545604100359737344",
+      "tweet_commentary": "The bubble burst.",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/college-teacher-who-offered-to-return-salary-apologises-737344.jpg",
+      "clipping_asset_path": "documents/clippings/college-teacher-who-offered-to-return-salary-apologises-737344.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "2e0f0b29b2cb4d0e03c6ed199561c4048ae3603e47999faf2c04c1e01a671a05",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

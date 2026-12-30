@@ -1,0 +1,61 @@
+{
+  "id": "101636907350600",
+  "slug": "bihar-bjp-chief-sends-bhagavad-gita-to-rahul-gandhi-amid-hindutva-row-350600",
+  "title": "Bihar BJP chief sends Bhagavad Gita to Rahul Gandhi amid Hindutva row",
+  "summary": "Amid the continuing debate over Hinduism and Hindutva, which was trigged following the release of a book written by Congress leader Salman Khurshid, Bihar BJP president Dr Sanjay Jaiswal on Sunday presented a copy of the 'Bhagvan Gita' to Congress vice president Rahul Gandhi at a press conference in Patna",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-11-14T16:29:10.000Z",
+  "modified_at": "2021-11-14T16:29:10.000Z",
+  "word_count": 478,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-bjp-chief-sends-bhagavad-gita-to-rahul-gandhi-amid-hindutva-row-101636907350600.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-bjp-chief-sends-bhagavad-gita-to-rahul-gandhi-amid-hindutva-row-101636907350600.html",
+      "original_article_id": "101636907350600",
+      "published_at": "2021-11-14T16:29:10.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1460079584137805824",
+      "tweet_commentary": "Bihar BJP chief sends Bhagavad Gita to Rahul Gandhi amid Hindutva row, Cong hits back\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-bjp-chief-sends-bhagavad-gita-to-rahul-gandhi-amid-hindutva-row-101636907350600.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "fe7ce7dc581a962a071d1a4a5f091fa5eef747208c8a713f8e073e704a4fe271",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

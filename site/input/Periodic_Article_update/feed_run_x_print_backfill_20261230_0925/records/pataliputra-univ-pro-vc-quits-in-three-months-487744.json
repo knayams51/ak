@@ -1,0 +1,59 @@
+{
+  "id": "x_1461224671907487744",
+  "slug": "pataliputra-univ-pro-vc-quits-in-three-months-487744",
+  "title": "Pataliputra Univ pro VC quits in three months",
+  "summary": "Bihar Governor Phagu Chouhan accepted the resignation of Pataliputra University Pro-VC Rajiv Kumar Malik within three months of taking charge.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-11-18T06:48:04.681Z",
+  "modified_at": "2021-11-18T06:48:04.681Z",
+  "word_count": 345,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Special Vigilance Unit"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1461224671907487744",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1461224671907487744",
+      "original_article_id": "x_1461224671907487744",
+      "published_at": "2021-11-18T06:48:04.681Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1461224671907487744",
+      "tweet_commentary": "Pataliputra Univ pro VC quits in less than in 3 months\nepaper.hindustantimes.com/Home/MShareArt…",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pataliputra-univ-pro-vc-quits-in-three-months-487744.jpg",
+      "clipping_asset_path": "documents/clippings/pataliputra-univ-pro-vc-quits-in-three-months-487744.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e7c7fd02deede04b0f78aeb08341a8fbf678afc5f248fe0767a18f56e5f25ee8",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

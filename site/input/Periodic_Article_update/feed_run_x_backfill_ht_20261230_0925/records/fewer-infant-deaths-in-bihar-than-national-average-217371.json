@@ -1,0 +1,62 @@
+{
+  "id": "101635333217371",
+  "slug": "fewer-infant-deaths-in-bihar-than-national-average-217371",
+  "title": "'Fewer infant deaths in Bihar than national average'",
+  "summary": "For the third most populous state, however, birth rate of 25.8 remains remarkably high, against the national average of 19.7. In rural areas of Bihar, the birth rate is even higher at 26.5, though it drops to 21.2 in urban areas. It is the highest in the country and followed by Uttar Pradesh (25.4).",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-10-27T11:13:37.000Z",
+  "modified_at": "2021-10-27T11:13:37.000Z",
+  "word_count": 435,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-elections-bypolls",
+    "slug": "assembly-elections-bypolls",
+    "title": "Assembly Elections & Bypolls"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/fewer-infant-deaths-in-bihar-than-national-average-101635333217371.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/fewer-infant-deaths-in-bihar-than-national-average-101635333217371.html",
+      "original_article_id": "101635333217371",
+      "published_at": "2021-10-27T11:13:37.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1453322826685898753",
+      "tweet_commentary": "‘Fewer infant deaths in Bihar than national average’\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/fewer-infant-deaths-in-bihar-than-national-average-101635333217371.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e2157b44dcb666995353966fd76497529e1f28d4fd59aaae77585b54596a55b5",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Phase 1 of Bihar’s first river interlinking project near complete in Sheohar
+
+**Patna** — eke BODEN ry a PAIWA: The frst phase of Bihar's firs river interiinking project, Betwa Dhar scheme in Shoohar district, which involves transfer of serplus water from Bagmst fiver to Budhi Gandak river thecagh head regulator and con struction of embankment on both sides of the channel. is mcar completion, state's water mesouree ee Ths is part Baur gov ermmment's ambitions plan for
+
+sa ahaa ar rivers, 9 New concept by the sate in place of inter-tinking of rivers, whict will not only hetp in flood Iitigation, but also create ieragetion potcettal, “Tt was due t0 Bihar's efforts that the Nagonal Watcy Develop ment Authority (NWDA) has tnaeiahag of overeaion sod intra tinking of riversaisa” Jha, who vexs with chicf mintacr Nittsh Kumar during his inspec tion of state's big —- (nctuding eeguvenstion af the obd
+
+course of Lakhandet river an Sttamarti district. during Uhe Last couple of days. Ladduandet river, once the life- | Soe of Stamarhi bes letcr fost to emroachment and garbage dumps has also been revived aspepeiamenreen chanad wands tn ben igre! | Soohane block of the district for rejuvenating the old course of the river, With water in the tink Seek OS trict magistrate to a water soon cased pacing
+
+rough the throe ton chanact The state goverament ha cart announced inthe Logo tive Asacenbly that « was work ing tocreste irrigation potentia tm 779,000 hectares of are: ender its ambitions “water 8 <d peveoees - torn Rrones 2). through | shew of initiatives a iver epee manos enganor facsay to 2580 necaaesef as to Soodurna Rushratea Sermar ah aed Runnivaidpur Mocks th
+
+Be®is dam prokct would han 4 iret epect on 4.9 bk bee + taresef sev in Shoobor, Stamnes + thi amd East Champaran dis 0 eeiets “This will not only ese , seneeaas are > verde by dovermay + them topercted areas as parte § he gevereeneot’s weter Weve) & Garon beitiative. but also prowed feet froen the anrmaal scourge 0 . pereecenetdirmnsreme 4 3 te goeernment was o s a emuaone ‘ ™ tocther rive: tanvtnkang prefeces
+
+t One of the major projects é Purne + Seemanchaidiwricsof! t Katitsar, Kisthaagenj and Arari + thas gotall tecicarances fro } the Comtre. It has been includ in the national project, whix (will ensure 60% fending fro tthe Centre, bet Bihar has be: t pony at parte cores t on Desks, 25 os the case wt t preference beard am > Cont was estinusted at Rs fF efore tn 2006 and would go ther up

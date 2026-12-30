@@ -1,0 +1,60 @@
+{
+  "id": "101636798908735",
+  "slug": "minister-says-bihar-environment-programme-in-line-with-cop26-agenda-908735",
+  "title": "Minister says Bihar environment programme in line with COP26 agenda",
+  "summary": "Jha urged the Centre to provide financial aid on the formula of 90:10, for the Koshi Mechi Intra State River Linking Project as the scheme would be of immense benefit to four districts of eastern Bihar",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2021-11-13T10:21:48.000Z",
+  "modified_at": "2021-11-13T10:21:48.000Z",
+  "word_count": 472,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "social-issues-health-culture",
+    "slug": "social-issues-health-culture",
+    "title": "Social Issues, Health & Heritage"
+  },
+  "subtopic": {
+    "id": "floods-disaster-management",
+    "slug": "floods-disaster-management",
+    "title": "Floods & Disaster Management"
+  },
+  "tags": [
+    "Nitish Kumar"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/minister-says-bihar-environment-programme-in-line-with-cop26-agenda-101636798908735.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/minister-says-bihar-environment-programme-in-line-with-cop26-agenda-101636798908735.html",
+      "original_article_id": "101636798908735",
+      "published_at": "2021-11-13T10:21:48.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1459500917154205697",
+      "tweet_commentary": "WRD minister  says Bihar env programme in line with COP26, seeks aid on 90:10 formula for river interlinking projects\n\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/minister-says-bihar-environment-programme-in-line-with-cop26-agenda-101636798908735.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ce90a1301b12291f7c1f431bf8de91f65104e052376a465b97ffd06916ad2e22",
+      "last_verified_at": "2026-12-30T03:55:23.504Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

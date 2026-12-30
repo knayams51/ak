@@ -1,15 +1,15 @@
 {
   "screen_name": "ArunkrHt",
-  "checkpoint_created_at": "2026-12-30T03:34:00.000Z",
+  "checkpoint_created_at": "2026-12-30T03:55:00.000Z",
   "source_window": {
     "newest_post_at": "2026-12-28T00:47:01.142Z",
-    "oldest_chronological_timeline_label": "Sep 10, 2022",
-    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1568653718417207297",
+    "oldest_chronological_timeline_label": "Sep 15, 2021",
+    "oldest_chronological_timeline_status_url": "https://x.com/ArunkrHt/status/1438149566872756228",
     "media_tab_scanned": false,
-    "next_search_until": "2022-09-11"
+    "next_search_until": "2021-09-16"
   },
   "counts": {
-    "total_unique_posts_scanned": 3556,
+    "total_unique_posts_scanned": 4051,
     "wave_1_posts_scanned": 614,
     "wave_2_posts_scanned": 496,
     "wave_3_posts_scanned": 435,
@@ -27,8 +27,11 @@
     "wave_7_posts_scanned": 502,
     "wave_7_outer_posts": 450,
     "wave_7_nested_self_quotes": 52,
-    "new_ht_digital_articles_ingested": 256,
-    "new_print_clippings_ingested": 419,
+    "wave_8_posts_scanned": 495,
+    "wave_8_outer_posts": 428,
+    "wave_8_nested_self_quotes": 67,
+    "new_ht_digital_articles_ingested": 286,
+    "new_print_clippings_ingested": 425,
     "wave_3_ht_digital_articles": 40,
     "wave_3_print_clippings": 54,
     "wave_4_ht_digital_articles": 34,
@@ -39,8 +42,10 @@
     "wave_6_print_clippings": 7,
     "wave_7_ht_digital_articles": 17,
     "wave_7_print_clippings": 12,
-    "total_new_articles_ingested": 675,
-    "projected_archive_total": 1052
+    "wave_8_ht_digital_articles": 30,
+    "wave_8_print_clippings": 6,
+    "total_new_articles_ingested": 711,
+    "projected_archive_total": 1088
   },
   "packages_created": [
     "feed_run_x_backfill_ht_20261228_2254",
@@ -56,9 +61,11 @@
     "feed_run_x_backfill_ht_20261230_0837",
     "feed_run_x_print_backfill_20261230_0837",
     "feed_run_x_backfill_ht_20261230_0904",
-    "feed_run_x_print_backfill_20261230_0904"
+    "feed_run_x_print_backfill_20261230_0904",
+    "feed_run_x_backfill_ht_20261230_0925",
+    "feed_run_x_print_backfill_20261230_0925"
   ],
-  "notes": "Wave 7 covered Sep 10, 2022 - Apr 23, 2023 strictly before tweet 1650867542725115904 (502 new tweets: 450 outer + 52 nested self-quotes; single 5.1d gap Nov 18-23, 2022; stopped cleanly on soft Retry at until:2022-09-26). Merged 2-page PU alumni essay (FrBtSNEXwAg0Fk3 + FrBtSMfX0AAHjam) into one 1,190-word article. Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2022-09-11&src=typed_query&f=live (and run /ArunkrHt/media once search ends).",
+  "notes": "Wave 8 covered Sep 15, 2021 - Sep 10, 2022 strictly before tweet 1568653718417207297 (495 new tweets: 428 outer + 67 nested self-quotes; outer gaps >10d: Feb 22-Mar 5, 2022 (11.0d) and Jul 30-Aug 26, 2022 (26.8d); stopped cleanly on soft Retry at until:2022-01-07). One media URL (FEUq3vYVQAMwIFa) returned HTTP 404. Resume from https://x.com/search?q=from%3AArunkrHt%20until%3A2021-09-16&src=typed_query&f=live (and run /ArunkrHt/media + optional Aug 2022 gap-check once search ends).",
   "vision_ocr_cleanup": {
     "wave_1": {
       "applied_at": "2026-12-28T17:39:40.526Z",
@@ -128,6 +135,14 @@
       "headlines_cleaned_with_vision": 4,
       "bodies_retranscribed_verbatim_with_vision": 5,
       "summaries_backfilled": 7
+    },
+    "wave_8": {
+      "applied_at": "2026-12-30T03:55:00.000Z",
+      "false_positives_or_duplicates_removed": 0,
+      "recovered_print_exclusives": 2,
+      "local_column_ocr_repaired": 3,
+      "co_byline_preserved": "101656432710980 (Arun Kumar and Anirban Guha Roy)",
+      "summaries_backfilled": 6
     }
   }
 }
