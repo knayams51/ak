@@ -1,0 +1,62 @@
+{
+  "id": "101698222050054",
+  "slug": "bihar-teachers-recruitment-opposition-parties-seek-probe-as-protests-continue-050054",
+  "title": "Bihar teachers' recruitment: Opposition parties seek probe as protests continue",
+  "summary": "Chief minister Nitish Kumar will hand over 25,000 provisional appointment letters to the successful candidates at Gandhi Maidan in Patna on November 2 after the completion of counselling",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-25T08:20:49.000Z",
+  "modified_at": "2023-10-25T08:20:49.000Z",
+  "word_count": 576,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-teachers-recruitment-opposition-parties-seek-probe-as-protests-continue-101698222050054.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-teachers-recruitment-opposition-parties-seek-probe-as-protests-continue-101698222050054.html",
+      "original_article_id": "101698222050054",
+      "published_at": "2023-10-25T08:20:49.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1717137785432494346",
+      "tweet_commentary": "Bihar teachers’ recruitment: One done since 2006 is still under scanner, another one threatens to create more horror !!!! Opp seeks probe\nhindustantimes.com/cities/patna-n…\n hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-teachers-recruitment-opposition-parties-seek-probe-as-protests-continue-101698222050054.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "783fb30a5fd3da4f562f67943f5ab8bd583a07dc8eb5c14424e5197dbd55c690",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

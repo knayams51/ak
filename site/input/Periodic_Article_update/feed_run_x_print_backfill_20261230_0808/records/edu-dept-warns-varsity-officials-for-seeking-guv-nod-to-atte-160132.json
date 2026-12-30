@@ -1,0 +1,61 @@
+{
+  "id": "x_1760889381127160132",
+  "slug": "edu-dept-warns-varsity-officials-for-seeking-guv-nod-to-atte-160132",
+  "title": "Edu dept warns varsity officials for seeking Guv nod to attend meeting",
+  "summary": "Bihar’s education department questioned university registrars for seeking Raj Bhawan permission before attending a departmental review meeting.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-23T04:48:38.860Z",
+  "modified_at": "2024-02-23T04:48:38.860Z",
+  "word_count": 171,
+  "reading_time_minutes": 1,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1760889381127160132",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1760889381127160132",
+      "original_article_id": "x_1760889381127160132",
+      "published_at": "2024-02-23T04:48:38.860Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1760889381127160132",
+      "tweet_commentary": "Warning signals!!! Let’s watch who blinks!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/edu-dept-warns-varsity-officials-for-seeking-guv-nod-to-atte-160132.jpg",
+      "clipping_asset_path": "documents/clippings/edu-dept-warns-varsity-officials-for-seeking-guv-nod-to-atte-160132.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cd1ed96f9dadd909cff3964f541d11bea5d3c87cd20a0a31888160101f0658e5",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

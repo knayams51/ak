@@ -1,0 +1,65 @@
+{
+  "id": "101706273534252",
+  "slug": "nothing-surprising-about-nitish-turnarounds-but-rjd-says-it-will-rebound-534252",
+  "title": "Nothing surprising about Nitish turnarounds, but RJD says it will rebound",
+  "summary": "Will he? Won't he? A brief look at the Bihar CM's history of switching sides and staying in power",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-01-26T12:57:49.000Z",
+  "modified_at": "2024-01-26T14:09:58.000Z",
+  "word_count": 1182,
+  "reading_time_minutes": 6,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna University",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/nothing-surprising-about-nitish-turnarounds-but-rjd-says-it-will-rebound-101706273534252.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/nothing-surprising-about-nitish-turnarounds-but-rjd-says-it-will-rebound-101706273534252.html",
+      "original_article_id": "101706273534252",
+      "published_at": "2024-01-26T12:57:49.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1750866394181447757",
+      "tweet_commentary": "Nothing surprising about Nitish turnarounds, but RJD says it will rebound\nhindustantimes.com/india-news/not…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/not…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nothing-surprising-about-nitish-turnarounds-but-rjd-says-it-will-rebound-101706273534252.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "387329d9924394e8927b5b94c2c935563a7068efc27e0cb556c03c49e9dc2ef9",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

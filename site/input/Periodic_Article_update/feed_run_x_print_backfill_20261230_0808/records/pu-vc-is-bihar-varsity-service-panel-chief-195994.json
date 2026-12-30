@@ -1,0 +1,62 @@
+{
+  "id": "x_1715206674796195994",
+  "slug": "pu-vc-is-bihar-varsity-service-panel-chief-195994",
+  "title": "PU VC is Bihar varsity service panel chief",
+  "summary": "Patna University VC Girish Choudhary was appointed chairman of the Bihar State University Service Commission.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-20T03:21:52.927Z",
+  "modified_at": "2023-10-20T03:21:52.927Z",
+  "word_count": 297,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "BSUSC",
+    "Patna University"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1715206674796195994",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1715206674796195994",
+      "original_article_id": "x_1715206674796195994",
+      "published_at": "2023-10-20T03:21:52.927Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1715206674796195994",
+      "tweet_commentary": "PU VC appointed Bihar varsity service panel chief after Rajvardhan Azad nominated to Legislative Council",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/pu-vc-is-bihar-varsity-service-panel-chief-195994.jpg",
+      "clipping_asset_path": "documents/clippings/pu-vc-is-bihar-varsity-service-panel-chief-195994.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "e29e7989806d3a4db1de4acc5a8e951af4ec2b8e8a58eafc51906606b15c1c45",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "101699363648601",
+  "slug": "bihar-will-bring-bill-to-hike-quota-to-75-says-nitish-kumar-after-caste-survey-648601",
+  "title": "Bihar will bring bill to hike quota to 75%, says Nitish Kumar after caste survey",
+  "summary": "Bihar chief minister Nitsh Kumar said the increase in quota will allow OBC and EBC to have larger share in tune with their population",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-07T13:27:28.000Z",
+  "modified_at": "2023-11-07T16:06:30.000Z",
+  "word_count": 832,
+  "reading_time_minutes": 5,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-will-bring-bill-to-hike-quota-to-75-says-nitish-kumar-after-caste-survey-101699363648601.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-will-bring-bill-to-hike-quota-to-75-says-nitish-kumar-after-caste-survey-101699363648601.html",
+      "original_article_id": "101699363648601",
+      "published_at": "2023-11-07T13:27:28.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1721885730820297056",
+      "tweet_commentary": "Bihar will bring bill to hike quota to 75%, says Nitish Kumar after caste survey\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-will-bring-bill-to-hike-quota-to-75-says-nitish-kumar-after-caste-survey-101699363648601.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "79e553489ca0b4b382011e4a1229e740bc0a55b1a1a2bdf1487e9d75c576581d",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

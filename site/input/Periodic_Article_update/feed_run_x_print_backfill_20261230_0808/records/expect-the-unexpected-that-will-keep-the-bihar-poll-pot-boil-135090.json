@@ -1,0 +1,61 @@
+{
+  "id": "x_1741751559439135090",
+  "slug": "expect-the-unexpected-that-will-keep-the-bihar-poll-pot-boil-135090",
+  "title": "Expect the unexpected that will keep the Bihar poll pot boiling",
+  "summary": "Year-ahead analysis examining Bihar’s 2024 Lok Sabha contest, alliance dynamics, teacher recruitment challenges, and state finances.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-01-01T09:21:46.606Z",
+  "modified_at": "2024-01-01T09:21:46.606Z",
+  "word_count": 1610,
+  "reading_time_minutes": 9,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "BPSC",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1741751559439135090",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1741751559439135090",
+      "original_article_id": "x_1741751559439135090",
+      "published_at": "2024-01-01T09:21:46.606Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1741751559439135090",
+      "tweet_commentary": "Bihar in 2024: Expect the unexpected to keep Bihar poll pot boiling",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/expect-the-unexpected-that-will-keep-the-bihar-poll-pot-boil-135090.jpg",
+      "clipping_asset_path": "documents/clippings/expect-the-unexpected-that-will-keep-the-bihar-poll-pot-boil-135090.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "5938159f07e119ad9afec148f2be13449f680fbd768f404f15c2aeeafb694083",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

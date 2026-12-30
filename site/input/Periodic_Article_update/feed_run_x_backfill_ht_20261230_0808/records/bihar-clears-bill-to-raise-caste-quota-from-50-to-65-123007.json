@@ -1,0 +1,63 @@
+{
+  "id": "101699554123007",
+  "slug": "bihar-clears-bill-to-raise-caste-quota-from-50-to-65-123007",
+  "title": "Bihar clears bill to raise caste quota from 50% to 65%",
+  "summary": "The proposal, however, may well end up before the courts since it breaches the 50% cap fixed by the Supreme Court in the 1992 Indra Sawhney case.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-09T18:22:02.000Z",
+  "modified_at": "2023-11-10T00:00:37.000Z",
+  "word_count": 1212,
+  "reading_time_minutes": 7,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-clears-bill-to-raise-caste-quota-from-5065-101699554123007.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-clears-bill-to-raise-caste-quota-from-5065-101699554123007.html",
+      "original_article_id": "101699554123007",
+      "published_at": "2023-11-09T18:22:02.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1722804126105694649",
+      "tweet_commentary": "Bihar clears bill to raise caste quota from 50% to 65%\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-clears-bill-to-raise-caste-quota-from-5065-101699554123007.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "639fbcf09adb9dc5ad2b709e6450edf26d534ae72ab6fdfd1028b8b9e0deb97b",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

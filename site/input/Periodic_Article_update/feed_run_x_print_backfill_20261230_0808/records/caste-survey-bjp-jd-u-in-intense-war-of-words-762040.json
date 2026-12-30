@@ -1,0 +1,63 @@
+{
+  "id": "x_1710134663673762040",
+  "slug": "caste-survey-bjp-jd-u-in-intense-war-of-words-762040",
+  "title": "Caste survey: BJP, JD-U in intense war of words",
+  "summary": "Caste survey triggers political storm; JD-U, BJP trade charges",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-06T03:27:31.242Z",
+  "modified_at": "2023-10-06T03:27:31.242Z",
+  "word_count": 630,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1710134663673762040",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1710134663673762040",
+      "original_article_id": "x_1710134663673762040",
+      "published_at": "2023-10-06T03:27:31.242Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1710134663673762040",
+      "tweet_commentary": "Caste survey triggers political storm; JD-U, BJP trade charges",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/caste-survey-bjp-jd-u-in-intense-war-of-words-762040.jpg",
+      "clipping_asset_path": "documents/clippings/caste-survey-bjp-jd-u-in-intense-war-of-words-762040.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "3c8c93fd85af90dc8d16bc208fe419b228893648628455092def5068d6610816",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

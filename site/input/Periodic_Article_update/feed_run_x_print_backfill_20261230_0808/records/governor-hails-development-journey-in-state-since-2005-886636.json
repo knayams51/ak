@@ -1,0 +1,61 @@
+{
+  "id": "x_1757246864900886636",
+  "slug": "governor-hails-development-journey-in-state-since-2005-886636",
+  "title": "Governor hails ‘development’ journey in state since 2005",
+  "summary": "Addressing the joint session of the Bihar legislature, Governor Rajendra Vishwanath Arlekar highlighted state development, jobs, and policing initiatives since 2005.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-13T03:34:35.317Z",
+  "modified_at": "2024-02-13T03:34:35.317Z",
+  "word_count": 454,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1757246864900886636",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1757246864900886636",
+      "original_article_id": "x_1757246864900886636",
+      "published_at": "2024-02-13T03:34:35.317Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1757246864900886636",
+      "tweet_commentary": "Governor hails Bihar’s ‘development with justice’ journey since 2005",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/governor-hails-development-journey-in-state-since-2005-886636.jpg",
+      "clipping_asset_path": "documents/clippings/governor-hails-development-journey-in-state-since-2005-886636.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "f223b66ff58901d80511167ce9718e8d188c020aafc7f61ac578991548f33aa0",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

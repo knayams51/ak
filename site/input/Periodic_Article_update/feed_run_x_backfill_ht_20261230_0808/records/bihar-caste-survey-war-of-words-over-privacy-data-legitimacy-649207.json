@@ -1,0 +1,62 @@
+{
+  "id": "101696433649207",
+  "slug": "bihar-caste-survey-war-of-words-over-privacy-data-legitimacy-649207",
+  "title": "Bihar caste survey: War of words over privacy, data legitimacy",
+  "summary": "While the Nitish Kumar government is expected to release the socio-economic data during the winter session of the state legislature, the opposition BJP is sceptical and wants revision of data after taking objections and release the comprehensive data with socio-economic status.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-04T15:34:08.000Z",
+  "modified_at": "2023-10-04T15:34:08.000Z",
+  "word_count": 791,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-caste-survey-war-of-words-over-privacy-data-legitimacy-101696433649207.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-caste-survey-war-of-words-over-privacy-data-legitimacy-101696433649207.html",
+      "original_article_id": "101696433649207",
+      "published_at": "2023-10-04T15:34:08.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1709607816460472494",
+      "tweet_commentary": "Bihar caste survey: War of words over privacy, data legitimacy\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-caste-survey-war-of-words-over-privacy-data-legitimacy-101696433649207.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "a085481bfc769f53fba6a8d7b6af519849cef1ecdafdbae36f52008767dc2393",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

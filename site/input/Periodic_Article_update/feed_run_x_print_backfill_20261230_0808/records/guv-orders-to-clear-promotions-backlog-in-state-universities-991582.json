@@ -1,0 +1,61 @@
+{
+  "id": "x_1746019662087991582",
+  "slug": "guv-orders-to-clear-promotions-backlog-in-state-universities-991582",
+  "title": "Guv orders to clear promotions backlog in state universities",
+  "summary": "Bihar governor tells VCs, registrars to clear heavy backlog of promotions of teachers, employees in universities",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-01-13T04:01:41.575Z",
+  "modified_at": "2024-01-13T04:01:41.575Z",
+  "word_count": 244,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1746019662087991582",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1746019662087991582",
+      "original_article_id": "x_1746019662087991582",
+      "published_at": "2024-01-13T04:01:41.575Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1746019662087991582",
+      "tweet_commentary": "Bihar governor tells VCs, registrars to clear heavy backlog of promotions of teachers, employees in universities",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/guv-orders-to-clear-promotions-backlog-in-state-universities-991582.jpg",
+      "clipping_asset_path": "documents/clippings/guv-orders-to-clear-promotions-backlog-in-state-universities-991582.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "98b43e19fb9925863d9f7ca91bc48c7ff2d385e260650404163c771ffc79f033",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

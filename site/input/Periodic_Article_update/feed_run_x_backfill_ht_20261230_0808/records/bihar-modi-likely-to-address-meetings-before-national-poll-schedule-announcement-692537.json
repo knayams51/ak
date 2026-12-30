@@ -1,0 +1,63 @@
+{
+  "id": "101704879692537",
+  "slug": "bihar-modi-likely-to-address-meetings-before-national-poll-schedule-announcement-692537",
+  "title": "Bihar: Modi likely to address meetings before national poll schedule announcement",
+  "summary": "Modi's expected rallies are part of the Bharatiya Janata Party (BJP) leadership's focus on the only heartland state where the party has been unable to form the government on its own",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-01-10T09:41:32.000Z",
+  "modified_at": "2024-01-10T09:41:32.000Z",
+  "word_count": 446,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-modi-likely-to-address-meetings-before-national-poll-schedule-announcement-101704879692537.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-modi-likely-to-address-meetings-before-national-poll-schedule-announcement-101704879692537.html",
+      "original_article_id": "101704879692537",
+      "published_at": "2024-01-10T09:41:32.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1745091967371886910",
+      "tweet_commentary": "Bihar: Modi likely to address meetings before national poll schedule announcement\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-modi-likely-to-address-meetings-before-national-poll-schedule-announcement-101704879692537.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "cbe24b4194260bf8bf33151564eef1d0b08c5a4eeb011f287e803f91d2955fb2",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

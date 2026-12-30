@@ -1,0 +1,61 @@
+{
+  "id": "x_1756871972544524429",
+  "slug": "budget-session-likely-to-begin-on-stormy-note-524429",
+  "title": "Budget session likely to begin on stormy note",
+  "summary": "The Bihar legislature’s budget session was set to open amid floor-test preparations, Speaker removal notice, and teacher protests.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-12T02:44:54.014Z",
+  "modified_at": "2024-02-12T02:44:54.014Z",
+  "word_count": 728,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1756871972544524429",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1756871972544524429",
+      "original_article_id": "x_1756871972544524429",
+      "published_at": "2024-02-12T02:44:54.014Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1756871972544524429",
+      "tweet_commentary": "No alliance has got the Nos right so far despite everything that has unfolded in last 24 hrs. Numbers matter only on the floor of the House, not elsewhere. You can lead a horse to water, but can’t make it drink. Let’s watch where does the storm stop?",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/budget-session-likely-to-begin-on-stormy-note-524429.jpg",
+      "clipping_asset_path": "documents/clippings/budget-session-likely-to-begin-on-stormy-note-524429.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8705d0ff72747efbfc2269d3fb69a33c4e09cd28f373725e0b20d65b7e8fd50b",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

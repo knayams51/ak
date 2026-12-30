@@ -1,0 +1,62 @@
+{
+  "id": "101700564127566",
+  "slug": "bihar-government-notifies-quota-hike-after-governor-signs-bills-127566",
+  "title": "Bihar government notifies quota hike after governor signs bills",
+  "summary": "Under the new provision the quota for Scheduled Caste (SC) goes up to 20%, while that of Scheduled Tribe (ST) to 2%, Extremely Backward Classes (EBC) to 25% and OBC to 18%",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-21T10:55:27.000Z",
+  "modified_at": "2023-11-21T10:55:27.000Z",
+  "word_count": 353,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-notifies-quota-hike-after-governor-signs-bills-101700564127566.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-government-notifies-quota-hike-after-governor-signs-bills-101700564127566.html",
+      "original_article_id": "101700564127566",
+      "published_at": "2023-11-21T10:55:27.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1726938614381330535",
+      "tweet_commentary": "Bihar government notifies quota hike after governor signs bills\nhindustantimes.com/cities/patna-n…\n hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-government-notifies-quota-hike-after-governor-signs-bills-101700564127566.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0ba115019521ac30cc1d5bd3a2092b13bbb0373d06c4203230f92a500fbe4b3a",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

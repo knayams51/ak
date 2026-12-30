@@ -1,0 +1,62 @@
+{
+  "id": "101706512676212",
+  "slug": "nda-serves-notice-for-house-speakers-removal-day-after-nitish-rejoins-alliance-676212",
+  "title": "NDA serves notice for House speaker's removal day after Nitish rejoins alliance",
+  "summary": "Bharatiya Janata Party (BJP) leader Nand Kishore Yadav, a former minister, is expected to replace Awadh Bihari Choudhary as the speaker",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-01-29T07:17:55.000Z",
+  "modified_at": "2024-01-29T07:17:55.000Z",
+  "word_count": 323,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "assembly-cabinet-decisions",
+    "slug": "assembly-cabinet-decisions",
+    "title": "Assembly Proceedings & Cabinet Decisions"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/nda-serves-notice-for-house-speaker-s-removal-day-after-nitish-rejoins-alliance-101706512676212.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/nda-serves-notice-for-house-speaker-s-removal-day-after-nitish-rejoins-alliance-101706512676212.html",
+      "original_article_id": "101706512676212",
+      "published_at": "2024-01-29T07:17:55.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1751939752222474702",
+      "tweet_commentary": "NDA serves notice for House speaker’s removal day after Nitish rejoins alliance\nhindustantimes.com/india-news/nda…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nda-serves-notice-for-house-speaker-s-removal-day-after-nitish-rejoins-alliance-101706512676212.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "809c56b94b5efe07acc8dd57855ad981bd662deedce33508302d60d320e60648",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

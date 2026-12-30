@@ -1,0 +1,61 @@
+{
+  "id": "x_1722813816864690671",
+  "slug": "nitish-loses-cool-again-was-a-fool-to-make-you-cm-manjhi-pay-690671",
+  "title": "Nitish loses cool again: Was a fool to make you CM; Manjhi pays in kind",
+  "summary": "CM Nitish Kumar clashed sharply with former CM Jitan Ram Manjhi during the Assembly debate on reservation bills, triggering protests.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-10T03:09:56.930Z",
+  "modified_at": "2023-11-10T03:09:56.930Z",
+  "word_count": 742,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1722813816864690671",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1722813816864690671",
+      "original_article_id": "x_1722813816864690671",
+      "published_at": "2023-11-10T03:09:56.930Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1722813816864690671",
+      "tweet_commentary": "YET ANOTHER OUTBURST ON FLOOR OF HOUSE",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/nitish-loses-cool-again-was-a-fool-to-make-you-cm-manjhi-pay-690671.jpg",
+      "clipping_asset_path": "documents/clippings/nitish-loses-cool-again-was-a-fool-to-make-you-cm-manjhi-pay-690671.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "623d1472e49f2d9b585b56b48720f91a7fcdc582912affaadc2efad70f3e86de",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

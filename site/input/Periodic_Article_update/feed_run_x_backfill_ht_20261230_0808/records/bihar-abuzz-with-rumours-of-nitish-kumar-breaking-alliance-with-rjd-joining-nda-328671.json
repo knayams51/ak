@@ -1,0 +1,66 @@
+{
+  "id": "101706195328671",
+  "slug": "bihar-abuzz-with-rumours-of-nitish-kumar-breaking-alliance-with-rjd-joining-nda-328671",
+  "title": "Bihar abuzz with rumours of Nitish Kumar breaking alliance with RJD, joining NDA",
+  "summary": "The official word from Nitish Kumar's party JD(U) was that there is nothing wrong with the alliance, but it is clear that all is not well between it and the RJD",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2024-01-25T15:08:48.000Z",
+  "modified_at": "2024-01-25T15:34:22.000Z",
+  "word_count": 771,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Tejashwi Yadav",
+    "Lalu Prasad",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-abuzz-with-rumours-on-nitish-kumar-s-next-move-jd-u-rebuts-them-101706195328671.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-abuzz-with-rumours-on-nitish-kumar-s-next-move-jd-u-rebuts-them-101706195328671.html",
+      "original_article_id": "101706195328671",
+      "published_at": "2024-01-25T15:08:48.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1750570340500279543",
+      "tweet_commentary": "Bihar abuzz with rumours of Nitish Kumar breaking alliance with RJD, joining BJP-led NDA\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-abuzz-with-rumours-on-nitish-kumar-s-next-move-jd-u-rebuts-them-101706195328671.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "0cd736c47f888cd34228060e80d770de5035f655076f5209c25942a809efde43",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

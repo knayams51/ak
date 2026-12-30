@@ -1,0 +1,62 @@
+{
+  "id": "101697432827968",
+  "slug": "cnlu-revamp-on-cards-to-make-it-a-centre-of-excellence-vc-827968",
+  "title": "CNLU revamp on cards to make it a centre of excellence: VC",
+  "summary": "CNLU vice chancellor Prof Faizan Mustafa on Sunday presented the revamp plan for the institution both in terms of academics as well as infrastructure. | Education News",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-16T05:10:50.000Z",
+  "modified_at": "2023-10-16T05:10:50.000Z",
+  "word_count": 655,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "student-affairs-protests",
+    "slug": "student-affairs-protests",
+    "title": "Student Affairs, Exams & Protests"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Patna High Court",
+    "Chanakya National Law University"
+  ],
+  "source_url": "https://www.hindustantimes.com/education/news/cnlu-revamp-on-cards-to-make-it-a-centre-of-excellence-vc-101697432827968.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/education/news/cnlu-revamp-on-cards-to-make-it-a-centre-of-excellence-vc-101697432827968.html",
+      "original_article_id": "101697432827968",
+      "published_at": "2023-10-16T05:10:50.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1713925155121254768",
+      "tweet_commentary": "CNLU revamp on cards to make it a centre of excellence: VC ⁦@VC_NALSAR⁩\nhindustantimes.com/education/news…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/education/news…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/news/cnlu-revamp-on-cards-to-make-it-a-centre-of-excellence-vc-101697432827968.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "8d1c2f30d60f4a84df64973c3683fcc6e9f131c2d662303370aa2e4e1a0a88b4",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

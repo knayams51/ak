@@ -1,0 +1,62 @@
+{
+  "id": "101708430725880",
+  "slug": "six-candidates-unanimously-elected-to-rajya-sabha-from-bihar-725880",
+  "title": "Six candidates unanimously elected to Rajya Sabha from Bihar",
+  "summary": "Two seats have gone to the Bharatiya Janata Party (BJP) and the Rashtriya Janata Dal (RJD) each, while one each went to the Janata Dal (United) (JD-U) and the Congress after scrutiny of applications",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-20T12:05:25.000Z",
+  "modified_at": "2024-02-20T12:05:25.000Z",
+  "word_count": 226,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/six-candidates-unanimously-elected-to-rajya-sabha-from-bihar-101708430725880.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/six-candidates-unanimously-elected-to-rajya-sabha-from-bihar-101708430725880.html",
+      "original_article_id": "101708430725880",
+      "published_at": "2024-02-20T12:05:25.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1760125160638574755",
+      "tweet_commentary": "Six candidates unanimously elected to Rajya Sabha from Bihar\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/six-candidates-unanimously-elected-to-rajya-sabha-from-bihar-101708430725880.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "74bd0ab4f360629b1b0a9e77c5f0987617d17b65d139bf02a5c614058ab07851",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "101707494090117",
+  "slug": "ahead-of-floor-test-shah-to-address-bjp-mlas-in-gaya-090117",
+  "title": "Ahead of floor test, Shah to address BJP MLAs in Gaya",
+  "summary": "JD(U) has asked its legislators to gather at minister Vijay Kumar Choudhary's residence in Patna for a meeting on Sunday, while on Saturday there will be a feast and get-together at his Cabinet colleague Shravan Kumar's home on Saturday.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-09T15:54:49.000Z",
+  "modified_at": "2024-02-09T15:54:49.000Z",
+  "word_count": 471,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/ahead-of-floor-test-shah-to-address-bjp-mlas-in-gaya-101707494090117.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/ahead-of-floor-test-shah-to-address-bjp-mlas-in-gaya-101707494090117.html",
+      "original_article_id": "101707494090117",
+      "published_at": "2024-02-09T15:54:49.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1756000775497560125",
+      "tweet_commentary": "Ahead of floor test, Shah to address BJP MLAs in Gaya\nhindustantimes.com/cities/patna-n…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/ahead-of-floor-test-shah-to-address-bjp-mlas-in-gaya-101707494090117.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ff2b2a0f1ee6f9a4040007e373ade6e52d0f451adb1b1d7020cdf3b299703777",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

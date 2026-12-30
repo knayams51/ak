@@ -1,0 +1,60 @@
+{
+  "id": "x_1723191366803755213",
+  "slug": "bjp-wants-nitish-apologises-to-manjhi-women-mlas-petition-sp-755213",
+  "title": "BJP wants Nitish apologises to Manjhi, women MLAs petition Speaker for FIR",
+  "summary": "BJP MLAs disrupted the Bihar Assembly demanding an apology from CM Nitish Kumar to Jitan Ram Manjhi while women MLAs petitioned the Speaker.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-11T04:10:11.850Z",
+  "modified_at": "2023-11-11T04:10:11.850Z",
+  "word_count": 713,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BJP"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1723191366803755213",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1723191366803755213",
+      "original_article_id": "x_1723191366803755213",
+      "published_at": "2023-11-11T04:10:11.850Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1723191366803755213",
+      "tweet_commentary": "Nitish outbursts on Manjhi and birth control discourse steal limelight from ‘landmark’ caste survey during winter session of the Bihar Legislative Assembly",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/bjp-wants-nitish-apologises-to-manjhi-women-mlas-petition-sp-755213.jpg",
+      "clipping_asset_path": "documents/clippings/bjp-wants-nitish-apologises-to-manjhi-women-mlas-petition-sp-755213.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "b524ec49b4ba0f8de3947401e7c4d414e088a22ceb9978640735a44efc1b0458",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

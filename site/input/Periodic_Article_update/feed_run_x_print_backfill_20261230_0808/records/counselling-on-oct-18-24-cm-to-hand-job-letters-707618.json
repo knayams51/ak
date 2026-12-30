@@ -1,0 +1,60 @@
+{
+  "id": "x_1714499881417707618",
+  "slug": "counselling-on-oct-18-24-cm-to-hand-job-letters-707618",
+  "title": "Counselling on Oct 18-24, CM to hand job letters",
+  "summary": "Mega show: CM to hand over job letter to new teachers at Gandhi Maidan after counselling",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-10-18T04:33:20.254Z",
+  "modified_at": "2023-10-18T04:33:20.254Z",
+  "word_count": 202,
+  "reading_time_minutes": 2,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "faculty-recruitment-controversies",
+    "slug": "faculty-recruitment-controversies",
+    "title": "Faculty Recruitment & BPSC Exams"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "BPSC"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1714499881417707618",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1714499881417707618",
+      "original_article_id": "x_1714499881417707618",
+      "published_at": "2023-10-18T04:33:20.254Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1714499881417707618",
+      "tweet_commentary": "Mega show: CM to hand over job letter to new teachers at Gandhi Maidan after counselling",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/counselling-on-oct-18-24-cm-to-hand-job-letters-707618.jpg",
+      "clipping_asset_path": "documents/clippings/counselling-on-oct-18-24-cm-to-hand-job-letters-707618.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "ec007f5c5251e1df2a7e664875f6cef9d9a59ed04b9da8d1b01ae2172780a912",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

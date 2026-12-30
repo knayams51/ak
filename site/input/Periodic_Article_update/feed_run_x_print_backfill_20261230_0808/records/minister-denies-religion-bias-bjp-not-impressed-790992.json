@@ -1,0 +1,60 @@
+{
+  "id": "x_1730187891299790992",
+  "slug": "minister-denies-religion-bias-bjp-not-impressed-790992",
+  "title": "Minister denies religion bias, BJP not impressed",
+  "summary": "Bihar IPRD minister Sanjay Kumar Jha rejected bias allegations over separate 2024 holiday calendars for general and Urdu schools as the BJP pushed back.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2023-11-30T11:31:53.279Z",
+  "modified_at": "2023-11-30T11:31:53.279Z",
+  "word_count": 609,
+  "reading_time_minutes": 4,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://x.com/ArunkrHt/status/1730187891299790992",
+  "is_print_edition": true,
+  "is_print_exclusive": true,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna Print Broadsheet",
+      "canonical_url": "https://x.com/ArunkrHt/status/1730187891299790992",
+      "original_article_id": "x_1730187891299790992",
+      "published_at": "2023-11-30T11:31:53.279Z",
+      "dateline": "Patna",
+      "is_print_exclusive": true
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1730187891299790992",
+      "tweet_commentary": "School Holiday: All in the name of religion!",
+      "archive_status": "verified_clipping"
+    },
+    "document_provenance": {
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/minister-denies-religion-bias-bjp-not-impressed-790992.jpg",
+      "clipping_asset_path": "documents/clippings/minister-denies-religion-bias-bjp-not-impressed-790992.jpg",
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "bfe7265eb2e5ec0efeb64f0c35c7a1ce566f21d8a95bf3ecc8e7bf89417c25f8",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+    }
+  }
+}

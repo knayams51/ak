@@ -1,0 +1,3 @@
+# Portfolios soon, says deputy CM
+
+**Patna** — Apart from CM, eight ministers had taken oath on Sunday — three each from the JD-U Ala Ue DUP, DESIGES ONE 11Gependent and one from former CM Jitan Ram Manjhi's Hindustani Awam Morcha. Deputy CM Vijay Kumar Sinha said the portfolio distribution will happen soon. "It will happen in a day or two," he said. A senior JD-U leader, requesting anonymity, said the portfolio distribution will be Gone as pel UO LULU POT Mid, when the NDA government was formed under Nitish Kumar with two deputy CMs from BJP. Nitish Kumar, after being sworn in as CM for a ninth time on Sunday, had chaired a meeting of his new cabinet Monday to discuss portfolio distribution and there was expectation that it would be cleared soon.

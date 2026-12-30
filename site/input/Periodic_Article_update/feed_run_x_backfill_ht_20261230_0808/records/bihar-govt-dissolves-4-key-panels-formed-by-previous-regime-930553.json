@@ -1,0 +1,64 @@
+{
+  "id": "101707073930553",
+  "slug": "bihar-govt-dissolves-4-key-panels-formed-by-previous-regime-930553",
+  "title": "Bihar govt dissolves 4 key panels formed by previous regime",
+  "summary": "The Nitish Kumar government in Bihar has dissolved four key commissions constituted during the previous Mahagathbandhan government.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2024-02-04T19:12:09.000Z",
+  "modified_at": "2024-02-05T02:34:18.000Z",
+  "word_count": 476,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "JD(U)",
+    "RJD",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/india-news/bihar-govt-dissolves-4-key-panels-formed-by-previous-regime-101707073930553.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/india-news/bihar-govt-dissolves-4-key-panels-formed-by-previous-regime-101707073930553.html",
+      "original_article_id": "101707073930553",
+      "published_at": "2024-02-04T19:12:09.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1754368276073943227",
+      "tweet_commentary": "Bihar govt dissolves 4 key panels formed by previous regime\nhindustantimes.com/india-news/bih…\n\nFor News on the go, Download HT app. Click htiphoneenglish.page.link/download hindustantimes.com/india-news/bih…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-govt-dissolves-4-key-panels-formed-by-previous-regime-101707073930553.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "49647eaa8c64c18dfbc2b9de0be008115500bb6dab7b167879274684199e2486",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Post teachers in schools even with zero enrolment: Pathak tells DMs
+
+**Patna** — The department of education has issued directive to all district magistrates to post teachers even in those secondary and higher secondary schools where enrolment of students is zero, as lack of enrolment might be due to lack of teachers in those schools for a long time.
+
+This is a contrast after large-scale recruitment of teachers, as faced with acute scarcity of qualified teachers in the secondary and higher secondary schools of Bihar for several years, the department had gone in for rationalisation to place teachers in schools on the basis of pupil-teacher ratio. This left many schools with virtually no or inadequate number of teachers despite enrolment, which gradually dropped further.
+
+With the induction of teachers through recruitment test 1 & 2, the department has written that schools with poor or no enrolment should not be construed as lacking requirement, which could rise with improved conditions. The posting of teachers who qualified the first test has been done, while for the second it is under process.
+
+“The enrolment of students may be poor in those secondary schools due to lack of teachers and now that over 55,000 new teachers have been recruited for them, they should be placed in schools to draw students. They might be staying away from enrolment due to the reason that needs to be sorted out now. It has been observed that the districts are hesitant to post teachers in newly upgraded secondary schools having less than 100 enrolment,” says the letter from additional chief secretary (education) KK Pathak to the DMs.
+
+The letter mentions how in 2013 the Bihar government, through its vision to have at least one higher secondary school in every panchayat, upgraded secondary schools and developed infrastructure in a phased manner, but could not depute teachers in adequate strength, as recruitment on such a large scale could happen only now.
+
+“It is, therefore, clarified that teachers of all subjects should be deployed even if the enrolment is zero in some schools, provided that many recommendations from the Bihar Public Service Commission are available for the concerned district. There can be deployment of 10/15 teachers in every school. Even if one student is enrolled, it will require at least 5-7 teachers to teach all subjects,” says the letter.
+
+It says it is being done on the basis of findings that students didn’t enrol in those schools as they did not have teachers.
+
+“We should not wait for students’ admission in those schools, as the students are also waiting for teachers. We have to break this vicious cycle of students waiting for teachers and vice versa. In the new academic session from April 1, wait for six months. As soon as students from underprivileged sections, especially girls, will get to know there are adequate number of teachers available, they will prefer schools nearby to save time and energy in travelling to far off places. Proper publicity about schools having adequate and qualified teachers also needs to be done at various levels. If the students are still not enrolled, then the department will take a call in shifting teachers and infrastructure,” he has written.

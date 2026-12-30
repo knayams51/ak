@@ -1,0 +1,63 @@
+{
+  "id": "101699456741761",
+  "slug": "caste-survey-and-quota-hike-bihar-starts-political-churn-ahead-of-2024-polls-741761",
+  "title": "Caste survey and quota hike: Bihar starts political churn ahead of 2024 polls",
+  "summary": "Experts weigh in on how the caste census data shared by Nitish Kumar can have an impact at a national level",
+  "byline": "Arun Kumar",
+  "dateline": "PATNA",
+  "published_at": "2023-11-08T16:06:32.000Z",
+  "modified_at": "2023-11-08T16:06:32.000Z",
+  "word_count": 1358,
+  "reading_time_minutes": 7,
+  "topic": {
+    "id": "politics-elections-governance",
+    "slug": "politics-elections-governance",
+    "title": "Politics, Elections & Governance"
+  },
+  "subtopic": {
+    "id": "coalition-dynamics",
+    "slug": "coalition-dynamics",
+    "title": "Coalition Politics & Party Dynamics"
+  },
+  "tags": [
+    "Nitish Kumar",
+    "Lalu Prasad",
+    "BJP",
+    "Congress"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/caste-survey-and-quota-hike-bihar-starts-political-churn-ahead-of-2024-polls-101699456741761.html",
+  "is_print_edition": false,
+  "is_print_exclusive": false,
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/caste-survey-and-quota-hike-bihar-starts-political-churn-ahead-of-2024-polls-101699456741761.html",
+      "original_article_id": "101699456741761",
+      "published_at": "2023-11-08T16:06:32.000Z",
+      "dateline": "PATNA",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "platform": "X / Twitter",
+      "x_status_url": "https://x.com/ArunkrHt/status/1722450007754998000",
+      "tweet_commentary": "Caste survey and quota hike: Bihar starts political churn ahead of 2024 polls\nhindustantimes.com/cities/patna-n…\n hindustantimes.com/cities/patna-n…",
+      "archive_status": "verified_live",
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/caste-survey-and-quota-hike-bihar-starts-political-churn-ahead-of-2024-polls-101699456741761.html"
+    },
+    "document_provenance": {
+      "has_clipping_image": false,
+      "clipping_public_url": null,
+      "clipping_asset_path": null,
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null
+    },
+    "verification": {
+      "content_sha256": "7d9ad998b397899f67c11d22ced8ecfc663b45fb47000c13dcf2cd833e3a6f8a",
+      "last_verified_at": "2026-12-30T02:38:17.543Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}
