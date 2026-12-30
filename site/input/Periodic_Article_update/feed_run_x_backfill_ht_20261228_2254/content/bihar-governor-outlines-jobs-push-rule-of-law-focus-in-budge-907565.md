@@ -21,5 +21,3 @@ He said establishment of the rule of law has been the government's priority from
 The Governor said that under the Mahila Rojgar Yojana, women performing well in business would be provided support of up to ₹2 lakh as part of the government's women empowerment initiatives. Over 15.5 million women have so far been provided ₹10,000 each.
 
 "The government had earlier given 35% reservation to women in police and other government jobs, while there has been a 50% quota for them in panchayati raj institutions and urban local bodies since 2006-07. The Jeevika self-help groups now number over 1.1 million in rural areas, involving 14 million women, and the initiative has now also been extended to urban areas," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

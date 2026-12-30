@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-01-13T13:51:45.000Z",
   "modified_at": "2026-01-13T13:51:46.000Z",
-  "word_count": 755,
+  "word_count": 733,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "9f567284a14b4515f8b2258c031818768f4280ad1a1990ce3040b049108d962f",
+      "content_sha256": "98fa383e19769a6bde0b1b6921570fdafb03a70017a5310815096446e81b7c78",
       "last_verified_at": "2026-12-28T17:24:42.971Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "wraeepey-sone-hindustan-times-my-ind-bbabu-third-varsity-to-693899",
+  "companion_label": "Print Clipping"
 }

@@ -1,4 +1,4 @@
-# Bihar tables ₹3.47L-cr budget with focus on 7-Resolves fulfilment | Hindustan Times
+# Bihar tables ₹3.47L-cr budget with focus on 7-Resolves fulfilment
 
 **Patna** — Finance minister Bijendra Prasad Yadav, on Tuesday presented the ₹347,589 crore budget of the Nitish Kumar-led NDA government for 2026-27 in the Bihar Legislative Assembly.
 
@@ -29,5 +29,3 @@ The state is also burdened with 10.1% as pension expenditure, while 7.3% goes to
 Former head of economics department at Patna University Prof NK Choudhary said that considering the huge expectations, the Budget seems to lack the wherewithal and adequate provisions.
 
 "The irony with Bihar is that the government has a tendency of presenting supplementary budgets. Last time also, three supplementary budgets were presented. The fiscal deficit and growing public debt are matters of concern and there is no clear comparative data to address the concerns," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

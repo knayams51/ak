@@ -1,13 +1,13 @@
 {
   "id": "d8a1c051ade4b44e",
   "slug": "warrant-against-3-yr-old-for-rioting-hindustan-times-e4b44e",
-  "title": "Warrant against 3-yr-old for rioting | Hindustan Times",
+  "title": "Warrant against 3-yr-old for rioting",
   "summary": "In a bizarre incident in Bihar, a three-year-old boy has been accused of rioting and attacking policemen during a clash between two communities, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-06-21T21:17:51.000Z",
   "modified_at": "2007-06-21T21:20:26.000Z",
-  "word_count": 329,
+  "word_count": 307,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/warrant-against-3-yr-old-for-rioting/story-kfmdbQepA3gYM2djZS9jHM.html",
       "original_article_id": "d8a1c051ade4b44e",
       "published_at": "2007-06-21T21:17:51.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/warrant-against-3-yr-old-for-rioting/story-kfmdbQepA3gYM2djZS9jHM.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b672beaafc49e757c8ba4cde9e077b95a300182a785257cc82da38b770e73fc0",
+      "content_sha256": "2dfa0707b862c3bd9520134275db30d37d799bb8685b2e0dca83f201b6c51613",
       "last_verified_at": "2026-08-29T12:46:16.574Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

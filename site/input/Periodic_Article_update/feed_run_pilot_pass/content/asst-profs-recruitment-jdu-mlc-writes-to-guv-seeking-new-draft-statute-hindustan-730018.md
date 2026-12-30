@@ -1,4 +1,4 @@
-# Asst Profs' recruitment: JD()U MLC writes to guv seeking new draft statute | Hindustan Times
+# Asst Profs' recruitment: JD()U MLC writes to guv seeking new draft statute
 
 **Patna** — The 'draft statute for the appointment of assistant professors', which has come mid-way through the ongoing controversial process on since 2020, continues to evoke sharp reactions from the aspirants as well as experts over apprehension of more room for arbitrariness and disputes.
 
@@ -25,5 +25,3 @@ While the drama over the draft statute has unfolded in the state for future appo
 Former VC at BN Mandal University AK Roy, who was part of the statute committee in 2020, said quality research and Ph.D should not be done away with for college teaching and the aspirants should not be penalised for the failure of the state institutions to usher in timely reforms.
 
 "Even the National Education Policy (NEP) lays emphasis on it. There is no need for a written test, especially when CSIR/UGC-NET already shortlists 6% of the candidates for assistant professor. PM Usha programme of the Centre is meant for capacity building of teachers for better research at the university level. Just by making new statute the problem cannot be solved, as it will add to more chaos. Higher education is different from school education and that needs to be understood," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

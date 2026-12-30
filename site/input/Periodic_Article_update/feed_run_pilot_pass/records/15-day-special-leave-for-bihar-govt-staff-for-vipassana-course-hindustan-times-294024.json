@@ -1,14 +1,14 @@
 {
   "id": "101635525294024",
   "slug": "15-day-special-leave-for-bihar-govt-staff-for-vipassana-course-hindustan-times-294024",
-  "title": "15-day special leave for Bihar govt staff for Vipassana course | Hindustan Times",
+  "title": "15-day special leave for Bihar govt staff for Vipassana course",
   "summary": "The special leave will be granted to employees joining the residential meditation programme from outside Patna and only upon confirmation of their registration.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2021-10-29T16:34:53.000Z",
   "modified_at": "2021-10-29T16:34:53.000Z",
-  "word_count": 232,
-  "reading_time_minutes": 2,
+  "word_count": 210,
+  "reading_time_minutes": 1,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/others/15day-special-leave-for-bihar-govt-staff-for-vipassana-course-101635525294024.html",
       "original_article_id": "101635525294024",
       "published_at": "2021-10-29T16:34:53.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/15day-special-leave-for-bihar-govt-staff-for-vipassana-course-101635525294024.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "25237101b9b54d252116800231bb283d8b52a1fde0c612373ba897bca6a58e73",
+      "content_sha256": "0a6dfce7b828d9a1dc6b1fa9a176d8085044f2f25d58f8a97dead05bbf61a353",
       "last_verified_at": "2026-08-29T12:46:16.469Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -21,5 +21,3 @@ Rule 176 states that "all charges incurred must be drawn and paid at once and no
 The finance department principal secretary has also written to the departments to ensure that money spent till March 31, 2021 is under prescribed heads in accordance with the provisions of the Bihar Appropriation Act, 2021, which has been notified in the gazette following gubernatorial nod. "If any sub-head is created, it must have prior nod of the Accountant General," he added in another letter.
 
 Siddharth said that with the online system in place, the departments no bills would be accepted after March 25 and the departments have been asked to ensure it. "There is no reason for submitting bills after March 25," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

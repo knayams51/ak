@@ -1,6 +1,6 @@
 # No salary, orders Bihar official after vice-chancellor skips meeting. Guv steps in
 
-**PATNA** — PATNA: Bihar governor Rajendra Vishwanath Arlekar on Friday took strong exception to Bihar's education department stopping the salary of the vice chancellor and Pro-vice chancellor of a state university and freezing its bank accounts after they missed a review meeting convened by additional chief secretary KK Pathak.
+**Patna** — Bihar governor Rajendra Vishwanath Arlekar on Friday took strong exception to Bihar's education department stopping the salary of the vice chancellor and Pro-vice chancellor of a state university and freezing its bank accounts after they missed a review meeting convened by additional chief secretary KK Pathak.
 
 In a harshly-worded communication, the governor's office told the education department to reverse its orders which it said, were "arbitrary", an "attack on the autonomy" of the university and an encroachment of the powers of the chancellor. The governor is the ex-officio chancellor of Bihar's state universities.
 
@@ -25,5 +25,3 @@ The Federation of University Teachers' Association of Bihar (FUTAB) took a swipe
 "A department that cannot even ensure monthly payment to teachers and employees should not try to dictate. Even salary and pension remain due to three months even though the institutions are functioning at 40% PF the sanctioned strength," said FUTAB working president KB Sinha and general secretary Sanjay Kumar, MLC in their letter to Raj Bhavan.
 
 They said Pathak didn't have the power to stop the VC's salary. "It is merely a tactic to embarrass the person holding the highest academic position. If the ACS calls a meeting of V-Cs, that is also against the protocol. If the ACS has any issue, he can only recommend it to the chancellor through the education minister. VCs are answerable to the chancellor. A V-C can be called by only three authorities - chancellor, chief minister and education minister," they added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

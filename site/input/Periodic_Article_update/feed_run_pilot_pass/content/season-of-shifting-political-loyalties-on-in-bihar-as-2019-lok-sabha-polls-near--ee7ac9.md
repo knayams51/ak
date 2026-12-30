@@ -1,4 +1,4 @@
-# Season of shifting political loyalties on in Bihar as 2019 Lok Sabha polls near | India News
+# Season of shifting political loyalties on in Bihar as 2019 Lok Sabha polls near
 
 **Patna** — It had happened prior to the 2014 Lok Sabha elections and it is happening once again in Bihar as the 2019 General Elections draw closer. Loyalties are changing fast.
 
@@ -29,5 +29,3 @@ In 2015, Anant Singh had blamed RJD chief Lalu Prasad for his arrest in a murder
 Prasad had initially refused to sell the horse to Singh.
 
 Former director of AN Sinha Institute of Social Studies DM Diwakar said that such crossovers were governed by only one consideration - self-interest. "It is a manifestation of political opportunism. It never has any principle. Earlier, many moved to JD-U or BJP. This time, they are going the other way apparently sniffing anti-incumbency," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

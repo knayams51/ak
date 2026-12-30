@@ -39,5 +39,3 @@ The appointment in Political Science subject had hogged limelight ahead of elect
 Of the 276 recommendations received from the BSUSC on August 1 & 9, the process for joining of 275 is to be completed. One name in the SC/ST category (that of the minister) has been kept waiting for the time being. It would be null and void if any discrepancy found is detected at any stage in their documents, what is the delay for?" he asked.
 
 CPI-ML legislator Sandip Sourav and some present and past members of the Delhi University Teachers' Association have also written to the Chancellor, expressing concern over the excruciating delay since the announcement of results on June 24 and allotment of universities on July 4.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

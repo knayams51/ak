@@ -1,4 +1,4 @@
-# If BJP loses Bihar, terrorists in Pak will celebrate: Amit Shah | India News
+# If BJP loses Bihar, terrorists in Pak will celebrate: Amit Shah
 
 **Patna** — BJP president Amit Shah on Thursday warned voters that terror cells at home and in Pakistan would celebrate if they help the Grand Alliance (GA) win the election in Bihar.
 
@@ -25,5 +25,3 @@ Shah's statement, apparently aimed at polarising voters in the crucial fourth ph
 Bihar polls: At 53% turnout, third phase votes more than 2010
 
 Bihar polls will have political ramifications in Delhi, says Lalu
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

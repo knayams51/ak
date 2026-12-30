@@ -33,5 +33,3 @@ Subjects: 52
 No. of applications: 69,000
 
 Applications found valid: 57,000
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

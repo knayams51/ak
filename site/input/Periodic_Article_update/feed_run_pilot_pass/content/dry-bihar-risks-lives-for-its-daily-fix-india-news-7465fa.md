@@ -1,4 +1,4 @@
-# Dry Bihar risks lives for its daily fix | India News
+# Dry Bihar risks lives for its daily fix
 
 **Patna** — A dry Bihar is a desperate Bihar, willing to risk life for a daily fix of liquor.
 

@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2020-09-30T06:49:50.175Z",
   "modified_at": "2020-09-30T06:49:50.175Z",
-  "word_count": 396,
+  "word_count": 395,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -50,10 +50,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "42dfd0687b02a27851d25ea136a8bc9d58757d308c723f343c3f7904ba45a87a",
+      "content_sha256": "441a36489b2008c62c3d7986b29e2a73c7bca12349067d0f70b35d4eb71d80bb",
       "last_verified_at": "2026-12-30T04:18:53.765Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "partial_scan_needs_reacquire": true,
+      "reacquire_reason": "Right ~60% of clipping cut off with X carousel arrow overlay; needs uncut re-acquisition."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

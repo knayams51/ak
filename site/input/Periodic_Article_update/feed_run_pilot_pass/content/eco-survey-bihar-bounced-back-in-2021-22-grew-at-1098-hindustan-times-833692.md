@@ -1,4 +1,4 @@
-# Eco Survey: Bihar bounced back in 2021-22, grew at 10.98% | Hindustan Times
+# Eco Survey: Bihar bounced back in 2021-22, grew at 10.98%
 
 **Patna** — Bihar's economy has shown strong recovery to be ranked third among states in terms of growth post-Covid, with gross state domestic product (GSDP) growing at a rate of 10.98% in 2021-22 (at constant prices), while it was 8.68% at the national level, says the Bihar Economic Survey report 2022-23.
 
@@ -29,5 +29,3 @@ The survey reports that the State continues to see flight of capital via the sch
 On the fiscal side, the state has been successful in continuously keeping the deficit figures within the permissible limit.
 
 The fiscal health is shown to be in good shape in the Economic Survey. The development in the investment by some industries in the state has also been highlighted, however it appears to be small progress over the years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

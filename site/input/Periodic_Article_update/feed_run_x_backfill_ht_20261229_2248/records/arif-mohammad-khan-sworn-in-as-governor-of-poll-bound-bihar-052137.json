@@ -4,11 +4,11 @@
   "title": "Arif Mohammad Khan sworn in as Governor of poll-bound Bihar",
   "summary": "Arif Mohammad Khan, a former union minister who has held several portfolios ranging from energy to civil aviation, arrived in Patna on December 30",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-01-02T08:37:31.000Z",
   "modified_at": "2025-01-02T08:37:32.000Z",
-  "word_count": 439,
-  "reading_time_minutes": 3,
+  "word_count": 416,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -57,10 +57,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "44b9c573181a60093dae9d128286c16ae71f36a52b57441bfb9437602a66d9f4",
+      "content_sha256": "db66e2d377b4346d78e2b85cb8c002f17fc8b4c4558ffc8d2631897f78953c42",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

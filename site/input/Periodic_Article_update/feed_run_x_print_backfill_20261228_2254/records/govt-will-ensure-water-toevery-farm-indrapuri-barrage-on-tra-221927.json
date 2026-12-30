@@ -1,14 +1,14 @@
 {
   "id": "x_2022144859512221927",
   "slug": "govt-will-ensure-water-toevery-farm-indrapuri-barrage-on-tra-221927",
-  "title": "‘Govt will ensure water to every farm; Indrapuri barrage on track’",
-  "summary": "Bihar Govt plan to deliver on 7-Resolves commitment, ensure water to every farm in a phased manner",
+  "title": "'Govt will ensure water to every farm; Indrapuri barrage on track'",
+  "summary": "Water resources minister Vijay Kumar Choudhary told the Bihar Assembly that decks were cleared for Indrapuri barrage and the state would create 23.38-lakh hectares of command area in phases.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-13T03:04:38.799Z",
   "modified_at": "2026-02-13T03:04:38.799Z",
-  "word_count": 1220,
-  "reading_time_minutes": 7,
+  "word_count": 576,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -51,10 +51,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "1fa44541910ca7c0e39b9b6f8fea8e56c2b28b3e6922e7379c20bed529d61f33",
+      "content_sha256": "f585522331c8db0dec6a2faf8d71e71fe7c5a54f3ad446af855cf4749047eb00",
       "last_verified_at": "2026-12-28T17:39:40.488Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Right-edge sliver cropped and adjacent HT Correspondent/HTC boxes masked to white; full-width headline, photo and Arun Kumar body preserved.",
+      "document_note": "Adjacent HT Correspondent ('Govt may mull waiving off compound interest') and HTC ('Survey of all unsurveyed land') boxes excluded from transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# Bihar moots proposal for women's university | Hindustan Times
+# Bihar moots proposal for women's university
 
 **Patna** — Buoyed by the highest growth in female literacy in the decade and significant increase in the number of girls passing class 10 and 12 board examinations, the human resource development department has mooted a proposal for setting up a women's university - only the second of its kind in the country.
 
@@ -19,5 +19,3 @@ Another proposal is for establishing a central library, on the lines of Chennai 
 Aware of the huge requirement of school teachers, the HRD has also mooted establishment of more teachers' training and B Ed colleges. Bihar is among the states with lowest number of teachers' training colleges. The HRD has also advocated modernisation of the intermediate council building so as to accommodate some other departments.
 
 In view of the expansion of HRD work area, the secretary has also proposed a separate building for the department. For this, land will have to identified.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

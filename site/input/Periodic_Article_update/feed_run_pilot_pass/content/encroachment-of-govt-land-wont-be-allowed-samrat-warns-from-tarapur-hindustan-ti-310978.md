@@ -1,4 +1,4 @@
-# Encroachment of govt land won't be allowed: Samrat warns from Tarapur | Hindustan Times
+# Encroachment of govt land won't be allowed: Samrat warns from Tarapur
 
 **Patna** — In his first visit to Tarapur constituency as chief minister, Samrat Choudhary on Sunday issued a stern warning to encroachers that any construction made on government land would have to be demolished and there would be a "zero tolerance policy" in this regard.
 
@@ -17,5 +17,3 @@ He said Nitish Kumar did all the basics to set the stage and now was the time to
 He also asked the women who have so far not got the money under the Manila Rojgar Yojana for starting their enterprise to apply and avail of the benefit, which would reach them in May.
 
 Choudhary said in order to address the problems at the local level itself under the monitoring of the CM office and ensure service delivery at the doorsteps, camps would be organised at the panchayat level twice a month across the state under the 'Sahyog Karyakram' and if any official was found holding a file beyond a month, action would be taken.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

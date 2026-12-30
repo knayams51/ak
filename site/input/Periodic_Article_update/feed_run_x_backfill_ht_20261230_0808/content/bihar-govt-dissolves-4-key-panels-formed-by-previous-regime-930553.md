@@ -19,5 +19,3 @@ Political analyst Nawal Kishor Choudhary said the urgency to reconstitute these 
 To be sure, the four community-based commissions and the TPP panels were constituted only once during the NDA regime, which ruled the state for nearly 13 years since 2005. Under the grand alliance government formed in 2022, these panels were constituted and posts in the committees filled.
 
 "It seems the BJP is not in a mood to allow Nitish dictate and delay the opportunities to create space for BJP cadres down the line, which remained stuck in the past. This time it is happening even before the cabinet expansion," Chaudhary, the former principal of Patna College, added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

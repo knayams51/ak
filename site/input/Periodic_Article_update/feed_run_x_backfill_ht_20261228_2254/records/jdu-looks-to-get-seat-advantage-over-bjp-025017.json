@@ -4,11 +4,11 @@
   "title": "JD(U) looks to get seat advantage over BJP",
   "summary": "In Bihar, JD(U) and BJP plan to contest around 100 seats each in upcoming assembly elections, aiming for unity and strategic advantages.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-09-10T22:32:18.000Z",
   "modified_at": "2025-09-10T22:32:18.000Z",
-  "word_count": 622,
-  "reading_time_minutes": 4,
+  "word_count": 599,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "bdbea687d5fec40b3a82196da65d11e7e642c8cbde4fafddcdbb3697a62bddba",
+      "content_sha256": "a90d0fa1553ed50cf5dccf6cab141becd3fb4c8539395a88e9d18de6f1a1bee6",
       "last_verified_at": "2026-12-28T17:24:42.977Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

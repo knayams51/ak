@@ -2,13 +2,13 @@
   "id": "x_2044214037148532893-p1",
   "slug": "nitish-steps-down-samrat-to-take-oath-as-ist-bjp-bihar-532893-p1",
   "title": "Nitish steps down, Samrat to take oath as 1st BJP Bihar CM",
-  "summary": "Nitish steps down, Samrat to take oath as 1st BJP CM with 2 senior deputies from JD-U; expansion later",
+  "summary": "BJP lawmaker Samrat Choudhary staked claim to form Bihar's next government as the 24th chief minister after Nitish Kumar resigned following his move to the Rajya Sabha.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-15T00:39:40.773Z",
   "modified_at": "2026-04-15T00:39:40.773Z",
-  "word_count": 472,
-  "reading_time_minutes": 3,
+  "word_count": 311,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -53,10 +53,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "7750b9db6a8bb31ec28b26b36c2b553d4a93bfa0f3d0c01a059e5e884b8c6646",
+      "content_sha256": "952e9e0c119f6f6ab7f87ee65cb20b49fb0051b550a05a1ee5a739ac4e8f147f",
       "last_verified_at": "2026-12-28T17:39:40.502Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Adjacent HT Correspondent bottom-right box masked to white while preserving full-width headline and photo.",
+      "document_note": "Adjacent HT Correspondent box ('RJD to BJP, meteoric rise for Choudhary') excluded from transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

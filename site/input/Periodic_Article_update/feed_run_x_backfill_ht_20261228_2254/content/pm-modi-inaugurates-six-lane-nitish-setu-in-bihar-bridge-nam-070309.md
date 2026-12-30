@@ -35,5 +35,3 @@ Party spokesperson Ejaj Ahmad also weighed in, alleging that the NDA government'
 "PM Modi did not talk at all about the rampant unemployment and inflation in the country, a reason why commoners are feeling frustrated," Ahmad said.
 
 He also dismissed PM Modi's claim that 50 crore people have been pulled out of poverty line. He said children from poorer sections were getting deprived of education due to high cost of education.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

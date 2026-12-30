@@ -1,4 +1,4 @@
-# Asst Profs' appointment to be challenge for new govt too; PU reports new 'fraud' | Hindustan Times
+# Asst Profs' appointment to be challenge for new govt too; PU reports new 'fraud'
 
 **Patna** — The controversy-ridden appointment of assistant professors in Bihar continues to throw bizarre cases, raising a question mark over the entire process, with the latest instance of forgery being reported from the Patna University.
 
@@ -25,5 +25,3 @@ With hundreds of cases related to assistant professors' appointment before the P
 Strangely, while the ongoing appointment of assistant professors since 2020 is yet to be completed and is saddled with hundreds of court cases also, the move for fresh appointment in the state universities with new rules involving a written test has triggered a debate due to growing quality concern, trust deficit in the system after recent fiasco, disregard for top 6% of UGC-NET/CSIR qualified candidates eligible for assistant professors through an all-India test, no weightage to doctorates from top-rung institutions in keeping with UGC categorisation of universities since 2018 and uploaded on Shodhganga repository and absence of domicile policy.
 
 "The examination of assistant education development officer (AEDO) has just underlined the challenges in holding such exams, as centres are managed and a well-organised racket operates. When UGC-NET/CSIR takes bi-annual exams at the national level, there is no point creating room for more controversy. Young and more qualified candidates having qualified for assistant professor through UGC-NET/CSIR should be given trip priority for the larger good of higher education, which should be a matter of concern and focus area for the new government," said social analyst Prof NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

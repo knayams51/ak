@@ -1,4 +1,4 @@
-# Patna jail erupts in inmates' anger | Hindustan Times
+# Patna jail erupts in inmates' anger
 
 **Patna** — About 400 inmates of Beur Central Jail, many of them Maoists, took control of the inner wing of the high-security prison for nearly eight hours on Tuesday.
 

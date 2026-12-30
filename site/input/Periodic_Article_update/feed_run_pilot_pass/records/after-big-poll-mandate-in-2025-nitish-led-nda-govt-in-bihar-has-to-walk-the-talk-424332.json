@@ -1,14 +1,14 @@
 {
   "id": "101767202424332",
   "slug": "after-big-poll-mandate-in-2025-nitish-led-nda-govt-in-bihar-has-to-walk-the-talk-424332",
-  "title": "After big poll mandate in 2025, Nitish-led NDA govt in Bihar has to walk the talk in 2026 | Hindustan Times",
+  "title": "After big poll mandate in 2025, Nitish-led NDA govt in Bihar has to walk the talk in 2026",
   "summary": "One writing was on the sheet of poll verdict was in bold letters: Bihar has voted for the new generation development in the state so that people are not forced to migrate to other states for their livelihood. That's like a task cut out for the current Nitish-led NDA government",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-12-31T17:33:43.000Z",
   "modified_at": "2025-12-31T17:33:43.000Z",
-  "word_count": 1772,
-  "reading_time_minutes": 9,
+  "word_count": 1750,
+  "reading_time_minutes": 8,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/after-big-poll-mandate-in-2025-nitish-led-nda-govt-in-bihar-has-to-walk-the-talk-in-2026-101767202424332.html",
       "original_article_id": "101767202424332",
       "published_at": "2025-12-31T17:33:43.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/after-big-poll-mandate-in-2025-nitish-led-nda-govt-in-bihar-has-to-walk-the-talk-in-2026-101767202424332.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "88cc7b6822bc1b26d0e2c3ab4ef9d666f53bfd6eb486be603b47269a95352132",
+      "content_sha256": "141259200ae0945a7724d87d0f094460c5c9b7989da5b9233c1b5d497d9ff508",
       "last_verified_at": "2026-08-29T12:46:16.404Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

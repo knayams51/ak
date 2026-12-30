@@ -1,4 +1,4 @@
-# Pushpanjali, Sabreen toppers, Nahid Sultana at second spot: Girls outshine in Bihar BSEB Class 10 merit list | Hindustan Times
+# Pushpanjali, Sabreen toppers, Nahid Sultana at second spot: Girls outshine in Bihar BSEB Class 10 merit list
 
 **Patna** — Girls outshone boys in the Bihar secondary board examination (BSEB) Class 10 (matric) results announced on Sunday, not only outnumbering them among candidates but also leading the merit list, with two girls emerging as joint toppers and dominating the top ranks.
 
@@ -27,5 +27,3 @@ He said candidates can also submit online applications for special matric exams 
 The prize money for the top 10 rank holders has been doubled. Toppers will receive ₹2 lakh, second-rank holders ₹1.5 lakh each, and third-rank holders ₹1 lakh each. Students ranked 4th to 10th will get ₹20,000 each. In addition, all top 10 students will receive a laptop, a medal, and a certificate.
 
 The board has also enhanced the amount for the Deshratna Dr Rajendra Prasad Merit Scholarship, and each student in the top 10 will get ₹2,000 per month for two years to pursue their higher secondary education in any government-recognised institution.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

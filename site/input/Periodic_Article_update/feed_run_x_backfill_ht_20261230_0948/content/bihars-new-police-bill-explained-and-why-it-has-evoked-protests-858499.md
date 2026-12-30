@@ -47,5 +47,3 @@ Every rule framed under this Act shall be published in the Gazette. (b) All rule
 Provisions of this Act to override other laws
 
 The provisions of this Act shall have overriding effect, notwithstanding anything inconsistent therewith contained in any other law for the time being in force or any instrument having effect by virtue of any such law. References in any Act, rule, notification or order to the Bengal Military Police Act, 1892 shall, on the commencement of this Act, be construed as reference to the Bihar Special Armed Police Act, 2021.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

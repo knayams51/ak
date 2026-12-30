@@ -1,13 +1,13 @@
 {
   "id": "101774784968505",
   "slug": "pushpanjali-sabreen-toppers-nahid-sultana-at-second-spot-girls-outshine-in-bihar-968505",
-  "title": "Pushpanjali, Sabreen toppers, Nahid Sultana at second spot: Girls outshine in Bihar BSEB Class 10 merit list | Hindustan Times",
+  "title": "Pushpanjali, Sabreen toppers, Nahid Sultana at second spot: Girls outshine in Bihar BSEB Class 10 merit list",
   "summary": "The results of the secondary board examination, conducted by the Bihar School Examination Board, were announced on Sunday by education minister Sunil Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-29T11:49:28.000Z",
   "modified_at": "2026-03-29T15:03:53.000Z",
-  "word_count": 600,
+  "word_count": 578,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/girls-outshine-in-bihar-bseb-class-10-merit-list-101774784968505.html",
       "original_article_id": "101774784968505",
       "published_at": "2026-03-29T11:49:28.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/girls-outshine-in-bihar-bseb-class-10-merit-list-101774784968505.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "12332270e3115880364240eb21e769fd5a252a83b66c67e4d80e2638c1478b7b",
+      "content_sha256": "6d7b13162947003f19d9393c7ca242129500356fb82681b8300347f871c0e842",
       "last_verified_at": "2026-08-29T12:46:16.332Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

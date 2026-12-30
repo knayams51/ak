@@ -15,5 +15,3 @@ On Leader of Opposition Tejashwi Prasad Yadav's attack that the Centre had provi
 "Why could they never feel the need for a bridge in 15 years? The bridge is a brainchild of Nitish Kumar. He conceived the idea and made it possible at a time when even visualising a bridge of this magnitude was a big thing. Today, the bridge is a reality. Nitish Kumar remained the CM for two decades. This is Nitish Kumar's work. He is known for a chain of roads and bridges in Bihar. What the situation was prior to him is no secret," he added.
 
 Jha said the RJD should not try to dictate what the name should be. "It is the prerogative of the government. The name 'Nitish Setu' has touched the hearts of all Biharis, as his work has touched the lives of all, irrespective of caste and creed. He got the most difficult state to handle and transformed it with his governance style and right intent, and Good Governance Day will cherish that legacy," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

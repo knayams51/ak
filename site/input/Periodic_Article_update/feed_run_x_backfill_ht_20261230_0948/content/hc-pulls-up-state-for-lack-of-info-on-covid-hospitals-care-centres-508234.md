@@ -1,8 +1,6 @@
 # HC pulls up state for lack of info on Covid hospitals, care centres
 
-**Patna** — PATNA
-
-The Patna High Court Thursday evening expressed displeasure over lack of a strong information system and directed principal secretary (health) in the state to ensure that the information regarding Covid care centres and dedicated hospitals, with their addresses and phone numbers, are put on the website of the health department by Friday.
+**Patna** — The Patna High Court Thursday evening expressed displeasure over lack of a strong information system and directed principal secretary (health) in the state to ensure that the information regarding Covid care centres and dedicated hospitals, with their addresses and phone numbers, are put on the website of the health department by Friday.
 
 The court has been hearing the matter in the form of a suo motu PIL.
 
@@ -15,5 +13,3 @@ The court also pointed out that the sources of oxygen supply and the volume, as 
 Meanwhile, additional solicitor general for India, KN Singh, told the court that the Centre had purchased 102,000 cylinders, of which 2827 D-type cylinders and 13309 B-type cylinders are being allotted to Bihar and the supply will commence by first week of May.
 
 "The court expects that the said process is expedited, considering the dire need of medical oxygen and cylinders in different hospitals treating patients," the bench observed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

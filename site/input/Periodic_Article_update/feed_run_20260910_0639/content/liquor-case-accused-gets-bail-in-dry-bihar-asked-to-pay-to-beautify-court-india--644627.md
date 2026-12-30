@@ -1,4 +1,4 @@
-# Liquor case accused gets bail in dry Bihar, asked to pay to beautify court | India News
+# Liquor case accused gets bail in dry Bihar, asked to pay to beautify court
 
 **Patna** — The Patna high court has granted anticipatory bail to a man accused of possessing liquor in Khagaria in Bihar, where prohibition was imposed in 2016, on the condition that he contribute ₹15,000 to beautify the local civil court campus with flower pots. A single-judge bench of Justice Rajiv Roy passed the September 2 order, which was uploaded on the high court's website on September 8 (Tuesday).
 
@@ -11,5 +11,3 @@ Kumar offered to contribute ₹15,000 to the District Legal Services Authority t
 Justice Roy observed that the seizure was made from an open field and ordered Kumar's release on bail in the event of arrest or surrender within four weeks, subject to a ₹10,000 bail bond with two sureties, considering the 2019 precedent.
 
 The high court imposed strict compliance conditions, including fortnightly attendance at the local police station for six months and appearance on every hearing date. It warned that missing two consecutive appearances without a valid reason or attempting to influence witnesses or commit another crime will lead to the bail cancellation.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-11-22T07:51:00.000Z",
   "modified_at": "2026-11-22T07:51:00.000Z",
-  "word_count": 454,
-  "reading_time_minutes": 3,
+  "word_count": 432,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/jdu-to-celebrate-good-governance-day-on-november-24-honour-nitish-kumar-s-work-101795333861282.html",
       "original_article_id": "101795333861282",
       "published_at": "2026-11-22T07:51:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jdu-to-celebrate-good-governance-day-on-november-24-honour-nitish-kumar-s-work-101795333861282.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c2f5cd3635478ddee84a4dfea0f82d93bfe22737d2f61e3f80402badfbb12e9e",
+      "content_sha256": "cbed462f44240e2b79d0ca7e55031e0f195772e9dbde74d7e8dd17f650b92f77",
       "last_verified_at": "2026-11-22T08:51:25.859Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

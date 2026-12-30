@@ -15,5 +15,3 @@ Maintaining that the state is losing out on revenue from the legitimate liquor t
 Citing the National Family Health Survey 2019-20 report, the letter said it clearly states that Bihar consumes more liquor than Maharashtra, which proves that prohibition has not worked. "The report also suggests that 90% of illegal sale of liquor is among the poor and backward people and Bihar's loss has turned out to be its neighbour's gain due to increase in liquor sales in border areas," it added.
 
 The letter further says that prohibition is known to have not worked earlier in other states like Haryana, Kerala and Andhra Pradesh. "Gujarat, by the way, does not have a complete ban as non-domiciles are permitted alcohol through licensed shops," Giri added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

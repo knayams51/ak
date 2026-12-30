@@ -17,5 +17,3 @@ In the Assembly, the NDA has 125 seats (BJP-74, JD-U-43, HAM-S-4 and VIP-4) and 
 The position of the House means that even smaller parties would not like to throw tantrums, BJP and JD-U remains just four short of the majority mark and there could be more inductions from disgruntled lot in opposition ranks. For the Congress, it is a rude shock, as it has proved that it would require to put in a lot of hard work for organsiational strengthening at the grassroots and mere enthusiastic outbursts would not serve.
 
 "Politics never stops, but Nitish Kumar has salvaged his position after the poor show last year. Now, his numbers may increase further with more inductions, as power has the tendency to attract," said social analyst NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

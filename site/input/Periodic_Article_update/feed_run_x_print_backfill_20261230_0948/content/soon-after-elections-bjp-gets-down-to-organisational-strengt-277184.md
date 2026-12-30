@@ -1,6 +1,6 @@
 # Soon after elections, BJP gets down to organisational strengthening to match JD-U
 
-**Patna** — PATNA: Despite the oft-quoted unease in the BJP-JD-U alliance, which both the parties have time and again retuted through contradictory signals, the two seem to be on an overdrive to strengthen their organisations. The unusual urgency to strengthen the organisation is, hawever, what is keeping the Opposition interested. Ie is happening soon after the election results and even before the expansion of the cabinet. After the state-level training programme, which concluded on Sunday, the BJP on Sunday worked out a plan for the launch of the district level training programme later this month, which will be followed by another training programme at the mandal level.
+**Patna** — Despite the oft-quoted unease in the BJP-JD-U alliance, which both the parties have time and again retuted through contradictory signals, the two seem to be on an overdrive to strengthen their organisations. The unusual urgency to strengthen the organisation is, hawever, what is keeping the Opposition interested. Ie is happening soon after the election results and even before the expansion of the cabinet. After the state-level training programme, which concluded on Sunday, the BJP on Sunday worked out a plan for the launch of the district level training programme later this month, which will be followed by another training programme at the mandal level.
 
 SVSSRS CSRs PULSES ae LT SpA eee!
 

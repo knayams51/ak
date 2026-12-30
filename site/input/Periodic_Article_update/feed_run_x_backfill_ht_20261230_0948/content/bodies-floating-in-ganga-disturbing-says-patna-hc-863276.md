@@ -31,5 +31,3 @@ The government affidavit says there are four common bio-medical waste treatment 
 Ramping up infra
 
 The government has submitted it is ramping up infrastructure and boosting a three-tier state health infrastructure to cope with the rapidly rising infections to fight the double mutant strain of Covid-19. It said the health department has pressed into service 1137 ambulance vans and 59 mortuary vans and more are in the pipeline.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

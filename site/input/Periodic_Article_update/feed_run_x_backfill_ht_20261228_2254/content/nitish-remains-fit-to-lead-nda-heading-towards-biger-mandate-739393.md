@@ -25,5 +25,3 @@ This is the bankruptcy of the RJD-Congress combine. They cannot challenge Bihar'
 Do you see any impact of the Opposition's "vote chori" campaign?
 
 No campaign can sustain without people's support. No wonder, the "vote chori" campaign also fizzled out, as it did not get any support. It also proved yet another failed attempt like campaigns against the CAA and NRC. People here are more aware how booth loots and bogus voting were carried out in the past and they cannot be misled now. Campaigns emerge from the masses, not from drawing room discussions. Here the only campaign I see is of Bihar people for more development, as Nitish Kumar has the credit of making them more aspirational. I have not come across anyone in my constituency complaining that his name has been deleted. The Opposition tried to create insecurity in the minds of minorities through SIR, but have lost their faith also.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

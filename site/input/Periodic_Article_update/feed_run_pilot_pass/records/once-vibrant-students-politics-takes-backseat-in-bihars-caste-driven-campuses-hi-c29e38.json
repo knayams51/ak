@@ -1,13 +1,13 @@
 {
   "id": "57f5b167cdc29e38",
   "slug": "once-vibrant-students-politics-takes-backseat-in-bihars-caste-driven-campuses-hi-c29e38",
-  "title": "Once vibrant students' politics takes backseat in Bihar's caste driven campuses | Hindustan Times",
+  "title": "Once vibrant students' politics takes backseat in Bihar's caste driven campuses",
   "summary": "Former Congress chief Ram Jatan Sinha says the current crop of student leaders in Bihar are not able to create impact even if given posts.",
-  "byline": "Arun Kumar | Edited by Abhinav Sahay",
+  "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2020-09-30T07:34:24.000Z",
   "modified_at": "2020-09-30T07:34:33.000Z",
-  "word_count": 752,
+  "word_count": 747,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -37,7 +37,8 @@
       "canonical_url": "https://www.hindustantimes.com/bihar-election/once-vibrant-students-politics-takes-backseat-in-bihar-s-caste-driven-campuses/story-Zk7bvWoU3khi1aXBFhXmYJ.html",
       "original_article_id": "57f5b167cdc29e38",
       "published_at": "2020-09-30T07:34:24.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/bihar-election/once-vibrant-students-politics-takes-backseat-in-bihar-s-caste-driven-campuses/story-Zk7bvWoU3khi1aXBFhXmYJ.html",
@@ -50,9 +51,14 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0b663009e3a9c8715aeccec4164057cc855b6a487331c737a92a33e943a9a082",
+      "content_sha256": "b0afd1bc56f63476c7f2a92e0bd5999873bc8fa404eb5ca47a3cf24ad38dcccc",
       "last_verified_at": "2026-08-29T12:46:16.480Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "edited_by": "Abhinav Sahay"
 }

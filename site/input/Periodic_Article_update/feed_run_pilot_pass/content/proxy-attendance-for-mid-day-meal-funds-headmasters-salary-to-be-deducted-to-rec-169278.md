@@ -1,4 +1,4 @@
-# Proxy attendance for mid-day meal funds: Headmasters' salary to be deducted to recover penalty of ₹8 crore | Hindustan Times
+# Proxy attendance for mid-day meal funds: Headmasters' salary to be deducted to recover penalty of ₹8 crore
 
 **Patna** — With some school headmasters (HMs) dragging their feet over paying penalties for allegedly inflating attendance of students, the Bihar government has finally decided to recover fines by deducting the amount from their salary.
 
@@ -21,5 +21,3 @@ Though the Bihar government tried to hand over MDM to NGOs or self-help groups (
 In a Niti Ayog meeting a few months ago, Bihar chief minister Nitish Kumar advocated the direct benefit transfer for the centre's flagship MDM programme to plug leakages. "Cooking in schools has a direct bearing on education. Instead of centres of learning, schools are viewed as centres of food. Poor quality and unhygienic conditions often lead to unpleasant incidents," he had said.
 
 However, to achieve this, the Centre would have to change the policy at the national level, which seems unlikely. Bihar, on its part, has been seriously mulling the option of handing over MDM to women SHGs, which are 8 lakh in the state, the highest in the country. A pilot project has been launched in one block each of Jehanabad and Muzaffarpur to assess the feasibility.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

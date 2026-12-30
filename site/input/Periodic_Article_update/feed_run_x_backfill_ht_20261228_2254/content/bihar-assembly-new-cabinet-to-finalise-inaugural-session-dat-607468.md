@@ -13,5 +13,3 @@ Following the oath-taking and Speaker's election, the Governor will address the 
 Ahead of the session, BJP leader and Bihar Sanskrit Shiksha Board chairman Mrityunjay Kumar Jha has urged new legislators to take their oath in Sanskrit and circulated a format, describing Sanskrit as a unifying language central to India's knowledge tradition.
 
 In the last assembly, Shakeel Ahmad Khan, then Congress MLA, surprised many by taking oath in Sanskrit. Khan later explained that the gesture highlighted India's unity in diversity and acknowledged Sanskrit as the mother of all languages, inspiring several others to do the same.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

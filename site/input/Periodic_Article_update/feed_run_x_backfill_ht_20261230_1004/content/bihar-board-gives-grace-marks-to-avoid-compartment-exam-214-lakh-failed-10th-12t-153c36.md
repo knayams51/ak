@@ -15,5 +15,3 @@ Board chairman Anand Kishor said that those candidates who had marks on the high
 In the intermediate examination, 132486 candidates - 46005 in one subject and 86481 in two subjects - had failed, while in matriculation 208147 candidates - 108459 in one subject and 99688 in two subjects - had failed. After grace marks, 72610 more candidates (54.81%) have passed in intermediate examinations, while 141677 more candidates (68.07%) have passed in matriculation.
 
 "Bihar education minister Krishna Nandan Verma has informed that the department accepted the board proposal to grant some extra marks as a one-time exception in view of the adverse situation due to Covid-19 pandemic, as holding compartmental examinations in the next two-three months seems unlikely," said a board communique.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Once vibrant students' politics takes backseat in Bihar's caste driven campuses | Hindustan Times
+# Once vibrant students' politics takes backseat in Bihar's caste driven campuses
 
 **Patna** — Bihar, once known for robust students' politics which blossomed during the movement under Loknayak Jai Prakash Narayan and propelled leaders like RJD chief Lalu Prasad, chief minister Nitish Kumar, deputy CM Sushil Kumar Modi, union ministers Aswhini Choubey, Ravi Shankar Prasad, former state Congress chiefs Ram Jatan Sinha and Anil Sharma, former minister Narendra Singh and many others on to the national stage, is experiencing a vacuum in student leadership.
 
@@ -19,8 +19,6 @@ Former Patna University students' union president, Anil Sharma, who went on to b
 With the students' politics taking a violent turn in the 1980s, the universities developed a cold feet over holding elections after 1986 and it was only in 2010, on the order of Patna high court, that the students' union election could be held after a gap of two and half decades on the basis of the Lyngdoh committee's recommendations. But it was just a routine exercise done at the prodding of the court and the chancellor, without the intensity to give students' politics the right direction.
 
 Former Congress chief Ram Jatan Sinha, who became president of PUSU in 1971 defeating Lalu Prasad and handed over the baton to Prasad in 1973, said with "hooliganism replacing politicisation", the essence of campus politics was lost. "In our days, the impact of leaders and their personality took them to the posts, now despite holding positions they are unable to create any impact," he added.
-
-Bihar Election 2020: Full coverage
 
 Sinha, who switched over to JD-U last year, recalled how during his days, present BJP president JP Nadda's father late Prof Narain Lal Nadda was the treasurer of the students' union and nobody could ever manage to get even a penny without a valid reason. "A newspaper writing an edit on a student leader like me amply tells about the influence of students' politics those days," he added.
 

@@ -1,14 +1,14 @@
 {
   "id": "bcabfdaf01e0b236",
   "slug": "the-super-3-hindustan-times-e0b236",
-  "title": "The Super 3+ | Hindustan Times",
+  "title": "The Super 3+",
   "summary": "hey are the alumni of a remarkable coaching school in Patna that annually sends poor youngsters to the IITs. What are some of these Old Boys up to now? reports Arun Kumar",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2010-05-29T18:25:29.000Z",
   "modified_at": "2010-05-29T18:29:26.000Z",
-  "word_count": 1112,
-  "reading_time_minutes": 6,
+  "word_count": 1090,
+  "reading_time_minutes": 5,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/the-super-3/story-M7IotGJrrLrXhSKEUYriMK.html",
       "original_article_id": "bcabfdaf01e0b236",
       "published_at": "2010-05-29T18:25:29.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/the-super-3/story-M7IotGJrrLrXhSKEUYriMK.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "4388d77cb17034837e3d06074ed2ad0b0404aebb07246dce78f84a69d79d67a1",
+      "content_sha256": "4d768ea6ce43dbfce6ec223070eeb7be5d47690830d2ce565b522d6f8a1265f0",
       "last_verified_at": "2026-08-29T12:46:16.547Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

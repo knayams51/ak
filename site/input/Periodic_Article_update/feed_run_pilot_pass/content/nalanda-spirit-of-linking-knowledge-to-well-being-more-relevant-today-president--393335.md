@@ -1,4 +1,4 @@
-# Nalanda spirit of linking knowledge to well-being more relevant today: President | Hindustan Times
+# Nalanda spirit of linking knowledge to well-being more relevant today: President
 
 **Patna** — President Droupadi Murmu on Tuesday said that the independent and critical thinking based on compassion which the Nalanda spirit epitomised remains more relevant today than ever before, at a time when the world is faced with complex challenges.
 
@@ -35,5 +35,3 @@ She told the students to cultivate the habit of enquiry, ask questions and remai
 Other dignitaries who spoke on the occasion included Governor Lt. Gen. (Retired) Syed Ata Hasnain, external affairs minister Dr S Jaishankar, rural development minister Shrawan Kumar and vice chancellor Sachin Chaturvedi.
 
 The President presented the gold Medals to the toppers, while degrees were conferred to over 600 graduating students from different countries and India. Former President Pranab Mukherjee had addressed the 1st convocation in 2016.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

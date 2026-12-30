@@ -1,4 +1,4 @@
-# Countdown for new Bihar govt begins with last cabinet meet on April 14 | Hindustan Times
+# Countdown for new Bihar govt begins with last cabinet meet on April 14
 
 **Patna** — The countdown for the formation of a new government with a first-ever chief minister in Bihar has begun, as Nitish Kumar is set to tender his resignation and the shifting of his residence to 7, Circular Road has picked up.
 
@@ -23,5 +23,3 @@ JD(U) leaders are also tight-lipped over it, saying the decision is for the BJP 
 Nitish Kumar started shifting to another house with the start of a new innings in the Rajya Sabha, indicating that his resignation was just a matter of time. In fact, he started for his new journey the day he resigned from the Bihar Legislative Council, which meant he was no more the leader of the House. For the last couple of days, several ministers, including the two Deputy CMs, have met Nitish at residence and it continued on Sunday.
 
 For the BJP, the opportunity to install its first CM in Bihar is a big opportunity, but the party understands the challenges associated with it in a state where the party could never have it easy due to its coalition reality.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -23,5 +23,3 @@ BJP, however, did not waste time to play up Anwar's remark, though it maintained
 RJD state general secretary Shashwat Gautam said that the alliance of the Congress and the RJD is old and time-tested and it was there even when Tariq Anwar had formed NCP with other leaders over foreign origin issue of Sonia Gandhi.
 
 "It was the RJD that played the role of closest ally of the Congress even in difficult times and Laluji historically remarked that Sonia Gandhi is a respectable bahu (daughter in law) of India. Bihar election is crucial and both RJD and the Congress know its importance and the alliance talks will also be in that backdrop. Leader of Opposition Tejashwi Prasad and Congress leader Rahul Gandhi are well equipped to deliberate and decide all matters of alliance in Bihar. Delhi is history now," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

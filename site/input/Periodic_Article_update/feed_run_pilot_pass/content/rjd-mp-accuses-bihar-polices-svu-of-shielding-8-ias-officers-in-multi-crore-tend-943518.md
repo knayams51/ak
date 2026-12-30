@@ -1,4 +1,4 @@
-# RJD MP accuses Bihar Police's SVU of shielding 8 IAS officers in multi-crore tender fraud | Hindustan Times
+# RJD MP accuses Bihar Police's SVU of shielding 8 IAS officers in multi-crore tender fraud
 
 **Patna** — Rashtriya Janata Dal (RJD) Lok Sabha MP from Buxar Sudhakar Singh on Monday accused the Special Vigilance Unit (SVU) of the Bihar Police of trying to hush up the alleged multi-crore tender scandal by not naming eight of the nine senior IAS officers in its chargesheet despite their names mentioned in the Enforcement Directorate (ED) affidavit.
 
@@ -21,5 +21,3 @@ Former Engineer-in-Chief Tarini Das, Finance Department official Mumukshu Kumar 
 Bihar Police's Special Vigilance Unit (SVU) had earlier this month filed a 4,000-page chargesheet in the Special Vigilance Court in the tender manipulation scandal. The Enforcement Directorate (ED) is concurrently investigating the money laundering aspect of the case on the basis of FIR registered by SVU.
 
 The ED, Patna Zonal Office, had conducted search operations at nine locations across Ahmedabad, Surat, Gurgaon and New Delhi on November 25, 2025, under the provisions of the Prevention of Money Laundering Act (PMLA), 2002 in a case related to Rishu Shree.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

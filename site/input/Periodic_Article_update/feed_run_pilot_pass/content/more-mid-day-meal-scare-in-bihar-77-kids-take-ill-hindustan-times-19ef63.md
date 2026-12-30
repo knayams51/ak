@@ -1,4 +1,4 @@
-# More mid-day meal scare in Bihar: 77 kids take ill | Hindustan Times
+# More mid-day meal scare in Bihar: 77 kids take ill
 
 **Patna** — Just days after the July 16 Masrakh (Chhapra) mid-day meal (MDM) tragedy, which claimed 23 lives, around 77 children fell ill after eating their meals schools in Arwal and Jamui districts of Bihar on Wednesday. The first incident was stated to be a case of indigestion, whereas 'foul play' was suspected in Jamui.
 
@@ -31,5 +31,3 @@ The upgraded middle school in Jamui, 8 kms from Jhajha, witnessed a similar scen
 Jha said prima facie, there seemed to be some foul play. "It seems somebody mixed rat excreta in the food, which caused food poisoning to defame the NGO. We will inquire the whole incident, but all the students are safe and will be discharged," he added.
 
 Jamui district magistrate Shashikant Tewari also reached the school with other officials.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

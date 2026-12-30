@@ -1,13 +1,13 @@
 {
   "id": "101776427715481",
   "slug": "chancellor-sets-up-panel-to-work-out-modalities-for-inter-varsity-transfers-hind-715481",
-  "title": "Chancellor sets up panel to work out modalities for inter-varsity transfers | Hindustan Times",
+  "title": "Chancellor sets up panel to work out modalities for inter-varsity transfers",
   "summary": "The four-member committee is headed by Prof Parmendra Kumar Bajpai, vice-chancellor of the Jai Prakash University, Chapra. Other members include the director of higher education, registrar of the Pataliputra University and chairman of the Bihar State University Service Commission (BSUSC).",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-17T12:08:35.000Z",
   "modified_at": "2026-04-17T12:08:35.000Z",
-  "word_count": 575,
+  "word_count": 553,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/chancellor-sets-up-panel-to-work-out-modalities-for-inter-varsity-transfers-101776427715481.html",
       "original_article_id": "101776427715481",
       "published_at": "2026-04-17T12:08:35.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/chancellor-sets-up-panel-to-work-out-modalities-for-inter-varsity-transfers-101776427715481.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7a72d0b1771762cd6817055b3c6cd0df23496be6338aa9460b751ecae55429d2",
+      "content_sha256": "83ce74e521b7efd852d373c8f8908b15f91cca8ae17709c460ddcf000fa87ccb",
       "last_verified_at": "2026-08-29T12:46:16.305Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

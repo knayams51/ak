@@ -68,6 +68,13 @@ if (fs.existsSync(inputDir)) {
           record.content_type === 'author_blog' ||
           record.provenance?.primary_source?.publication === "Author's Blog"
         );
+        record.is_print_exclusive = Boolean(
+          record.is_print_exclusive ||
+          record.provenance?.primary_source?.is_print_exclusive
+        );
+        record.content_type = record.content_type || (
+          record.is_author_blog ? 'author_blog' : (record.is_print_exclusive ? 'print_exclusive' : 'ht_dispatch')
+        );
 
         if (!seenSlugs.has(record.slug)) {
           seenSlugs.add(record.slug);

@@ -1,9 +1,9 @@
 {
   "id": "7e92fa67278be17a",
   "slug": "maoists-economic-blockade-derails-life-hindustan-times-8be17a",
-  "title": "Maoists' economic blockade derails life | Hindustan Times",
+  "title": "Maoists' economic blockade derails life",
   "summary": "Maoists blew up railway tracks between Chetar and Richuguta areas under Dhanbad rail division on Tuesday during the blockade, report Arun Kumar and Amitabh Srivastava.",
-  "byline": "Arun Kumar/Amitabh Srivastava",
+  "byline": "Arun Kumar and Amitabh Srivastava",
   "dateline": "Patna",
   "published_at": "2007-06-26T20:15:51.000Z",
   "modified_at": "2007-06-26T20:18:46.000Z",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/maoists-economic-blockade-derails-life/story-0VzOuIkZo9x1ItaUN9HEcO.html",
       "original_article_id": "7e92fa67278be17a",
       "published_at": "2007-06-26T20:15:51.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/maoists-economic-blockade-derails-life/story-0VzOuIkZo9x1ItaUN9HEcO.html",
@@ -47,7 +48,11 @@
     "verification": {
       "content_sha256": "837153e4efc2d4144f97ca00a2bf09a025ec1a4affbd7cbc56e134791a8d55f7",
       "last_verified_at": "2026-08-29T12:46:16.571Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

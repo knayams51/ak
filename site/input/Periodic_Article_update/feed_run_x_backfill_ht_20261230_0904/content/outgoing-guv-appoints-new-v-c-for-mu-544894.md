@@ -13,5 +13,3 @@ Since then, the university's additional charge was given to VCs of other univers
 Prasad was appointed MU vice chancellor in September 2019.
 
 For Shahi, the main challenge will be to streamline the functioning of MU and its exam calendar, which is delayed by over three years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

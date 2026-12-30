@@ -1,6 +1,6 @@
 # Edu Deptt 'no' to practice of stopping teachers' salary after HC stand
 
-**PATNA** — PATNA: Faced with mounting court cases and strong comments from the Patna high court, the education department has now embarked on an exercise to not only reduce the cases but cut down the prospect of further addition to litigations, which mostly relate to salary stoppage, appointment, promotion, transfer or delay in payment of retirement dues.
+**Patna** — Faced with mounting court cases and strong comments from the Patna high court, the education department has now embarked on an exercise to not only reduce the cases but cut down the prospect of further addition to litigations, which mostly relate to salary stoppage, appointment, promotion, transfer or delay in payment of retirement dues.
 
 Additional chief secretary (education) Deepak Kumar Singh earlier this month wrote to all the district education officers (DEOs) and district programme officers (DPOs) to stop the practice of holding back teachers' salaries without any concrete reason. He also referred to a similar letter issued in June 2015. Soon after the Nitish government came to power in 2005, the then principal secretary (education) late MM Jha also issued a letter asking officials to refrain from stopping the salary of teachers.
 
@@ -25,5 +25,3 @@ On July 4, advocate general Lalit Kishore wrote to all the law officers to go to
 This happened after a strong observation by the bench of Justice Sanjeev Prakash on June 20 that "the government counsels are not appearing and send their juniors, who take time and seek adjournments, as they are neither prepared with the case nor give any assistance to the court". "Despite court's insistence to argue, they seek an adjournment," the judge added.
 
 The advocate general took a serious view of this. "All the law officers are requested to ensure effective and proper assistance to the court to ensure that the unpleasant situation does not arise in future," he wrote to all the law officers dealing with cases related to various departments.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

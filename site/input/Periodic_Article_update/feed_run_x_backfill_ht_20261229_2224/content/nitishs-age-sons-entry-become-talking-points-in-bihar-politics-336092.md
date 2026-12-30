@@ -37,5 +37,3 @@ Former professor and dean, Tata Institute of Social Sciences (TISS) Pushpendra s
 Pushpendra said that the biggest fear with such parties is the huge gap between the charismatic leader and the prospective second, third or fourth in line. "The leader dominates as long as he is in command and and after him there are too many claimants to trigger inner fight or dissent. One way of stemming it is to bring in a family member, which symbolically becomes the uniting force," he added.
 
 He said that the Opposition getting euphoric about Nishant was also due to the fear of uncertainty, as it was aware of the Nitish Kumar contribution in keeping Bihar largely untouched by the BJP wave despite forming the government with it. "Once Nitish is not there, it would be difficult for the RJD also in direct fight with the BJP," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Telangana's KCR hands over cheques to families of soldiers, workers in Bihar | Hindustan Times
+# Telangana's KCR hands over cheques to families of soldiers, workers in Bihar
 
 **Patna** — Telangana chief minister K Chandrashekhar Rao gave away ₹10 lakh each to the families of five soldiers, who laid down their lives fighting the Chinese aggression in the Galwan Valley in 2020, and ₹5 lakh each to the kin of 12 labourers, who were killed in a fire incident at a scrap factory in Hyderabad in March this year, at a function in Patna in the presence of his Bihar counterpart Nitish Kumar on Wednesday.
 
@@ -15,5 +15,3 @@ Deputy chief minister Tejashwi Prasad Yadav said that what Rao has done was an e
 Tejashwi said that the states today have an added challenge of dealing with the "poison spread in the society through social and communal tensions and fanaticism."
 
 "We together have to kill this poison, as social harmony and brotherhood are the prerequisites for any growth," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

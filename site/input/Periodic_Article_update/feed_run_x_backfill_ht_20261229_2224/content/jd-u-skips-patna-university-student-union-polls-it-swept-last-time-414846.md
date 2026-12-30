@@ -29,5 +29,3 @@ Though direct political interference is not allowed as per the recommendations o
 Former Congress chief Ram Jatan Sinha became president of PUSU in 1971 defeating Lalu Prasad Yadav and handed over the baton to Prasad in 1973. BJP president JP Nadda is also a product of PU, an institution that has been trying for Central University status for decades.
 
 After 1984, student union elections could not be held due to fear of violence. It was in 2012 that the then VC, Shambhu Nath Singh, successfully conducted elections to the students' union. After that there was another gap of five years and it has been largely irregular since then.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

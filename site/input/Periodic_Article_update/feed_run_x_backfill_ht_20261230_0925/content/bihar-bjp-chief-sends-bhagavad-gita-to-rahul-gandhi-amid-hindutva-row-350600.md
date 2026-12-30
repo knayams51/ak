@@ -9,5 +9,3 @@ Jaiswal said that 'Gita' is an epic to understand religion and spiritualism, whi
 Jaiswal said that the three big leaders attacking Hindus within 24 hours was a clear indication of the "wicked mindset" of the Congress and part of a larger design. "We knew it from the beginning that these poisonous statements against Hindus were coming on the order of the Gandhi family and Rahul Gandhi only proved our apprehensions right," he further said.
 
 Hitting back at Jaiswal, Congress MLC and AICC media panellist Premchandra Mishra said that the "highly knowledgeable Jaiswal" should first write to the Prime Minister. "People are suffering due to failed promises of Narendra Modi ji, with price rise and unemployment peaking, India is ranked 101st among 116 countries in global hunger index and farmers are protesting. He himself seems confused about Hindu and Hindutva. BJP has a habit of viewing everything from the point of view of political benefit and they are again at it unabashedly," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

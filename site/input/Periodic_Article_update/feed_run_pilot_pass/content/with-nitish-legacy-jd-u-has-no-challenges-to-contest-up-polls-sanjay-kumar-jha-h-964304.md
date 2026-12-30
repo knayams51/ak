@@ -1,4 +1,4 @@
-# With Nitish legacy, JD-U has no challenges, to contest UP polls: Sanjay Kumar Jha | Hindustan Times
+# With Nitish legacy, JD-U has no challenges, to contest UP polls: Sanjay Kumar Jha
 
 **Patna** — Janata Dal-United (JD-U) working president and Rajya Sabha member Sanjay Kumar Jha on Monday refuted speculations equating the fallout of disintegration of the Trinamool Congress (TMC) in West Bengal and Shiv Sena (UBT) in Maharashtra with Bihar adding that the same will not happen in the state as Nitish Kumar's legacy remains intact.
 
@@ -15,5 +15,3 @@ Jha said that Kumar also wanted expansion of the party and there are talks under
 He said the fragility of the Indian National Developmental Inclusive Alliance (INDIA) was the reason Kumar walked out of it.
 
 "So, it is no surprise that TMC and Shiv Sena (UBT) are withering under their own weight," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

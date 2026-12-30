@@ -8,7 +8,7 @@
   "published_at": "2024-09-20T02:55:00.393Z",
   "modified_at": "2024-09-20T02:55:00.393Z",
   "word_count": 830,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "social-issues-health-culture",
     "slug": "social-issues-health-culture",
@@ -56,5 +56,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

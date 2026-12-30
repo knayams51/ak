@@ -1,4 +1,4 @@
-# Samrat Choudhary scripts history, to be Bihar's first BJP CM as Nitish steps down | Hindustan Times
+# Samrat Choudhary scripts history, to be Bihar's first BJP CM as Nitish steps down
 
 **Patna** — Samrat Choudhary was unanimously elected leader of the Bharatiya Janata Party (BJP) legislature party on Tuesday, clearing his path to become the party's first-ever chief minister of Bihar.
 
@@ -31,7 +31,3 @@ Chaudhary entered politics in 1990, starting with the RJD. In 1999, he became ag
 His father Shakuni Chaudhary was a seven-time MLA from Tarapur since 1985. His mother, late Prabhabati Devi, was also a Samata Party MLA from 1998-2000.
 
 In 2017-2018, Samrat joined the BJP and rapidly rose through the ranks. He became both vice president and president of Bihar BJP. In 2020, he was elected to the legislative council.
-
-Vijay is chief of bureau, Patna. He has spent 21 years in journalism and covers political beats and public affairs.Read More
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.Read More

@@ -1,8 +1,6 @@
 # HC clears decks for recruitment of 1.25 lakh teachers
 
-**Patna** — PATNA
-
-The Patna High Court on Thursday cleared the decks for recruitment of nearly 1.25 lakh school teachers in Bihar, which has remained stuck for nearly two years.
+**Patna** — The Patna High Court on Thursday cleared the decks for recruitment of nearly 1.25 lakh school teachers in Bihar, which has remained stuck for nearly two years.
 
 The court directed the state government to grant 4% reservation to the differently abled, including the visually impaired persons, as per the provisions laid down in the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995, as also the Rights of Persons with Disabilities Act, 2016, and give them additional time to apply.
 
@@ -19,5 +17,3 @@ Counsel for the petitioners, Surendra Kumar Singh, said the court accepted their
 The AG had earlier placed two options before the court, saying the government was committed to guaranteeing adherence to the reservation roster. While one option was to earmark 4% quota for the physically challenged, including the visually impaired, or keep 4% seats vacant till the final disposal of the case and go ahead with recruitment on the remaining 96% seats, if the court so permitted.
 
 Education minister Vijay Kumar Choudhary, whose initiative for an early hearing in the case led to the verdict, welcomed the HC decision and said the government would try to expedite the recruitment process in keeping with the court order. "This is good for the teacher aspirants. The government will soon initiate the process for the differently abled," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

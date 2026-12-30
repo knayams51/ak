@@ -17,5 +17,3 @@ BPSC Exam Row: Jan Suraaj Chief Prashant Kishor produced in Patna court, check p
 Jaiswal said that the opposition leaders tried to fan the students' movement for personal gain. "I urge the BPSC aspirants to have faith in the government and the BPSC and not get misled," he added.
 
 Describing Prashant Kishor as a professional dramatist, he said that such leaders had nothing to do with Bihar or the students. "He earlier worked as an advisor to political leaders, and now he wants to do politics on the strength of money power," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

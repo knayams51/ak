@@ -1,13 +1,13 @@
 {
   "id": "101770831639794",
   "slug": "bihar-oppn-members-walk-out-over-ministers-massacre-reference-hindustan-times-639794",
-  "title": "Bihar: Oppn members walk out over minister's massacre reference | Hindustan Times",
+  "title": "Bihar: Oppn members walk out over minister's massacre reference",
   "summary": "Bihar plans to open special schools for disabled children in all divisions, while the Opposition staged a walkout over governance criticisms in the assembly.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-11T21:32:03.000Z",
   "modified_at": "2026-02-11T21:32:03.000Z",
-  "word_count": 503,
+  "word_count": 481,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/biharoppn-members-walk-out-over-minister-s-massacre-reference-101770831639794.html",
       "original_article_id": "101770831639794",
       "published_at": "2026-02-11T21:32:03.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/biharoppn-members-walk-out-over-minister-s-massacre-reference-101770831639794.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1419e00d88de7983e44559cf0704bac4914c1c70793db1516e55c614309fc6a0",
+      "content_sha256": "c7819511feaa4046c632e779d0a22524e7bdf0e8350ab021f05e39772f0758f4",
       "last_verified_at": "2026-08-29T12:46:16.394Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

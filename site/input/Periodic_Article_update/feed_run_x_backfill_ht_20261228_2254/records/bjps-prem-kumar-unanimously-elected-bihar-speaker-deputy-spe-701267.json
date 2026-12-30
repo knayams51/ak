@@ -4,10 +4,10 @@
   "title": "BJP's Prem Kumar unanimously elected Bihar Speaker, deputy Speaker poll on Dec 4",
   "summary": "Chief minister Nitish Kumar and leader of Opposition, Tejashwi Prasad Yadav, in keeping with the tradition, took Prem Kumar to the dais where he occupied the Speaker's chair",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-12-02T09:45:00.000Z",
   "modified_at": "2025-12-02T09:45:01.000Z",
-  "word_count": 718,
+  "word_count": 695,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "1fe32a4772e6ce2772d14804fbe188f1279decb9a0b7e57d298ec19cf4a8d5e3",
+      "content_sha256": "8fd25ccf5d5e2e20ba0f69ab266288d153bfad5ee1fe0e31b0f12b0c3db22f77",
       "last_verified_at": "2026-12-28T17:24:42.973Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

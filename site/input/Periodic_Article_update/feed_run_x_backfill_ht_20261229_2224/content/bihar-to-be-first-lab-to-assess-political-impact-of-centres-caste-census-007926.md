@@ -31,5 +31,3 @@ Former professor at the Tata Institute of Social Sciences (TISS) Pushpendra said
 Social analyst NK Choudhary said BJP's decision, which was understandably guided by circumstances and changing politics, would have far reaching consequences in the next decade, even though people might debate whether it was right or not from their own perspectives.
 
 "BJP has done it to seize the initiative and it would certainly blunt, to smaller or larger extent, the narrative the Opposition was trying to build against it in Bihar, as well as outside the state. Politics has pushed BJP into deciding it with an eye on neutralising the Opposition attack. Caste survey did not give much benefit to the Opposition in Lok Sabha elections and I don't see much will change in state polls despite intense rhetoric," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

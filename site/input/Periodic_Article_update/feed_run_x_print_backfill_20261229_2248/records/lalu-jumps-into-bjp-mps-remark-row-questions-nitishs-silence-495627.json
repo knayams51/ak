@@ -55,7 +55,11 @@
       "content_sha256": "f98f9de9260124d9ef0186fa23f431eab15dcbce9dcb190d1c0d5b77149cb529",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "partial_scan_needs_reacquire": true,
+      "reacquire_reason": "Very narrow low-resolution (101x557, 22.6KB) scan; needs higher-res re-acquisition."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# Bihar quake toll rises to 51, fresh tremors spark panic | India News
+# Bihar quake toll rises to 51, fresh tremors spark panic
 
 **Patna** — Fresh tremors were felt in Bihar on Sunday, which sparked panic in the state where the death toll from Saturday's quake has risen to 51.
 

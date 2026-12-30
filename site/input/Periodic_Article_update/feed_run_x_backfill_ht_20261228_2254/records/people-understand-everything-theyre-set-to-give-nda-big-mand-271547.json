@@ -4,10 +4,10 @@
   "title": "People understand everything, they're set to give NDA big mandate: Modi in Bihar",
   "summary": "PM Modi said those who pushed Bihar into the dark period of jungle rai cannot be trusted to change and usher in development",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-11-02T11:17:51.000Z",
   "modified_at": "2025-11-02T11:17:51.000Z",
-  "word_count": 922,
+  "word_count": 899,
   "reading_time_minutes": 5,
   "topic": {
     "id": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "827390f2feb62a3f731d7b0dd5d1da61a5b6d940f06b69bda3d41f4c30fda7db",
+      "content_sha256": "8eeaf68bd5a008e951af8d76e47197abf5b7a4503c8443b99ad54689589be07e",
       "last_verified_at": "2026-12-28T17:24:42.975Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

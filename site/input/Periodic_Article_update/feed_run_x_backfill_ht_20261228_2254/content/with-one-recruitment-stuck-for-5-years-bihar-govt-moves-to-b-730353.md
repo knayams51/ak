@@ -37,5 +37,3 @@ Agarwal also admitted that verification of documents at the university level aft
 Consistently embroiled in one controversy after another, the appointment process has lingered beyond five years and also evoked sharp criticism from the HC, while the appointments hardly made any significant change in the health of seriously understaffed universities due to regular retirements and none finding place in the NIRF ranking.
 
 BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on September 23, 2020, just ahead of the announcement of state assembly elections. The previous recruitment process through the BPSC had also lingered for around five years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

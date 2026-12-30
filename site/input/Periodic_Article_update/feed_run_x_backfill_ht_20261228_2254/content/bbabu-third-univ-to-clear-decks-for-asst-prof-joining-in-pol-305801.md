@@ -25,5 +25,3 @@ However, for a large number of candidates, the wait is getting longer and they f
 "The results were announced on June 24, universities were allotted on July 4, but it took six months for the department to send the list to the concerned universities. It was only after the matter was raised that the list could be sent to universities on December 15 with a one month deadline," lamented some of the candidates.
 
 Social analyst Prof NK Choudhary said that the delay in joining after recommendation was strange. "When the recommendations have been made on the basis of documents supplied by candidates by awarding them marks on that basis and the undertaking is also taken at the time of joining that their appointment would be null and void if any discrepancy found is detected at any stage in their documents, what is the delay for?" he asked.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

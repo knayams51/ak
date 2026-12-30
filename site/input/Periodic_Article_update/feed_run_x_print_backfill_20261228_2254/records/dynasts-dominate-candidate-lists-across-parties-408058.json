@@ -2,7 +2,7 @@
   "id": "x_1981941675808408058",
   "slug": "dynasts-dominate-candidate-lists-across-parties-408058",
   "title": "Dynasts dominate candidate lists across parties",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Two sons of a former Union minister pitted against each other, a husband and a wife contesting from neighbouring constituencies (from the same party), and several members of a family contesting from one party —all...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-10-25T04:31:32.865Z",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

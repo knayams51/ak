@@ -1,4 +1,4 @@
-# Bihar RS polls: NDA sweeps all 5 seats as 4 RJD-Cong MLAs abstain from voting | Hindustan Times
+# Bihar RS polls: NDA sweeps all 5 seats as 4 RJD-Cong MLAs abstain from voting
 
 **Patna** — As expected, the National Democratic Alliance (NDA) won all the five seats in the Rajya Sabha election in Bihar held on Monday with a sound strategy for the fifth seat, while the Opposition could not ensure voting by all its 41 legislators after four of them abstained.
 
@@ -43,5 +43,3 @@ JD(U) president poll
 Janata Dal-United has also notified the election of its party president and nominations can be filed till March 22. If more than one candidate files nomination, the election will be held on March 27. Sources said that an election was unlikely, as Nitish Kumar would continue on the apex party post as he is the unanimous choice.
 
 "As a member of the Rajya Sabha, he will be spending time in Delhi also and can take the party forward with his national perspective and vast experience," said a senior party leader.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

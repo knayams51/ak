@@ -1,4 +1,4 @@
-# Univ admin to decide on Patna University Student Union polls today | Hindustan Times
+# Univ admin to decide on Patna University Student Union polls today
 
 **Patna** — The Patna University administration is likely to decide on holding the student union election today after the polls were postponed following some unsavoury developments on the campus.
 
@@ -29,5 +29,3 @@ What is more surprising is that as the drama unfolded late evening and a group o
 PU is India's seventh oldest university with an illustrious past and it is located in the state capital where both the office of the Governor, who is the Chancellor, and the department of education function.
 
 "The essence of students' election is to keep it students and campus-centric, as the Lyngdoh Committee recommendations makes it clear, but it has developed rapid degeneration and the fact is that good students mostly try to keep away from it. If the election results in assault on a teacher and hooliganism on the campus of a girls' college, there is no point holding it with blatant violation of model code, as it would only encourage wrong-doers," said a senior teacher, who did not want to be quoted.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

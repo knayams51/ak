@@ -4,11 +4,11 @@
   "title": "7 BJP ministers sworn in as Nitish Kumar expands cabinet ahead of budget session",
   "summary": "Bihar governor Arif Mohammad Khan administered the oath of office to the new ministers at the Raj Bhawan",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-02-26T12:56:36.000Z",
   "modified_at": "2025-02-26T12:56:36.000Z",
-  "word_count": 638,
-  "reading_time_minutes": 4,
+  "word_count": 615,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "2008653edf5fbf53df635ea87ac834dac825d6c2b8b7853162425fd34025f16c",
+      "content_sha256": "4db25de42f979ca0a410c589337bcc3383d1492469338b1c4190f08b6edb2235",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

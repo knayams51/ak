@@ -2,13 +2,13 @@
   "id": "x_2095316516824842658",
   "slug": "bihar-steps-towards-exam-reforms-842658",
   "title": "Bihar steps towards exam reforms",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Bihar Government's decision to appoint Patna High Court Judge Justice Harish Kumar as Chairman of the Bihar Examination Reforms Expert Committee is the first step towards the revamp of examination system following...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-04T05:14:27.353Z",
   "modified_at": "2026-09-04T05:14:27.353Z",
   "word_count": 1481,
-  "reading_time_minutes": 8,
+  "reading_time_minutes": 7,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -49,10 +49,12 @@
       "clipping_asset_path": "documents/clippings/bihar-steps-towards-exam-reforms-842658.jpg"
     },
     "verification": {
-      "content_sha256": "e6c30045c66b2e7bb7be889a3f73f74e6c8d158539d491b42a3f98a5d78f62e2",
+      "content_sha256": "0926c4c8ac88b86c4385d6e4c0fc4d89082781255f4afd2ac67bac8d00bfb0d1",
       "last_verified_at": "2026-09-05T03:53:25.984Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

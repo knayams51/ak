@@ -1,4 +1,4 @@
-# Ad-hocism at the top plagues Bihar's higher edu institutions | Hindustan Times
+# Ad-hocism at the top plagues Bihar's higher edu institutions
 
 **Patna** — Bihar's two premiere colleges under Pataliputra University - AN College and College of Commerce, Science and Arts - are in the throes of ad-hocism ahead of admission time.
 
@@ -25,5 +25,3 @@ The ad-hoc appointments is also contrary to the directive of former governor Sat
 A senior official of the department of higher education said the matters had been brought to the notice of the Chancellor's secretariat also with detailed list of issues confronting institutions, as time was running out to stem the rot, continuing for far too long.
 
 "It is a fact that the issues need to be tackled on priority, as the number of litigations also rise due to inept handling. The delayed promotion anomaly due to effectiveness from the date of notification is also bizarre, as the delay is not caused by teachers. Even in case of recent appointments, we are alarmed by the way forged certificates used in recruitment of assistant professors is surfacing. Even if they are removed one or two years down the line, who will be accountable for the two years they remain in service?" he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

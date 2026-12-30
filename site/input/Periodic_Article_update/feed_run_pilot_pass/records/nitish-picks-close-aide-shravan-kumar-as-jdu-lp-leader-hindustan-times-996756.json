@@ -1,13 +1,13 @@
 {
   "id": "101776777996756",
   "slug": "nitish-picks-close-aide-shravan-kumar-as-jdu-lp-leader-hindustan-times-996756",
-  "title": "Nitish picks close aide Shravan Kumar as JD(U) LP leader | Hindustan Times",
+  "title": "Nitish picks close aide Shravan Kumar as JD(U) LP leader",
   "summary": "Shravan Kumar replaces Nitish Kumar as JD(U) legislature party leader, recognized for loyalty and experience as Bihar's MLA since 1995.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-21T13:26:36.000Z",
   "modified_at": "2026-04-21T13:26:37.000Z",
-  "word_count": 305,
+  "word_count": 283,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-picks-close-aide-shravan-kumar-as-jd-u-lp-leader-101776777996756.html",
       "original_article_id": "101776777996756",
       "published_at": "2026-04-21T13:26:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-picks-close-aide-shravan-kumar-as-jd-u-lp-leader-101776777996756.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "3ebc4358d05119ab71d1e28878d44835acffe415c584cd0dcca8a7b08bb6b1a4",
+      "content_sha256": "fa50b8a362f5548d185129895d2d73758633e26c99d3a5abca863af92058ed72",
       "last_verified_at": "2026-08-29T12:46:16.298Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

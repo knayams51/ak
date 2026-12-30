@@ -27,5 +27,3 @@ Former chief minister Jitan Ram Manjhi of the Hindustani Awam Morcha (HAM) echoe
 BJP state president Samrat Choudhary also criticised the state government led by chief minister Nitish Kumar.
 
 "We don't know exactly how many fresh candidates will genuinely get jobs. This is a scam. Even a straight forward recruitment exercise has been reduced to a laughing stock, as the intent was never there. I have always said that there is no point taking exam and reissuing appointment letters to teachers already working for years just to inflate numbers. But the same is happening. The entire exercise is illegal. Where are the new candidates and how many?" he asked.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101788941644627",
   "slug": "liquor-case-accused-gets-bail-in-dry-bihar-asked-to-pay-to-beautify-court-india--644627",
-  "title": "Liquor case accused gets bail in dry Bihar, asked to pay to beautify court | India News",
+  "title": "Liquor case accused gets bail in dry Bihar, asked to pay to beautify court",
   "summary": "Uttam Kumar, the accused, was booked under the Bihar Prohibition and Excise Act following an alleged recovery of liquor in June | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-09T08:14:04.000Z",
   "modified_at": "2026-09-09T08:14:04.000Z",
-  "word_count": 308,
+  "word_count": 286,
   "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/liquor-case-accused-gets-bail-in-dry-bihar-asked-to-pay-to-beautify-court-101788941644627.html",
       "original_article_id": "101788941644627",
       "published_at": "2026-09-09T08:14:04.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/liquor-case-accused-gets-bail-in-dry-bihar-asked-to-pay-to-beautify-court-101788941644627.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "383ab461d298e96ee1cdeb79784aa22c9de75b10a4cdbe02c433f6ab5016dfe5",
+      "content_sha256": "d0122f5df0b708f580fa3b1666a4b6d49e0d4c9c06e8df25e6b40c9bfcaa0f58",
       "last_verified_at": "2026-09-10T06:39:46.134Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

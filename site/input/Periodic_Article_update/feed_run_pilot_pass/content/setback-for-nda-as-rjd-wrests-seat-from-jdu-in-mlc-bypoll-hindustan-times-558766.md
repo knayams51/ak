@@ -1,4 +1,4 @@
-# Setback for NDA as RJD wrests seat from JD(U) in MLC bypoll | Hindustan Times
+# Setback for NDA as RJD wrests seat from JD(U) in MLC bypoll
 
 **Patna** — In a setback for the National Democratic Alliance (NDA), especially the JD(U), the Opposition RJD won the by-election to the Bhojpur-cum-Buxar local authority constituency seat of the Bihar Legislative Council on Thursday.
 
@@ -39,5 +39,3 @@ Of the 10 seats going to polls, nine will fall vacant on June 28, 2026, while th
 Rai's father-in-law Bijendra Yadav said that the victory was a big boost to the RJD. "Here the people wanted Rai and voted for him. RJD had lost the Assembly election also with the narrowest margin of just 27 votes," he added.
 
 "The NDA may have become a victim of its complacency and internal dissension, as in politics nothing can be taken for granted. RJD fought the election with a purpose," said political analyst Prof NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

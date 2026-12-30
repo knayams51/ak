@@ -17,5 +17,3 @@ Leaders in his party said Kumar worked quietly, under the radar.
 JD(U) spokesperson Neeraj Kumar said Nitish Kumar's charisma did not rely on identity politics, but on an "inclusive model to win over all sections".
 
 "If women are voting in such large numbers, that itself tells the story of the turnaround. The writing was on the wall, which the Opposition did not want to read," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -25,5 +25,3 @@ KB Sinha , working president of Federation of University Teachers' Associations 
 However, I-T department has refused to oblige.
 
 The delay in PF deduction of school teachers appointed in the state since 2006 had also landed in the Patna High Court. After the Patna High Court order and letter from the additional central provident fund commissioner (Bihar and Jharkhand) Rajib Bhattacharya to the department of education, the government finally decided to extend EPF coverage to its nearly four lakh teachers last year, though the teachers have still moved the court with a petition seeking that the benefit be extended from their date of joining, not the date when the government brought them under PF coverage.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

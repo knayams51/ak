@@ -19,5 +19,3 @@ A third leader said how things pan out remains to be seen, especially post-Ram T
 The third leader said nobody knows what Kumar will do next. Whatever he does will have an impact on how the state's politics will shape up, the leader added.
 
 Social scientist DM Diwakar said the BJP would understandably work hard in Bihar because the ruling alliance remains formidable. "The BJP is known for vigorous campaigning, and the Prime Minister often leads it when the going gets tough. The early build-up before the election is important. The ruling alliance is yet to finalise seat sharing in Bihar. This has kept the BJP interested."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

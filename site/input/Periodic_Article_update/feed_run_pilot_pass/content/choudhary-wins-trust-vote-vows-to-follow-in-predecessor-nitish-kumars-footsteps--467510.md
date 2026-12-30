@@ -1,4 +1,4 @@
-# Choudhary wins trust vote, vows to follow in predecessor Nitish Kumar's footsteps | India News
+# Choudhary wins trust vote, vows to follow in predecessor Nitish Kumar's footsteps
 
 **Patna** — Bihar chief minister Samrat Choudhary vowed to follow in his predecessor Nitish Kumar's footsteps and not compromise on "triple c" (corruption, crime, and communalism) as his government won the trust vote in the legislative assembly by voice vote on Friday.
 
@@ -21,5 +21,3 @@ Tejashwi Yadav accused the BJP of betraying the mandate and removing Kumar to in
 Deputy chief minister Vijay Kumar Choudhary of the Janata Dal (United) said Tejashwi Yadav's pain was understandable as he could not digest the smooth generational shift after a historic and consistent support for Kumar despite remaining almost two decades in power.
 
 "What happened in Bihar is unparalleled. Nitish Kumar decided to pass on the baton to the next generation at the peak of his popularity, which is an indication of people's trust due to the transformative journey Bihar under him. The new government will only take it forward. With this kind of public support, Bihar could also witness a transition to the NDA's third generation. There is nothing unique in the transition. In 2020, Janata Dal (United) had just 43 seats against the BJP's 74, but Nitish Kumar was requested to continue despite his reluctance."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

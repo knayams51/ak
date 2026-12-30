@@ -1,13 +1,13 @@
 {
   "id": "101774438163642",
   "slug": "jdu-seeks-own-mps-disqualification-over-anti-party-activities-hindustan-times-163642",
-  "title": "JD(U) seeks own MP's disqualification over anti-party activities | Hindustan Times",
+  "title": "JD(U) seeks own MP's disqualification over anti-party activities",
   "summary": "Yadav allegedly campaigned against the party candidate during the 2025 Assembly election in Belhar, from where his son Chanakya Prakash Ranjan contested on the RJD ticket",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-25T11:29:23.000Z",
   "modified_at": "2026-03-25T11:29:23.000Z",
-  "word_count": 521,
+  "word_count": 499,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/jdu-seeks-own-mp-s-disqualification-over-anti-party-activities-101774438163642.html",
       "original_article_id": "101774438163642",
       "published_at": "2026-03-25T11:29:23.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/jdu-seeks-own-mp-s-disqualification-over-anti-party-activities-101774438163642.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "424ad8f55d9d4be7d70294eaa39153ecd299fdc663710dbd60234922dfff0541",
+      "content_sha256": "d47a8df3c142f170a23cd088da575798981633d607dec1c3edc4324e95abff21",
       "last_verified_at": "2026-08-29T12:46:16.338Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "101789481119502",
   "slug": "lok-bhavan-forms-search-panels-for-appointments-of-vcs-in-10-state-varsities-hin-119502",
-  "title": "Lok Bhavan forms search panels for appointments of VCs in 10 state varsities | Hindustan Times",
+  "title": "Lok Bhavan forms search panels for appointments of VCs in 10 state varsities",
   "summary": "The candidates will face search committees after their credentials are screened and they are shortlisted.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-15T14:05:19.000Z",
   "modified_at": "2026-09-15T14:05:19.000Z",
-  "word_count": 573,
+  "word_count": 551,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/lok-bhavan-forms-search-panels-for-appointments-of-vcs-in-10-state-varsities-101789481119502.html",
       "original_article_id": "101789481119502",
       "published_at": "2026-09-15T14:05:19.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/lok-bhavan-forms-search-panels-for-appointments-of-vcs-in-10-state-varsities-101789481119502.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b3005a5a96a84cda8dd13d8cffba713d5b3686a6859953bb7bf5d3081a48d812",
+      "content_sha256": "ca3d08662686231052d070058b77a223dabb5cec9d5de73948e480269d4894ef",
       "last_verified_at": "2026-09-16T06:47:14.889Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

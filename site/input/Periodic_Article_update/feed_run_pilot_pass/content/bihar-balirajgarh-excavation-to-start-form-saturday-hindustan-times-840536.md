@@ -1,4 +1,4 @@
-# Bihar: Balirajgarh excavation to start form Saturday | Hindustan Times
+# Bihar: Balirajgarh excavation to start form Saturday
 
 **Patna** — After more than a decade, Archaeological Survey of India (ASI) will once again start the excavation work at Balirajgarh in Bihar's Madhubani district from Saturday.
 
@@ -15,5 +15,3 @@ With the ASI giving nod for fresh, another excavation, former ASI Eastern Zone r
 "It is a well known site which has had previous excavations (1962 - 2014 ) and five distinct cultural phases were established - Mauryan NBP, Sunga, Kushana, Gupta,and Pala periods. Now it would be interesting to explore if Balirajgarh was the ancient Capital Of Videha Kingdom and its historical significance and relevance to the region," he added.
 
 Terming the fresh excavation as a big step forward, Sanjay Kha said, "I am confident that this initiative will surely shed new light on the untouched aspects of the ancient civilisation of Mithila. I had been striving for it and the day has arrived."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

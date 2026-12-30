@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "1afb1cf0045697d1cde47722cfddbd53f17fa67a7197673257756f7e0f6205cd",
+      "content_sha256": "6e0aa80f102e47e6acaffa42bf77dafd906a59c894725125d22dbb47443513a0",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "a-garbage-dump-spices-up-poll-battle-in-bihar-732503",
+  "companion_label": "HT Digital Edition"
 }

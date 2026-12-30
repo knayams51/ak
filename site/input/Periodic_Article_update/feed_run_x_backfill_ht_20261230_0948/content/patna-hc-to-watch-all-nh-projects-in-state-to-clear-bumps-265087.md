@@ -15,5 +15,3 @@ As per the affidavit, during the Covid-19 pandemic in the financial year 2020-21
 The bench said that it had, in several orders repeatedly, emphasized the need of setting up of places of public conveniences on the National Highways and also need for setting up of petrol pumps having such facilities.
 
 "The ministry of petroleum and the National Highway Authority of India have a workable plan for providing such facilities, which surely, when implemented in the State of Bihar, would not only boost its economy, but also generate employment so as to check migration of the residents of Bihar seeking employment outside the State. We cannot forget that all arterial roads to East/Northeast India passes through Bihar, which also has an international border," it added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

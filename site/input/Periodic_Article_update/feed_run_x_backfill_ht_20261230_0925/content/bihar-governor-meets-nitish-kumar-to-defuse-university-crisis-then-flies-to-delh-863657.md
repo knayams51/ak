@@ -1,6 +1,6 @@
 # Bihar governor meets Nitish Kumar to defuse university crisis, then flies to Delhi
 
-**PATNA** — PATNA: Bihar chief minister Nitish Kumar called on Governor Phagu Chauhan on Wednesday in the wake of growing differences between the Raj Bhawan and the state government over the next steps to be taken after corruption charges were levelled against some vice-chancellors, people aware of the matter said.
+**Patna** — Bihar chief minister Nitish Kumar called on Governor Phagu Chauhan on Wednesday in the wake of growing differences between the Raj Bhawan and the state government over the next steps to be taken after corruption charges were levelled against some vice-chancellors, people aware of the matter said.
 
 Governor Chauhan was seen to be going soft on vice-chancellors suspected of corruption and other irregularities. Nitish Kumar and the state's education minister Vijay Kumar Choudhary have advocated a harsher line against top university officials suspected to have crossed the line.
 
@@ -25,5 +25,3 @@ Prof RK Singh has been appointed vice-chancellor of Pataliputra University. Sing
 Pataliputra University has been without a full-time vice-chancellor for nearly a year. Lalit Narayan Mithila University (Darbhanga) vice-chancellor SP Singh, who was accused of corruption by another vice-chancellor, had been holding additional charge of Pataliputra University.
 
 Social analyst NK Choudhary said that the appointments should not put a lid on the larger issue of corruption in the institutions of higher learning. "Appointments are a routine affair and should be done transparently. It should not be reduced to give and take between the government and the Raj Bhawan. After so much hue and cry over corruption, it must be taken to its logical conclusion. A king should not only be honest but also appear to be honest," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

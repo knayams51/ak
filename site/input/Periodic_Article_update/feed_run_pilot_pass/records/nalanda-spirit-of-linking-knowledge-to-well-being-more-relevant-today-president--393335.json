@@ -1,14 +1,14 @@
 {
   "id": "101774959393335",
   "slug": "nalanda-spirit-of-linking-knowledge-to-well-being-more-relevant-today-president--393335",
-  "title": "Nalanda spirit of linking knowledge to well-being more relevant today: President | Hindustan Times",
+  "title": "Nalanda spirit of linking knowledge to well-being more relevant today: President",
   "summary": "She was delivering the Convocation address at the second Convocation of the Nalanda University in Rajgir",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-31T12:16:32.000Z",
   "modified_at": "2026-03-31T12:16:32.000Z",
-  "word_count": 886,
-  "reading_time_minutes": 5,
+  "word_count": 864,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nalanda-spirit-of-linking-knowledge-to-well-being-more-relevant-today-president-101774959393335.html",
       "original_article_id": "101774959393335",
       "published_at": "2026-03-31T12:16:32.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nalanda-spirit-of-linking-knowledge-to-well-being-more-relevant-today-president-101774959393335.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "54c67a867a62f41d0c4f3de43013eaa9006cd3c1b8e53b7cf2826f6c9b185bab",
+      "content_sha256": "4bb5fd5bd6d1f429dfd0d679ea479d9ad893335d91d3129351b34014140a7239",
       "last_verified_at": "2026-08-29T12:46:16.325Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

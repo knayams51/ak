@@ -1,4 +1,4 @@
-# Bihar edu dept seeks clarity on minister's selection as asst prof | India News
+# Bihar edu dept seeks clarity on minister's selection as asst prof
 
 **Patna** — The education department of the Bihar government has sought clarifications from the Bihar State University Service Commission (BSUSC) on its recommendation to appoint rural works minister Ashok Chaudhary as an Assistant Professor of Political Science at Pataliputra University.
 
@@ -21,5 +21,3 @@ The issue has also taken political overtones, with Opposition Congress spokesman
 The appointment of the minister had also generated a lot of heat in the run-up to the election, with the Jan Suraaj Party (JSP) founder Prashant Kishor raising a question mark over it as well as the process. Chaudhary was a minister in the previous Nitish cabinet also.
 
 The HT tried to speak to Chaudhary, but he didn't respond to calls or messages.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -23,5 +23,3 @@ Analysts feel that Dalits are losing their strength because they are too scatter
 Even though Dalit leaders may still have to forge a united front, Dalits have been assertive and have been pressing for their demands actively. That's why the atrocities against them see immediate attention and all national and state leaders scramble to register their solidarity with them. One example is here of a recent and still burning controversy of RJD supremo Lalu Prasad Yadav allegedly showing disrespect to Dalit icon Babsaheb Bimrao Ambedkar on his 78th birthday. The BJP has been cashing it ever since and the RJD has to clarify it time and again.
 
 As the election moves forward, more and more leaders will court Dalits and many Dalit leaders will portray themselves as the beacon of the community and beneficiary of their votes.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

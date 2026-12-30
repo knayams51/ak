@@ -17,5 +17,3 @@ JD(U) leader Shyam Rajak said that Nishant Kumar had proven himself as an able a
 BJP state spokesperson Prem Ranjan Patel said Nishant Kumar can steer the party and has the same agility, conviction and patience like his father. " The party would certainly get strengthened once Nishant comes to the forefront as the new face. He has many qualities...maintains poise and calm like his father. Nishant being the son of Nitish is an obvious choice to take forward the legacy of his father," Patel said.
 
 The opposition Rashtriya Janata Dal described the efforts to promote Nishant Kumar as an attempt to keep the JD(U) intact amid infighting. "Infighting among top leaders in the party is very intense, and this is why Nishant is being promoted by one section of leaders, perhaps to have more clout in the party," said RJD leader Chittaranjan Gagan. "It would be better if JD(U) leaders pitch for elevation of Nishant as chief minister."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

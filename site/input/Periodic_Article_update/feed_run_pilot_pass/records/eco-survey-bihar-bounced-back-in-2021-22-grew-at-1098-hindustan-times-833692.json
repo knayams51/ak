@@ -1,13 +1,13 @@
 {
   "id": "101677517833692",
   "slug": "eco-survey-bihar-bounced-back-in-2021-22-grew-at-1098-hindustan-times-833692",
-  "title": "Eco Survey: Bihar bounced back in 2021-22, grew at 10.98% | Hindustan Times",
+  "title": "Eco Survey: Bihar bounced back in 2021-22, grew at 10.98%",
   "summary": "This was the 17th report of the Bihar Economic Survey, a practice started by the Nitish Kumar government in 2006-07.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2023-02-27T17:10:33.000Z",
   "modified_at": "2023-02-27T17:10:33.000Z",
-  "word_count": 745,
+  "word_count": 723,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/eco-survey-bihar-bounced-back-in-2021-22-grew-at-1098-101677517833692.html",
       "original_article_id": "101677517833692",
       "published_at": "2023-02-27T17:10:33.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/eco-survey-bihar-bounced-back-in-2021-22-grew-at-1098-101677517833692.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6847c3357f8d6b3660167f864b3a835f37a414c9e2deb746c1514e45b9816327",
+      "content_sha256": "e757663276e1a0e514de777fa567c94e397c1bff797c435b38a186dca07dcfa3",
       "last_verified_at": "2026-08-29T12:46:16.441Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

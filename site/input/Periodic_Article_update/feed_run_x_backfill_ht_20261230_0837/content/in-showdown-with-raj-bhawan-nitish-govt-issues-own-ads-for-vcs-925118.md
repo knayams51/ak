@@ -39,5 +39,3 @@ While the search for the Patna-based Aryabhatt Knowledge University (AKU) vice c
 In Bihar, a VC is appointed for a term of three years. The six VCs completing their term, along with seven Pro-VCs, were appointed on September 19, 2020, by the Raj Bhawan just ahead of the Election Commission notification for Bihar Assembly elections to end the long spell ad hocism. The advertisements for their appointments were issued in March 2019 itself and it had taken six months to complete the exercise.
 
 Other universities which will have vacancies at the top and for which advertisements have been issued include BN Mandal University (Madhepura), LN Mithila University (Darbhanga), BRA Bihar University (Muzaffarpur), Jai Prakash University (Chapra).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

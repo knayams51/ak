@@ -1,4 +1,4 @@
-# 'Fatwa' issued against Muslim minister in Bihar for chanting 'Jai Shri Ram' | India News
+# 'Fatwa' issued against Muslim minister in Bihar for chanting 'Jai Shri Ram'
 
 **Patna** — A Muslim cleric on Sunday issued a "fatwa" against newly appointed Bihar minister and Janata Dal (United) leader Khurshid alias Firoz Ahmad for chanting Jai Shri Ram, saying his marriage would be terminated for his "mistake".
 
@@ -43,5 +43,3 @@ India has always been as a country of Ram and Raheem and there should not be any
 As part of the so-called grand alliance, Nitish Kumar had worked hard to woo the Muslim community and his decision to join hands with the BJP is unlikely to go down well it.
 
 His decision to go with the RJD and the Congress to oppose the "communal agenda" of the BJP saw the minority community support him in 2015 state election. Kumar had betrayed people of Bihar and joined hands with communal forces, his former allies have said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

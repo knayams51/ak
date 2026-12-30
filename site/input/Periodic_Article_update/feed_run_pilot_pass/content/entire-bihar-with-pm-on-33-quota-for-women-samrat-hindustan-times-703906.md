@@ -1,4 +1,4 @@
-# Entire Bihar with PM on 33% quota for women: Samrat | Hindustan Times
+# Entire Bihar with PM on 33% quota for women: Samrat
 
 **Patna** — Chief minister Samrat Choudhary on Thursday said that the entire Bihar was with Prime Mjnister Narendra Modi on 33% reservation to women in the Lok Sabha and Legislative Assemblies.
 
@@ -17,5 +17,3 @@ Vijay Kumar Choudhary also went to the water resources department, the portfolio
 A large number of people, including elected representatives, also gathered at the CM Secretariat to greet him on becoming the first BJP CM in Bihar.
 
 "With cabinet expansion due, the main focus of the Samrat administration at present is on prioritising the key focus areas, speed up work and send a clear message down the line that corruption will not be tolerated," said an official.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

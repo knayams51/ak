@@ -27,5 +27,3 @@ Speaking on the occasion, the education minister said that under the leadership 
 Deputy CM Vijay Kumar Sinha said that the role of teachers was invaluable as, they were involved with human development, which was essential for nation building. "No other profession can contribute in society and nation building like teachers and that is being a teacher begets a lot of social responsibility," he added.
 
 Deputy CM Samrat Choudhary said that Nitish Kumar had transformed a devastated Bihar into a progressive Bihar. "It is a historic day. Today under Nitish government, the number of teachers has gone past six lakh. The CM has also announced to give 50-lakh employment opportunities and government jobs by 2025, which is a big thing," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

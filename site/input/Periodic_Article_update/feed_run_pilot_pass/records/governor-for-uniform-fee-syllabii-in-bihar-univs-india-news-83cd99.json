@@ -1,14 +1,14 @@
 {
   "id": "ded94208e483cd99",
   "slug": "governor-for-uniform-fee-syllabii-in-bihar-univs-india-news-83cd99",
-  "title": "Governor for uniform fee, syllabii in Bihar Univs | India News",
+  "title": "Governor for uniform fee, syllabii in Bihar Univs",
   "summary": "Gavai said a 'broader framework' would be developed to govern vocational courses, reports Arun Kumar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-02-13T15:12:00.000Z",
   "modified_at": "2007-02-13T15:12:00.000Z",
-  "word_count": 431,
-  "reading_time_minutes": 3,
+  "word_count": 409,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/governor-for-uniform-fee-syllabii-in-bihar-univs/story-CeU8Bov1lzXktTbPiwbREJ.html",
       "original_article_id": "ded94208e483cd99",
       "published_at": "2007-02-13T15:12:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/governor-for-uniform-fee-syllabii-in-bihar-univs/story-CeU8Bov1lzXktTbPiwbREJ.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f20b92cc1a4da3bab1f88397dbf930a32a633255507fbe4061cf24159f7ec14d",
+      "content_sha256": "6922aa6453a85ae15ec107cdab637afccf03bce1887075d39a0d3e37bb88e7d4",
       "last_verified_at": "2026-08-29T12:46:16.581Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

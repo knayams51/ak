@@ -1,7 +1,7 @@
 {
   "id": "bacc993d5f7b7897",
   "slug": "bihar-cops-suddenly-went-cold-on-yasin-bhatkal-hindustan-times-7b7897",
-  "title": "Bihar cops suddenly went cold on Yasin Bhatkal | Hindustan Times",
+  "title": "Bihar cops suddenly went cold on Yasin Bhatkal",
   "summary": "State police cooperates with the National Investigation Agency in nabbing the alleged terrorist, but then strangely shows 'disinterest' in questioning them. Arun Kumar & Avinash Kumar report.",
   "byline": "Arun Kumar and Avinash Kumar",
   "dateline": "Patna",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/bihar-cops-suddenly-went-cold-on-yasin-bhatkal/story-Cgxqbv2FI9a85MNkuHlZkN.html",
       "original_article_id": "bacc993d5f7b7897",
       "published_at": "2013-08-30T14:03:11.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/bihar-cops-suddenly-went-cold-on-yasin-bhatkal/story-Cgxqbv2FI9a85MNkuHlZkN.html",
@@ -45,7 +46,11 @@
     "verification": {
       "content_sha256": "e08e8c76e5f948021785f6e34523fee5a86e1fb8c3b90b873bdd64b3ac49f9e7",
       "last_verified_at": "2026-08-29T12:46:16.536Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

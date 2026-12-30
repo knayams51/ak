@@ -1,4 +1,4 @@
-# Bihar min appointed Asst Prof after BSUSC clean chit | Hindustan Times
+# Bihar min appointed Asst Prof after BSUSC clean chit
 
 **Patna** — Putting all controversies at rest, Bihar rural work department Ashok Choudhary on Monday finally got appointed as assistant professor in the political science department in the Pataliputra University.
 
@@ -25,5 +25,3 @@ As per the communique form the department of higher education, 274 candidates ha
 Though Choudhary finally got through, there are nearly 150 other candidates recommended for appointment in the political science subject who are not so lucky and are awaiting their turn for joining in various universities, including LN Mithila University, KSD Darbhanga University, Patna University and a few others due to the controversy surrounding experience certificates furnished by the candidates.
 
 The universities are treading cautiously as the matter has landed in the Patna High Court. The government had on December 15 set a deadline of one month to complete the process, which ended on January 15, but the universities are still biding time and the department is yet to review.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

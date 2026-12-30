@@ -8,7 +8,7 @@
   "published_at": "2007-09-29T00:00:00.000Z",
   "modified_at": "2007-09-29T00:00:00.000Z",
   "word_count": 437,
-  "reading_time_minutes": 3,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "social-issues-health-culture",
     "slug": "social-issues-health-culture",
@@ -55,7 +55,10 @@
       "content_sha256": "ad8bc9c76e2be17970e1eca018f79d313ec724bb0c3dc3bf2266bf57a87ede0a",
       "last_verified_at": "2026-12-30T04:34:31.721Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Outer torn margins trimmed; September 29, 2007 Hindustan Times masthead, feature and co-byline preserved un-spliced."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "7c149b8dc51b0b86",
   "slug": "tomar-taint-may-cost-munger-law-college-its-affiliation-hindustan-times-1b0b86",
-  "title": "Tomar taint may cost Munger law college its affiliation | Hindustan Times",
+  "title": "Tomar taint may cost Munger law college its affiliation",
   "summary": "Biswanath Singh Institute of Legal Studies, Munger, which hit the headlines following a controversy over the degree issued to former Delhi law minister Jitender Singh Tomar, may have to face the music and even lose its affiliation",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-06-29T04:13:03.000Z",
   "modified_at": "2015-06-29T04:33:27.000Z",
-  "word_count": 560,
+  "word_count": 538,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/tomar-taint-may-cost-munger-law-college-its-affiliation/story-eqXaxjQrDW3ooDTjZdrV9L.html",
       "original_article_id": "7c149b8dc51b0b86",
       "published_at": "2015-06-29T04:13:03.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/tomar-taint-may-cost-munger-law-college-its-affiliation/story-eqXaxjQrDW3ooDTjZdrV9L.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "aa9b3bddbb6947b950460658db264bc81f90545aa8a1e71926eb12a760a4bf8d",
+      "content_sha256": "be8045d9f00cac1e8b0f5b19768f53f2a10766f5f410340d3d0ba8d57112e455",
       "last_verified_at": "2026-08-29T12:46:16.526Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

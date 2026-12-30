@@ -23,5 +23,3 @@ In the last election, JD-U backed candidates had won four of the five central pa
 Known as the cradle of politics, which blossomed during the students' movement under Loknayak Jai Prakash Narayan and went to produce leaders like Lalu Prasad, Nitish Kumar, Sushil Modi, Ashwini Choubey, Ravishankar Prasad, Ram Jatan Sinha, Anil Sharma and many more, PU elections always draw a lot of attention, though its relevance in mainstream election has significantly diminished due to lack fo space for youth on the bigger platform of state politics in the last three decades.
 
 Though direct political interference is not allowed as per the recommendations of the Lyngdoh Committee, which prohibits election on party lines, it becomes obvious every time.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,14 +1,14 @@
 {
   "id": "e8daca9fc1e12495",
   "slug": "state-council-to-streamline-higher-education-soon-hindustan-times-e12495",
-  "title": "State council to streamline higher education soon | Hindustan Times",
+  "title": "State council to streamline higher education soon",
   "summary": "The government is likely to try and rope in services of former President APJ Abul Kalam and founder director of NLSIU, Bangalore, Dr NR Madhava Menon and the likes",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2013-02-27T09:05:03.000Z",
   "modified_at": "2013-02-27T09:07:55.000Z",
-  "word_count": 452,
-  "reading_time_minutes": 3,
+  "word_count": 430,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/state-council-to-streamline-higher-education-soon/story-W6fBbiGJY484IOm2MZf2lK.html",
       "original_article_id": "e8daca9fc1e12495",
       "published_at": "2013-02-27T09:05:03.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/state-council-to-streamline-higher-education-soon/story-W6fBbiGJY484IOm2MZf2lK.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b9cbb446387238e84b80a04dda7e701b9d88cb990fb44312489a0432dde4aef0",
+      "content_sha256": "395a1176ecc8f948c8a1d1dc27a27161071673a31bf351f4f309b5b4902b0e74",
       "last_verified_at": "2026-08-29T12:46:16.540Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

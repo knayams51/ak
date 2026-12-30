@@ -47,5 +47,3 @@ The scheme was launched February 29 2020 with budget outlay of ₹6,865 Crore ti
 Modi also inaugurated infrastructure projects aimed at enhancing connectivity and facilitating smoother transportation in the region. They include doubling of the Warisaliganj-Nawadah-Tilaiya rail section build with an investment of ₹526 crore, and covering a stretch of 36.45 km.
 
 Besides, the Ismailpur-Rafiganj Road Over Bridge built with an investment of ₹47 crore was anlso inaugurated to smooth connectivity.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -15,5 +15,3 @@ Last week, chief minister Nitish Kumar had said that the government would soon c
 During an interaction with chief ministers on March 8, Prime Minister Narendra Modi had asked the CMs to make the 'maximum use' of the office of the Governor to put up a united fight against the pandemic. It was in this backdrop that Vice President M Venkaiah Naidu and the PM interacted with the Governors.
 
 Soon after the outbreak of pandemic last year, President Ram Nath Kovind had interacted with the Governors in March 2020 and urged them to take initiatives for mobilizing non-government organisations.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

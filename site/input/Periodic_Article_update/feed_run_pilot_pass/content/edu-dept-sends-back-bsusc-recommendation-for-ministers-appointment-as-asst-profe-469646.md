@@ -1,4 +1,4 @@
-# Edu dept sends back BSUSC 'recommendation' for minister's appointment as Asst Professor | Hindustan Times
+# Edu dept sends back BSUSC 'recommendation' for minister's appointment as Asst Professor
 
 **Patna** — In an unprecedented case, a minister's recommended appointment for an academic post is being reverted by a government. Following revelations about Bihar's rural works minister Ashok Chaudhary's prospective appointment as Assistant Professor of Political Science at Pataliputra University, the education department of Bihar government has sent back the recommendations of the Bihar State University Service Commission (BSUSC) for his selection for "certain clarifications".
 
@@ -19,5 +19,3 @@ The development came as a surprise as the empowered expert committee of BSUSC sc
 The issue has also taken political overtones, with Opposition Congress spokesman Asit Nath Tiwari raising question over the state of affairs. "The commission has recommended his name on the basis of a PhD degree, which the department finds suspicious, which is bound to raise eyebrows on the appointment process," he added.
 
 The appointment of the minister had also generated a lot of heat in the run-up to the election, with the Jan Suraj Party (JSP) founder Prashant Kishor raising a question mark over it as well as the process. Choudhary was a minister in the previous Nitish cabinet also.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

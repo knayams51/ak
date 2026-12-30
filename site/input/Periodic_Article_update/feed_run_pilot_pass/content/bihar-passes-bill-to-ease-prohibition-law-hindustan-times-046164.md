@@ -1,4 +1,4 @@
-# Bihar passes bill to ease prohibition law | Hindustan Times
+# Bihar passes bill to ease prohibition law
 
 **Patna** — The Bihar legislative assembly on Wednesday passed an amendment bill that proposes to relax some of the stringent provisions in the state's prohibition law, including replacing imprisonment with fine for first-time or non-habitual offenders.
 
@@ -49,5 +49,3 @@ In July last year, the high court had directed that all proceedings related to c
 Former additional solicitor general SD Sanjay said the amendments, which were necessitated due to repeated observations by the court about the growing pendency of cases, would give relief to first-time offenders. "When the apex court says the courts are getting clogged, it means something. The Chief Justice of India saying describing prohibition law as an example of lack of foresight in drafting legislation did not leave much room for the government and it realised the need for amendment. It will spare the innocents and help in bringing down cases," he added.
 
 Meanwhile, the assembly also passed the Bihar police (amendment) Bill, necessitated following restructuring of police administration by dividing the state into 12 police zones to make the chain of command more effective and easier. Other bills passed in the Lower House include the Bihar fiscal responsibility and budget management (amendment) Bill 2022, which increases the lending limit for the state to 3.5%, and the Bihar municipality (amendment) Bill 2022, which proposes to change the process for election of mayors and deputy mayors to check the alleged lobbying for the key positions.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

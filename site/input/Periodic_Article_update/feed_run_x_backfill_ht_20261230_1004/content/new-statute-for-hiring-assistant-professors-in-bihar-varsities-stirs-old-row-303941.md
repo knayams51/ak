@@ -13,5 +13,3 @@ Prof Khagendra Kumar of the department of education, Patna University, said it w
 Former education minister Brishin Patel said it was high time the government intervened to stop the deliberate design to deprive Bihar candidates the opportunity in higher education. "It is strange all vice-chancellors in Bihar have come from UP in the last 3-4 years due to obvious reasons. The statute should be developed keeping in view the Bihar situation and to boost prospects for Bihar candidates," he said.
 
 Patna University Teachers' Association (PUTA) president Randhir Kumar Singh said the statute should be amended to ensure 80% of the seats went to Bihar candidates. "Besides, none of the Bihar universities offers M.Phil course. Giving weightage to M.Phil means that the seats would go to other states where M.Phil course is offered in universities. Now the new education policy has also advocated discontinuing with it," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

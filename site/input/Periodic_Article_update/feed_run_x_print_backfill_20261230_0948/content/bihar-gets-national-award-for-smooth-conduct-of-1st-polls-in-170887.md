@@ -1,6 +1,6 @@
 # Bihar gets national award for smooth conduct of 1st polls in Covid
 
-**Patna** — PATNA: Bihar has been selected for the Election Management Award in the best state award category for successfully conducting the first Assembly election in midst of the Covid-19 pandemic.
+**Patna** — Bihar has been selected for the Election Management Award in the best state award category for successfully conducting the first Assembly election in midst of the Covid-19 pandemic.
 
 Bihar’s chief electoral officer HR Srinivasan will receive the award at a function organised by the ECI on the National Voters’ Day in New Delhi on January 25.
 

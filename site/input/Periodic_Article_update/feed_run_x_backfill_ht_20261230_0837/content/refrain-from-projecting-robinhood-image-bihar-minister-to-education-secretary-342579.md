@@ -31,5 +31,3 @@ Maintaining that it was against the spirit of autonomy of universities, FUTAB wo
 This new development has taken place at a time when the universities are already in affix over starting the graduation programme in the new session due to the contrasting approach of the government's objection to the Raj Bhawana's move for starting the four-year-degree programme choice-based credit system (CBCS) under the New Education Policy (NEP).
 
 The new academic session, as per the calendar issued by the Raj Bhavan, was to start on July 4, but even the induction programme is still awaited. Now, Patna University will start the session for the new batch from July 14. "It already has a choice based credit system and we will not have much problem adopting the new programme," said dean, Prof Anil Kumar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# PUSU poll on Feb 28 as scheduled | Hindustan Times
+# PUSU poll on Feb 28 as scheduled
 
 **Patna** — Patna University Student Union (PUSU) election will be held on February 28, as earlier scheduled, with the university administration agreeing to students' demand for the same after the candidates submitted separate signed pledges to fully adhere to the model code of conduct and regulations supplied with nomination papers at the meeting of prospective candidates with the central election committee on Sunday.
 
@@ -13,5 +13,3 @@ Later, the chief election officer also released the list of candidates to set th
 There are 11 candidates in fray for the post of president, eight for vice president, nine for general secretary, seven for treasurer and six for joint secretary, besides candidates for 14 council seats in four faculties and 26 in 10 colleges. There are one candidates each in Faculty of Commerce, Patna Training College and Patna Women's Training a college, and they will be elected unopposed.
 
 In a late evening development on Sunday, the students who misbehaved with a teacher at Patna Science College had tendered a written apology to him as well as the entire teaching community and vowed not to repeat it in future. They also requested that no administrative action be taken against them after the PU administration took a tough stand against unsavoury conduct.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -21,5 +21,3 @@ For the year 2021, two students got the Chancellor Gold Medal, 10 got School Gol
 Class 9 English paper allegedly leaked in Assam's Barpeta, annual exam cancelled
 
 A total of 1346 students who passed Undergraduate (UG) and Post Graduate (PG) and PhD in the year 2021 and 2022 were awarded degree certificates.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

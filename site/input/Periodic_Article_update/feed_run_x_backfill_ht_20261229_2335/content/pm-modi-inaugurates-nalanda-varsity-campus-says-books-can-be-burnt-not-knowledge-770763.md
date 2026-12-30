@@ -27,5 +27,3 @@ Speaking on the occasion, chief minister Nitish Kumar thanked Modi for speeding 
 Kumar also dwelt on the visualisation of the concept to recreate Nalanda's grandeur. "It came from former President late APJ Abdul Kalam during his address to the Bihar Legislature in 2006 March and form then the initiative started. Parliament had passed the Nalanda University Bill in August 2010, but the academic session started in 2014 and the campus development picked up once you came to power," he added.
 
 Nalanda was a confluence of the cross-cultural influences of South Asia and East Asia. It fostered a civilisational dialogue and inter-faith understanding of religious pursuit in the broader context of civiliational knowledge. It represented the commonalities of Asian culture and values. The new institution is an attempt to recreate the power diplomacy by bringing together divergent interests in the Asia Pacific region.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -21,5 +21,3 @@ There are 40,000 reported cases, and 14,000 cases have already been resolved. Ma
 The Gram Kachaharis is empowered to act under 40 bailable sections of the Bhartiya Nyay Samhita (BNS), the Bengal Gambling Act, 1867 and sections 24 & 26 of the Prevention of Cruelty to Animals Act, 1871, though they have not been able to act in the desired manner due to lack of desired acceptance within the administration.
 
 Prof SP Singh, Chair Professor, Panchayati Raj, CNLU, Patna said a study in 2023 had shown growing acceptability of the Gram Kachahari system for resolving local disputes with the involvement of local people. "Bihar set up Gram Kachahari in every panchayat for the purposes of discharging the mandated judicial functions to resolve local disputes without the involvement of the police and the courts. The study pointed out that 87% of 'diwani' (civil) and 'fauzdari' (criminal) cases filed in the Gram Kachaharis were resolved between 2021-23," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

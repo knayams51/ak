@@ -1,4 +1,4 @@
-# Centre approves Rs 3,300-cr for implementation of Sarva Shiksha Abhiyaan in Bihar | India News
+# Centre approves Rs 3,300-cr for implementation of Sarva Shiksha Abhiyaan in Bihar
 
 **Patna** — The Centre has approved a Rs 3,300-crore budget for the implementation of Sarva Shiksha Abhiyaan (SSA) scheme in Bihar for the fiscal 2007-08 - Rs 900 crore more than last year's allocation. Of this, Rs 1,300 crore would be used on civil works, including construction of school buildings and classrooms while the rest will be for teachers' salary, training et al.
 
@@ -17,5 +17,3 @@ It is, however, not yet certain what would be the state's share in the SSA this 
 It also made a strong plea for continuance of 75 per cent central assistance in the 11th Plan at a meeting of the Planning Commission's steering committee on education in New Delhi. There is no final word on that, though the state government is hoping that the Centre would consider Bihar's case sympathetically in the changed scenario.
 
 If the Centre agrees to the state's request, Bihar's share would come down to Rs 825 crore. However, if the state has to give 50 per cent share, it may have to give Rs 1650 crore to avail the fund. In that case, the state would also need to make additional provisions of funds for SSA, as it does not even have a budgetary provision of this magnitude.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Nitish Kumar moves to Rajya Sabha: How he transformed Bihar's political landscape | Hindustan Times
+# Nitish Kumar moves to Rajya Sabha: How he transformed Bihar's political landscape
 
 **Patna** — Nitish Kumar on Thursday announced that he will be resigning as chief minister and moving to the Rajya Sabha after two decades of leading the state government.
 
@@ -43,5 +43,3 @@ On March 3, 2000, he became chief minister of Bihar for the first time when he w
 He left the NDA fold twice, for four years between 2013 and 2017, and for two years between 2022 and 2024; although he remained chief minister.
 
 "Allies accepted his policies as theirs, as they were left with no option in his company. Nitish never had to do any alterations, nor did he allow his allies to run their agenda," said analyst Prof. Vijay Kumar of BBA Bihar University, Muzaffarpur.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

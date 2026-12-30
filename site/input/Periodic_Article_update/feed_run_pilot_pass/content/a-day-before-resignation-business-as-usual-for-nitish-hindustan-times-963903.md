@@ -1,4 +1,4 @@
-# A day before resignation, business as usual for Nitish | Hindustan Times
+# A day before resignation, business as usual for Nitish
 
 **Patna** — Unaffected by the hectic political parleys in the BJP for the formation of the new government in Bihar, chief minister Nitish Kumar was busy with his usual routine even on Monday, less than 24 hours before he is expected to tender his resignation to the Governor after the last Cabinet meeting Tuesday morning.
 
@@ -19,5 +19,3 @@ This also drew sharp criticism from LoP Tejashwi Prasad Yadav, describing Nitish
 However, there was one thing striking in the JD(U) and the BJP both - curiosity about the name of the new CM and nobody ready to put a bet on any name till it is announced.
 
 "Let's wait for a day. Whoever takes charge will certainly follow the programmes and policies of Nitish Kumar, as they have withstood the test of time to take the state forward," said a party leader.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

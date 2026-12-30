@@ -21,5 +21,3 @@ Of the 121 seats going to polls in the first phase on November 6, JSP, which cla
 The JSP, which was founded on October 2, 2024, after a two-year padayatra by Kishor with the 'school bag' as its party symbol, has focussed on fresh faces with clean image and local acceptability, while taking into consideration the vital caste equation, to provide a viable alternative for breaking Bihar's status-quo politics revolving around BJP, JD-U and the RJD.
 
 "How much impact he is able to make on Bihar's electoral landscape with people-centric issues, including unemployment, migration, education and corruption, will be interesting to watch, but he has certainly given enough food for thought to mainstream parties as well as the people after a long time to think beyond the stereotypes," said social analyst NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

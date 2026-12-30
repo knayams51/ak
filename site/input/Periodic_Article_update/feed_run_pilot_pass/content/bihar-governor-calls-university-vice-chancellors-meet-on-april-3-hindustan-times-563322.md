@@ -1,4 +1,4 @@
-# Bihar: Governor calls university vice chancellors meet on April 3 | Hindustan Times
+# Bihar: Governor calls university vice chancellors meet on April 3
 
 **Patna** — Bihar governor-cum-chancellor Rajendra Vishwanath Arlekar has called a meeting of all the vice-chancellors of the state universities on April 3 at the Raj Bhawan to discuss the roadmap for higher education and find a way for its improvement.
 
@@ -33,5 +33,3 @@ The stay on the functioning of the registrars has created a flutter in the acade
 Most of the state universities in Bihar are known for the tendency of having officials holding additional charge within one or sometimes even multiple state universities for long periods. Even the VCs, registrars, exam controllers, financial advisors and finance officers have been known for holding additional charges
 
 To prevent this, the Bihar government earlier this week asked the state universities to ensure that one person is deputed to one administrative post for smooth functioning. A letter regarding the same was sent to the vice-chancellors (VC) of all state universities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

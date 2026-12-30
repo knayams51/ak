@@ -13,5 +13,3 @@ In Bihar, 836 government and project secondary and higher secondary schools will
 After five years (2027), it will be the state's responsibility to maintain the benchmarks achieved. A School Quality Assessment Framework (SQAF) is in place for quality monitoring and evaluation of the schools.
 
 Under the PM-SHRI scheme, over 14500 schools are to be developed across the country in keeping with the NEP to act as exemplar institutions and also offer mentorship to other schools in their vicinity.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

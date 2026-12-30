@@ -1,14 +1,14 @@
 {
   "id": "101709209991770",
   "slug": "in-bihar-v-cs-issued-show-cause-notices-for-skipping-bureaucrats-meeting-hindust-991770",
-  "title": "In Bihar, V-Cs issued show cause notices for skipping bureaucrat's meeting | Hindustan Times",
+  "title": "In Bihar, V-Cs issued show cause notices for skipping bureaucrat's meeting",
   "summary": "The meeting notice from Bihar's Raj Bhavan was sent hours after the education department criticised top university officials for skipping a meeting",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2024-02-29T12:33:11.000Z",
   "modified_at": "2024-02-29T12:33:11.000Z",
-  "word_count": 601,
-  "reading_time_minutes": 4,
+  "word_count": 578,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/in-bihar-v-cs-issued-show-cause-notices-for-skipping-bureaucrat-s-meeting-101709209991770.html",
       "original_article_id": "101709209991770",
       "published_at": "2024-02-29T12:33:11.000Z",
-      "dateline": "PATNA"
+      "dateline": "PATNA",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/in-bihar-v-cs-issued-show-cause-notices-for-skipping-bureaucrat-s-meeting-101709209991770.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dc7bda885b1bf26be6fe3e37442ef6837dd993d65fa32111209b267753c4150d",
+      "content_sha256": "8407c29c6ba1653444048a99f84de4425ff10ab665512ad932ff76e334819895",
       "last_verified_at": "2026-08-29T12:46:16.426Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

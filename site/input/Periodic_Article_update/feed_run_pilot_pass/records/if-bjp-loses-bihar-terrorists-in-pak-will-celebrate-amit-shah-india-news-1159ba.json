@@ -1,14 +1,14 @@
 {
   "id": "dd9ea37bc01159ba",
   "slug": "if-bjp-loses-bihar-terrorists-in-pak-will-celebrate-amit-shah-india-news-1159ba",
-  "title": "If BJP loses Bihar, terrorists in Pak will celebrate: Amit Shah | India News",
+  "title": "If BJP loses Bihar, terrorists in Pak will celebrate: Amit Shah",
   "summary": "BJP president Amit Shah on Thursday warned voters that terror cells at home and in Pakistan would celebrate if they help the Grand Alliance (GA) win the election in Bihar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-10-29T14:32:05.000Z",
   "modified_at": "2015-10-30T02:47:19.000Z",
-  "word_count": 440,
-  "reading_time_minutes": 3,
+  "word_count": 418,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/if-bjp-loses-bihar-terrorists-in-pak-will-celebrate-amit-shah/story-5bPwOPo95PGR75lN8JyGUJ.html",
       "original_article_id": "dd9ea37bc01159ba",
       "published_at": "2015-10-29T14:32:05.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/if-bjp-loses-bihar-terrorists-in-pak-will-celebrate-amit-shah/story-5bPwOPo95PGR75lN8JyGUJ.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "978f7cee700e853889353387ca0e46f82cf08d9ab6d909b9386e1d86afba3c64",
+      "content_sha256": "c9369227526a972accc9e1c39bbbf2978a3ced74b3d461c677d5b607e10d4e16",
       "last_verified_at": "2026-08-29T12:46:16.520Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

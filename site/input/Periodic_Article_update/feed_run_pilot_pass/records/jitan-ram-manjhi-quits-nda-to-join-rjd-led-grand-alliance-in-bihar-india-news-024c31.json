@@ -1,14 +1,14 @@
 {
   "id": "70613ad7ec024c31",
   "slug": "jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar-india-news-024c31",
-  "title": "Jitan Ram Manjhi quits NDA, to join RJD-led Grand Alliance in Bihar | India News",
+  "title": "Jitan Ram Manjhi quits NDA, to join RJD-led Grand Alliance in Bihar",
   "summary": "The Grand Alliance in Bihar now comprises the RJD, Congress and HAM-S and also has a strong backing of the Janata Dal(United) faction led by Sharad Yadav. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2018-02-28T08:14:29.000Z",
   "modified_at": "2018-02-28T08:23:41.000Z",
-  "word_count": 633,
-  "reading_time_minutes": 4,
+  "word_count": 611,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar/story-OKtCPEdXRJGcYbwXQeXx7J.html",
       "original_article_id": "70613ad7ec024c31",
       "published_at": "2018-02-28T08:14:29.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/jitan-ram-manjhi-quits-nda-to-join-rjd-led-grand-alliance-in-bihar/story-OKtCPEdXRJGcYbwXQeXx7J.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "fbefa50df74bf6e2cce6560ef6e5c7439971acb354415ef4b005a7856dc5b5f6",
+      "content_sha256": "d9c7dfe4a163c39b3490bb6562e945c3d9557e74bc9d4fd25f1d793252bbd672",
       "last_verified_at": "2026-08-29T12:46:16.489Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

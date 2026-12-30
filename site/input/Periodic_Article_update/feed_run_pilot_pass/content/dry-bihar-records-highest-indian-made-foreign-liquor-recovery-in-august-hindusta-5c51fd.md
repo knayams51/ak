@@ -1,4 +1,4 @@
-# Dry Bihar records highest Indian made foreign liquor recovery in August | Hindustan Times
+# Dry Bihar records highest Indian made foreign liquor recovery in August
 
 **Patna** — In April this year, 1,281 persons were sent to jail under Bihar's amended excise law. It was the first month after total prohibition was enforced in the state (on April 5) by the Nitish Kumar government.
 
@@ -37,5 +37,3 @@ IMFL seized: 1,17,408 litres
 August seizure: 44,248 litres
 
 Sunday seizure: 4,455 litres
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

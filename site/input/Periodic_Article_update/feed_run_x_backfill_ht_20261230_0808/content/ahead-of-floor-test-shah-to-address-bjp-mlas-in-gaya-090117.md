@@ -23,5 +23,3 @@ NDA has a support of 128 legislators, including four of the HAM-S of former CM J
 However, the new government, formed on January 28, has avoided cabinet expansion so far, continuing with just nine ministers, including the CM, against the sanctioned strength of 37.
 
 "The NDA has clear majority, but not a comfortable majority. In politics, nobody likes to take any chances. Therefore, NDA has kept cabinet expansion on hold to avoid any dissension at this stage, as all hopefuls cannot be accommodated in the ministry," said former director of AN Sinha Institute of Social Studies DM Diwakar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101779124951667",
   "slug": "ad-hocism-at-the-top-plagues-bihars-higher-edu-institutions-hindustan-times-951667",
-  "title": "Ad-hocism at the top plagues Bihar's higher edu institutions | Hindustan Times",
+  "title": "Ad-hocism at the top plagues Bihar's higher edu institutions",
   "summary": "Bihar's colleges face ad-hoc leadership issues, with principal appointments mired in court cases and delays, impacting faculty promotions and governance.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-18T17:22:31.000Z",
   "modified_at": "2026-05-18T17:22:32.000Z",
-  "word_count": 784,
+  "word_count": 762,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/adhocism-at-the-top-plagues-bihar-s-higher-edu-institutions-101779124951667.html",
       "original_article_id": "101779124951667",
       "published_at": "2026-05-18T17:22:31.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/adhocism-at-the-top-plagues-bihar-s-higher-edu-institutions-101779124951667.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "56b1807486d047d9a54ec7668cdcd169490b3fa7202fa7b8f9fc96ea5f7ef1f7",
+      "content_sha256": "54bb659be2cdd139fee1c93f184b11fd34a71c4033372e72835703b2f5528fb8",
       "last_verified_at": "2026-08-29T12:46:16.276Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

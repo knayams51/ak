@@ -1,4 +1,4 @@
-# Nitish retains Sanjay Jha as working chief in JD(U) rejig, son Nishant absent | Hindustan Times
+# Nitish retains Sanjay Jha as working chief in JD(U) rejig, son Nishant absent
 
 **Patna** — Janata Dal (United) on Wednesday announced the names of its national office-bearers, retaining Rajya Sabha MP Sanjay Kumar Jha as the national working president. However, Kumar's son Nishant, who recently joined the party, hasn't been named in the list of new office-bearers.
 
@@ -21,5 +21,3 @@ On Tuesday, Kumar had appointed former Bihar minister and legislator from Naland
 The JD(U) also held an organisational meeting with district presidents and block presidents at the JD(U) office on Wednesday. There were discussions on further strengthening the party, increasing dialogue with workers, and prioritising public aspirations following the success of the Nitish Kumar model of governance, which has laid a strong foundation in the state.
 
 "Under the leadership of national party president Nitish Kumar, the JD(U) is continuously moving forward, and he will continue to guide the party as its guardian in the future as well, while people have started seeing Nishant Kumar with hope for the future. With a calm demeanour and strong resolve, he will certainly live up to the people's growing expectations," said Jha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -33,5 +33,3 @@ The only death of a Covid-19 patient so far was reported at AIIMS, Patna. "He di
 Darbhanga Medical College and Hospital superintendent Raj Ranjan Prasad said there is no Covid-19 patient in the facility. "There is one person kept under quarantine on suspicion, and his test report is awaited, but he is asymptomatic," he added.
 
 At Sri Krishna Memorial College and Hospital (SKMCH) in Muzaffarpur, the superintendent SK Shahi said that there was neither any positive case nor any suspected case admitted there.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

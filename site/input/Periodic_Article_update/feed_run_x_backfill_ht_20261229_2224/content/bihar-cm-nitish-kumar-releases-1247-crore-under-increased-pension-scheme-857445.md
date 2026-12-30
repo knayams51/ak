@@ -1,6 +1,6 @@
 # Bihar CM Nitish Kumar releases ₹1,247 crore under increased pension scheme
 
-**Patna** — Patna: Bihar chief minister Nitish Kumar on Sunday released ₹1,247.34 crore via direct benefit transfer (DBT) for over 1.12 crore social security pension beneficiaries, following his June 25 announcement of raising the monthly pension for the elderly, disabled, and widows from ₹400 to ₹1,100.
+**Patna** — Bihar chief minister Nitish Kumar on Sunday released ₹1,247.34 crore via direct benefit transfer (DBT) for over 1.12 crore social security pension beneficiaries, following his June 25 announcement of raising the monthly pension for the elderly, disabled, and widows from ₹400 to ₹1,100.
 
 The first instalment was disbursed on July 11, and the number of beneficiaries increased to 112 lakh from 111 lakh last month. "I am happy that the number of beneficiaries was 1.11 crore last month and it has increased to 1.12 crore this month. This is good. Nobody should be left out of the benefits," the CM said while addressing a gathering in Patna.
 
@@ -23,5 +23,3 @@ The Congress party has rolled out the Mai Bahin Maan Yojana, under which women i
 With the Bihar election around the corner, experts say this could be a game-changer. "This is a big social welfare initiative that will have a huge impact, as it directly affects the 1.12 crore poor families irrespective of caste and creed. Old age pension beneficiaries are around 55 lakh. Perhaps, that explains why all the political parties promised it, but there is always a difference between delivery and assurance," social analyst Nawal Kishor Choudhary said.
 
 Former director of AN Sinha Institute of Social Sciences, D.M. Diwakar, said that in the era of competitive populism-especially during election time-the usually forgotten common masses become the main beneficiaries, as all political parties look toward them, albeit for a short time. "No government gives anything to anyone unless it suits its interests and there are dangers attached to not doing it. Pressure does work, and more so during election time. Whichever way it comes, if it benefits the common people, it is good," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

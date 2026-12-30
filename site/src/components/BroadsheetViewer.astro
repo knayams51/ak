@@ -30,8 +30,10 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
         <strong class="header-main-title">Hindustan Times Print Broadsheet Scan</strong>
         <span class="header-sub-title">Original Print Edition • {dateline}</span>
       </div>
-      {isPrintExclusive && (
+      {isPrintExclusive ? (
         <span class="badge-print-exclusive">Print Exclusive</span>
+      ) : (
+        <span class="badge-print-exclusive" style="background:#eff6ff;color:#1e40af;border-color:#93c5fd;">Companion Print Scan</span>
       )}
     </div>
 
@@ -75,7 +77,18 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
       <span class="hint-dot" aria-hidden="true"></span>
       <span>Authentic physical newspaper clipping. Tap above to open the pan & zoom reader.</span>
     </div>
-    <div class="footer-links">
+    <div class="footer-links" style="display:flex;gap:0.85rem;align-items:center;flex-wrap:wrap;">
+      {canonicalUrl && (
+        <a
+          href={canonicalUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="direct-scan-link"
+          title="View original source post or article"
+        >
+          Source ↗
+        </a>
+      )}
       <a 
         href={clippingUrl} 
         target="_blank" 
@@ -300,8 +313,6 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
   position: relative;
   background: #0f1115;
   border-radius: 8px;
-  overflow: hidden;
-  max-height: 480px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -310,6 +321,7 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
   max-width: 100%;
   box-sizing: border-box;
   min-width: 0;
+  padding: 0.5rem;
 }
 
 .preview-frame {
@@ -322,16 +334,16 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  overflow: hidden;
 }
 
 .preview-img {
-  width: 100%;
+  width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 480px;
+  max-height: 680px;
   object-fit: contain;
   display: block;
+  margin: 0 auto;
   transition: transform 0.25s ease, filter 0.25s ease;
 }
 
@@ -499,9 +511,9 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
   white-space: nowrap;
 }
 
-/* Landscape Hint Pill */
+/* Landscape Hint Pill (hidden on desktop and landscape viewports) */
 .modal-center-pill {
-  display: inline-flex;
+  display: none;
   align-items: center;
   gap: 0.4rem;
   background: rgba(255, 255, 255, 0.1);
@@ -511,6 +523,18 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
   color: #cbd5e1;
   border: 1px solid rgba(255, 255, 255, 0.15);
   animation: pulseHint 2.5s infinite ease-in-out;
+}
+
+@media (max-width: 768px) and (orientation: portrait) {
+  .modal-center-pill {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 769px) {
+  .modal-center-pill {
+    display: none !important;
+  }
 }
 
 @keyframes pulseHint {
@@ -802,11 +826,6 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
     modal.style.display = 'flex';
     document.body.style.overflow = 'hidden';
     resetView();
-    // In landscape mode, initial scale is optimized to fit screen width
-    if (window.innerWidth > window.innerHeight && window.innerWidth <= 1024) {
-      scale = 1.15;
-      updateTransform();
-    }
   }
 
   function closeModal() {
@@ -954,14 +973,10 @@ const instanceId = `bv-${Math.random().toString(36).substring(2, 9)}`;
     initialTouchDistance = 0;
   });
 
-  // Orientation Change Adaptation (Auto-adjust on phone rotation)
+  // Orientation Change Adaptation (preserve clean Fit zoom)
   window.addEventListener('resize', () => {
-    if (modal.style.display !== 'none') {
-      // If phone rotated to landscape, adapt scale nicely
-      if (window.innerWidth > window.innerHeight && scale === 1.0) {
-        scale = 1.1;
-        updateTransform();
-      }
+    if (modal.style.display !== 'none' && scale === 1.0) {
+      updateTransform();
     }
   });
 

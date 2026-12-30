@@ -1,7 +1,7 @@
 {
   "id": "a17ca880e78592dc",
   "slug": "bhagalpur-wwii-era-airbase-to-host-pm-modis-final-bihar-rally-india-news-8592dc",
-  "title": "Bhagalpur: WWII-era airbase to host PM Modi's final Bihar rally | India News",
+  "title": "Bhagalpur: WWII-era airbase to host PM Modi's final Bihar rally",
   "summary": "A World War-era airbase in Bhagalpur will host Prime Minister Narendra Modi's final rally in Bihar ahead of the upcoming assembly elections, an event that state BJP leaders say will be marked by some serious hard talk. | India News",
   "byline": "Arun Kumar and Avijit Biswas",
   "dateline": "Patna",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bhagalpur-wwii-era-airbase-to-host-pm-modi-s-final-bihar-rally/story-CMRiFbG2SoxGDHdApEGLuL.html",
       "original_article_id": "a17ca880e78592dc",
       "published_at": "2015-08-27T13:53:41.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bhagalpur-wwii-era-airbase-to-host-pm-modi-s-final-bihar-rally/story-CMRiFbG2SoxGDHdApEGLuL.html",
@@ -49,7 +50,11 @@
     "verification": {
       "content_sha256": "3c5d60cda33cab3cc60b01fcc89f6c99fe4610a526f0877d6228efb65ba61133",
       "last_verified_at": "2026-08-29T12:46:16.524Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# Patna HC directs mines dept to videograph entire seizure process of vehicles | Hindustan Times
+# Patna HC directs mines dept to videograph entire seizure process of vehicles
 
 **Patna** — The Patna high court has directed the mines and mineral department pass orders to all the ground officials to ensure videography of the entire process involving interception and seizure of defaulting vehicles and handover the pen drive along with the seizure documents.
 
@@ -19,5 +19,3 @@ The court said that the exercise was necessary to save the department from the f
 The order was passed in the presence of Special Public Prosecutor, Mines, Naresh Dikshit, with direction to the petitioner to approach Nawada mining official within three days for an order.
 
 The petitioner had sought direction for quashing the illegal seizure of vehicle and its immediate release. The truck was carrying stone chips from Kodarma, Jharkhand, on a valid challan issued on January 11, 2026 and was to be delivered at East Champaran, Bihar, by January 13, 2026, while it was intercepted on January 11 itself barely a couple of hours after it started its journey and entered Bihar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -15,5 +15,3 @@ Kumar said all the recruiting agencies and commissions had been directed to publ
 The CM also directed the authorities concerned to take prompt and stern action for checking use of unfair means in competitive exams and fix accountability in case of any malpractice.
 
 "The guilty should face the law in the fast track courts for punishment. Directions have also been issued for increasing online exam centres for Computer Based Tests (CBTs) to ensure timely and smooth conduct of exams to provide youth the opportunity," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -56,5 +56,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

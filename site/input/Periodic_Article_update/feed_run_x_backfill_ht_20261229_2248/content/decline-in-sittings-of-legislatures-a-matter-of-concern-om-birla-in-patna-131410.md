@@ -17,5 +17,3 @@ Birla said that the Constitution adopted the concept of cooperative federalism.
 He said the legislatures should be a place for meaningful and result-oriented discussions and for that all the political parties should come together to have a code of conduct for their respective parties to set good precedents for the larger good of the people despite having political differences.
 
 "The dignity of the Houses depends on the dignity of its members and that lends strength to democracy. There should be capacity building for members. The number of disruptions and adjournments should be reduced to create more room for meaningful discussions and the presiding officers should discuss it with all the political parties. The dignity during the Governor's address should be maintained," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

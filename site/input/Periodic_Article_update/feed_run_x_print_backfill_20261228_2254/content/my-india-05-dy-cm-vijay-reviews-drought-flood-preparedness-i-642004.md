@@ -1,4 +1,4 @@
-# My INDIA 05 Dy CM Vijay reviews drought, flood preparedness in Patna
+# Dy CM Vijay reviews drought, flood preparedness in Patna
 
 **Patna** — Deputy chief minister Vijay Kumar Chaudhary, who also holds the portfolio for the water resources department, on Friday reviewed flood and drought preparedness in the state during a high-level meeting at Irrigation Bhawan in Patna,
 

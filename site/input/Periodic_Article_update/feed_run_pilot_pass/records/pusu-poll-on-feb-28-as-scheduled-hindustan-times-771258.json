@@ -1,13 +1,13 @@
 {
   "id": "101771853771258",
   "slug": "pusu-poll-on-feb-28-as-scheduled-hindustan-times-771258",
-  "title": "PUSU poll on Feb 28 as scheduled | Hindustan Times",
+  "title": "PUSU poll on Feb 28 as scheduled",
   "summary": "The campaigning would end at 5 pm on February 26, which would leave the candidates with just there days for canvassing in keeping with the strict guidelines.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-23T13:36:10.000Z",
   "modified_at": "2026-02-23T13:36:11.000Z",
-  "word_count": 490,
+  "word_count": 468,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/pusu-poll-on-feb-28-as-scheduled-101771853771258.html",
       "original_article_id": "101771853771258",
       "published_at": "2026-02-23T13:36:10.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/pusu-poll-on-feb-28-as-scheduled-101771853771258.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dd77078a81382d4a69c37be66f09e6a6b57c97e43d20c4c48338c4231b61bdf6",
+      "content_sha256": "439464387971ccca6e6c12471e9a1596e8e1cdd6c470f9796d3bcc77f6880350",
       "last_verified_at": "2026-08-29T12:46:16.374Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

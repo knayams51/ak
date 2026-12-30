@@ -1,14 +1,14 @@
 {
   "id": "ef0b0cad196cd174",
   "slug": "bihar-govt-to-de-link-intermediate-education-from-colleges-hindustan-times-6cd174",
-  "title": "Bihar Govt to de-link intermediate education from colleges | Hindustan Times",
+  "title": "Bihar Govt to de-link intermediate education from colleges",
   "summary": "The Govt will de-linked Intermediate teaching from all the degree colleges of the State from 2008, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-06-29T16:04:44.000Z",
   "modified_at": "2007-06-29T16:06:29.000Z",
-  "word_count": 444,
-  "reading_time_minutes": 3,
+  "word_count": 422,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/bihar-govt-to-de-link-intermediate-education-from-colleges/story-iCGIlmUKHtKgefdYxdPSSK.html",
       "original_article_id": "ef0b0cad196cd174",
       "published_at": "2007-06-29T16:04:44.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/bihar-govt-to-de-link-intermediate-education-from-colleges/story-iCGIlmUKHtKgefdYxdPSSK.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1cccebdbca72aaebdcc5ed445d52d7a55093af8c0a7d9ac7eec185efd88d10c2",
+      "content_sha256": "8002c52893608f4a002ae7947086fb65502f5910ca6ef3450c0596e76b07bc15",
       "last_verified_at": "2026-08-29T12:46:16.569Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

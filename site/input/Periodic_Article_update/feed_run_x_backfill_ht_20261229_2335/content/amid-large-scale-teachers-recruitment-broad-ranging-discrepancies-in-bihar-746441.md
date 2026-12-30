@@ -25,5 +25,3 @@ While the department is dealing with this new challenge in the midst of its effo
 "We are carrying out investigation as directed, even though court monitoring is now not there,. Even this year, till July 25, the vigilance bureau filed 50 FIRs against as many accused after forged documents were detected," said DG (Vigilance) Alok Raj.
 
 The HC bench of the then chief justice L Narasimha Reddy and Justice Sudhir Singh had on May 18, 2015 ordered probe and directed the state vigilance investigation bureau to collect all the folders containing documents of teachers three weeks. While hundreds of FIRs were lodged and some teachers also removed, the probe is still on and the search for the missing folders continues, while several teachers also retired during the period.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

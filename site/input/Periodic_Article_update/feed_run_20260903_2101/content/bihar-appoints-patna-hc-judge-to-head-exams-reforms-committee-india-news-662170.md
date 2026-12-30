@@ -1,4 +1,4 @@
-# Bihar appoints Patna HC judge to head exams reforms committee | India News
+# Bihar appoints Patna HC judge to head exams reforms committee
 
 **Patna** — The Bihar government has appointed Patna High Court judge Justice Harish Kumar as chairman of the Bihar Examination Reforms Expert Committee, an official notification issued on Tuesday stated.
 
@@ -17,5 +17,3 @@ The panel will also recommend a state-level examination calendar with fixed time
 The move comes amid growing need to make examinations more transparent, efficient and reliable, particularly for students and job aspirants appearing for competitive and recruitment tests.
 
 The committee is expected to examine existing procedures and suggest measures aimed at strengthening the overall examination framework across Bihar and restore its credibility.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

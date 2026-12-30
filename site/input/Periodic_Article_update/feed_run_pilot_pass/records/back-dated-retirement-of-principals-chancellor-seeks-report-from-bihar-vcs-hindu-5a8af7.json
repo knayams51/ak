@@ -1,13 +1,13 @@
 {
   "id": "4a3aaf0ae35a8af7",
   "slug": "back-dated-retirement-of-principals-chancellor-seeks-report-from-bihar-vcs-hindu-5a8af7",
-  "title": "Back dated retirement of principals: Chancellor seeks report from Bihar VCs | Hindustan Times",
+  "title": "Back dated retirement of principals: Chancellor seeks report from Bihar VCs",
   "summary": "A letter from Brajesh Mehrotra, principal secretary to the chancellor, asked VCs to show.how college principals who attained the age of 62 years between 2012 and 2017, continued to hold the post even after that.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-09-27T13:07:32.000Z",
   "modified_at": "2017-09-27T13:07:32.000Z",
-  "word_count": 517,
+  "word_count": 495,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/back-dated-retirement-of-principals-chancellor-seeks-report-from-bihar-vcs/story-p1kyWZUmBp7Pp5vpvZG9cJ.html",
       "original_article_id": "4a3aaf0ae35a8af7",
       "published_at": "2017-09-27T13:07:32.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/back-dated-retirement-of-principals-chancellor-seeks-report-from-bihar-vcs/story-p1kyWZUmBp7Pp5vpvZG9cJ.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "46c1dfedd8bd8c233464c3d40e1df0081645b0d568e011b95e30bb09ef2db1ca",
+      "content_sha256": "4f25ae28b922a3dc3393862872f8a880288a8c87190f3b57572199efa184ed39",
       "last_verified_at": "2026-08-29T12:46:16.492Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

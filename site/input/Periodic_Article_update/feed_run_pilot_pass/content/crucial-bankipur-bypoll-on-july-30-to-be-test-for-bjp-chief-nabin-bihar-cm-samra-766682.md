@@ -1,4 +1,4 @@
-# Crucial Bankipur bypoll on July 30; to be test for BJP chief Nabin, Bihar CM Samrat on BJP home turf | Hindustan Times
+# Crucial Bankipur bypoll on July 30; to be test for BJP chief Nabin, Bihar CM Samrat on BJP home turf
 
 **Patna** — The Election Commission of India (ECI) on Thursday announced the schedule for by-elections for three seats, including the high-profile Bankipur assembly seat in Patna, on July 30. The counting will take place on August 3.
 
@@ -17,5 +17,3 @@ After election announcement, Kishor said that the election "will be a referendum
 On the other hand, for the RJD it will be a chance to redeem itself after the drubbing in the 2025 Assembly election and there are speculations that the party may field a new candidate keeping in mind the caste arithmetic of the seat, where Kayasth community forms the single largest voting bloc, but also has substantial presence of other upper castes (such as Bhumihars, Rajputs, and Brahmins), Muslim voters, and Luv-Kush (Kurmi and Kushwaha) communities
 
 "This is an acid test for the BJP. It remains to be seen whether any kin of Nabin fights election or any party worker gets the opportunity. RJD will field a good candidate after wider consultations and contest on the ideologies of Lalu Prasad. Despite being represented by the BJP president, Bankipore has remained untouched by development," said RJD spokesman Ejaz Ahmad.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

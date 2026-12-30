@@ -1,4 +1,4 @@
-# i PLAN TO START 211 NEW COLLEGES BY AUGUST j Bihar govt notifies 3,687 vacancies for Asst Profs
+# Bihar govt notifies 3,687 vacancies for Asst Profs
 
 **Patna** — Having missed the deadline, the Bihar State University Service Commission (BSUSC) on Friday issued the notification for appointment of 3.687 assistant professors in six subjects in different state universities, including 211 new degree colleges initially for a session. Ina race against time, it plans to complete the process for start of the new colleges by the end of August first week.
 

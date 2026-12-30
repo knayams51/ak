@@ -43,7 +43,3 @@ According to senior NDA leaders aware of the developments, the broad structure o
 The parties are considering allocating roughly one ministerial post for every six MLAs to ensure balanced representation within the alliance. One slot each will likely go to the RLM and HAM(S), three to the LJP(RV), and the remaining 30-31 will be divided between the BJP and the JD(U), said a senior NDA leader.
 
 Smriti covers an intersection of politics and governance. Having spent over a decade in journalism, she combines old fashioned leg work with modern story telling tools.
-
-Vijay is chief of bureau, Patna. He has spent 21 years in journalism and covers political beats and public affairs.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

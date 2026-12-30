@@ -1,4 +1,4 @@
-# 15 colleges in Bihar fail to renew NAAC accreditation | Hindustan Times
+# 15 colleges in Bihar fail to renew NAAC accreditation
 
 **Patna** — Fifteen Bihar colleges lost their accreditation as they failed to renew it before the expiry of its five-year validity, the National Assessment and Accreditation Council (NAAC) said on Wednesday.
 
@@ -17,5 +17,3 @@ Bihar has around 290 colleges recognised by the University Grants Commission (UG
 The BN Mandal University and the JP University have just one accredited college each, while the Patna University and the TM Bhagalpur University have two each; Magadh University has three. Among the new accreditations, AN College and the Gaya College were granted A grade status.
 
 The state has a quota of 18 colleges that can be awarded the UGC's Potential for Excellence tag, but only four have it. Under the scheme, an institute gets Rs 1 crore for development work.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

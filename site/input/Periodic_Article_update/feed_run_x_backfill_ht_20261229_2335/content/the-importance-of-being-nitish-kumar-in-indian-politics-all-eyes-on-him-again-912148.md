@@ -41,5 +41,3 @@ In less than two years, he parted ways with his new-found ally and went back to 
 The BJP lapped up Kumar and he was sworn in as the CM for the sixth time in July 2017. But after the trust issue with the BJP in 2020 Assembly polls, when Nitish's JD-U was relegated to the third position for the first time, he again switched sides to the RJD in 2022, vowing never to join hands with the BJP again.
 
 However, just a year later, he was again back to the NDA fold in the run up to the 2024 Lok Sabha elections to change the calculations, vowing never to leave it again. But in politics, it is never the last time. It is the circumstances that dictate decisions. And Nitish Kumar knows it better than anyone.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

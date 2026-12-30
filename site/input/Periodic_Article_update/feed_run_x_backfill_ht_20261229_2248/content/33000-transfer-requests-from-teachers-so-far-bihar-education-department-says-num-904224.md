@@ -29,5 +29,3 @@ Siddharth said that the process would begin soon after the last date for receivi
 "Now we know how many teachers really need transfer and we will do it accordingly. We don't expect any big change in the number in the coming 4-5 days. The numbers are manageable and it can be practically done with the help of software," he added.
 
 The education department had finally come out with its transfer and posting policy in October for the school teachers, a demand that had remained on the back burner for over a decade and the process was to begin in December, but it was later put on hold and the policy was scrapped.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,7 +1,7 @@
 {
   "id": "x_1976850520334536938",
   "slug": "party-hopping-jdu-ljp-leaders-join-rjd-536938",
-  "title": "Party hopping: JD(U), LJP leaders join RJD —",
+  "title": "Party hopping: JD(U), LJP leaders join RJD",
   "summary": "Party hopping picks up in Bihar to get the electoral arithmetic right",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -55,10 +55,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "f21e92274c8bd2375b064ef47e54d6c38afb4920e97991eb8bcc176f496e0cd5",
+      "content_sha256": "c20d78d83b76f6254f7c9ad86cdf0961f6c8830db68188ddefa0db628eae5a96",
       "last_verified_at": "2026-12-28T17:24:43.725Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

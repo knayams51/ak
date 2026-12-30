@@ -15,5 +15,3 @@ The exchange is significant because of speculations that Chirag's faction of the
 The PM wrote that Paswan always tried to give positive direction to whatever responsibilities he shouldered as Union minister of railways, telecom, chemical and fertilisers and other departments in his long political life. "In the six years as a minister in the NDA government, he took many effective steps in the field of consumer rights and public distribution system," PM added.
 
 On Saturday evening, former Bihar deputy chief minister and Rajya Sabha member Sushil Kumar Modi also demanded that a statue of Ram Vilas Paswan should be installed in Patna in view of his enormous contributions to Bihar's development and national politics. "There should be a state function on his birth anniversary. He always struggled for the cause of Dalits," Modi said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

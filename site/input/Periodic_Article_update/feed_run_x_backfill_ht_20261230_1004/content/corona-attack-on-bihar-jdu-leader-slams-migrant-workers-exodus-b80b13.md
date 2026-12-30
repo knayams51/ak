@@ -29,5 +29,3 @@ Jaiswal said the conspiracy had been hatched just to escape from the responsibil
 RJD Rajya Sabha MP Manoj Jha said that the lockdown simply did not factor in the concerns of the poor.
 
 "As the images of migrant workers on roads reveal, this lockdown did not take into consideration the concerns and priorities of the poor. The blame game on the chilling images only underline that our policies and priorities are dictated by the elite, which abhors the worldview on subalterns," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -17,5 +17,3 @@ Kishor said his party would write to the ECI regarding the dangerous development
 Kishor said that the NDA and the Opposition enjoyed the status quo for three and a half decades, keeping the people to ransom and treating them as bonded labourers in the absence of any third choice, but now they were afraid of JSP's emergence as a spoiler of their game plan. "Patna Sahib candidate and mathematician KC Sinha is also under pressure, but he has held his ground, and I am thankful to him. Out of 243 seats, some candidates may crack under pressure, but JSP is a family of 15 million."
 
 There was no immediate response from the NDA and the BJP.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

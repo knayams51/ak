@@ -39,5 +39,3 @@ Kalyan Bigha today stands as a model village with paved roads, concrete houses, 
 As the election season intensifies, the mood in Kalyan Bigha mirrors much of Bihar - a mix of loyalty, expectation, and skepticism. Nitish Kumar's legacy looms large over the landscape he helped reshape, but questions about succession and continuity are becoming increasingly relevant.
 
 For now, though, in the quiet lanes of Kalyan Bigha, villagers are preparing for November 29 when, as always, they expect their most famous son to return home, not just as a visitor, but perhaps once again as Bihar's chief minister.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

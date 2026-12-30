@@ -4,10 +4,10 @@
   "title": "'Don't know what future holds': Upendra Kushwaha on new party's tie-up with BJP",
   "summary": "Upendra Kushwaha, 63, had lately turned into Bihar chief minister Nitish Kumar's harshest critic within the party",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-02-20T11:23:11.000Z",
   "modified_at": "2023-02-20T11:23:11.000Z",
-  "word_count": 537,
+  "word_count": 514,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -55,10 +55,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "6bb040525c9bd4a0a06727e6f15fabb740d1034b57f2da400c5dba0164978471",
+      "content_sha256": "73c9dcc1412d77fa235e07f8552af3ad8277a3267a2ece766f22aa3f46decd50",
       "last_verified_at": "2026-12-30T03:34:25.940Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

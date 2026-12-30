@@ -1,4 +1,4 @@
-# PUSU polls: NSUI scripts history by winning key posts of president, gen secy | Hindustan Times
+# PUSU polls: NSUI scripts history by winning key posts of president, gen secy
 
 **Patna** — For the first time in the history of Patna University Students' Union (PUSU) elections, the National Students Union of India (NSUI) bagged both the crucial seats of president and general secretary.
 
@@ -33,5 +33,3 @@ Besides, there were 22 candidates won the seats for councillors for different fa
 Known as the cradle of politics, which blossomed during the students' movement under Loknayak Jai Prakash Narayan and went on to produce leaders like Lalu Prasad, Nitish Kumar, Sushil Modi, Ashwini Choubey, Ravishankar Prasad, Ram Jatan Sinha, Anil Sharma and many more, the PU elections always draw a lot of attention, though its relevance in mainstream politics has significantly diminished over the years due to lack of space for the youth on the bigger platform of state politics in the last three decades.
 
 Purnea MP Pappu Yadav also congratulated the NSUI for winning both the seats of president and general secretary. "This is a result of the efforts to get justice for the NEET aspirant girl, who died under mysterious circumstances," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

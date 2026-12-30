@@ -1,6 +1,6 @@
 # Edu dept orders search for missing folders again
 
-**Patna** — PATNA: With the Patna High ing that no farther adjournment would be granted in the case, involving alleged largescale appointment of school Tip retest porate t
+**Patna** — With the Patna High ing that no farther adjournment would be granted in the case, involving alleged largescale appointment of school Tip retest porate t
 
 has again issued instructions to coniere the search for 1,04,596 missing folders containing important documents.
 

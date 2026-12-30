@@ -1,4 +1,4 @@
-# Nabin's resignation from Assembly held up amid BJP brainstorming on next CM | Hindustan Times
+# Nabin's resignation from Assembly held up amid BJP brainstorming on next CM
 
 **Patna** — Everything was set for the resignation of BJP national president Nitin Nabin from the Bihar Legislative Assembly on Sunday, but he shelved the plan and rushed to Delhi for an important meeting.
 
@@ -21,5 +21,3 @@ Incidentally, the elevation of Nabin, 45, to the apex BJP position was also a su
 Though there are wide-ranging speculations on the probable names, BJP insiders said that the final decision would come from the party high ups after assessing a lot of factors, including state's complex political realities and the oft-quoted factionalism within the state unit.
 
 "BJP waited for this opportunity for a long time. In 2020 also, it was the bigger party, but the political arithmetic did not allow it the room to assert and Nitish Kumar was the unanimous choice. Now, it has to find a person who can fit in to establish the party as a force like it is in UP or Madhya Pradesh," they added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2025-10-24T09:55:38.000Z",
   "modified_at": "2025-10-24T09:55:39.000Z",
-  "word_count": 838,
-  "reading_time_minutes": 5,
+  "word_count": 816,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -54,10 +54,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "0add2c5502babeed788de81c512da2974f8471b5c162f444fcc90cfeb694c586",
+      "content_sha256": "1e2f129862015d6061b8edd94f5c5b194cd578eadbd0c649037bbf68fa7cd460",
       "last_verified_at": "2026-12-28T17:24:42.976Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "interview-vijay-kumar-choudhary-nitish-continues-to-be-a-pop-337095",
+  "companion_label": "Print Clipping"
 }

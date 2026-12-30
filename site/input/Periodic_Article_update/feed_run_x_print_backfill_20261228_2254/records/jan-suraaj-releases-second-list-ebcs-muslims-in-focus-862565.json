@@ -2,7 +2,7 @@
   "id": "x_1977935160956862565",
   "slug": "jan-suraaj-releases-second-list-ebcs-muslims-in-focus-862565",
   "title": "Jan Suraaj releases second list; EBCs, Muslims in focus",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Prashant Kishor's Jan Suraaj Party (JSP) on Monday released its second list of 65 candidates to add to the 51 announced earlier.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-10-14T03:11:05.287Z",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "2530847009bc3cb0bb44fe87ffa183d6de84702f22d96420f1a17abee81b81a2",
+      "content_sha256": "ab73ffdc2217e0aea5717dac032ea6991f553286a869016bce1fdb43de84a498",
       "last_verified_at": "2026-12-28T17:24:43.709Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

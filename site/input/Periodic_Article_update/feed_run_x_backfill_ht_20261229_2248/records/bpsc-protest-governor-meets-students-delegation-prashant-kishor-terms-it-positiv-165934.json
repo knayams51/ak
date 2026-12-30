@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2025-01-13T13:44:03.000Z",
   "modified_at": "2025-01-13T13:44:55.000Z",
-  "word_count": 612,
-  "reading_time_minutes": 4,
+  "word_count": 590,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -53,10 +53,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "b4ff25a9a8a9034d6bcac6ba7e743a3b7ad154c2993d716f02a86d3e16ae69be",
+      "content_sha256": "90668a88b6a5222b08bee8590ba53cadbd248730ee8ba58fcf069279192b743e",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "guv-meets-bpsc-hopefuls-to-end-stalemate-asks-pk-to-call-off-959519",
+  "companion_label": "Print Clipping"
 }

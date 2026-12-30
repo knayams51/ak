@@ -19,5 +19,3 @@ The police had submitted chargesheet against the petitioner through its suppleme
 The Government of Bihar had granted sanction for prosecution required under Section 197 of the CrPC against the petitioner and the February 25, 2016 order of the General Administration Department had also directed the petitioner to remain careful in future, but the court said that the "note of caution" cannot be equated as to accept the argument that petitioner was exonerated form departmental proceedings.
 
 Chongthu is the third Raj Bhawan official to be indicted by the Patna HC. A couple of months ago, the court had made scathing observations against Officer on Special Duty (Judicial) and Officer on Special Duty (University) ar the Governor's secretariat and said that they are "unfit for their respective positions and should be sent for appropriate training".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

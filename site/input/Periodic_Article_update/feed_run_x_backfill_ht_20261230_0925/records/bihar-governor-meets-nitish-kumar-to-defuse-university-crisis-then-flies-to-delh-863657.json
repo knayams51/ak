@@ -4,11 +4,11 @@
   "title": "Bihar governor meets Nitish Kumar to defuse university crisis, then flies to Delhi",
   "summary": "Bihar governor Phagu Chauhan left for Delhi after his meeting with chief minister Nitish Kumar. In Delhi, he is scheduled to meet Union education minister Dharmendra Pradhan, among others.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2021-11-24T11:54:23.000Z",
   "modified_at": "2021-11-24T11:54:23.000Z",
-  "word_count": 613,
-  "reading_time_minutes": 4,
+  "word_count": 590,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "4ab0d7f2697a0e7de3c0b35e8b3b2bab6bee25bcd0c54560b906a07f48a5edcd",
+      "content_sha256": "3fb78777a059ca2f253fb97d0c7bf8902331c7bfbd0a4e38833bc72666458764",
       "last_verified_at": "2026-12-30T03:55:23.504Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

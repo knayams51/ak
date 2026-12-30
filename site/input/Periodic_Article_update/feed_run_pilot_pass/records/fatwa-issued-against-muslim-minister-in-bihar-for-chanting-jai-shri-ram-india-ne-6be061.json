@@ -1,14 +1,14 @@
 {
   "id": "67162e65406be061",
   "slug": "fatwa-issued-against-muslim-minister-in-bihar-for-chanting-jai-shri-ram-india-ne-6be061",
-  "title": "'Fatwa' issued against Muslim minister in Bihar for chanting 'Jai Shri Ram' | India News",
+  "title": "'Fatwa' issued against Muslim minister in Bihar for chanting 'Jai Shri Ram'",
   "summary": "Minister Khurshid alias Firoz Ahmad chanted the slogan outside the Bihar assembly after chief minister Nitish Kumar won the trust vote he faced after breaking ties with the RJD-Congress alliance. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-07-30T10:48:04.000Z",
   "modified_at": "2017-07-30T11:33:50.000Z",
-  "word_count": 666,
-  "reading_time_minutes": 4,
+  "word_count": 644,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/fatwa-issued-against-muslim-minister-in-bihar-for-chanting-jai-shri-ram/story-1OQuYhtPhLMtTlZE411VJI.html",
       "original_article_id": "67162e65406be061",
       "published_at": "2017-07-30T10:48:04.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/fatwa-issued-against-muslim-minister-in-bihar-for-chanting-jai-shri-ram/story-1OQuYhtPhLMtTlZE411VJI.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "01915756835cd423c6cb4227c2a639aeed9e3af9403b8ff501785322c8e61bf3",
+      "content_sha256": "2b1636c2ff53f45e03d0ae14750575400879c199b3e914f980b942367912d83f",
       "last_verified_at": "2026-08-29T12:46:16.495Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

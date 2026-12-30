@@ -146,13 +146,13 @@ const newsArticleSchema = {
                         target="_blank" 
                         rel="noopener noreferrer" 
                         class="wayback-link"
-                        title="Permanent snapshot on Internet Archive Wayback Machine"
+                        title={archivalSource.wayback_timestamp ? `Wayback Machine snapshot (${archivalSource.wayback_timestamp})` : "Look up this URL on the Internet Archive Wayback Machine"}
                       >
-                        Wayback Preserved ↗
+                        {archivalSource.wayback_timestamp ? 'Wayback Snapshot ↗' : 'Wayback Lookup ↗'}
                       </a>
                     </>
                   )}
-                  {docProvenance?.has_pdf_scan && (
+                  {docProvenance?.has_pdf_scan && /\.pdf(?:$|[?#])/i.test(String(docProvenance.pdf_public_url || '')) && (
                     <>
                       <span class="meta-sep">•</span>
                       <a 
@@ -162,6 +162,21 @@ const newsArticleSchema = {
                         class="pdf-link"
                       >
                         PDF Scan ↗
+                      </a>
+                    </>
+                  )}
+                  {docProvenance?.has_supporting_document && docProvenance?.supporting_document_public_url && (
+                    <>
+                      <span class="meta-sep">•</span>
+                      <a 
+                        href={docProvenance.supporting_document_public_url} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="doc-link"
+                        style="color: #047857; font-weight: 700;"
+                        title="Open verified supporting primary document image"
+                      >
+                        📎 {docProvenance.supporting_document_label || 'Supporting Document'} ↗
                       </a>
                     </>
                   )}
@@ -192,19 +207,17 @@ const newsArticleSchema = {
           </div>
         </div>
 
-        {isAuthorBlog && (
-          <ProvenanceBar provenance={provenance} isAuthorBlog={true} title={article.title} />
-        )}
+        <ProvenanceBar article={article} provenance={provenance} isAuthorBlog={isAuthorBlog} title={article.title} />
 
         {/* Print Broadsheet Hero Viewer & Accessible Transcript */}
-        {docProvenance?.clipping_public_url && (
+        {docProvenance?.clipping_public_url && article.is_print_exclusive && (
           <>
             <BroadsheetViewer 
               clippingUrl={docProvenance.clipping_public_url}
               title={article.title}
               dateline={article.dateline || "Patna"}
               date={formattedDate}
-              isPrintExclusive={article.is_print_exclusive ?? true}
+              isPrintExclusive={true}
               canonicalUrl={primarySource?.canonical_url || archivalSource?.x_status_url}
             />
 
@@ -221,6 +234,23 @@ const newsArticleSchema = {
                 <slot />
               </div>
             </details>
+          </>
+        )}
+
+        {/* HT Digital Article with Companion Print Scan (keep digital body expanded!) */}
+        {docProvenance?.clipping_public_url && !article.is_print_exclusive && (
+          <>
+            <BroadsheetViewer 
+              clippingUrl={docProvenance.clipping_public_url}
+              title={article.title}
+              dateline={article.dateline || "Patna"}
+              date={docProvenance.companion_clipping_date || formattedDate}
+              isPrintExclusive={false}
+              canonicalUrl={primarySource?.canonical_url}
+            />
+            <div class="article-body">
+              <slot />
+            </div>
           </>
         )}
 

@@ -33,5 +33,3 @@ Mansuri said that he was working on the Pasmanda Social Index, as Nitish Kumar d
 Eminent historian and former director of Khuda Baksh Library Prof Imtiyaz Ahmad told HT that it was a misconception that Muslim voted en bloc. "The reality is that there is as much fragmentation in Muslim votes as is the case with other communities.," he added.
 
 However, the data of the CSDS for 2019 Lok Sabha election indicated that there was very small split in Muslim votes , as nearly 90% of them voted for the RJD-led alliance, even though the JD-U had got 78% Muslim votes when it contested the state polls in alliance with the RJD in 2015 to stop the BJP juggernaut at the peak of Narendra Modi wave.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -9,5 +9,3 @@ Chauhan called the rule of law the state's top priority and added Bihar has succ
 Chauhan maintained the government has continued with its inclusive development agenda. He added it will implement its Seven Resolves announced ahead of the 2020 polls and they include youth empowerment and generation of two million jobs. "Apart from the skill development, the government will also provide incentive up to ₹5 lakh for new enterprises at just 1% interest. The government will set up engineering, medical and sports universities."
 
 Chauhan said the government has started a grievance redressal system and taken steps to empower especially the women through 35% reservation in government jobs and 50% in panchayati raj institutions. He added the government has started working on its resolve to provide water to every farm in the next five years. "In villages, basic amenities have been provided and now the effort is to ensure street lighting and solid waste management."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

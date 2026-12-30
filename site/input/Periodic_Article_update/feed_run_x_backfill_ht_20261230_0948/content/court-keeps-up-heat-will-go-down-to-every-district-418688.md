@@ -1,8 +1,6 @@
 # Court keeps up heat: Will go down to every district
 
-**Patna** — PATNA
-
-The Patna High Court on Tuesday said it would now go down to every district and subdivision to see how many primary health centres (PHCs) are functional and whether they have adequate infrastructure and testing facilities in the light of the revised guidelines issued by the Centre to tackle spread of Covid-19 infection in rural areas.
+**Patna** — The Patna High Court on Tuesday said it would now go down to every district and subdivision to see how many primary health centres (PHCs) are functional and whether they have adequate infrastructure and testing facilities in the light of the revised guidelines issued by the Centre to tackle spread of Covid-19 infection in rural areas.
 
 Hearing a public interest litigation (PIL) on Covid management in Bihar, the bench of Chief Justice Sanjay Karol and Justice Sanjay Kumar asked Advocate General Lalit Kishore if his office had been provided with two technical persons with proficiency in computers, as directed on Monday, as the court would require information in a tabular form for every district.
 
@@ -23,5 +21,3 @@ The bench directed the Patna Municipal Corporation (PMC) to file a detailed affi
 Former additional solicitor general SD Sanjay also raised the issue of delay in issue of death certificates. The bench said the issue of death registration was already being looked into and government would give its detailed reply.
 
 The court had on Monday expressed its displeasure over apparent inconsistency in figures of death in Buxar provided in the affidavits filed by the Patna division commissioner and the chief secretary and sought the figures of the entire district to be furnished since March 1. The court said that this would apply to all the districts of the state.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101782653547429",
   "slug": "pm-lauds-nalanda-universitys-initiative-to-protect-ancient-tradition-in-line-wit-547429",
-  "title": "PM lauds Nalanda University's initiative to protect ancient tradition in line with tech era | Hindustan Times",
+  "title": "PM lauds Nalanda University's initiative to protect ancient tradition in line with tech era",
   "summary": "Prime Minister remarked that Nalanda's knowledge tradition, which flourished thousands of years ago, is once again guiding India's future in a renewed form",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-28T13:32:26.000Z",
   "modified_at": "2026-06-28T13:32:27.000Z",
-  "word_count": 480,
+  "word_count": 458,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/pm-lauds-nalanda-university-s-initiative-to-protect-ancient-tradition-in-line-with-tech-era-101782653547429.html",
       "original_article_id": "101782653547429",
       "published_at": "2026-06-28T13:32:26.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/pm-lauds-nalanda-university-s-initiative-to-protect-ancient-tradition-in-line-with-tech-era-101782653547429.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "13841204a0d058be7baf8f9149a93aa5e7d90b189350bd9e799377f7752a1d45",
+      "content_sha256": "98128aa2e6de6c83e261ded6467f3cc15f73ee1d3fb5606cf50ac08aed220a65",
       "last_verified_at": "2026-08-29T12:46:16.240Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

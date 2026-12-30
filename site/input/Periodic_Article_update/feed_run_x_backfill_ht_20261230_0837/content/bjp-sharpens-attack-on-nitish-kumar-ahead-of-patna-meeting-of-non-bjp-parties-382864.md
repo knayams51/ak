@@ -23,5 +23,3 @@ The participants at the meeting were expected to speak of securing the character
 A proposal to put up common candidates for at least 400-450 seats against the BJP will also be discussed at another meeting. Many of the non-BJP parties have been fighting the Congress in some states.
 
 Jitan Ram Manjhi's Hindustani Awam Morcha is on the verge of leaving the ruling alliance in Bihar. Telangana's Bharat Rashtra Samithi has decided against attending the Patna meeting even as Telangana chief minister K Chandrasekhar Rao has been one of the key interlocutors for opposition unity.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

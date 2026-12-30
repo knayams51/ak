@@ -1,6 +1,6 @@
 # PM Modi back in Bihar this weekend, will address 3 more election rallies
 
-**PATNA** — PATNA: Prime Minister Narendra Modi, who led a sharp offensive against the Opposition INDIA bloc at his two election meetings in Maharajganj and Siwan on Tuesday, will be back in the state over the weekend to address three more rallies, Bharatiya Janata Party (BJP) leaders said.
+**Patna** — Prime Minister Narendra Modi, who led a sharp offensive against the Opposition INDIA bloc at his two election meetings in Maharajganj and Siwan on Tuesday, will be back in the state over the weekend to address three more rallies, Bharatiya Janata Party (BJP) leaders said.
 
 During his next visit, PM Modi is scheduled to address three rallies at Pataliputra, Buxar and Karakat, which go to polls in the last phase on June 1. This will take the total number of rallies addressed by PM Modi in Bihar to 15, apart from his roadshow in Patna during his May 12 visit.
 

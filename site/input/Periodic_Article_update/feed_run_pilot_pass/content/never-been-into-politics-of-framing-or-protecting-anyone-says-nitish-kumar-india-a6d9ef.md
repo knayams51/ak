@@ -1,4 +1,4 @@
-# Never been into politics of framing or protecting anyone, says Nitish Kumar | India News
+# Never been into politics of framing or protecting anyone, says Nitish Kumar
 
 **Patna** — Chief minister Nitish Kumar on Tuesday brushed aside the demand of BJP and its allies for a CBI probe into the Bihar Staff Selection Commission (BSSC) intermediate-level examination question paper leak and dared them to come out with names of ministers that the opposition alleged were involved in it.
 
@@ -33,5 +33,3 @@ On the alleged sexual exploitation of the daughter of a former minister, the chi
 Earlier, even before the assembly proceedings could begin, the opposition stood at the gate with placards and raised slogans demanding arrest of Choudhary in BAU job scam and Congress leader Brajesh Pandey in the sexual exploitation case, besides CBI probe into BSSC question leak.
 
 The protests forced an early adjournment of the house.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

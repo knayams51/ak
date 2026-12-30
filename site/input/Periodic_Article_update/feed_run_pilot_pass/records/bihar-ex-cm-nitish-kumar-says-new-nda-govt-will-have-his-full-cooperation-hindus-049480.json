@@ -1,13 +1,13 @@
 {
   "id": "101776166049480",
   "slug": "bihar-ex-cm-nitish-kumar-says-new-nda-govt-will-have-his-full-cooperation-hindus-049480",
-  "title": "Bihar: Ex-CM Nitish Kumar says new NDA govt will have his full cooperation | Hindustan Times",
+  "title": "Bihar: Ex-CM Nitish Kumar says new NDA govt will have his full cooperation",
   "summary": "BJP's Samrat Choudhary has been elected as the legislative party leader in Bihar, paving way for him to take oath as the next chief minister of the state.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-14T11:27:29.000Z",
   "modified_at": "2026-04-14T11:27:29.000Z",
-  "word_count": 349,
+  "word_count": 327,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-ex-cm-nitish-kumar-says-new-nda-govt-will-have-his-full-cooperation-101776166049480.html",
       "original_article_id": "101776166049480",
       "published_at": "2026-04-14T11:27:29.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-ex-cm-nitish-kumar-says-new-nda-govt-will-have-his-full-cooperation-101776166049480.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "8931c9e8bd32508b0ad10a7762f0c53948ee08ab32883e3cc42761bd3e4c8800",
+      "content_sha256": "7487a2ce8b17f0228d05209279890000b5c6ea2572ee0630e209256856a70c26",
       "last_verified_at": "2026-08-29T12:46:16.315Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

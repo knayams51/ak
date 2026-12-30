@@ -1,4 +1,4 @@
-# Bihar: Show competence, confident leadership: Guv to VCs | Hindustan Times
+# Bihar: Show competence, confident leadership: Guv to VCs
 
 **Patna** — Bihar Governor Lt. Gen (Retd) Syed Ata Hasnain on Monday told the vice chancellors of the state universities that they should take decisions independently without any pressure and exhibit competence, strength and confident leadership through their actions.
 
@@ -15,5 +15,3 @@ The Governor described the punctuality of the examination system as very importa
 Through his power-point presentation, Raushan threw light on the current state of higher education in the state, major issues related to universities and future plans.
 
 The education minister highlighted the work being done for the betterment of higher education in the state. "Bihar ranks fourth in the country in terms of expenditure on higher education," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Countdown begins for Bihar cabinet expansion as Samrat meets Shah, top leaders in Delhi | Hindustan Times
+# Countdown begins for Bihar cabinet expansion as Samrat meets Shah, top leaders in Delhi
 
 **Patna** — The countdown for the much expected Bihar cabinet expansion post elections in four states and a Union Territory has begun, with CM Samrat Choudhary holding consultations with top BJP leaders in New Delhi for the last two days in this regard.
 
@@ -27,5 +27,3 @@ BJP leaders said some more new faces, including some from the Bihar Legislative 
 With Nitish Kumar's son Nishant Kumar launching his Yatra from Sunday to feel the political pulse as well as the development work carried out under his father, it is now clear that he is no hurry to join the government, which already has two experienced Deputy CMs from the JD(U).
 
 "Nishant has taken the responsibility of strengthening the organisation and started a campaign from Champaran. The entire JD(U) is with him. Nishant's activism will strengthen the party, as common people are also enthusiastic about it. People want him to play an active role in politics," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

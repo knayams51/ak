@@ -1,13 +1,13 @@
 {
   "id": "101777223310978",
   "slug": "encroachment-of-govt-land-wont-be-allowed-samrat-warns-from-tarapur-hindustan-ti-310978",
-  "title": "Encroachment of govt land won't be allowed: Samrat warns from Tarapur | Hindustan Times",
+  "title": "Encroachment of govt land won't be allowed: Samrat warns from Tarapur",
   "summary": "Bihar CM Samrat Choudhary vows to demolish illegal constructions on government land, aims for ₹5-lakh crore investment, and announces new development projects.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-26T17:08:30.000Z",
   "modified_at": "2026-04-26T17:08:31.000Z",
-  "word_count": 561,
+  "word_count": 539,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/encroachment-of-govt-land-won-t-be-allowed-samrat-warns-from-tarapur-101777223310978.html",
       "original_article_id": "101777223310978",
       "published_at": "2026-04-26T17:08:30.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/encroachment-of-govt-land-won-t-be-allowed-samrat-warns-from-tarapur-101777223310978.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1adbbc07b28cc78bb43176a83c3dd49c2bb6113c374a32e94e66b62c27694e6f",
+      "content_sha256": "b648181b25c9f7b19c9d10f5147888690a40c4da9c24681ffa2b56494ac349ee",
       "last_verified_at": "2026-08-29T12:46:16.293Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

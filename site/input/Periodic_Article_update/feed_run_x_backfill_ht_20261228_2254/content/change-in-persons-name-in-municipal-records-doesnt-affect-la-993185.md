@@ -27,5 +27,3 @@ Beldaur Anchal, under which the land lies, is in Khagaria district. Interspersed
 The land continues to be affected by annual floods. After completion of the survey operations, sarvasta was carried out by the then zamindars during the years 1943-44 and settlements were effected prior to January 1, 1946. On the basis of such sarvasta and settlement, raiyati lands were lawfully settled, transfered by way of registered sale deeds, were recognized, and raiyats were granted revenue receipts, pursuant to which the state government continued to realise land revenue up to the year 2017-18.
 
 The petitioners contended that due to the survey conducted in 1887-1888, the then zamindars conferred title and ownership rights upon the raiyats, and the settlement papers, including sarvasta pramangi and other connected documents, were duly accepted by the then government based on which absolute title and ownership over the lands stood vested in the raiyats.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

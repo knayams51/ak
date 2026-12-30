@@ -1,4 +1,4 @@
-# Oppn RJD stages walkout during govt reply after Budget discussion | Hindustan Times
+# Oppn RJD stages walkout during govt reply after Budget discussion
 
 **Patna** — The Opposition Rashtriya Janata Dal (RJD) on Monday staged a walkout from the Vidhan Sabha in course of the government's reply after general discussion on the Bihar budget.
 
@@ -19,5 +19,3 @@ When Mehta described the budget as "old wine in new bottle" due to repetition of
 The third supplementary budget of ₹12,165.4372-crore for 2025-26 was also tabled in the Vidhan Sabha. Of the total amount, ₹9,586.3947-crore is under the annual scheme head and the rest ₹2,579.0246-crore under the establishment and committed expenditure.
 
 Under the annual scheme, the bulk of ₹6,193.8058-crore is meant for the state scheme, with ₹1,700-crore for industrial promotion policy, 2016, ₹1,100-crore for rural road upgrade and ₹ 862-crore for construction of medical college and hospital.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

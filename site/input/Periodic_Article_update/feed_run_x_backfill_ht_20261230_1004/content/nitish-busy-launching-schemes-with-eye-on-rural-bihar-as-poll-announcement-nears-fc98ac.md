@@ -37,5 +37,3 @@ He added that Nitish Kumar was brought to power by people's yearning for develop
 Congress MLC Premchandra Mishra, however, said that Nitish Kumar seemed to be in an unusual hurry.
 
 "If he has really done so much for development, how has so much remained to be done? He seems to be in a hurry to get his name inscribed on stones when election announcement is round the corner and Bihar is battling the twin scourge of Covid-19 pandemic and the floods. Besides, he also wants to send the message that he is working for development, as his model is under question and the people know a lot more with their experience," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

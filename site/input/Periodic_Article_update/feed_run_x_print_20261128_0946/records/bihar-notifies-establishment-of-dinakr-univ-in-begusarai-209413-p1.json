@@ -1,7 +1,7 @@
 {
   "id": "x_2126485856106209413-p1",
   "slug": "bihar-notifies-establishment-of-dinakr-univ-in-begusarai-209413-p1",
-  "title": "BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI",
+  "title": "Bihar notifies establishment of Dinkar Univ in Begusarai",
   "summary": "Bihar govt notifies Ramdhari Singh Dinkar University in Begusarai",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

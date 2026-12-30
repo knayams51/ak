@@ -1,6 +1,6 @@
 # After 25 MLCs approach Guv, Raj Bhavan writes to govt to set Edu Deptt in order
 
-**PATNA** — PATNA: The Bihar Raj Bhavan has written to the state government to take corrective measures in the education department after a delegation of 25 members of the Legislative Council, cutting across party lines, told Governor Rajendra Vishwanath Arlekar that the department through its actions "seems to be bent upon destroying the academic environment in the state".
+**Patna** — The Bihar Raj Bhavan has written to the state government to take corrective measures in the education department after a delegation of 25 members of the Legislative Council, cutting across party lines, told Governor Rajendra Vishwanath Arlekar that the department through its actions "seems to be bent upon destroying the academic environment in the state".
 
 "The MLCs have unanimously condemned and expressed protest against the orders of the education department, as they perceive them to be unconstitutional, autocratic and violation of the privileges granted to them under Arricle 194 of the Constirurion. They have appealed to the Governor for cancellation of the letters and action against the officials concerned," said the Raj Bhavan's letter on Tuesday signed by Robert L Chongthu, principal secretary to the Governor, and addressed to Bihar chief secretary Aamir Subhani. It also enclosed the joint memorandum of the MLCs. The chief secretary promptly forwarded the letter to the education department on Wednesday.
 
@@ -19,5 +19,3 @@ The showdown was similar to the one witnessed in 2009 when late Devanand Konwar 
 The education department also witnessed a letter war a few months ago between the education minister's office and the office of the officer. The minister's personal secretary had written that the "minister is angry over a lot of negative news related to the department and attempt to shake the Robinhood image of an individual officer". The officer reacted by banning entry of the minister's PA to the officer, branding him "an outsider".
 
 The matter escalated so much that the minister had to meet the CM, who tried to bring truce in the key department. Later, the minister stopped going to his office for nearly a month. He has maintained silence over the last few months on the issue despite his department being consistently in the news.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

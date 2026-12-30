@@ -3,11 +3,11 @@
   "slug": "lalu-pulls-up-tejashwi-over-delimitation-cross-vote-by-3-rjd-mps-including-misha-738631",
   "title": "Lalu pulls up Tejashwi over delimitation cross-vote by 3 RJD MPs, including Misha: Party leaders",
   "summary": "\"There is going to be some action as the cross-voting by the MPs has embarrassed the party,\" a RJD leader said.",
-  "byline": "Anirban Guha Roy, Arun Kumar",
+  "byline": "Anirban Guha Roy and Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-12-03T05:16:51.000Z",
   "modified_at": "2026-12-04T03:45:52.000Z",
-  "word_count": 532,
+  "word_count": 480,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/lalu-prasad-upset-over-cross-voting-by-3-rjd-mps-including-daughter-misha-bharti-on-delimitation-party-leaders-101796274738631.html",
       "original_article_id": "101796274738631",
       "published_at": "2026-12-03T05:16:51.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/lalu-prasad-upset-over-cross-voting-by-3-rjd-mps-including-daughter-misha-bharti-on-delimitation-party-leaders-101796274738631.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a0cae0e31acdd47e879959d1ceb17741a42998e8ece8133f7a199b3536fb6fdc",
+      "content_sha256": "124e76559f9f60cb09d367b1a5884aef976c9dae869bdfc1be8a091041009e14",
       "last_verified_at": "2026-12-05T09:47:38.818Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,8 +1,6 @@
 # Bihar govt gripped in a state of indecision: HC
 
-**Patna** — PATNA
-
-The Patna High Court Monday said the state's health department was fighting the Covid battle without of help of experts in their respective fields and the hospitals were struggling without adequate supply of oxygen, important drugs and manpower.
+**Patna** — The Patna High Court Monday said the state's health department was fighting the Covid battle without of help of experts in their respective fields and the hospitals were struggling without adequate supply of oxygen, important drugs and manpower.
 
 "It is like complete failure, as infection seems to be unabated. The government seems to be gripped in a state of indecision," it said.
 
@@ -23,5 +21,3 @@ Additional advocate general Anjani Kumar informed the court that against the all
 "The state is facing unprecedented challenge, but a government hospital with less beds is raising demand for more oxygen, while others with more beds are struggling for it. The pace of RTPCR tests is also very slow and even slower is the supply of reports to the patients. The undertaking of the health department that the CT value will be displayed in all the RTPCR reports is also not fully honoured. It is a matter of serious concern for us, as it adversely affects treatment. The state must inform the court regarding development in this regard," the court said.
 
 The court had last week expressed displeasure over lack of a strong information system and directed the state's principal secretary (health) to ensure that the information regarding Covid care centres and hospitals, with their respective addresses and phone numbers, are put on the website of the health department by Friday so that the people in need may approach appropriate centers/hospitals for Covid treatment.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

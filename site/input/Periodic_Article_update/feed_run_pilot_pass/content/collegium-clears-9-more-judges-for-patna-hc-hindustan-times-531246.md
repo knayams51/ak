@@ -1,4 +1,4 @@
-# Collegium clears 9 more judges for Patna HC | Hindustan Times
+# Collegium clears 9 more judges for Patna HC
 
 **Patna** — The Patna high court's working strength is set to reach the highest ever in the last few decades with nine names cleared for appointment as judges by the Supreme Court Collegium on Thursday.
 
@@ -19,5 +19,3 @@ The appointments will take effect after the Union Government processes the recom
 In 2021, the strength of the HC had dropped to just 17 -- less than one third -- and the appointments picked up momentum with over 35 recommendations made by the HC collegium during the tenure of former Chief Justice Sanjay Karol, who is presently a judge of the Supreme Court. During his period, the working strength had reached 37, but there were subsequent transfers and retirement.
 
 Shahi said that there had been a couple of instances decades ago when the Patna HC's working strength was even higher, but in the last few decades the number kept falling before again picking up in the last few years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

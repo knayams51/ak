@@ -1,4 +1,4 @@
-# CBI to probe death of Bihar engineer | Hindustan Times
+# CBI to probe death of Bihar engineer
 
 **Patna** — Bihar Chief Minister Nitish Kumar on Wednesday consented to a Central Bureau of Investigation (CBI) probe into the mysterious death of Yogendra Pandey, a state public works department engineer on June 18.
 
@@ -23,5 +23,3 @@ Admitting the contradiction in the two reports, deputy inspector general of Tirh
 He said, "I am not a medical expert nor is the police. I will take the opinion of medical experts to explain the contradictions in the two reports."
 
 According to sources, the second report pointed at some foul play, as despite a fall from the third floor, the body had just one broken bone.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

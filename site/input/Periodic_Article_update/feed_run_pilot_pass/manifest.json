@@ -1,7 +1,7 @@
 {
   "package_name": "feed_run_pilot_pass",
   "generated_at": "2026-08-29T12:46:16.585Z",
-  "article_count": 246,
+  "article_count": 240,
   "status": "ready_for_ingestion",
   "checksum_algorithm": "SHA-256",
   "articles": [
@@ -774,12 +774,6 @@
       "sha256": "4297abcc46eb0ef4c3575ea3d889a7c740119a7255aa6d4ae3c41929152d4e01"
     },
     {
-      "id": "101759203244997",
-      "slug": "prashant-kishor-dares-nitish-to-remove-arrest-bihar-deputy-cm-samrat-choudhary-i-244997",
-      "title": "Prashant Kishor 'dares' Nitish to remove, arrest Bihar deputy CM Samrat Choudhary | India News",
-      "sha256": "5cbf17cd2f89b46b496e0e245d58b9c3679e355c4906d194a05a5e67f960d074"
-    },
-    {
       "id": "101751291641069",
       "slug": "how-jps-total-revolution-brewed-in-bihar-hindustan-times-641069",
       "title": "How JP's 'Total Revolution' brewed in Bihar | Hindustan Times",
@@ -790,12 +784,6 @@
       "slug": "kept-my-word-razed-terror-hideouts-to-the-ground-modi-in-bihar-hindustan-times-785920",
       "title": "Kept my word, razed terror hideouts to the ground: Modi in Bihar | Hindustan Times",
       "sha256": "d406b5d5274457879406837eab5e2f5ad465930102d32e9ca6573b5a3d26c4e8"
-    },
-    {
-      "id": "101748597640535",
-      "slug": "kept-word-on-punishing-terror-says-pm-modi-in-bihar-delivers-fresh-warning-hindu-640535",
-      "title": "Kept word on punishing terror, says PM Modi in Bihar; delivers fresh warning | Hindustan Times",
-      "sha256": "f35be4b1e35f2587463c624463aa3e103cc218106fa44fb86412c8e7d39ca397"
     },
     {
       "id": "101740735332971",
@@ -1026,22 +1014,10 @@
       "sha256": "4e6044ac9aa4ae546708e1ab4123f3ae73891bb0b10e028f0c96a7bfd105ac39"
     },
     {
-      "id": "101619772896799",
-      "slug": "bihar-chief-secretary-arun-kumar-singh-dies-while-undergoing-covid-19-treatment--896799",
-      "title": "Bihar chief secretary Arun Kumar Singh dies while undergoing Covid-19 treatment | Hindustan Times",
-      "sha256": "a10f0f464d7d755443674e6c0f5bed200880c48240c03e794684ebf19a6baceb"
-    },
-    {
       "id": "101619691762740",
       "slug": "bihar-oxygen-crisis-hospitals-lack-cryogenic-tanks-not-enough-tankers-to-lift-ce-762740",
       "title": "Bihar oxygen crisis: Hospitals lack cryogenic tanks, not enough tankers to lift Central allotment | Hindustan Times",
       "sha256": "a0ad85a506eedc69360fa9518f8735beb94e2c22dba13cb6127e652d6a1f5815"
-    },
-    {
-      "id": "101614528376180",
-      "slug": "arun-kumar-singh-takes-charge-as-bihar-chief-secretary-hindustan-times-376180",
-      "title": "Arun Kumar Singh takes charge as Bihar chief secretary | Hindustan Times",
-      "sha256": "21d3464b05c8e4ce8411aa435059fcc270f1da327e1fe38443885f0f38b34fac"
     },
     {
       "id": "101614431397720",
@@ -1348,18 +1324,6 @@
       "slug": "cbi-to-probe-death-of-bihar-engineer-hindustan-times-338fb7",
       "title": "CBI to probe death of Bihar engineer | Hindustan Times",
       "sha256": "f81baaef160739de5f8b7dbf74aa627e5b555b9f4c7815e9af87ce242ba926fa"
-    },
-    {
-      "id": "5a72c64cc2fe7388",
-      "slug": "cbi-to-probe-death-of-bihar-engineer-hindustan-times-fe7388",
-      "title": "CBI to probe death of Bihar engineer | Hindustan Times",
-      "sha256": "f251a4333168d1a90e9e02a8fbd9ec29c776ddb6ccd772bd24e1fba49a8c9ecf"
-    },
-    {
-      "id": "7b89d01f84307cbf",
-      "slug": "indian-artists-featured-at-yale-universitys-new-art-gallery-hindustan-times-307cbf",
-      "title": "Indian artists featured at Yale University's new art gallery | Hindustan Times",
-      "sha256": "0f61dccbb0d6078aecda0387d05ba1d5e0ef54e9ca44930e9c7ccf73dc55d63a"
     },
     {
       "id": "ea08c8781f22405e",

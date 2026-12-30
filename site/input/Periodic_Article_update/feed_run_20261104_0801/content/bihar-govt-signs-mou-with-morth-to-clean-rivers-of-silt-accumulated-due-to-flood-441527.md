@@ -19,5 +19,3 @@ Samrat said that Bihar cabinet had in September this year approved the Bihar Wat
 He also urged Gadkari to plan four-lane highway on both sides of the Ganga river, which could be a game changer in the years to come.
 
 Floods cause heavy losses worth thousands of crores of rupees in livestock, crops and other infrastructure damage across the state. With the signing of the MoU, Bihar hopes to address two key challenges -- ensuring flood management and meeting shortage of affordable road construction material. Lower material procurement costs for highway infrastructure development could also prove game changer for Bihar and provide a template for other states.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

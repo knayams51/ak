@@ -1,6 +1,6 @@
 # Stop deploying teachers for recruitment process: Bihar chief secy to districts
 
-**PATNA** — PATNA: Bihar chief secretary Amit Subhani has told the state's district magistrates (DMs) to stop deploying teachers and education department staffers for verification of documents related to the recruitment of teachers by public service recruiter Bihar Public Service Commission (BPSC).
+**Patna** — Bihar chief secretary Amit Subhani has told the state's district magistrates (DMs) to stop deploying teachers and education department staffers for verification of documents related to the recruitment of teachers by public service recruiter Bihar Public Service Commission (BPSC).
 
 Subhani's move to red-flag the deployment of teachers was in line with objections raised by the education department earlier.
 
@@ -17,5 +17,3 @@ In its letter on Tuesday, the education department told BPSC that the engagement
 The department also faulted the BPSC decision to conduct the verification at this stage. It said the verification of documents needs to be done prior to issuing appointment letters. "Therefore, there is no logic to deploy officials and teachers for document verification in all the districts in contravention to the rules, without the recommendation of successful candidates," the department said.
 
 BPSC plans to announce the results later this month.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

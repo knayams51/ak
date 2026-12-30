@@ -1,4 +1,4 @@
-# President, PM greet people on Bihar Diwas, Nitish inaugurates function | Hindustan Times
+# President, PM greet people on Bihar Diwas, Nitish inaugurates function
 
 **Patna** — With a commitment to cherish its glorious heritage and take a new flight for a prosperous future, the 114th Bihar Day celebrations was formally inaugurated by Chief Minister Nitish Kumar, along with Deputy CMs Samrat Choudhary and Vijay Sinha and other cabinet colleagues.
 
@@ -27,5 +27,3 @@ This year's theme of a Bihar Diwas is "Developed Bihar, Bright Bihar" to epitomi
 On the first day, several stalls by different departments were put up at the Gandhi Maidan to showcase the benefits of the public welfare schemes to the public and the state's achievements
 
 Vice Presidnet CP Radhakrishnan, home minister Amit Shah, Governor Lt Gen (Rtd) Syed Ata Hasnain were among several dignitaries who greeted the people on Bihar Diwas. Several departments have put up their stalls at the Gandhi Madan to showcase their achievements.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

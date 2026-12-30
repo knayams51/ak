@@ -1,4 +1,4 @@
-# BJP president Amit Shah sets agenda for Bihar polls | India News
+# BJP president Amit Shah sets agenda for Bihar polls
 
 **Patna** — BJP president Amit Shah on Friday laid down the blueprint for the party's strategy to conquer Bihar in the assembly elections scheduled later this year, with special focus on getting the basics right.
 
@@ -21,5 +21,3 @@ However, Shah never referred once to Manjhi during his hour-long speech.
 Shah said with the ambition to become the chief minister again, Kumar had sought refuge in Lalu Prasad. "But we will checkmate his ambition and save Bihar from jungle raj again", he declared.
 
 (with inputs from HT Correspondent in Patna)
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

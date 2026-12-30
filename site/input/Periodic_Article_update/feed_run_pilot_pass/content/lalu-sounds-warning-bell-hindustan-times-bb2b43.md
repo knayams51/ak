@@ -1,4 +1,4 @@
-# Lalu sounds warning bell | Hindustan Times
+# Lalu sounds warning bell
 
 **Patna** — RASHTRIYA JANATA Dal chief and Railway Minister Lalu Prasad predicted an early fall for the Nitish Kumar-led NDA government in Bihar.
 

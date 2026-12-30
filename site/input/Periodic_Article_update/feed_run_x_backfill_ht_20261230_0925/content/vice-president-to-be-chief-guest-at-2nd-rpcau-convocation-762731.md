@@ -17,5 +17,3 @@ At the first convocation of RAU in 2018, President Ram Nath Kovind had delivered
 Kovind had, in his address, exhorted the university administration to take the students to the birthplace of India's first President Dr Rajendra Prassad at Jeeradei in Siwan district to draw inspiration from the personality of great freedom fighter.
 
 Srivastava said a Kisan Mela was organised at Jeeradei in Siwan after that. A big project is also in the pipeline for the place, he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

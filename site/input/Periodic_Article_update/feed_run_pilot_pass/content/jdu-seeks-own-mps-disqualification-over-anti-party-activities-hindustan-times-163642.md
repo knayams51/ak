@@ -1,4 +1,4 @@
-# JD(U) seeks own MP's disqualification over anti-party activities | Hindustan Times
+# JD(U) seeks own MP's disqualification over anti-party activities
 
 **Patna** — Janata Dal-United (JD-U) parliamentary party leader in the Lok Sabha, Dileshwar Kamait, on Wednesday gave a notice to Lok Sabha Speaker Om Birla for the disqualification of party MP Giridhari Yadav.
 
@@ -21,5 +21,3 @@ Yadav, on the other hand, refuted the charges. "I have never been involved in an
 When media persons asked RJD MP Misa Bharti about it, she said that Giridhari Yadav is in the NDA and is a JD(U) MP, while his adult son made a choice and contested on the RJD ticket.
 
 "I think if his son has contested the election from RJD and he is an adult, he must have taken a decision after thinking about it. Now we have to see what action is taken. If children grow up and start making their own decisions, I think they have freedom. Adults have the right to vote. In a family, people also cast three types of votes. It is their right," she added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

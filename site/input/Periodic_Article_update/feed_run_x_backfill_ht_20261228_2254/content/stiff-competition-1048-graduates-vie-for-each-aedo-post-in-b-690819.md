@@ -25,5 +25,3 @@ The BPSC chairman, however, said it would be a challenge to conduct exams for su
 On Teachers' Recruitment Test (TRE-4), the chairman said any decision on this is pulls be taken only after receiving the requisition from the education department. "We have not received the requisition so far. Once that comes, we will start the process," he added.
 
 The TRE-4 was earlier scheduled to be held from December 16-19 to give opportunities to successful candidates of the STET, to be conducted before that.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

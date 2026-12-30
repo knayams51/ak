@@ -1,4 +1,4 @@
-# AKU reschedules MBBS exam for 1 centre after unrest | Hindustan Times
+# AKU reschedules MBBS exam for 1 centre after unrest
 
 **Patna** — The Aryabhatt Knowledge University (AKU) has rescheduled two cancelled papers of the 3rd Professional MBBS (Part-2) examination held at Patna Science College (PSC) centre, according to a notification issued by the varsity. This follows allegations of malpractice at the centre.
 
@@ -23,5 +23,3 @@ With the candidates levelling serious allegations on Day-2, PSC principal vowing
 This is, however, not the first time MBBS exams conducted by AKU have landed in controversy, but what is surprising is that the malaise continues to repeat due to high stakes involved.
 
 "The best way is to hand over the degrees to candidates straightaway without exams, if that is what is meant by such a farce. Opening colleges will not solve the problem. If this is what happens with MBBS exams, one can well understand the situation in other exams. As a doctor, it is shameful to even hear this. We cannot even imagine this kind of situation and the matter calls for a probe at the highest level to fix accountability. The Chancellor should take a serious view of it," said former head of the orthopaedic department at PMCH, Dr Alok Mishra.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # State asks Centre to fix issues with Nepal
 
-**Patna** — PATNA: Bihar’s water resour minister Sanjay Kumar | Momday met external aff minister S Jaishankar int Delhi and sought the Cent intervention for finding a lc term solution to north Bih flood woos by resolving lo standing issues with Nepal.
+**Patna** — Bihar’s water resour minister Sanjay Kumar | Momday met external aff minister S Jaishankar int Delhi and sought the Cent intervention for finding a lc term solution to north Bih flood woos by resolving lo standing issues with Nepal.
 
 He also made an offk request to expedite construc of high dams on Kosi, Kamila. Baghmad rivers an the Nc side,
 

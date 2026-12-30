@@ -1,4 +1,4 @@
-# 81.79% pass Bihar matric exam; girls excel to notch top slots | Hindustan Times
+# 81.79% pass Bihar matric exam; girls excel to notch top slots
 
 **Patna** — Girls outperformed boys both in terms of the number of examinees as well as the number of them passing the Bihar secondary board examination. Two girls were also joint toppers, while there were four among the five students in top five.
 
@@ -29,5 +29,3 @@ The candidates can also submit online applications for special matric exam and c
 The prize money has been doubled for the for top 10-rank holders. While the toppers will get ₹2 lakh, the second rankers will get ₹1.5 lakh each and third-rank holders ₹1 lakh each. Those ranked 4-10 will get ₹20,000 each . Besides, all of them will get a laptop, medal and certificate.
 
 The board has also enhanced the amount for Deshratna Dr Rajendra Prasad Merit Scholarship and each student in the top 10 will get ₹2,000/month for two years to pursue their higher secondary in any government-recognised institution.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

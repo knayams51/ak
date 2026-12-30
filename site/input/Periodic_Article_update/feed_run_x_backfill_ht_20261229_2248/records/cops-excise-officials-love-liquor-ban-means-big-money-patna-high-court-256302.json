@@ -4,10 +4,10 @@
   "title": "Cops, excise officials love liquor ban, means big money: Patna high court",
   "summary": "Justice Purnendu Singh also underlined how only a few cases were registered against the liquor kingpin and enforcement action was mostly aimed at the poor",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2024-11-15T13:10:55.000Z",
   "modified_at": "2024-11-15T13:10:56.000Z",
-  "word_count": 547,
+  "word_count": 524,
   "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "b0bdf7b772dd533a13f9e8e7a68c141e58aaaee289f5ffa557ca2e9006e37de6",
+      "content_sha256": "d0046f29ad2e33bc5e4df6182b4db536ff73543e259fee7aae45522e990b6cb2",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -2,7 +2,7 @@
   "id": "x_2043857975618814155",
   "slug": "usual-day-for-nitish-as-j-du-engages-in-hectic-parleys-814155",
   "title": "Usual day for Nitish as J D(U) engages in hectic parleys",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Unaffected by the hectic political parleys in the BJP for the formation of the new government in Bihar, chief minister Nitish Kumar was busy with his usual routine even on Monday, less than 24 hours before he is...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-14T01:04:49.089Z",
@@ -57,5 +57,9 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "a-day-before-resignation-business-as-usual-for-nitish-hindustan-times-963903",
+  "companion_label": "HT Digital Edition"
 }

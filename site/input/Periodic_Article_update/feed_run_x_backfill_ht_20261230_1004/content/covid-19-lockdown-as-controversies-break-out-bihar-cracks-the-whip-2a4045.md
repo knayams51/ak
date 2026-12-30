@@ -23,5 +23,3 @@ The Bihar Legislative Assembly also issued a show-cause notice to the driver of 
 With the house warming party in Jehanabad creating embarrassment for the state government, the education minister was quick to wash his hands off his personal assistant. The state government ordered the suspension of Jehanabad's sub-divisional police officer and the circle officer of Makhdumpur.
 
 "The law will take its own course. If anything wrong has happened, there will be consequences," an official said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

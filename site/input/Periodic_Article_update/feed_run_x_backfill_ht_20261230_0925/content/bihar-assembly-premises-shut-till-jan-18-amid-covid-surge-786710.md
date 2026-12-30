@@ -13,5 +13,3 @@ Last year too, Assembly premises had to be closed from April 17 to April 25 amid
 The Speaker has also issued direction for restarting the Covid control room developed last year for timely medical assistance to the staff and their family members as well as former and present legislators and their families. The control room would also coordinate with health department for timely assistance to the needy.
 
 "The time demands utmost precaution and adherence to Covid protocol. People must wear masks and maintain social distancing. Self awareness and precaution hold the key," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

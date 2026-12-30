@@ -1,8 +1,6 @@
 # One V-C, four universities to oversee
 
-**Patna** — PATNA
-
-On Wednesday, SP Singh, vice-chancellor of Lalit Narayan Mishra University (Darbhanga), was given the charge of one more university, Aryabhatta Knowledge University (AKU), Patna.
+**Patna** — On Wednesday, SP Singh, vice-chancellor of Lalit Narayan Mishra University (Darbhanga), was given the charge of one more university, Aryabhatta Knowledge University (AKU), Patna.
 
 With this, Singh now holds charge of four universities in the state.
 
@@ -23,5 +21,3 @@ But then, it is not the first time that any V-C has been given charge of up to f
 Advancing summer vacation
 
 In view of the pandemic, the LNMU VC and TMBU V-C have moved a proposal to the Raj Bhawan for advancing the summer vacation in universities to May. Earlier, Patna University teachers association and employees association had also approached the VC for it. However, the Raj Bhawan has not yet taken any decision on it.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

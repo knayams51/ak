@@ -4,10 +4,10 @@
   "title": "After 25 MLCs approach Guv, Raj Bhavan writes to govt to set Edu Deptt in order",
   "summary": "A delegation of 25 MLCs alleged that the Bihar government's education department through its actions seems to be bent upon destroying the academic environment in the state",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-12-27T14:42:57.000Z",
   "modified_at": "2023-12-27T14:47:58.000Z",
-  "word_count": 685,
+  "word_count": 662,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "40c09d2dcbb9c80af59b6d775d7a230602e79d3e921219901929442c402f7859",
+      "content_sha256": "92e10bdaa5df4af7e0bf90c8de3113f89c599e8aec391abd61fe2957e5f1edc0",
       "last_verified_at": "2026-12-30T02:38:17.543Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

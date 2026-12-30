@@ -1,6 +1,6 @@
 # 7 new ministers likely to take oath in expanded Nitish cabinet today
 
-**PATNA** — PATNA: Seven new ministers are expected to take the oath in Nitish Kumar's government on Wednesday, expanding the cabinet just ahead of the Budget session beginning Friday. However, their tenure may last only eight to nine months if elections are held as scheduled in October-November.
+**Patna** — Seven new ministers are expected to take the oath in Nitish Kumar's government on Wednesday, expanding the cabinet just ahead of the Budget session beginning Friday. However, their tenure may last only eight to nine months if elections are held as scheduled in October-November.
 
 "The cabinet expansion was delayed till February due to the chief minister's Pragati Yatra and the NDA Unity Show. The expansion was expected to take place soon after the 'Khadmas' period (considered inauspicious in the Hindu calendar when important decisions are usually postponed), following Tila Sankranti (when the Sun enters the zodiac sign of Capricorn) on January 14," a senior Bharatiya Janata Party (BJP) leader said.
 
@@ -19,5 +19,3 @@ Ahead of the state polls, the expansion is being seen as an effort to bring in m
 At present, the BJP has 15 ministers and it can add four more, while JD-U can have two. "The same trend is likely to continue, but it is the chief minister's prerogative, so it's better to wait a few hours to see the new names in the Nitish cabinet. However, some first-timers with extensive experience are also expected to be included this time," a BJP leader said, requesting anonymity.
 
 A senior BJP leader said that many ministers of the party are saddled with more than one big department, and in the next expansion, the departments may be reallocated for smooth functioning. "The BJP would also like to ensure representation from the regions where it has a strong base or where it remains unrepresented. The social equation will also be kept in mind," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

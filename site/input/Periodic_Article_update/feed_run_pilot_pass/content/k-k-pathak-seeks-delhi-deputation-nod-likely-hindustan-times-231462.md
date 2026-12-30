@@ -1,4 +1,4 @@
-# K K Pathak seeks Delhi deputation, nod likely | Hindustan Times
+# K K Pathak seeks Delhi deputation, nod likely
 
 **Patna** — Controversial senior IAS officer K K Pathak, currently additional chief secretary (education) in Bihar, has applied for central deputation, said a senior official of the state government's cabinet coordination department.
 
@@ -23,5 +23,3 @@ He also had a spat with the Bihar Public Service Commission (BPSC) chairman and 
 More recently, Pathak dominated the budget session of the Bihar legislature over school timings.
 
 Despite CM Kumar's announcement in the assembly that the school timings would be changed from 10 am-4 pm and education minister Vijay Kunar Choudhary's categorical statement that CM's announcement was an order, Pathak stuck to his 9am to 5 pm timing.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

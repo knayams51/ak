@@ -4,11 +4,11 @@
   "title": "Nitish Kumar launches financial incentive scheme for women ahead of Bihar polls",
   "summary": "The move is seen as a potentially game-changing move by Nitish Kumar ahead of the upcoming assembly elections in Bihar",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-09-07T09:06:29.000Z",
   "modified_at": "2025-09-07T09:06:29.000Z",
-  "word_count": 1108,
-  "reading_time_minutes": 6,
+  "word_count": 1085,
+  "reading_time_minutes": 5,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "fe1d4270396a0fa206339978693f012cd53a930c7b5bc1ea6f90d8b0f7c26ba9",
+      "content_sha256": "daef78803d2f56d76e60546335dd96d4951a7c5e026a1980220564a298482a25",
       "last_verified_at": "2026-12-28T17:24:42.977Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

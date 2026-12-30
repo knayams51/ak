@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-07-03T01:55:38.854Z",
   "modified_at": "2025-07-03T01:55:38.854Z",
-  "word_count": 954,
+  "word_count": 952,
   "reading_time_minutes": 5,
   "topic": {
     "id": "politics-elections-governance",
@@ -54,10 +54,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "f2f35874dbaee387fe6ea6c898b3cb56d3ff8a595d5a742bed4c7f3d6ef36ea4",
+      "content_sha256": "77c380bb0c6b3b038c11a662c48da419ca2e616cbba567d7fc315c15e2f4ce02",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "chirag-vs-manjhi-duel-of-dalits-disorders-nda-575775",
+  "companion_label": "HT Digital Edition"
 }

@@ -1,4 +1,4 @@
-# NITI Aayog meet: Bihar CM seeks funds, string of institutes from Centre | Hindustan Times
+# NITI Aayog meet: Bihar CM seeks funds, string of institutes from Centre
 
 **Patna** — Bihar chief minister Samrat Choudhary on Thursday urged the Centre to release ₹18,000-crore for the state's "tap water to every household" programme, in which the state government invested to achieve the national target of Jal Jeevan Mission.
 
@@ -23,5 +23,3 @@ Highlighting the strides Bihar has made in different sphere, Choudhary said that
 He said the state government has set a target of developing 14 greenfield satellite townships in more than three lakh acres of land for the planned and balanced urban development of the state.
 
 The CM said that 91% of the 76,202 schools in the state have internet facility and there was 100% coverage of toilets in girls' schools. "Bihar is also setting up 211 degree colleges in blocks, while 118,000 artisans have been trained under PM-Vishwakarma scheme. Aryabhatta International Skill Hub is being established in Patna at a cost of ₹640 crore," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

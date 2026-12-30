@@ -1,4 +1,4 @@
-# Lok Bhavan forms search panels for appointments of VCs in 10 state varsities | Hindustan Times
+# Lok Bhavan forms search panels for appointments of VCs in 10 state varsities
 
 **Patna** — Bihar Lok Bhavan has constituted search committees for the appointment of vice chancellors in Bihar's 10 state universities, which have drawn a large number of applicants from across the country. These candidates will face search committees after their credentials are screened and they are shortlisted.
 
@@ -23,5 +23,3 @@ As per amendments made to the Bihar State Universities Act, 1976 and the Patna U
 The panel recommends three to five names for each university to the chancellor, who finalises the appointments following consultations with the chief minister.
 
 The Chancellor's office had issued notifications for the appointment of six VCs on May 20 and another four VCs on June 3 this year. The last date for submission of the online application in the prescribed format was June 30. Later, the notification inviting applications for the appointment of 14 Pro-VCs was also issued on June 3.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,8 +1,6 @@
 # Tug of war in NDA: Jitan, Chirag vie for leadership, solicit bigger share in seats
 
-**Patna** — arunks@ hindustantimes.com
-
-Two most prominent Dalit faces in Bihar politics - Jitan Ram Manjhi and Chirag Paswan -- are central ministers in the Modi cabinet. This must be enough for people to believe that there is no rift in the ruling National Democratic Alliance (NDA) and both these leaders are firmly behind the leadership of chief minister Nitish Kumar, asserted JDU MLC and party spokesman Neeraj Kumar on Wednesday.
+**Patna** — Two most prominent Dalit faces in Bihar politics - Jitan Ram Manjhi and Chirag Paswan -- are central ministers in the Modi cabinet. This must be enough for people to believe that there is no rift in the ruling National Democratic Alliance (NDA) and both these leaders are firmly behind the leadership of chief minister Nitish Kumar, asserted JDU MLC and party spokesman Neeraj Kumar on Wednesday.
 
 The need for such a clarification, however, only unveils the discomfiture that the NDA's Dalit partners have brought upon the bloc at a time when the elections have entered the battle mode. The statement follows growing speculations that the two Dalit leaders are vying for bigger share in seatsharing within the NDA and are also aiming to prove who is the number | Dalit leader of Bihar. They don't even shy away from taking potshots at each other.
 

@@ -1,14 +1,14 @@
 {
   "id": "101782150373572",
   "slug": "jdu-wont-disintegrate-like-tmc-ubt-sanjay-jha-hindustan-times-373572",
-  "title": "JD(U) won't disintegrate like TMC, UBT: Sanjay Jha | Hindustan Times",
+  "title": "JD(U) won't disintegrate like TMC, UBT: Sanjay Jha",
   "summary": "Jha said that at the National Council meeting on Sunday, Nitish Kumar himself indicated that he would devote more time to the organisation to ensure even better performance in the future and facilitate a smooth generational transition.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-22T21:32:08.000Z",
   "modified_at": "2026-06-22T21:32:08.000Z",
-  "word_count": 605,
-  "reading_time_minutes": 4,
+  "word_count": 583,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/jdu-won-t-disintegrate-like-tmc-ubt-sanjay-jha-101782150373572.html",
       "original_article_id": "101782150373572",
       "published_at": "2026-06-22T21:32:08.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/jdu-won-t-disintegrate-like-tmc-ubt-sanjay-jha-101782150373572.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "000a63953afe473f31cc9c4a1168353e8167a6e7074788da1ca20ed24e68021b",
+      "content_sha256": "f7c0583954f605abf6c2d241b79c7b8c28b0a21162e6edbee1e57aa4438ef53d",
       "last_verified_at": "2026-08-29T12:46:16.247Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

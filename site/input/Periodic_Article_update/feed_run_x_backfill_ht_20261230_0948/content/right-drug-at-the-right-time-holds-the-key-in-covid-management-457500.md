@@ -1,8 +1,6 @@
 # 'Right drug at the right time holds the key in Covid management'
 
-**Patna** — PATNA
-
-Right drug at the right time in the right measure holds the key in the treatment of Covid-19 and every effort should be made to discourage self-medication and prevent unnecessary panic-buying of drugs like Remdesivir and others, according to Dr Dr Neeraj Nischal, associate professor at the All India Institute of Medical Sciences (AIIMS), New Delhi.
+**Patna** — Right drug at the right time in the right measure holds the key in the treatment of Covid-19 and every effort should be made to discourage self-medication and prevent unnecessary panic-buying of drugs like Remdesivir and others, according to Dr Dr Neeraj Nischal, associate professor at the All India Institute of Medical Sciences (AIIMS), New Delhi.
 
 Dr Nischal was addressing doctors from Bihar on the inaugural day of the four-day updated training session in Covid-19 management.
 
@@ -25,5 +23,3 @@ The first-day training was organized by Nischal and his team for the principals,
 With the positive cases also rising in other parts of the state, the next three training programmes will be organized in batches for the district and subdivisional level health workforce engaged in management of Covid-19 related care and services, including civil surgeons, ACMOs, other districthealth officials, deputy superintendents, hospital managers etc.
 
 A similar training was organsied last year also by AIIMS (New Delhi) doctors from the departments of medicine, pulmonary medicine, paediatrics and infectious diseases.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

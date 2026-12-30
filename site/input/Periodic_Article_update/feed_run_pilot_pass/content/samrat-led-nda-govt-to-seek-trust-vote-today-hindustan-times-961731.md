@@ -1,4 +1,4 @@
-# Samrat-led NDA govt to seek trust vote today | Hindustan Times
+# Samrat-led NDA govt to seek trust vote today
 
 **Patna** — The National Democratic Alliance (NDA) government headed by chief minister Samrat Choudhary will seek the vote of confidence in a special session of the Bihar Assembly on Friday (today).
 
@@ -27,5 +27,3 @@ The Samrat Cabinet currently has a strength of just three --- with two Deputy CM
 In Bihar, the cabinet can have a maximum of 36 ministers, including the CM, but the Nitish cabinet also worked with a truncated strength of 26.
 
 In the Bihar Assembly, the BJP is the largest party with 89 members, followed by JD(U) with 84 and LJP with 19. The RJD emerged as the largest party in 2020; it has now managed to get just 25 seats to be eligible for the LoP position, while the NDA enjoys a brute majority with 201 seats in the 243-member House.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

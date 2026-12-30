@@ -17,5 +17,3 @@ Big honour for Nitish
 Speaking to mediapersons at the party office in Patna, deputy chief minister Vijay Kumar Chaudhary said the decision by Prime Minister Narendra Modi and chief minister Samrat Choudhary to rename the Kachchi Dargah-Bidupur six-lane bridge as 'Nitish Setu' had resonated with people across the state.
 
 "This is a big honour for Nitish Kumar and his developmental contribution to Bihar, which his successor Samrat Choudhary is taking forward. There is an atmosphere of enthusiasm across the state for the PM's visit on November 21, which will be a historic one," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

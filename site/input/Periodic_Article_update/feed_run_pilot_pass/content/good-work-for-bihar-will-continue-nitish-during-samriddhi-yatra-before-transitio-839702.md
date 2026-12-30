@@ -1,4 +1,4 @@
-# Good work for Bihar will continue: Nitish during Samriddhi Yatra before transition | Hindustan Times
+# Good work for Bihar will continue: Nitish during Samriddhi Yatra before transition
 
 **Patna** — Continuing with his pan-state Samriddhi Yatra spread across several phases, chief minister Nitish Kumar on Wednesday resumed the fourth leg from Bahagalpur hours after receiving the certificate of election to the Rajya Sabha from party's working president and Rajya Sabha member Sanjay Kumar Jha at his residence.
 
@@ -21,5 +21,3 @@ With his election to the Rajya Sabha, decks have been cleared for the switchover
 Nitish will first resign as member of the Legislative Council, of which he has been a member since May 7, 2006. Later, he will tender his resignation as CM to the Governor to pave the way for a new CM, the name of whom is yet to be announced. A senior BJP leader said that the name would be announced at the appropriate time by the party's high-ups, as Bihar remains a focus state for the BJP.
 
 Once Nitish moves to national politics, the role for his son Nishant Kumar would be decided both within the party as well as the new government that will be formed. Nishant had joined JD(U) on March 8, but he remand new to the rough and tumble of politics.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

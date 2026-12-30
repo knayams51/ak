@@ -21,5 +21,3 @@ RJD MLA Gautam Krishna said the RJD was an ideology-based party and would remain
 Jan Suraj Party founder and Bankipore MLA Prashant Kishor called Misa Bharti's admitting to supporting the government's bills meaningless after the Lok Sabha secretariat released information about the votes. "Now the question in the mind of the people is why the RJD MPs changed sides. I think Misa Bharti did not have a big role in it. The deal was struck by the party leadership and Tejashwi Prasad Yadav should answer for it," he said.
 
 Uday Narayan Choudhary, who served as assembly speaker from 2005 to 2015, said RJD chief Lalu Prasad would take strong action now that the picture was clear. "He will not accept any decision to go with the BJP," he told reporters.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

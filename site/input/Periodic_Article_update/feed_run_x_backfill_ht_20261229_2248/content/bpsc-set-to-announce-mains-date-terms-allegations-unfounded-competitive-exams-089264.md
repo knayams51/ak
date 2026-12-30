@@ -29,5 +29,3 @@ The court has also asked the BPSC to preserve the CCTV footage of the examinatio
 Despite protests by students, all the opposition parties at one point of time competing with one another to express solidarity with them for nearly a fortnight and Jan Suraj Party founder and poll strategist Prashant Kishor sitting on indefinite hunger strike, the BPSC all along stuck to its stand that there would be no re-test of the 70th combined competitive examination for all the students, while the government has shown so far no inclination to intervene.
 
 The protesting students are, however, still continuing for intervention from the Chief Minister. They had earlier met the Governor twice and also presented their case before the Chief Secretary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,14 +1,14 @@
 {
   "id": "101771487520367",
   "slug": "patna-hc-flags-mental-health-issues-seeks-state-response-on-steps-taken-hindusta-520367",
-  "title": "Patna HC flags mental health issues, seeks state response on steps taken | Hindustan Times",
+  "title": "Patna HC flags mental health issues, seeks state response on steps taken",
   "summary": "The report, prepared on the court's direction, underlined the shortcomings of mental health facilities in Bihar and at Bihar State Institute of Mental Health and Allied Sciences (BIMHAS), Koelwar, Bhojpur",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-19T07:51:59.000Z",
   "modified_at": "2026-02-19T07:51:59.000Z",
-  "word_count": 633,
-  "reading_time_minutes": 4,
+  "word_count": 611,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-flags-mental-health-issues-seeks-state-response-on-steps-taken-101771487520367.html",
       "original_article_id": "101771487520367",
       "published_at": "2026-02-19T07:51:59.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-flags-mental-health-issues-seeks-state-response-on-steps-taken-101771487520367.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1edbc1d13a75f254733bf9707193199232c73dcc5f2c5b0e340805a97f073aae",
+      "content_sha256": "d484b4cfa576e34d701cff618e7dad4fd187472b8c9fd09e80fee4c4ba158731",
       "last_verified_at": "2026-08-29T12:46:16.384Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

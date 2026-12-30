@@ -1,8 +1,6 @@
 # Chandrika Rai, 2 more RJD MLAs join JD(U)
 
-**Patna** — PATNA
-
-Three more RJD MLAs, including former minister Chandrika Prasad Rai, the estranged father-in-law of Tej Pratap Yadav, joined the ruling JD(U) on Thursday, just three days after as many MLAs crossed over to the Nitish Kumar-led party.
+**Patna** — Three more RJD MLAs, including former minister Chandrika Prasad Rai, the estranged father-in-law of Tej Pratap Yadav, joined the ruling JD(U) on Thursday, just three days after as many MLAs crossed over to the Nitish Kumar-led party.
 
 Rai's entry into the JD(U) was widely speculated since the beginning of this year after the marriage of his daughter with RJD chief Lalu Prasad's elder son ended on a bitter note and the latter moved the court for divorce.
 
@@ -19,5 +17,3 @@ All the three MLAs later called on the chief minister at his official residence.
 JD(U) leader and minister Bijendra Prasad Yadav said the RJD leaders switching to his party was a natural corollary as they all had clearly seen the writing on the wall.
 
 Bihar's health minister and BJP leader Mangal Pandey claimed more leaders from the opposition were waiting to switch to the NDA due to the "dictatorial style of RJD leader Tejaswhi Prasad Yadav".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

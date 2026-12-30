@@ -23,5 +23,3 @@ On Tuesday, the Supreme Court had refused to hear a petition alleging gross irre
 Article 226 of the Constitution of India gives High Courts the power to issue directions, orders or writs (habeas corpus, mandamus, prohibition, quo warranto, and certiorar) to any person or authority, including the government, within the court's jurisdiction to enforce fundamental and non-fundamental rights provided under Part III of the Constitution, or for any other purpose.
 
 Article 226's jurisdiction is special and extraordinary, so it should not be used lightly or casually. The remedy under Article 226 is not available for disputes that can be settled through general law, such as civil or criminal remedies.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

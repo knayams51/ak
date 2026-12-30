@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-11-18T12:51:48.000Z",
   "modified_at": "2026-11-18T12:51:49.000Z",
-  "word_count": 896,
-  "reading_time_minutes": 5,
+  "word_count": 874,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/rjd-seeks-bihar-min-s-house-disqualification-over-office-of-profit-101795006309533.html",
       "original_article_id": "101795006309533",
       "published_at": "2026-11-18T12:51:48.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/rjd-seeks-bihar-min-s-house-disqualification-over-office-of-profit-101795006309533.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "9f1af02dce99db63aa1d7d4b1fd36f22134af1449f732bbf765f1ef1fb552446",
+      "content_sha256": "28a06d05387383305a889cea0122532c06ce6400688bc691e7922e2c90e389fa",
       "last_verified_at": "2026-11-19T09:32:52.290Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# NEW LAWYERS IN BIHAR TO GET %5K MONTHLY STIPEND FROM OCTOBER
+# New lawyers in Bihar to get ₹5K monthly stipend from October
 
 **Patna** — Bihar Advocate General SD Sanjay announced on Tuesday that new lawyers will receive a monthly stipend of %5,000 from the first week of October, fulfilling a commitment made by chief minister Samrat Choudhary. The advocate said that after April 1, 2024, all new lawyers registered in the Bihar State Bar Council should be entitled to the benefit on fulfilling the conditions of the stipend scheme.
 

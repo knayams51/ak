@@ -19,5 +19,3 @@ RLM legislator Alok Singh said he wrote a letter to the Bihar assembly Speaker t
 Rameshwar Mahto, who has been named national president of the party's rival faction, said Upendra Kushwaha bargained his Rajya Sabha seat for party merger.
 
 RLM chief Upendra Kushwaha brushed aside the revolt and announced the party's foundation day celebration on February 21. He said attempts to merge the RLM with another party have been thwarted.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

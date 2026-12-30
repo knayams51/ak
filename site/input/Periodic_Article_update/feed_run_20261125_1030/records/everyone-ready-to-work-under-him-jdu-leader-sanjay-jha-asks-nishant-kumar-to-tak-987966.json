@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-11-25T04:29:47.000Z",
   "modified_at": "2026-11-25T04:29:47.000Z",
-  "word_count": 493,
+  "word_count": 471,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/everyone-ready-to-work-under-him-jd-u-leader-sanjay-jha-asks-nishant-kumar-to-take-charge-101795580987966.html",
       "original_article_id": "101795580987966",
       "published_at": "2026-11-25T04:29:47.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/everyone-ready-to-work-under-him-jd-u-leader-sanjay-jha-asks-nishant-kumar-to-take-charge-101795580987966.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b171a07f41dfff7a42ead6a5a84df82bf8fc94d93fbc821a1e2aa2ac918226b7",
+      "content_sha256": "2721c44a46cc96c98efde3d54bb572165771c9e3bc115ca8aac9052f131c4449",
       "last_verified_at": "2026-11-25T10:30:34.484Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

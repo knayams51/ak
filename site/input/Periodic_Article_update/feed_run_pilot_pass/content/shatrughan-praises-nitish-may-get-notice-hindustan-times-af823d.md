@@ -1,4 +1,4 @@
-# Shatrughan praises Nitish, may get notice | Hindustan Times
+# Shatrughan praises Nitish, may get notice
 
 **Patna** — The BJP on Tuesday removed ex-MLC and party spokesman, Ram Kishore Singh from his post and issued a showcause notice for his praise of chief minister, Nitish Kumar yesterday, even as party MP, Shatrughan Sinha asserted 'Nitish Kumar is prime minister material'.
 

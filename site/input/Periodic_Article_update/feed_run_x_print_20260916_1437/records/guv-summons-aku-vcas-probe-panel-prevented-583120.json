@@ -1,14 +1,14 @@
 {
   "id": "x_2099664147105583120",
   "slug": "guv-summons-aku-vcas-probe-panel-prevented-583120",
-  "title": "Guv summons AKU VCas probe panel ‘prevented’",
+  "title": "Guv summons AKU VC as probe panel 'prevented'",
   "summary": "Chancellor summons AKU VC after probe panel prevented from inquiry",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-15T00:58:37.200Z",
   "modified_at": "2026-09-15T00:58:37.200Z",
   "word_count": 401,
-  "reading_time_minutes": 3,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -54,5 +54,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,7 +1,7 @@
 {
   "id": "x_2061982203819745749",
   "slug": "phd-clean-up-guv-bars-varsities-from-own-admission-test-asks-745749",
-  "title": "PhD clean-up: Guv bars varsities from own admission test, asks to adopt NET score —",
+  "title": "PhD clean-up: Guv bars varsities from own admission test, asks to adopt NET score",
   "summary": "Ph.D clean up: Bihar Guv bars varsities from own admission test, to adopt UGC-NET/CSIR score",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

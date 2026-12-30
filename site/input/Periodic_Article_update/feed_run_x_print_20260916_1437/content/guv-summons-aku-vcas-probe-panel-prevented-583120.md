@@ -1,4 +1,4 @@
-# Guv summons AKU VCas probe panel ‘prevented’
+# Guv summons AKU VC as probe panel 'prevented'
 
 **Patna** — The Chancellor's office has summoned the Aryabhatt Knowledge University (AKU) VC Sharad Kumar Yadav as the Governor wants to call him in the wake of the unsavoury incident with the probe panel constituted to probe the irregularities.
 

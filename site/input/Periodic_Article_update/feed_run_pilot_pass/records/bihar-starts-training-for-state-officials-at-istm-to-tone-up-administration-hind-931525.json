@@ -1,14 +1,14 @@
 {
   "id": "101782837931525",
   "slug": "bihar-starts-training-for-state-officials-at-istm-to-tone-up-administration-hind-931525",
-  "title": "Bihar starts training for state officials at ISTM to tone up administration | Hindustan Times",
+  "title": "Bihar starts training for state officials at ISTM to tone up administration",
   "summary": "Bihar government trains administrative officers at ISTM to ensure compliance with service rules, aiming to reduce judicial scrutiny of disciplinary actions.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-30T16:45:31.000Z",
   "modified_at": "2026-06-30T16:45:32.000Z",
-  "word_count": 461,
-  "reading_time_minutes": 3,
+  "word_count": 439,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-starts-training-for-state-officials-at-istm-to-tone-up-administration-101782837931525.html",
       "original_article_id": "101782837931525",
       "published_at": "2026-06-30T16:45:31.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-starts-training-for-state-officials-at-istm-to-tone-up-administration-101782837931525.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "43c8a21f839f62185d514536ed12896a5bef14dc500a3fa24af6365289ee3994",
+      "content_sha256": "e6c7e2f76ad5ff72dec6aeaae3159448dca3557091aeae8236a351e161421892",
       "last_verified_at": "2026-08-29T12:46:16.238Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

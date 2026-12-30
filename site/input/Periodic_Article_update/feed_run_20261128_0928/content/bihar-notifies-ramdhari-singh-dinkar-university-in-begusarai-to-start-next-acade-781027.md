@@ -15,5 +15,3 @@ In 2016, the state government had also established Rashtrakavi Ramdhari Singh Di
 According to the notification, the new university will become functional from the next academic session. Its establishment will not affect the academic continuity of students already enrolled or the courses they are pursuing.
 
 The demand for a university named after Dinkar has been longstanding and has also figured in electoral discourse in the past.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

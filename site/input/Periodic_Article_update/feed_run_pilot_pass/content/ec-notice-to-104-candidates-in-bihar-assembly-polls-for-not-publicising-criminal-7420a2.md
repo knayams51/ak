@@ -1,4 +1,4 @@
-# EC notice to 104 candidates in Bihar assembly polls for not publicising criminal cases | Hindustan Times
+# EC notice to 104 candidates in Bihar assembly polls for not publicising criminal cases
 
 **Patna** — The Election Commission (EC) has served notices to 104 candidates of different parties in the Bihar assembly election for not mandatorily publicising pending criminal cases against them.
 
@@ -12,8 +12,6 @@ In the first phase of the Bihar assembly election, out of 1,066 candidates in th
 
 According to the Association for Democratic Reforms (ADR), only four political parties - JD-U, Congress, CPI-ML and the RJD - listed the reasons for fielding the candidates with criminal background.
 
-Click here for full coverage of Bihar Assembly Election 2020.
-
 In the second phase, which goes to polls on November 3, the percentage of such candidates has gone up from 31% to 34%. Of the 1,463 candidates, 502 have reported criminal cases against them, while 389 (27%) have cases of serious nature against them. The third phase is also likely to witness a similar trend.
 
 The parties, which have put the details of candidates facing criminal charges in the public domain, have cited various reasons for their selection such as the candidates' popularity, social work, educational background, good effort put in for handling Covid-19, political vendetta by rival political parties for implicating them in cases or the cases being very old.
@@ -25,5 +23,3 @@ According to the guidelines, the EC shall bring such non-compliance by the polit
 During the Lok Sabha election also, a similar trend was witnessed. A recent analysis by ADR and Bihar Election Watch (BEW) says that since 2005, out of 10785 candidates who contested either Lok Sabha or state Assembly elections in the state, 3,230 (30%) declared criminal cases against themselves., while 2204 (20%) declared serious criminal cases against themselves. Such candidates are spread across all parties as well as independents.
 
 Out of 820 MPs/MLAs analyzed since 2005, 469 (57%) have declared criminal cases against themselves and 295 (36%) have serious criminal cases. The study also shows a financial link of tainted candidates with their assets going up.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

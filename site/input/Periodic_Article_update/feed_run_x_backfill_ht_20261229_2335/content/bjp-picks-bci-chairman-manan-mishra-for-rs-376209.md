@@ -21,5 +21,3 @@ Mishra has been the BCI chairman for a decade. He will have a tenure of four yea
 Kushwaha, who will replace Vivek Thakur in the RS, will have a tenure of two years, a senior BJP leader said, requesting anonymity.
 
 This will be his second stint in the Rajya Sabha. Earlier, he has been the member of the Lok Sabha, Bihar legislative assembly as well as the Council.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

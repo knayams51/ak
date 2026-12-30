@@ -1,14 +1,14 @@
 {
   "id": "101774264101256",
   "slug": "bihar-inter-results-2025-girls-outperfom-boys-overall-success-rate-at-8519-hindu-101256",
-  "title": "Bihar inter results 2025: Girls outperfom boys; overall success rate at 85.19% | Hindustan Times",
+  "title": "Bihar inter results 2025: Girls outperfom boys; overall success rate at 85.19%",
   "summary": "The overall pass percentage stood at 85.19%, with girls recording a higher success rate of 86.23% compared to 84.09% for boys.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-23T11:08:20.000Z",
   "modified_at": "2026-03-23T11:08:20.000Z",
-  "word_count": 453,
-  "reading_time_minutes": 3,
+  "word_count": 431,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-inter-results-2025-girls-outperfom-boys-overall-success-rate-at-8519-101774264101256.html",
       "original_article_id": "101774264101256",
       "published_at": "2026-03-23T11:08:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-inter-results-2025-girls-outperfom-boys-overall-success-rate-at-8519-101774264101256.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "89cd9979113777d4dec540797c45be2ba3825189a588ec4ee8ba0b115dff65a9",
+      "content_sha256": "97d8a1b84f1ef72968d458bb7625ff28477e6b68d2e2e4e8c48575f7caeee65a",
       "last_verified_at": "2026-08-29T12:46:16.342Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

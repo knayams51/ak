@@ -13,5 +13,3 @@ The war of words between the Congress and the RJD has intensified in Bihar, but 
 Kishor has been meeting senior Congress leaders and talking about the need for the Congress to make a new start sans RJD. Senior Congress leader Ajeet Sharma even invited him to join the party after Wednesday's meeting, which Kishor later termed "informal".
 
 "Kishor is no longer talking of finding political space for Jan Suraj, which he knows cannot go too far. He seems keen on the Congress finding its lost political space, which he says can happen only if the party severs ties with the RJD to create room for new equations," said a senior RJD leader.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

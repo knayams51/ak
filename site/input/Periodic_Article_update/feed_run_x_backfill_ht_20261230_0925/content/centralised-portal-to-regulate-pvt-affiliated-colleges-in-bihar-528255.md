@@ -15,5 +15,3 @@ Now, the affiliated colleges have to apply online and after that, there is timel
 This is not the first time the government has tried to regulate the mushrooming affiliated colleges. It had abolished unaided education policy on March 26, 2008, and decided to make payments to institutions on the basis of their performance, directly linked to pass percentage of actual number of students, in the hope that things would improve, but it did not. Instead, a new concept of non-attending colleges gained currency, where students were not required to attend classes and could directly take exams.
 
 "The effort is to help the genuine colleges and the teachers and staff working there so that the students could benefit. For sham institutions, it will be difficult," said minister Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

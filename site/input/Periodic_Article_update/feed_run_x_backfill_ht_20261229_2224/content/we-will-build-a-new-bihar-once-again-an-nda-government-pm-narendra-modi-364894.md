@@ -23,5 +23,3 @@ Modi was referring to deputy CM Samrat Choudhary's remark comparing the ₹1.92 
 Modi also launched a scathing attack on the RJD and Congress. He said that the previous UPA government was revengeful towards Bihar and left it to live in backwardness, while his government ended the politics of revenge with focus on the state's growth.
 
 "When Bihar will grow, India will grow," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

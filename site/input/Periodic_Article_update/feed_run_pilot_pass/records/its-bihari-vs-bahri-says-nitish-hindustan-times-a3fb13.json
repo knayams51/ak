@@ -1,14 +1,14 @@
 {
   "id": "6f192367c8a3fb13",
   "slug": "its-bihari-vs-bahri-says-nitish-hindustan-times-a3fb13",
-  "title": "It's 'Bihari' vs 'Bahri', says Nitish | Hindustan Times",
+  "title": "It's 'Bihari' vs 'Bahri', says Nitish",
   "summary": "Chief minister Nitish Kumar tried to win over the youth and women, while raising the 'Outsider vs Bihari' (Bihari vs Bahri) issue, to seek people's support for the Grand Alliance candidates in the forthcoming assembly elections.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-09-29T11:21:27.000Z",
   "modified_at": "2015-09-29T11:21:27.000Z",
-  "word_count": 445,
-  "reading_time_minutes": 3,
+  "word_count": 423,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/it-s-bihari-vs-bahri-says-nitish/story-PnT1xJ40EifZwt9r702o0K.html",
       "original_article_id": "6f192367c8a3fb13",
       "published_at": "2015-09-29T11:21:27.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/it-s-bihari-vs-bahri-says-nitish/story-PnT1xJ40EifZwt9r702o0K.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "8e5330a67b953d779579eb72a7347e81bab4b838555fc9886c967b455aa8b7df",
+      "content_sha256": "3e630241175cd47328c8c22bb91da85bd3ca992fa220b3692d1d781cb7af4b88",
       "last_verified_at": "2026-08-29T12:46:16.521Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

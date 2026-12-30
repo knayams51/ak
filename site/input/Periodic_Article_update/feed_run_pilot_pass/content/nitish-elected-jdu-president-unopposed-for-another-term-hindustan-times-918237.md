@@ -1,4 +1,4 @@
-# Nitish elected JD(U) president unopposed for another term | Hindustan Times
+# Nitish elected JD(U) president unopposed for another term
 
 **Patna** — As expected, Bihar chief minister Nitish Kumar was on Tuesday elected unopposed as the Janata Dal-United (JD-U) national president yet another time, as no other candidate filed nomination for the party's top post.
 
@@ -33,5 +33,3 @@ Nitish Kumar never allowed any of his family members to step into politics, but 
 Congratulating Nitish Kunar on his unanimous election, state JD(U) president Umesh Kushwaha said that the party had come a long way under his leadership. "
 
 "The strong blend of good governance, development and social justice that he established has become an example for the entire country. It is a matter of pride and privilege for every worker to work under his guidance. He will continue to inspire and encourage party workers," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

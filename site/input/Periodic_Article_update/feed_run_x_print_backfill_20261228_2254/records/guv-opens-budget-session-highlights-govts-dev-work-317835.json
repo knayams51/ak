@@ -2,7 +2,7 @@
   "id": "x_2018524655171317835",
   "slug": "guv-opens-budget-session-highlights-govts-dev-work-317835",
   "title": "Guv opens budget session, highlights govt’s dev work",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Bihar governor Arif Mohammad Khan on Monday highlighted the Bihar government's commitment to take the state to the new stage of development with focus on youth, employment, industrialisation and agriculture, while...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-03T03:19:14.824Z",
@@ -56,5 +56,9 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "bihar-governor-outlines-jobs-push-rule-of-law-focus-in-budge-907565",
+  "companion_label": "HT Digital Edition"
 }

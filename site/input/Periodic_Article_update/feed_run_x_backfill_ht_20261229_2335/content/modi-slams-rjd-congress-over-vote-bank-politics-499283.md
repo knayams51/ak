@@ -39,5 +39,3 @@ Speaking on a day when the fourth phase of Lok Sabha elections were underway, Mo
 Earlier in the day, Modi visited Takhat Sri Harimandir Ji Patna Sahib in Patna City, offering prayers and also served langar (food) to devotees.
 
 "Prayed at Takhat Sri Harimandir Ji Patna Sahib this morning. Felt truly blessed to experience divinity, serenity and rich history of this sacred place. This Gurudwara has a close link with Sri Guru Gobind Singh Ji. Our Government had the honour of marking his 350th Parkash Utsav in a grand manner. May the teachings of the Sikh Gurus continue to inspire and guide us all," Modi posted on X.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

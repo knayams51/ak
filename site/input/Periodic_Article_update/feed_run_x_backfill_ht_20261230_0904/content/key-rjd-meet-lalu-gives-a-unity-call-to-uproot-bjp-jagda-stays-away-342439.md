@@ -15,5 +15,3 @@ Coming back to RJD, party leaders said Jagdanand Singh had offered to resign due
 Both Prasad and Tejashwi Yadav refrained from making any comment on Jagdanand Singh's absence, though the deputy CM said from the dais that it was not possible to keep everyone happy and that he too was not happy with everyone. "But the moot point is to focus on the larger issue and stay united at this crucial hour," he said.
 
 Senior BJP leader and Rajya Sabha MP Sushil Modi hit back, saying Narendra Modi was no carrot to be uprooted by the opposition comprising tainted leaders. "He is the mythological Angad, who the Ravan-like Opposition, which is eager to form an unprincipled alliance for selfish gains, will not be able to even budge," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

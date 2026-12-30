@@ -1,6 +1,6 @@
 # Cops, excise officials love liquor ban, means big money: Patna high court
 
-**PATNA** — PATNA: Bihar's prohibition law which was enacted to improve public health finds itself on the wrong side of history, a bench of the Patna high court said in a recent verdict, observing that the law led to a rise in unauthorised trade in liquor and that the police and excise officials loved it because it meant "big money" for them.
+**Patna** — Bihar's prohibition law which was enacted to improve public health finds itself on the wrong side of history, a bench of the Patna high court said in a recent verdict, observing that the law led to a rise in unauthorised trade in liquor and that the police and excise officials loved it because it meant "big money" for them.
 
 Justice Purnendu Singh also underlined how enforcement action relating to the liquor ban was mostly taken against the poor who illegally consume liquor but only a few cases were registered against the kingpin and syndicate operators.
 
@@ -15,5 +15,3 @@ While scrapping the disciplinary action against him, justice Singh said, "I find
 On the police order to demote Inspector Paswan to a sub-inspector's post, the high court noted that the police had not produced any specific evidence to indicate that Paswan was negligent in his duties. It also noted that the DGP had issued instructions in 2020 requiring disciplinary action to be taken against police station chiefs for failing to stop liquor sale in their jurisdiction. Also, it noted that Paswan was suspended on orders of the DGP who concluded that he had failed to discharge his duties because a liquor godown was found 500 metres from the police station.
 
 "The authority who embarks upon a post decisional hearing will naturally proceed with a closed mind and there is hardly any chance of getting a proper consideration of the representation at such a post-decisional opportunity," the high court said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

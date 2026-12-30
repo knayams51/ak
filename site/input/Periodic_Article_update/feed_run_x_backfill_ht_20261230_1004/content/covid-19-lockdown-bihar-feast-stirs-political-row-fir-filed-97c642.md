@@ -21,5 +21,3 @@ Soon after the incident came to light, the minister said he had received informa
 "I don't know if social distancing was maintained. If there is anything wrong, there will be a proper investigation," he said.
 
 However, the opposition parties criticised the state government."The government must walk the talk. If this is what a senior minister's PA does within the state and barely 75 km from Patna, it does not set the right example and the call to adhere to the lockdown will become meaningless," said Congress legislator and spokesman Premchandra Mishra.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

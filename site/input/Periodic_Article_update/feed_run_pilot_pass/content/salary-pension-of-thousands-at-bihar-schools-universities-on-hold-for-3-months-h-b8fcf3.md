@@ -1,4 +1,4 @@
-# Salary, pension of thousands at Bihar schools, universities on hold for 3 months | Hindustan Times
+# Salary, pension of thousands at Bihar schools, universities on hold for 3 months
 
 **Patna** — Thousands of teachers and non-teaching employees of schools, colleges, and universities in Bihar have had a terrible time since March - it has been three months now that they have had to go without a salary.
 
@@ -29,5 +29,3 @@ Mani Lal, a retired university in Patna, lamented that the lack of pension had s
 A senior official of the education department said that the salaries and pensions for all universities would be released in a few days.
 
 "However, for Pataliputra University, [the pay] could be just for one month, as the advance released for it was not adequate. All the three new universities had each been given Rs 30 crore advance, but Pataliputra University, being the biggest of the three, requires a lot more," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

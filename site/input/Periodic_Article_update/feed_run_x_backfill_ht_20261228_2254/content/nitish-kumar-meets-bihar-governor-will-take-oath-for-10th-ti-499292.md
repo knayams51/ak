@@ -1,6 +1,6 @@
 # Nitish Kumar meets Bihar governor, will take oath for 10th time tomorrow morning
 
-**PATNA** — PATNA: Janata Dal-United president Nitish Kumar, 75, will take oath as the Bihar chief minister for a record 10th time on Thursday, his party said after Kumar was elected as leader by the National Democratic Alliance (NDA) legislators in Bihar.
+**Patna** — Janata Dal-United president Nitish Kumar, 75, will take oath as the Bihar chief minister for a record 10th time on Thursday, his party said after Kumar was elected as leader by the National Democratic Alliance (NDA) legislators in Bihar.
 
 JD-U leader Shrawon Kumar, who was a minister in Bihar's outgoing cabinet, said Nitish Kumar was elected as leader at a meeting of newly elected MLAs of the alliance partners on Wednesday.
 
@@ -17,5 +17,3 @@ After his election, Nitish Kumar, who had beaten two decades of anti-incumbency 
 "Did the previous government do anything? We started the work in 2006 and this time we have to do even more. The Prime Minister and others have also been coming to Bihar frequently and there has been a lot of central help," he added.
 
 Kumar's two deputy chief ministers, Samrat Choudhary and Vijay Kumar Sinha, have been elected as the BJP legislature party's leader and deputy leader, respectively, clearing the decks for their continuation in the same position for the second time.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Bihar to begin appointment of assistant professors to varsities from July 15 | Hindustan Times
+# Bihar to begin appointment of assistant professors to varsities from July 15
 
 **Patna** — The process for the appointment of assistant professors for Bihar's universities and colleges is set to start from July 15, said the Bihar State University Service Commission (BSUSC) through a notice.
 
@@ -11,5 +11,3 @@ BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on S
 "We have completed the first round of preliminary scrutiny for all the subjects and now the second round of scrutiny involving experts of the subjects is on in a phased manner," Azad said.
 
 BSUSC has received over 69,000 applications, with the maximum number of applicants from Bihar, followed by neighbouring Uttar Pradesh. The applicants are from the length and breadth of the country, covering 33 states and Union Territories.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

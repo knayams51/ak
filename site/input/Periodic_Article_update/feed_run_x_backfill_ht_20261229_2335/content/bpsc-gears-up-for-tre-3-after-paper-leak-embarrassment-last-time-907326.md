@@ -21,5 +21,3 @@ A senior official of the EOU said that they never got the desired cooperation fr
 "The name of Sanjiv Mukhiya had emerged as the kingpin of TRE-3 and his name again surfaced as the key man behind NEET-3 question paper leak," said ADG (EOU) NH Khan.
 
 Nalanda resident Mukhiya is still at large despite CBI searching for him in connection with NEET paper leak and several arrests already made by the investigating agency to ascertain the magnitude of the case and how the questions could reach him.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

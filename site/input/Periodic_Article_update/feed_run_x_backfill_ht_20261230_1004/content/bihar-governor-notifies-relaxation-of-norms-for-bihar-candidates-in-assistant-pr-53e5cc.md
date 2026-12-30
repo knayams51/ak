@@ -21,5 +21,3 @@ Another change has been that 2009 Ph.D regulations of the UGC would now be effec
 "Applicants who got registered and obtained their Ph.D degrees form the universities in Bihar during the period of July 11, 2009, till the date of UGC regulation in the universities shall also be exempted from NET/ SLET/ SET if their degrees conformed to the above mentioned five conditions," say the amendments in the notification.
 
 The third change is that the seven-point weightage to M.Phil has been done away with.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

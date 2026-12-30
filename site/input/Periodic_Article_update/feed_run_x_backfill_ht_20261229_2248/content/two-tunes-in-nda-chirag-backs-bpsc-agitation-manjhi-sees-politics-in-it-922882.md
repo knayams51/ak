@@ -19,5 +19,3 @@ Former director of AN Sinha substitute of Social Studies DM Diwakar said that st
 "The BPSC issue has snowballed into a major conundrum. The court will take a final call in this matter. But for politics, an issue being on fire is enough. And more importantly, it is also a race of oneupmanship in the NDA as much as it is in the INDIA block. More contrasting tunes will emerge in the days to come," he added.
 
 The BPSC row is now subjudice in the Patna High Court, which would hear the case in its next hearing on January 31.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

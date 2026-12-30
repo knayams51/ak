@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2021-12-15T07:13:20.000Z",
   "modified_at": "2021-12-15T07:13:20.000Z",
-  "word_count": 1004,
-  "reading_time_minutes": 6,
+  "word_count": 982,
+  "reading_time_minutes": 5,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -45,18 +45,23 @@
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/corruption-or-diarchy-bihar-s-varsities-search-for-answers-101639552400335.html"
     },
     "document_provenance": {
-      "has_clipping_image": false,
-      "clipping_public_url": null,
-      "clipping_asset_path": null,
+      "has_clipping_image": true,
+      "clipping_public_url": "/documents/clippings/corruption-or-diarchy-bihars-varsities-search-for-answers-400335-print.jpg",
+      "clipping_asset_path": "documents/clippings/corruption-or-diarchy-bihars-varsities-search-for-answers-400335-print.jpg",
       "has_pdf_scan": false,
       "pdf_public_url": null,
-      "pdf_asset_path": null
+      "pdf_asset_path": null,
+      "companion_clipping_date": "2021-12-15",
+      "companion_clipping_note": "Original Hindustan Times (Patna, My India) broadsheet published December 15, 2021 (merged from throwback post x_2132737917298803015)."
     },
     "verification": {
-      "content_sha256": "f597174e754a997c0b6d61700f88c7d4b175bb7cfd41caf4b04786f3fa0b416f",
+      "content_sha256": "abdbf77089d6d315b614f07c078040ddf5d8e67e28f39821970712d0e509d5b6",
       "last_verified_at": "2026-12-30T03:55:23.504Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Companion December 15, 2021 HT Patna print broadsheet attached (outer right-edge adjacent column bleed cropped)."
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

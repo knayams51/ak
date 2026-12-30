@@ -1,13 +1,13 @@
 {
   "id": "101788323662170",
   "slug": "bihar-appoints-patna-hc-judge-to-head-exams-reforms-committee-india-news-662170",
-  "title": "Bihar appoints Patna HC judge to head exams reforms committee | India News",
+  "title": "Bihar appoints Patna HC judge to head exams reforms committee",
   "summary": "The state government had announced to set up an expert committee to improve various competitive and recruitment examinations following several instances of irregularities, cancellation | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-02T04:34:21.000Z",
   "modified_at": "2026-09-02T04:34:21.000Z",
-  "word_count": 290,
+  "word_count": 268,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/bihar-appoints-patna-hc-judge-to-head-exams-reforms-committee-101788323662170.html",
       "original_article_id": "101788323662170",
       "published_at": "2026-09-02T04:34:21.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-appoints-patna-hc-judge-to-head-exams-reforms-committee-101788323662170.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "57329d8f56ec603c761683b34e2546e48795ca4e57ef8a574ee2f383ee671d51",
+      "content_sha256": "9815cccc3083091bfd34e6e91c3f63544c995728faf18be2f246d2e091f621f7",
       "last_verified_at": "2026-09-03T15:31:55.243Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

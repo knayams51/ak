@@ -1,4 +1,4 @@
-# Smooth passage for amended liquor ban law in Bihar Assembly | Hindustan Times
+# Smooth passage for amended liquor ban law in Bihar Assembly
 
 **Patna** — The Bihar Prohibition and Excise (Amendment) Bill, 2022, which dilutes some of the stringent provisions of the liquor prohibition law that is in force in the state since April 2016, was passed by the Legislative Assembly on Tuesday without any opposition from a surprisingly thinly attended Opposition benches in the House.
 
@@ -31,5 +31,3 @@ In July last year, the Patna High Court had directed that all proceedings relate
 The Assembly also passed the Bihar Police (Amendment) Bill, which has been necessitated following restructuring of police administration by dividing the state into 12 police zones to make the chain of command more effective and easy.
 
 Bihar Fiscal Responsibility and Budget Management (Amendment) Bill, 2022, which increases the lending limit for the state to 3.5 per cent, and the Bihar Municipality (Amendment) Bill 2022, which would change the process for election of mayors and deputy mayors to check the alleged lobbying for the key positions, were also passed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

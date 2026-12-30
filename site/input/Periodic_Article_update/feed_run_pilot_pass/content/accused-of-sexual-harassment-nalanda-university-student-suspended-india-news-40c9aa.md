@@ -1,4 +1,4 @@
-# Accused of sexual harassment, Nalanda University student suspended | India News
+# Accused of sexual harassment, Nalanda University student suspended
 
 **Patna** — A student of Nalanda University (NU), accused in a sexual harassment case, was suspended on Wednesday and faces the prospect of rustication.
 
@@ -19,5 +19,3 @@ According to sources, the boy initially refused to leave the hostel, while other
 "The university officials were in touch with the students and due process of law will be followed," he added..
 
 Some of the students said despite the recommendation of the committee nearly a month ago, stern action against the boy was still awaited, which pointed to attempts to save the boy.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

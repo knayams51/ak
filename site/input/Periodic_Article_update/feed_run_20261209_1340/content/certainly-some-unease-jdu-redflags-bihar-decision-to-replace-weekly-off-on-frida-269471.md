@@ -19,5 +19,3 @@ Leader of Opposition in the Bihar assembly Tejashwi Prasad Yadav said the decisi
 "Through such decisions, this government is deliberately conspiring to spread discord, hatred and ill will in society. Urdu is Bihar's second official language. Against this backdrop, any attempt to erase the historical identity of Urdu schools and the traditions associated with them in the name of administrative convenience is utterly unacceptable," he added in a social media post late on Tuesday.
 
 He also demanded that the education department's decision be withdrawn immediately and the long-standing arrangement of a Friday weekly holiday be retained so that the leave available to minority staff remains unchanged.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101776951961731",
   "slug": "samrat-led-nda-govt-to-seek-trust-vote-today-hindustan-times-961731",
-  "title": "Samrat-led NDA govt to seek trust vote today | Hindustan Times",
+  "title": "Samrat-led NDA govt to seek trust vote today",
   "summary": "The National Democratic Alliance (NDA) government headed by chief minister Samrat Choudhary will seek the vote of confidence in a special session of the Bihar Assembly on Friday. According to the Vidhan Sabha schedule, Speaker Prem Kumar will first make introductory remarks and then Choudhary will propose that \"this Assembly expresses faith in the current Council of Ministers.\"",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-23T13:46:01.000Z",
   "modified_at": "2026-04-23T13:46:02.000Z",
-  "word_count": 557,
+  "word_count": 535,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/samratled-nda-govt-to-seek-trust-vote-today-101776951961731.html",
       "original_article_id": "101776951961731",
       "published_at": "2026-04-23T13:46:01.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/samratled-nda-govt-to-seek-trust-vote-today-101776951961731.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f86b049b2515c5e8be58c91c714de02a34013e3968cacf3f85019e0d2f635a55",
+      "content_sha256": "ddc6e09ceddef53631636a6f407faf58b8ab2760ca75adb79e4902864b433618",
       "last_verified_at": "2026-08-29T12:46:16.296Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

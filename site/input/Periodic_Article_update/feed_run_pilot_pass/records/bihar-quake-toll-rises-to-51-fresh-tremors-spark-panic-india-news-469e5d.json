@@ -1,9 +1,9 @@
 {
   "id": "d225c5513f469e5d",
   "slug": "bihar-quake-toll-rises-to-51-fresh-tremors-spark-panic-india-news-469e5d",
-  "title": "Bihar quake toll rises to 51, fresh tremors spark panic | India News",
+  "title": "Bihar quake toll rises to 51, fresh tremors spark panic",
   "summary": "Fresh tremors were felt in Bihar on Sunday, which sparked panic in the state where the death toll from Saturday's quake has risen to 51. | India News",
-  "byline": "Arun Kumar & Anil Kumar",
+  "byline": "Arun Kumar and Anil Kumar",
   "dateline": "Patna",
   "published_at": "2015-04-26T18:48:53.000Z",
   "modified_at": "2015-04-26T18:52:26.000Z",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-quake-toll-rises-to-51-fresh-tremors-spark-panic/story-MTWHa9FGty51d6PZ3X8bZI.html",
       "original_article_id": "d225c5513f469e5d",
       "published_at": "2015-04-26T18:48:53.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-quake-toll-rises-to-51-fresh-tremors-spark-panic/story-MTWHa9FGty51d6PZ3X8bZI.html",
@@ -45,7 +46,11 @@
     "verification": {
       "content_sha256": "c5f09158194a36dc8f45e7c534dab97283e355e081b64d24afb30e5026a5ae23",
       "last_verified_at": "2026-08-29T12:46:16.529Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

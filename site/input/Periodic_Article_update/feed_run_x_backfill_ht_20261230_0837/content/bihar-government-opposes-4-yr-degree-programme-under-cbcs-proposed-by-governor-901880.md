@@ -37,5 +37,3 @@ In his letter, Pathak has written that most of the universities are behind in te
 Maintaining that the state government is taking every step to ensure that the universities become up to date with respect to their academic calendar within the next few months, Pathak has written that it proposes to issue an examination schedule, vide an official gazette for all the Universities under Section 30 of the Bihar State University Act, 1976.
 
 "The Universities have to adhere to the said gazette notification and the timelines mentioned therein. The gazette notification shall contain all existing ongoing graduate programmes, post-graduate programmes, vocational courses and other programmes being conducted by the universities. Thus, the state government expects the universities to strictly adhere to the gazette notification likely to be issued shortly and not to conduct any examination not duly notified by the state government," it adds.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

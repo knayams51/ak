@@ -1,4 +1,4 @@
-# Samrat discusses higher education issues with Governor ahead of new deptt review | Hindustan Times
+# Samrat discusses higher education issues with Governor ahead of new deptt review
 
 **Patna** — Bihar Chief Minister Samrat Choudhary on Monday met the Governor of Bihar Lieutenant General (Retd) Shri Syed Ata Hasnain, who is also the chancellor of state universities, at the Lok Bhavan
 
@@ -19,5 +19,3 @@ The appointment of VCs in the state universities is a crucial issue, as the Gove
 The emphasis of the Governor on adoption of Samarth portal of the union ministry of education, to digitise, automate, and bring transparency to the day-to-day operations of academic institutions, is also aimed at making the system accountable.
 
 "He has been holding separate review meetings with the universities to have an understanding of the challenges. Even on Monday, he held review meeting with officials of the LNMU. He wants solutions from the universities to the problems they cite, as he also has feedback about missing campus ambiance and erratic classes," said the official.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

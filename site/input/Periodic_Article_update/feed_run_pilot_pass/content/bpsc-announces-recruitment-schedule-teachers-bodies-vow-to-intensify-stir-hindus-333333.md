@@ -1,4 +1,4 @@
-# BPSC announces recruitment schedule, teachers' bodies vow to intensify stir | Hindustan Times
+# BPSC announces recruitment schedule, teachers' bodies vow to intensify stir
 
 **Patna** — Hours after the Bihar Public Service Commission (BPSC) issued the advertisement late Tuesday evening for the appointment of around 1.70 lakh school teachers and announced the timeline for completion of the recruitment process by December this year, school teachers' bodies in the state resolved to fight it out in the court as well as the streets.
 
@@ -17,5 +17,3 @@ Additional chief secretary Dipak Kumar Singh said that separate rules would be i
 Left parties, which support the Grand Alliance (GA) government in Bihar, as well as the opposition BJP have already announced support for teachers.
 
 The BPSC has announced that for the fresh recruitment of teachers for primary, secondary and higher secondary schools appointed through competitive exam, the applications will be invited from June 15 and the exam is scheduled in August, while results are likely in December.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# ee Anant Singh Ta Devi JD(U) SEEKS EARLY DISQUALIFICATION OF MOKAMA MLA, SACKS WIFE FROM KEY PARTY PANEL
+# JD(U) seeks early disqualification of Mokama MLA, sacks wife from key party panel
 
 **Patna** — Janata Dal (United) on Sunday sought immediate termination of membership of the expelled Mokama MLA Anant Singh and also removed his wife Neelam Devi from a key party panel by virtue of which she was enjoying status of a state minister. Moreover, the party asked her to vacate the official residence.
 

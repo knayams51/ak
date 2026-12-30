@@ -1,4 +1,4 @@
-# Bihar polls: Oppn accuses govt of trying to 'brainwash' students | India News
+# Bihar polls: Oppn accuses govt of trying to 'brainwash' students
 
 **Patna** — Opposition parties in poll-bound Bihar have questioned the ruling JD(U) for an alleged "misuse" of the state's education network for electoral benefit after a footage of government school teachers "educating" students about the "welfare schemes" undertaken by the Nitish Kumar government was aired.
 
@@ -33,5 +33,3 @@ The school's principal Manju Kumari has washed her hands off saying what was sho
 While Muzaffarpur's district programme officer Mita Pandey said all the schemes were already in the name of the chief minister and the students are aware of them, district education officer Ganesh Datta Jha told HT the matter was being examined.
 
 "I have been told two teachers - a male and a female - were teaching the students about the various incentive schemes of the government. I have asked for details. Show-cause would be served on the teachers, if they are found doing anything wrong," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

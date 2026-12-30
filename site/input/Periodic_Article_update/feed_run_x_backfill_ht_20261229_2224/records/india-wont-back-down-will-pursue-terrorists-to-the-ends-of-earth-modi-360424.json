@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-04-25T01:18:13.000Z",
   "modified_at": "2025-04-25T01:18:13.000Z",
-  "word_count": 986,
+  "word_count": 964,
   "reading_time_minutes": 5,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "851cb38df3849b3de45a3fe8c57c9925d63254f8ea1569749263906f554ddbf4",
+      "content_sha256": "0cae38f774d35865c0870f64fba89df043ea5d3a9d539bab753a558da809335c",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

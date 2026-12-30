@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-12-24T13:11:29.000Z",
   "modified_at": "2025-12-24T13:11:29.000Z",
-  "word_count": 571,
+  "word_count": 549,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "dc9354131b40d49573a3cce785cd884f3c9cf07903ec5a4e10991af1f3abf63c",
+      "content_sha256": "0032f4bf23b06ab597377f784f5c4fc04b94ce13ef60acfe06e8806337e69a1d",
       "last_verified_at": "2026-12-28T17:24:42.972Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "speed-up-buhs-beu-campus-work-nitish-455589",
+  "companion_label": "Print Clipping"
 }

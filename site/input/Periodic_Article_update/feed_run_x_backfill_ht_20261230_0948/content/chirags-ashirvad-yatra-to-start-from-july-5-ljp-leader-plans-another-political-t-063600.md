@@ -23,5 +23,3 @@ During the assembly election, the LJP remained an enigma all through due to its 
 "How he goes about his Yatra will be interesting to watch. He has shown that he can carry himself well in politics, though he does not have the experience and the protective cover of his father anymore. Whatever happened in the LJP after Ram Vilas Paswan's demise may have given a lifetime lesson to Chirag, which could galvanise him to throw his hat in the largely vacant Dalit politics with greater maturity and energy. The legacy of his father will remain with him and it is for him to take it forward. Sometimes, jolts are good in politics," said former director of AN Sinha Institute of Social Studies DM Diwakar.
 
 Diwakar said that Chirag's father was acceptable to all parties. "He could get along with all, nobody was ever unhappy with him. Now Chirag will have to show political maturity like his father," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

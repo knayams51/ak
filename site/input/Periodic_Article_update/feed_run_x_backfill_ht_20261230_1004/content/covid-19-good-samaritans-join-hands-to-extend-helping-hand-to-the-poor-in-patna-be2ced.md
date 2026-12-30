@@ -13,5 +13,3 @@ Last week, Sanjay was among the few persons associated with social service organ
 Sanjay said that what started with few localities in Patna has now extended to some other districts also due to active involvement of the team members, but there's still lots to be done.
 
 "I am truly overwhelmed to see how people join hands for a good cause just for the sake of humanity, nothing else. At the Mahila thana in Gardanibagh, the SHO and others make it a point to distribute packets to the needy and also send us pictures. Many other police stations have also helped us reach to the really needy, viz. labourers, auto-drivers, rickshaw-pullers, etc. It is a different image of the police that has come out during the crisis," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

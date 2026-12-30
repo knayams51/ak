@@ -4,10 +4,10 @@
   "title": "As Bihar governor preps for Delhi trip, Magadh Univ vice-chancellor goes on leave",
   "summary": "Bihar governor Phagu Chauhan, who is travelling to Delhi on Wednesday, is likely to meet Union education minister Dharmendra Pradhan and other Bharatiya Janata Party (BJP) leaders .",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2021-11-23T19:16:57.000Z",
   "modified_at": "2021-11-23T19:16:57.000Z",
-  "word_count": 442,
+  "word_count": 441,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "ac1e8074bafb57aae39948af7181f64b5e7eecf32f0dd5a3522606a392299117",
+      "content_sha256": "36e6ea84e303c32fa33c1c2642238ad87ce19081a299be87017bdac69ffbacdb",
       "last_verified_at": "2026-12-30T03:55:23.504Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

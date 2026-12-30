@@ -19,5 +19,3 @@ From Gayaghat seat, the party has fielded Komal Singh, daughter of MP Veena Devi
 LJP spokesman Vikas Mishra, whose name also figures in the list from Harlakhi seat in Madhubani, said that the party's only focus was on winning as many seats as possible.
 
 "Our party chief Chirag Paswan's stand has been clear and the ticket distribution is clearly in keeping with the party line of winning to help install a government that could work with 'Bihar 1st, Bihari 1st' vision," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Bihar Governor calls for strict compliance with fire safety norms, urges greater awareness | Hindustan Times
+# Bihar Governor calls for strict compliance with fire safety norms, urges greater awareness
 
 **Patna** — Governor Lt Gen Syed Ata Hasnain (Retd) on Friday discussed various issues related to fire safety audit, its compliance and fire safety in hotels and hospitals in Bihar with Bihar State Disaster Management Authority (BSDMA) member PN Rai, Bihar Fire Services IG M Sunil Naik and DIG Sudhir Kumar Porika.
 
@@ -11,5 +11,3 @@ Having extensive experience in various aspects of disaster management, risk miti
 In the meeting, the Governor was informed that the process of fire safety audit and necessary compliance related to it has been completed in 1,679 hospitals out of a total of 1,943 hospitals in Bihar and 3,744 hotels out of a total of 4,020 hotels.
 
 "The remaining hospitals and hotels have been directed to ensure compliance with fire safety standards and other provisions laid down by the government at the earliest. They have been clearly warned that in case of non-compliance with the prescribed standards, action will be taken against them as per the rules," the Governor was told.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

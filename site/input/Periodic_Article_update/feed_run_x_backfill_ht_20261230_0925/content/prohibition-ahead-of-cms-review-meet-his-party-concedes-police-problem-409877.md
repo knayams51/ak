@@ -1,8 +1,6 @@
 # Prohibition: Ahead of CM's review meet, his party concedes police problem
 
-**Patna** — PATNA
-
-Ahead of the November 16 meeting Bihar chief minister Nitish Kumar has called to review Prohibition, his party Janata Dal (United)'s senior leader Upendra Kushwaha has acknowledged that liquor availability is not possible without the involvement of the local police, a charge leaders of the ruling coalition and opposition have been making as well.
+**Patna** — Ahead of the November 16 meeting Bihar chief minister Nitish Kumar has called to review Prohibition, his party Janata Dal (United)'s senior leader Upendra Kushwaha has acknowledged that liquor availability is not possible without the involvement of the local police, a charge leaders of the ruling coalition and opposition have been making as well.
 
 "There is no doubt that liquor availability is not possible without the involvement of the local police. The government can make good policies, but its success depends on effective implementation. If some people in the police and administration try to derail it for petty gains, there is a problem," he said.
 
@@ -21,5 +19,3 @@ In dry Bihar, pendency of liquor related cases in the already overburdened court
 Since 2018, the share of such cases out of total institution of civil and criminal cases before the high court comes to around 19%, as per figures of the Patna High Court. During the pandemic year 2020, when the courts also had restricted functioning and fewer number of cases, the share of excise cases rose to 21.75%. Overall pendency has also risen due to pandemic disruptions.
 
 The impact on the subordinate courts is more, with the share of excise cases out of the total number of cases instituted being around 25.5%, say the official court figures.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # Marshals called in as face-off across the aisle gets ugly
 
-**Patna** — PATNA: Members of the Treasury and Opposition benctes almoss came to blows in the state Assembly on Saturday. following eet hs nape Vijay Kumar Sinha ercak tained tol mikiway the second half when the debate on the budertary demand of the heakh department was taking placc.
+**Patna** — Members of the Treasury and Opposition benctes almoss came to blows in the state Assembly on Saturday. following eet hs nape Vijay Kumar Sinha ercak tained tol mikiway the second half when the debate on the budertary demand of the heakh department was taking placc.
 
 Despite the adjournment, there was a lot of commotion in the House and the marshals had Seep etapa ene hy aa bon turning uglier.
 

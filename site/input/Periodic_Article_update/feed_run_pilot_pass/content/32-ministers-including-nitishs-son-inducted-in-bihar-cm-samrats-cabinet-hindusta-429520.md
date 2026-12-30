@@ -1,4 +1,4 @@
-# 32 ministers, including Nitish's son, inducted in Bihar CM Samrat's cabinet | Hindustan Times
+# 32 ministers, including Nitish's son, inducted in Bihar CM Samrat's cabinet
 
 **Patna** — 32 ministers including Janata Dal United (JDU) convenor Nitish Kumar's son Nishant Kumar, were inducted into the Bihar cabinet led by chief minister Samrat Choudhary.
 
@@ -17,5 +17,3 @@ There are only four women in the cabinet - one from the BJP and three from the J
 Two other BJP ministers in the previous Nitish cabinet who were excluded include Narayan Prasad and Surendra Mehta.
 
 Chief Minister Samrat had taken the oath with two Deputy CMs - Vijay Kumar Choudhary and Bijendra Yadav, on April 15at the Raj Bhawan, while the expansion was kept on hold till the completion of the elections in four states and a Union Territory.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

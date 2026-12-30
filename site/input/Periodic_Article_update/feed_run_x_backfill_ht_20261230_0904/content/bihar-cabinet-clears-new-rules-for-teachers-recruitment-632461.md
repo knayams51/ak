@@ -15,5 +15,3 @@ In the 2022-23 Budget, the Bihar government had announced to appoint 48,762 prim
 Earlier, chief minister Nitish Kumar had announced at Shiksha Diwas function in Patna that further recruitment of teachers would be made for schools, the modalities for which were being worked out, and the salary hike for teachers would also be ensured.
 
 The cabinet nod means that the government could now advertise posts for recruitment of teachers in primary, secondary and higher secondary schools ahead of crucial parliamentary polls next year.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

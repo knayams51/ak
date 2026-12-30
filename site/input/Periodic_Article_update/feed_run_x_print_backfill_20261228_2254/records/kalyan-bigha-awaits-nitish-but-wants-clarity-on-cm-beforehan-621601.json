@@ -2,7 +2,7 @@
   "id": "x_1984096993019621601",
   "slug": "kalyan-bigha-awaits-nitish-but-wants-clarity-on-cm-beforehan-621601",
   "title": "Kalyan Bigha awaits Nitish, but wants clarity on CM beforehand",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "\"Nitish Kumar is Bihar's need, as no other party has his substitute at present. What he has done for Bihar, nobody could do earlier.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-10-31T03:16:00.532Z",
@@ -58,5 +58,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

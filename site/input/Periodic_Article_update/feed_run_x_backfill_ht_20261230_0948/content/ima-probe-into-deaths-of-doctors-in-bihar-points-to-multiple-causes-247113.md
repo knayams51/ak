@@ -13,5 +13,3 @@ Dr. Sunil Kumar, state secretary of the IMA and a member of the investigation co
 Last year, a Central team visiting Bihar's first dedicated coronavirus disease (Covid-19) facility, Nalanda Medical College & Hospital (NMCH), in Patna, had flagged poor infection control in hospitals and underlined the need to provide a safer working environment to instil confidence among frontline healthcare workers, especially doctors. Later, training programmes were also organised for doctors and healthcare workers to improve safety for them.
 
 Dr Sunil Kumar, who had released a full list of deceased doctors from Bihar, said that the high fatality rate was a cause of concern and therefore, the IMA had decided to investigate the matter so that timely steps could be taken in future.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

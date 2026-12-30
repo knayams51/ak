@@ -1,4 +1,4 @@
-# Rare migratory species spotted in Bihar Waterbird survey | Hindustan Times
+# Rare migratory species spotted in Bihar Waterbird survey
 
 **Patna** — The Bird Survey as part of the Asian Waterbird Census, concluded in Bihar's Kosi region on Sunday with encouraging findings and sighting of some of the rare migratory species.
 
@@ -23,5 +23,3 @@ According to ISRO's National Wetland Inventory and Assessment, Bihar, with aroun
 Sharma said that Bihar has 412 listed species of birds, out of which four have become critically endangered, three species are in endangered category, while 10 species are vulnerable and 18 others near threatened.
 
 "This is happening due to a variety of reasons, viz. climate change, shrinking habitat, inadequate food availability and very high temperature over a long period of time. Some birds have also fallen to hunting," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

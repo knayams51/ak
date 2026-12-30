@@ -1,6 +1,6 @@
 # Nitish Kumar launches financial incentive scheme for women ahead of Bihar polls
 
-**PATNA** — PATNA: Bihar chief minister Nitish Kumar on Sunday launched a financial incentive scheme for women, the Mukhyamantri Mahila Rojgar Yojana- seen as a potentially game-changing move ahead of the upcoming assembly elections in the state.
+**Patna** — Bihar chief minister Nitish Kumar on Sunday launched a financial incentive scheme for women, the Mukhyamantri Mahila Rojgar Yojana- seen as a potentially game-changing move ahead of the upcoming assembly elections in the state.
 
 The state cabinet has already approved the plan, and officials said the first instalment would reach the women - one woman from each interested family - to start an enterprise of their choice this month itself and after that ₹2-lakh more would be given after assessment of their business model.
 
@@ -41,5 +41,3 @@ Rajya Sabha MP and JDU working president Sanjay Jha said the women voters would 
 "The women of the state have experienced the positive change to be counted today by every political party and they know one man who made it happen for them is Nitish Kumar. What was the situation prior to 2005 does not need to be told anymore, as Bihar does not even want to recall it," he added.
 
 "What is visible today is the result of the steps taken since 2005, be it through cycle scheme that changed the mindset in rural Bihar and led to gender parity at the secondary level, freeship and incentives for women in higher education, 50% reservation in panchayati Raj bodies and 33% in jobs that brought them to the mainstream, over 1.30-crore women involved in Jeevika self-help groups. They are now aspirational and there is no looking back from here, as they have tasted the fruits of Nitish Kumar's inclusive model of development," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

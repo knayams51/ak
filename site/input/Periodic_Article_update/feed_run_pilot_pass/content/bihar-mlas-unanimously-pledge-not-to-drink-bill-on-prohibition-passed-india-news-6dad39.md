@@ -1,4 +1,4 @@
-# Bihar MLAs unanimously pledge not to drink, bill on prohibition passed | India News
+# Bihar MLAs unanimously pledge not to drink, bill on prohibition passed
 
 **Patna** — Bihar legislators vowed on Wednesday to stay away from liquor and inspire others, before they unanimously passed a law to initiate alcohol prohibition in the state.
 
@@ -25,5 +25,3 @@ In the 2014-15 the excise collection from the liquor in the state was Rs 3,700 c
 This is Bihar's second experiment with prohibition, after a failed attempt in the 1970s saw proliferation of smuggling from neighbouring states where alcohol remained legal.
 
 "We have discussed the issue with bordering states and the vehicles in transit would be digitally locked with entry into Bihar," Kumar told the assembly. "The locks would automatically open when they would leave state territory, which has to be within 24 hours."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

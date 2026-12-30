@@ -13,5 +13,3 @@ The minister said necessary actions would be taken in case of irregularities.
 The cancelled tenders relate to supply of drinking water in rural areas. RJD MLA Lalit Kumar Yadav was the PHED minister in the previous Grand Alliance government. All the cancelled contracts were signed during Yadav's tenure.
 
 Reacting to the latest development, Yadav said, "The government is doing what it deems fit. There is not much in it. The minister has given his reply. I have nothing to say about it."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

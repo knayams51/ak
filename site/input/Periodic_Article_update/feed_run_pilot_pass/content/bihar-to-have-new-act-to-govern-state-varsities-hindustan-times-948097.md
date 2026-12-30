@@ -1,4 +1,4 @@
-# Bihar to have new Act to govern state varsities | Hindustan Times
+# Bihar to have new Act to govern state varsities
 
 **Patna** — After nearly a dozen amendments since 2005, Bihar will now have a new Act for the Bihar state universities incorporating the best practises of other states and central universities. This was decided at a high-level meeting chaired by Governor-cum-Chancellor Lieutenant General (Retd) Syed Ata Hasnain on Friday to review new initiatives for improvement in the higher education sphere.
 
@@ -29,5 +29,3 @@ The Governor said that the coordinated and effective implementation of all the i
 The CM appreciated the initiatives the Governor is taking to improve higher education and said these reforms would significantly improve educational quality in the state.
 
 He said that efforts should be made to check migration of students from Bihar for pursuing general higher education.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

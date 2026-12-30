@@ -23,5 +23,3 @@ The Ministry, it said, had notified the Plastic Waste Management (Amendment) Rul
 It also referred to the constotution of a National Task Force to review measures on implementation of ban on identified single use plastic items and effective plastic waste management in the country. "All States and UTs have constituted a Special Task Force under Chief Secretary," it added.
 
 Ganga river once flowed through the city and due to its huge expanse, steamers were used to take people across. However, it has drifted several kilometres away due to a number of factors, including geogenic as well as man made like brick kilns, mining, silting, pollution, etc.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

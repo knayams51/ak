@@ -17,5 +17,3 @@ Under the new rules, the BPSC has already moved ahead with its exercise for cond
 The CM had earlier categorically said that all fresh appointment of school teachers would be done through the BPSC and they would have the government employee status. "The existing lot of teachers will also need to go through the process for upgrade as government employees. Else, they will get hike only," he added.
 
 In May, deputy CM Tejaswhi Prasad Yadav had reviewed the education department, which is with the RJD for the first time under the Nitish government, and underlined the need for quality in schools, better and hygienic upkeep of buildings and large-scale appointments through the Commission to fill the vacancies, especially in the seriously understaffed secondary and higher secondary schools.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

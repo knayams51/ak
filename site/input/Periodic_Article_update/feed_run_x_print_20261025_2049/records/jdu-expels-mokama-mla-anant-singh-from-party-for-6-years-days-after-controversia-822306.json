@@ -47,9 +47,13 @@
       "has_clipping_image": false,
       "clipping_public_url": null,
       "clipping_asset_path": null,
-      "has_pdf_scan": true,
-      "pdf_public_url": "/documents/provenance/jdu-expels-mokama-mla-anant-singh-from-party-for-6-years-days-after-controversia-822306-doc.jpg",
-      "pdf_asset_path": "documents/provenance/jdu-expels-mokama-mla-anant-singh-from-party-for-6-years-days-after-controversia-822306-doc.jpg"
+      "has_pdf_scan": false,
+      "pdf_public_url": null,
+      "pdf_asset_path": null,
+      "has_supporting_document": true,
+      "supporting_document_public_url": "/documents/provenance/jdu-expels-mokama-mla-anant-singh-from-party-for-6-years-days-after-controversia-822306-doc.jpg",
+      "supporting_document_asset_path": "documents/provenance/jdu-expels-mokama-mla-anant-singh-from-party-for-6-years-days-after-controversia-822306-doc.jpg",
+      "supporting_document_label": "JD(U) Expulsion Order (Hindi)"
     },
     "verification": {
       "content_sha256": "d07f1b53ec7ff09742249c205d23942406d9176295bffc46e206a1c1af05e93f",
@@ -57,5 +61,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

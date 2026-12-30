@@ -1,6 +1,6 @@
 # Joined politics to complete unfinished task of my grandfather, Karpoori Thakur: Jagriti Thakur
 
-**PATNA** — PATNA: Socialist leader Bharat Ratna Karpoori Thakur's granddaughter Jagriti Thakur is contesting in the Bihar Assembly election as a candidate of the Jan Suraj Party (JSP) from Samastipur's Morwa seat.
+**Patna** — Socialist leader Bharat Ratna Karpoori Thakur's granddaughter Jagriti Thakur is contesting in the Bihar Assembly election as a candidate of the Jan Suraj Party (JSP) from Samastipur's Morwa seat.
 
 A doctor by profession, she speaks to HT about what prompted her transition from medical field to politics and how she sees her prospects from an area her grandfather represented decades ago.
 
@@ -23,5 +23,3 @@ That you can ask him. I have got the blessings of my uncle. Nitishji is respecte
 What are your focus areas?
 
 My focus will be on education, healthcare and checking migration to bring about positive change. I have been in Morwa for the last six months to understand the issues of the people by directly interacting with them.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

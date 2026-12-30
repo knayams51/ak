@@ -1,4 +1,4 @@
-# Nitish Kumar to take Rajya Sabha oath on April 10, then resign as chief minister | Hindustan Times
+# Nitish Kumar to take Rajya Sabha oath on April 10, then resign as chief minister
 
 **Patna** — Bihar chief minister Nitish Kumar will resign after taking oath as Rajya Sabha member, which is scheduled for April 10, said a senior JD(U) leader.
 
@@ -25,5 +25,3 @@ In 1994, he co-founded the Samata Party, which formed an alliance with the BJP t
 Before that he served in Atal Bihari Vajpayee's cabinet (Railways, Surface Transport, Agriculture) between 1998 and 2004. He was elected to the Lok Sabha six times before becoming the CM for the second time in 2005 and since then he has been holding the position, barring a brief period in 2014-15.
 
 "An astute politician and an able administrator, Kumar made himself an indispensable cog in state politics by neutralising the impact of two big parties -- the BJP and the RJD -- and even switched sides at will until he ran out of steam due to indifferent health for the last couple of years. But he goes on a high, re-establishing the JD(U) as a major force in 2025 after the 2020 debacle and setting the stage for his son Nishant Kumar's political entry after he exits the state politics. But from here on, it will be challenge as much for the BJP as for the JD(U), as Bihar's political realities are complex and not everyone can master it like Nitish Kumar," said former director of AN Sinha Institute of Social Studies DM Diwakar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

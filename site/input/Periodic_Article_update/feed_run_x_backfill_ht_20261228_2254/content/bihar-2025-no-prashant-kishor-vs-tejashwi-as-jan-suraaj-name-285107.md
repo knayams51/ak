@@ -21,5 +21,3 @@ As reported by HT, the second list of 65 candidates by Jan Suraaj, released on M
 At least 14 seats in the second list went to EBC candidates, including four from the Muslim community, to give representation to the Pasmanda Muslims.
 
 Polls for the 243-seat Bihar Assembly are scheduled to take place on November 6 and November 11, and votes will be counted on November 14. For a majority in the state assembly, the number of required seats is 122.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

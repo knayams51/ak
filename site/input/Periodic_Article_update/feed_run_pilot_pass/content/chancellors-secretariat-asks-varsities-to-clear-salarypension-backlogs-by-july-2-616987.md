@@ -1,4 +1,4 @@
-# Chancellor's secretariat asks varsities to clear salary/pension backlogs by July 20 | Hindustan Times
+# Chancellor's secretariat asks varsities to clear salary/pension backlogs by July 20
 
 **Patna** — The Chancellor's secretariat has asked all varsities to clear salaries to university teachers and employees, and pension and retirement benefits to retired ones by July 20 and submit status reports in the prescribed format, officials said on Sunday. Additional chief secretary (ACS) to the Governor, Dipak Kumar Singh, sent a letter to VCs in this regard.
 
@@ -23,5 +23,3 @@ Deepak Prasad, a retired lab demonstrator in College of Commerce, Science and Ar
 "There are claims from others also and they need to be verified by the university to dispose of such cases on a priority basis, as unnecessary pendency leads to growing litigations. Retired
 
 Persons cannot run around and they suffer. The Lok Bhawan has for the first time set a timeline and that needs to be appreciated," said FUTAB working president KB Sinha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

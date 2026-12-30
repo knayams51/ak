@@ -17,5 +17,3 @@ However, barely a few hours after the order, Patna DM Chandrashekhar on Monday w
 It has cited the provisions under Section 144 of the CrPC, which empowers the magistrate of any state or Union territory in India "to pass an order prohibiting the gathering of four or more people in a specified area. It is imposed in urgent cases of nuisance or apprehended danger of some event that has the potential to cause trouble or damage to human life or property".
 
 "Due to extreme cold wave conditions and low temperature, there is a high possibility of danger to the lives of children and therefore, a judicial order has been passed. There is no provision for seeking permission from the department, nor can such orders be changed or altered with a non-judicial order. It can only be put under judicial review by competent court," wrote the DM.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

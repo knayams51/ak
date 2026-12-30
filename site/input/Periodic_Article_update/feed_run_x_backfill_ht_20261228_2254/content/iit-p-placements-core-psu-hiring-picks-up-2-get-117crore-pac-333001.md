@@ -17,5 +17,3 @@ Similarly, the average CTC for the MTech 2026 batch exceeded ₹16.20 lakh per a
 Key job roles offered to students included Software Development Engineer, System Software Engineer, Member of Technical Staff, Product Engineer, Data Scientist, Machine Learning Engineer, Generative AI Engineer, Desk Quant Analyst, GET, Data Scientist, Consultant, Business Analyst, and Analyst, among others. Top companies that extended job offers this season at IIT Patna included Google, BEL, BPCL, C-DOT, Samsung, Optum, L&T, Reliance, Microsoft, NVIDIA, Cisco, Goldman Sachs, Sprinklr, Media.net, and Tata Advanced Systems, among others.
 
 Apart from the IIT Patna Director Prof TN Singh, registrar Prof AK Thakur, A-Dean Resource Dr NK Tomar, Associate Chair, CCDC Rishabh Singh and other faculty and officials congratulated the students and said the second phase of the placement session will resume in mid-January 2026.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

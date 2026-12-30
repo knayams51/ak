@@ -1,6 +1,6 @@
 # Patna HC cancels ongoing appointment of assistant profs over quota ambiguity
 
-**PATNA** — PATNA: The Patna high court on Friday cancelled the advertisement for the ongoing appointment of assistant professors in Bihar's seriously understaffed state universities, being carried out by the Bihar State University Service Commission (BSUSC) since July 15, 2021, on the ground that it was "not sustainable due to lack of clarity on reservation roster and backlog vacancies".
+**Patna** — The Patna high court on Friday cancelled the advertisement for the ongoing appointment of assistant professors in Bihar's seriously understaffed state universities, being carried out by the Bihar State University Service Commission (BSUSC) since July 15, 2021, on the ground that it was "not sustainable due to lack of clarity on reservation roster and backlog vacancies".
 
 This development means that the appointment process would once again get delayed, as it happened in the past. Bihar universities and colleges are grappling with huge shortage of teachers, with several departments running without any teacher or just one or two.
 
@@ -23,5 +23,3 @@ The case was filed in November 2020, more than seven months before the interview
 BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on September 23, 2020, just ahead of the announcement of state assembly elections that year. However, soon after the statute for appointment was notified, it had to be amended on the intervention of chief minister Nitish Kumar to give weightage to candidates from Bihar following opposition from many quarters. Bihar legislature had passed the Bihar State University Service Commission Act in 2017 to vest the power of recruitment back in the commission, which was earlier dissolved in 2007. Ahead of the Lok Sabha elections, Bihar government had constituted the commission in February 2019 with Rajvardhan Azad as the chairman.
 
 Last time, the Bihar Public Service Commission (BPSC) had advertised 3,364 vacancies in 2014, nearly 17 years after the previous advertisement in 1997, and the interview process got underway in 2015 and stretched up to 2020 before the Commission was revived.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

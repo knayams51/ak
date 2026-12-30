@@ -17,5 +17,3 @@ He said that the agricultural road maps had been successful in improving farm pr
 He highlighted the state's progress, especially the 100 percent electrification and 125 units of free electricity. "Be it SC, ST, OBC, EBC, or minorities, no section has been left untouched, as the government has schemes and incentives for them."
 
 Janata Dal (United) leader Narendra Narayan Yadav separately filed his nomination for the deputy speaker's post. He is set to be elected unopposed on December 4. Yadav held the post in 2024 as well.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

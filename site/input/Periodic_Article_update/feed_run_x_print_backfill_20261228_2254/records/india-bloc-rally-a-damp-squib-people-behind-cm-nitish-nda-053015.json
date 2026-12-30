@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2025-09-02T01:48:39.579Z",
   "modified_at": "2025-09-02T01:48:39.579Z",
-  "word_count": 1128,
-  "reading_time_minutes": 6,
+  "word_count": 273,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -55,10 +55,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "f80fe16707bde5ed5d0333cd29f4363d1061497aa379c5ab24a6fb65baac6c64",
+      "content_sha256": "368eb5f03d1fd80c3479c3a7ec00d8e21d5169e83abe728bd5f0f4981b235ef7",
       "last_verified_at": "2026-12-28T17:24:43.828Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Adjacent Aditya Nath Jha column masked to white while preserving full-width headline and photo.",
+      "document_note": "Adjacent Aditya Nath Jha column excluded from body transcript and masked from clipping image; trailing clipped column flagged."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

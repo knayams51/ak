@@ -33,5 +33,3 @@ Earlier, parliamentary affairs minister Vijay Kumar Choudhary said the legitimac
 BJP leaders also termed it a good step initiated by the previous National Democratic Alliance (NDA) government, but urged the CM to look into the concerns raised.
 
 Former CM Jitan Ram Manjhi said that as per the data, 45% Mushahars and 46% Bhuniyas are in the rich category, and he would only thank the CM. "But the reality is to be seen to be believed," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

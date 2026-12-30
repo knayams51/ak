@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-06-24T12:05:31.000Z",
   "modified_at": "2025-06-24T12:05:32.000Z",
-  "word_count": 938,
+  "word_count": 916,
   "reading_time_minutes": 5,
   "topic": {
     "id": "social-issues-health-culture",
@@ -54,10 +54,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "27dd1c1326beca64d293f08225e2389a8f7544659cb218c91122c99af599f46b",
+      "content_sha256": "a89dcf35fdef31d2f6ea12bbb841e201e42145abaa0e13ee88aaee301713063f",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "garbage-dump-row-raises-its-head-in-east-champaran-ahead-of-672143-p3",
+  "companion_label": "Print Clipping"
 }

@@ -1,6 +1,6 @@
 # Slight dip in pass percentage, but stiff competition at the top
 
-**Patna** — PATNA: Call it pandemic impact. which forced closure of schools throughout the 2020-21 session, or lock of online ediscation faciltlies in the state, there has been a slight me the matriculation results - fron 80.59% last year to 7&17%- announced by the Bihar School Exam Board (BSEB) on
+**Patna** — Call it pandemic impact. which forced closure of schools throughout the 2020-21 session, or lock of online ediscation faciltlies in the state, there has been a slight me the matriculation results - fron 80.59% last year to 7&17%- announced by the Bihar School Exam Board (BSEB) on
 
 However, ihe coripetition at the top has been the stiffest this year. A maxinnum number of 109 students fig ure tn the top DO this year, The number of students in the top 10 was just 41 last year, whibe it was just 18 in 2019.
 

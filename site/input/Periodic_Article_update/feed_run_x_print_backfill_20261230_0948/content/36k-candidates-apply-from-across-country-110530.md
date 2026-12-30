@@ -1,6 +1,6 @@
 # 36k candidates apply from across country
 
-**Patna** — PATNA: Bihar State University Service Commission (BSUSC has s0 far received around 36,000 applications for the appointment of 4,633 assistant professors in 52 subsccts in the state's understaffed universities. The Last date for online sabmission of applications ends on December 2.
+**Patna** — Bihar State University Service Commission (BSUSC has s0 far received around 36,000 applications for the appointment of 4,633 assistant professors in 52 subsccts in the state's understaffed universities. The Last date for online sabmission of applications ends on December 2.
 
 For submission of hard copy, the candidates have more time, esd pahege iti ownevemangaet hard copy ications with didictacas tesa post is December 24. The commission had advertised the vacancies on September 23. just ahead of the announcement of state coctions
 

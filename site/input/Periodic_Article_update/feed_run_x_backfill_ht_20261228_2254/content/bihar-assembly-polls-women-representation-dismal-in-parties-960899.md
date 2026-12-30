@@ -23,5 +23,3 @@ The current assembly has 10.70% women members. Following the 2020 elections, 26 
 The highest representation of women in the Bihar assembly in the last seven decades was witnessed in 2010 when 34 women (14%) had won in a landslide victory for the NDA government.
 
 "The year 2010 had witnessed 307 women in the election fray and it has kept on increasing, showing their desire to contest for Vidhan Sabha, but the mainstream parties have not shown the inclination to field them, not even the BJP which has been vocal about 33% quota for women and the Nari Shakti Vandan Act. In fact, all the parties develop cold feet as winnability becomes the ultimate factor and as a result seats for women turn out to be more symbolic, with the kin of influential or tainted politicians getting the favour," said social analyst NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

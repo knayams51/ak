@@ -1,4 +1,4 @@
-# Bihar cops suddenly went cold on Yasin Bhatkal | Hindustan Times
+# Bihar cops suddenly went cold on Yasin Bhatkal
 
 **Patna** — The Bihar Police's 'disinterest' in seeking remand of top Indian Mujahideen (IM) operative Yasin Bhatkal and his associate Asadullah Akhtar despite Bhatkal's links to Darbhanga-Samastipur region in the state has come under intense scrutiny.
 

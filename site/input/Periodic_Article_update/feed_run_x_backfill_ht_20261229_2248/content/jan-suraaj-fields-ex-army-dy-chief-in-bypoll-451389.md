@@ -17,5 +17,3 @@ Singh will have a triangular contest. From the INDIA block, CPI-ML will field it
 The by-election for the four seats were necessitated after four MLAs Jitan Ram Manjhi, Sudama Prasad, Sudhakar Singh and Surendra Yadav got elected to the Lok Sabha, creating vacancies in Imamganj (Gaya), Tarari (Bhojpur) and Ramgarh (Aurangabad) and Belaganj (Gaya) respectively.
 
 Though Kishor is a new player in Bihar politics, but not new to the way politics is played in the state and across the country, having worked closely with the top leadership of most of the parties.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

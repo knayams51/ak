@@ -1,8 +1,6 @@
 # No lockdown for now; Bihar clamps night curfew, Sec 144 to fight virus
 
-**Patna** — PATNA
-
-Bihar will not go in for lockdown but will impose night curfew from 9 pm to 5 am and close all government and private educational institutions and postpone exams till May 15 to break the chain of Covid-19 pandemic, which has witnessed unprecedented spurt in the state in the last one month, with addition of 8,690 cases in the last 24 hours that took the tally of active cases to 50,000.
+**Patna** — Bihar will not go in for lockdown but will impose night curfew from 9 pm to 5 am and close all government and private educational institutions and postpone exams till May 15 to break the chain of Covid-19 pandemic, which has witnessed unprecedented spurt in the state in the last one month, with addition of 8,690 cases in the last 24 hours that took the tally of active cases to 50,000.
 
 Announcing this after marathon meetings with the district magistrates and later with the crisis management group during the day, chief minister Nitish Kumar said Sunday that section 144 of the Criminal Procedure Code (CrPC) will be imposed as per requirement in town areas and block level during the day to prohibit assemblies of four or more individuals and avoid any crowding.
 
@@ -33,5 +31,3 @@ All educational institutions shut and exams put off till May 15
 Malls, cinema halls, gyms, parks, religious places to stay shut
 
 Containment zones like last year to check spread of pandemic
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

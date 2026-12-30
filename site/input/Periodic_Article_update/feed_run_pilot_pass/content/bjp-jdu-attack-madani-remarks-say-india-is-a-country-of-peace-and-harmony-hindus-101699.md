@@ -1,4 +1,4 @@
-# BJP, JD(U) attack Madani remarks, say India is a country of peace and harmony | Hindustan Times
+# BJP, JD(U) attack Madani remarks, say India is a country of peace and harmony
 
 **Patna** — Jamiat Ulama-i-Hind (JUH) chief Maulana Arshad Madani's remarks that "Muslims face such a stringent discrimination in India that they can't even become vice-chancellors of any university" have evoked sharp reactions from Janata Dal (United) and Bharatiya Janata Party that termed the statement unwarranted and uncalled for.
 
@@ -19,5 +19,3 @@ Meanwhile, Madani's nephew Mehmood Madani, who is president of his section of JU
 His remarks, especially on jihad, were deemed to be as if he was supporting jihad (armed struggle) against some forces in the country.
 
 Bihar governor Arif Mohammad Khan, who is also known for his expertise in Islamic theology, reacted to Mehmood Madni's comments and referring to the Quran's right interpretation of 'jihad', he said: "Children are not taught the true meaning of 'jihad' and many educational institutions convey wrong interpretations."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

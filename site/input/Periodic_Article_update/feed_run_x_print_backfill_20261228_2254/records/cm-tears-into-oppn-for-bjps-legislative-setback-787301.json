@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-04-20T01:16:09.731Z",
   "modified_at": "2026-04-20T01:16:09.731Z",
-  "word_count": 1162,
-  "reading_time_minutes": 6,
+  "word_count": 557,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -54,10 +54,16 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "535cfe04fdd20fe47e911f9d7634314393c9a51da72bc4ba7664317a7c56861b",
+      "content_sha256": "7bb7c96636a63850a108d95b28cfe9e5ee7ed3dce7159bdd966fd4f676dc20fe",
       "last_verified_at": "2026-12-28T17:24:43.435Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Adjacent Agencies (Saina Nehwal) box masked to white while preserving full-width headline and photo.",
+      "document_note": "Adjacent Agencies (Saina Nehwal) box and OCR email/caption bleed excluded from body transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
+  "companion_label": "HT Digital Edition"
 }

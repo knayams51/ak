@@ -1,4 +1,4 @@
-# 6 more bills to be tabled in Bihar House | Hindustan Times
+# 6 more bills to be tabled in Bihar House
 
 **Patna** — Six more important Bills will be tabled in the Bihar Vidhan Sabha, in addition to four already placed on Tuesday, on Thursday during the ongoing Budget session, which ends on February 27.
 
@@ -35,5 +35,3 @@ Other Bills
 Bihar Private Professional Educational Institutions (Admission, Regulation and Fixation of Fee) Bill, 2026 proposes to regulate admission procedures, fee structures, and the overall management of private professional colleges within Bihar.
 
 Bihar Advocates Welfare Fund (Amendment) Bill, 2026 amends the 2019 Act to provide higher assistance and added new provision a, while another one is Bihar Secretariat Service (Amendment) Bill 2026.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

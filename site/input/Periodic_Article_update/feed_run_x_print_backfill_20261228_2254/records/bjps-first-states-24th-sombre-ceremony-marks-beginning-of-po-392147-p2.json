@@ -1,14 +1,14 @@
 {
   "id": "x_2044609659672392147-p2",
   "slug": "bjps-first-states-24th-sombre-ceremony-marks-beginning-of-po-392147-p2",
-  "title": "Samrat sworn in as Bihar CM with two deputies from JD(U)",
-  "summary": "Samrat sworn in with 2 - all ex-Finance Ministers to focus on Bihar’s real challenge ahead",
+  "title": "Samrat sworn in as Bihar CM: Sombre ceremony marks beginning of post-Nitish government",
+  "summary": "Former deputy chief minister Samrat Choudhary took oath as Bihar's 24th chief minister and first from the BJP, alongside JD(U) deputies Bijendra Prasad Yadav and Vijay Kumar Choudhary.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-16T02:51:44.533Z",
   "modified_at": "2026-04-16T02:51:44.533Z",
-  "word_count": 761,
-  "reading_time_minutes": 4,
+  "word_count": 484,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "d8ee3fea2c51c57cc8b567cd00c3fa96079a0bfa230abf90684feb9cbce897ca",
+      "content_sha256": "e0e4f4c6fc95d77e9dea339edd4bd00ba129c4305656560c4ba0ca2a60681d43",
       "last_verified_at": "2026-12-28T17:39:40.459Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Adjacent Subhash Pathak column masked to white to isolate target story while preserving full-width headline.",
+      "document_note": "Adjacent Subhash Pathak story ('NEW CM HOLDS 29 PORTFOLIOS') excluded from transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

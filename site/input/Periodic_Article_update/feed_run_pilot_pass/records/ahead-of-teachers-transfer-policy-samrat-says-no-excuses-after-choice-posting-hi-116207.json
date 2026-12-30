@@ -1,13 +1,13 @@
 {
   "id": "101781631116207",
   "slug": "ahead-of-teachers-transfer-policy-samrat-says-no-excuses-after-choice-posting-hi-116207",
-  "title": "Ahead of teachers' transfer policy, Samrat says no excuses after choice posting | Hindustan Times",
+  "title": "Ahead of teachers' transfer policy, Samrat says no excuses after choice posting",
   "summary": "Bihar Chief Minister Samrat Choudhary on Tuesday said that the government was trying to resolve the vexed issue of teachers' transfer with a policy that would favour all, but the teachers would also be required to deliver what is expected of them - quality education in schools.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-16T21:30:13.000Z",
   "modified_at": "2026-06-16T21:30:13.000Z",
-  "word_count": 547,
+  "word_count": 525,
   "reading_time_minutes": 3,
   "topic": {
     "id": "state-administration-vigilance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/others/ahead-of-teachers-transfer-policy-samrat-says-no-excuses-after-choice-posting-101781631116207.html",
       "original_article_id": "101781631116207",
       "published_at": "2026-06-16T21:30:13.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/ahead-of-teachers-transfer-policy-samrat-says-no-excuses-after-choice-posting-101781631116207.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a10bf08b81816541b06cbde9c195e9efd62e27eebbd7edc1cb6f0c04ac50acee",
+      "content_sha256": "92604a3de69689248b336de6e69d16d4b30d48e415524f2786c760d561b8cb81",
       "last_verified_at": "2026-08-29T12:46:16.254Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -8,7 +8,7 @@
   "published_at": "2026-01-14T04:29:21.754Z",
   "modified_at": "2026-01-14T04:29:21.754Z",
   "word_count": 829,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -50,10 +50,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "a400cab3499f879dd24dc667366deb42f3b05c4969fb4a86a56b9705837fccc3",
+      "content_sha256": "fa3686445321e4efa2aa87588c0f9c8e107664a3d360b0c88e3416a459c34f79",
       "last_verified_at": "2026-12-28T17:39:40.524Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "bbabu-third-univ-to-clear-decks-for-asst-prof-joining-in-pol-305801",
+  "companion_label": "HT Digital Edition"
 }

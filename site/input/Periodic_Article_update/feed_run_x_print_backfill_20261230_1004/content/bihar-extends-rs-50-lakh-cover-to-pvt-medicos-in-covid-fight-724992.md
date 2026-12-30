@@ -1,6 +1,6 @@
 # Bihar extends Rs 50-lakh cover to pvt medicos in Covid fight
 
-**Patna** — PATNA: Bihar’s health minister Mangal Pandey Wednesday announced Rs. kh insurance coverage fordoctors and healthcare stall in the private sector engaged in treatment of Covid- 19 patients, acceding to a key demand made by the Indian Mcedica) Association (IMA).
+**Patna** — Bihar’s health minister Mangal Pandey Wednesday announced Rs. kh insurance coverage fordoctors and healthcare stall in the private sector engaged in treatment of Covid- 19 patients, acceding to a key demand made by the Indian Mcedica) Association (IMA).
 
 “Under the Pradhan Mantri Gartb Kalyan package. the Rs SHakh insuranceayer willaiso beextonded to private sector doctors and healthoare staff falling prey to the virus during treatmem of Covad -19 patients, It will apply to all the private hospitals earmarked for Covid treatment by the district administration concerned This will hel pdeweiop confidence among doctors and healthcare staff,” he said.
 

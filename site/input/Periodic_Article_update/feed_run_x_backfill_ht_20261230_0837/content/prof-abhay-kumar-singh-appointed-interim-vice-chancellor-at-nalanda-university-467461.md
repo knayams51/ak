@@ -19,5 +19,3 @@ Sunaina Singh completed her six years as VC of Nalanda University on May 15, 202
 "Nalanda University, despite being a young institution, is home to scholars from over 30 nationalities at present enriching its diversity and pluralism on campus. In the last six years, the University has progressed from two schools to six and from two programmes to over 25, with around 1,000 students. The university has taken shape and now it is in the take off stage," she said.
 
 "During 2022-23 session, the total number of student enrolment is around 1,000 in both the regular and short programmes with around 76% of international students in regular programmes. Now I hope whoever comes will be able to take it further. Nalanda has been my workplace and I am happy to see the distance it has covered," she added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

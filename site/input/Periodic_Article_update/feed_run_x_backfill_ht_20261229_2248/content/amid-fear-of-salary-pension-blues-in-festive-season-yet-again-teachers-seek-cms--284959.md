@@ -29,5 +29,3 @@ Last year, the then Additional Chief Secretary (education) Dipak Kumar Singh had
 "Even DA remains low at 34% to university teachers, while it has reached 42% for Bihar govt employees. The arrear also remains unpaid. The teachers and employees are made to suffer at the slightest behest even though at present the universities are functioning at less than half the sanctioned strength," said the leaders.
 
 The HC had earlier, while hearing a contempt petition last year, cited the Division Bench order of 2018 with regard to modality of payment of pension to the retired employees of the Universities and observed that the practical implementation of the same was not being made. The court said that the retired employees must get pension every month.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

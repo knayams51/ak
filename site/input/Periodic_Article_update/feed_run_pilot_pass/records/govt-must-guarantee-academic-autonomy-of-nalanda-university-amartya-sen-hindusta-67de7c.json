@@ -1,14 +1,14 @@
 {
   "id": "c0a66011ae67de7c",
   "slug": "govt-must-guarantee-academic-autonomy-of-nalanda-university-amartya-sen-hindusta-67de7c",
-  "title": "Govt must guarantee academic autonomy of Nalanda University: Amartya Sen | Hindustan Times",
+  "title": "Govt must guarantee academic autonomy of Nalanda University: Amartya Sen",
   "summary": "Chancellor of Nalanda University, Prof Amartya Sen, has withdrawn his candidature for a second term as head of the transnational Nalanda University in Bihar citing political interference. Here he speaks to ARUN KUMAR in an exclusive interview about the need to restrain political interference and greater academic autonomy. He has also cleared the mist over university spendings",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-02-27T17:28:44.000Z",
   "modified_at": "2015-02-28T16:58:19.000Z",
-  "word_count": 621,
-  "reading_time_minutes": 4,
+  "word_count": 599,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/govt-must-guarantee-academic-autonomy-of-nalanda-university-amartya-sen/story-0jqsxw0Ilarliz6tGDfoFK.html",
       "original_article_id": "c0a66011ae67de7c",
       "published_at": "2015-02-27T17:28:44.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/govt-must-guarantee-academic-autonomy-of-nalanda-university-amartya-sen/story-0jqsxw0Ilarliz6tGDfoFK.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c5c52e7877db809ebc8d730cecca2881dfa241b501e56bddd096fba0e1caaba7",
+      "content_sha256": "af15065b83aae02d1cea62053a6476dda7fb30421887ed33d6e4f15f4e16102d",
       "last_verified_at": "2026-08-29T12:46:16.530Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

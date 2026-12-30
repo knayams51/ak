@@ -1,4 +1,4 @@
-# Process for next govt after Nitish's RS oath on April 10: Bihar BJP chief | Hindustan Times
+# Process for next govt after Nitish's RS oath on April 10: Bihar BJP chief
 
 **Patna** — Bihar chief minister Nitish Kumar will take oath as the Rajya Sabha member on April 10 and the process for the new government formation would begin after that, said Bihar BJP president Sanjay Saroigi, adding that Nitish will be part of the consulting process.
 
@@ -19,5 +19,3 @@ As far as Nitish Kunar is concerned, he has been engaged with his usual daily ro
 "Nitish Kumar walks the talk. His passion for Bihar is what has helped the state come this far. So, he is busy with his work, reviewing development work, announcing new ones and inaugurating completed ones. There is nothing new in it. That has been his style of functioning and he is doing just that. He is not the one to waste time," said parliamentary affairs minister Vijay Kumar Choudhary.
 
 However, with the end of Nitish era in Bihar, there is one thing clear that finding his successor will not be easy simply because of the big line he has drawn both in terms of successful running a coalition for two decades and basic development that remained elusive to the state for a long time.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

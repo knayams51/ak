@@ -1,4 +1,4 @@
-# Bihar inter results 2025: Girls outperfom boys; overall success rate at 85.19% | Hindustan Times
+# Bihar inter results 2025: Girls outperfom boys; overall success rate at 85.19%
 
 **Patna** — Girls outperformed boys in the Bihar intermediate examination results announced by the Bihar School Examination Board (BSEB) on Monday, with 19 girls securing the top five ranks, across science, arts and commerce streams, out of 26 students.
 
@@ -21,5 +21,3 @@ Board chairman Anand Kishor highlighted that Bihar Board has now published resul
 In contrast, national boards such as the Central Board of Secondary Education (CBSE) and the Indian Certificate of Secondary Education (ICSE) conduct examinations till mid-April, with results typically declared in May.
 
 While the early declaration of results by the Bihar Board gives students a head start, they may still have to wait for admissions to reputed institutions, most of which follow national board schedules. Many state boards also release their results in May.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

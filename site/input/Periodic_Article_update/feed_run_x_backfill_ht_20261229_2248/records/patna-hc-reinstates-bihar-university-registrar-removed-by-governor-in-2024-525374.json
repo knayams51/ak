@@ -4,10 +4,10 @@
   "title": "Patna HC reinstates Bihar university registrar removed by governor in 2024",
   "summary": "Justice Anjani Kumar Sharan quashed the order transferring Sanjay Kumar from the university in Bihar's Muzaffarpur to his parent college on June 20, 2024",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-02-14T14:48:45.000Z",
   "modified_at": "2025-02-14T14:48:45.000Z",
-  "word_count": 460,
+  "word_count": 459,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "2a0dff699950332191c921367a84aa13508fa162a63532e2821a142ddadbf51b",
+      "content_sha256": "1ea36b02a2e44d3e3bd19a29f33041cf66a823ddd48802179ec0479958931675",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

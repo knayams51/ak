@@ -1,13 +1,13 @@
 {
   "id": "101782470726381",
   "slug": "patna-hc-criticises-autocratic-action-of-state-on-decades-old-land-ownership-hin-726381",
-  "title": "Patna HC criticises 'autocratic action' of state on decades old land ownership | Hindustan Times",
+  "title": "Patna HC criticises 'autocratic action' of state on decades old land ownership",
   "summary": "Hearing his civil writ petition, a single-judge bench of Justice Sourendra Pandey ordered the local administration to immediately resume issuing rent receipts to the petitioner",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-26T10:45:25.000Z",
   "modified_at": "2026-06-26T10:45:26.000Z",
-  "word_count": 368,
+  "word_count": 346,
   "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-criticises-autocratic-action-of-state-on-decades-old-land-ownership-101782470726381.html",
       "original_article_id": "101782470726381",
       "published_at": "2026-06-26T10:45:25.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-criticises-autocratic-action-of-state-on-decades-old-land-ownership-101782470726381.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "4d24a7df2dbeb28ad55baeec96b656e4bc17e98a5619afacf42a41b2a22c00dc",
+      "content_sha256": "7c8638c86dd9b05401fa8b6741fe823ab216a317828cafe3e607ca02cae92c11",
       "last_verified_at": "2026-08-29T12:46:16.244Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

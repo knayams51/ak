@@ -1,6 +1,6 @@
 # People understand everything, they're set to give NDA big mandate: Modi in Bihar
 
-**PATNA** — PATNA: Prime Minister Narendra Modi on Sunday said that the manifesto of the NDA for Bihar is an honest and farsighted blueprint shared with the people for the state's growth and prosperity, while on the other hand, the manifesto of Mahagathbandhan is a bundle of lies and deceit.
+**Patna** — Prime Minister Narendra Modi on Sunday said that the manifesto of the NDA for Bihar is an honest and farsighted blueprint shared with the people for the state's growth and prosperity, while on the other hand, the manifesto of Mahagathbandhan is a bundle of lies and deceit.
 
 "Ye public hai sab jaanti hai. (The people understand everything). Those who plundered Bihar and pushed it into the dark period of jungle rai, unleashing lawlessness, closing industries like Dalmianagar in Rohtas, which once thrived with sugar, paper and cement units, and forcing migration cannot be trusted to change and usher in development. Before 2005, it was the period of massacres and even doctors had to move with security guards due to fear of abduction, while those getting salary hike shuddered fearing extortion call," he said.
 
@@ -23,5 +23,3 @@ He said the NDA government had brought the small farmers to the mainstream of ag
 Modi said the government has plans to focus on education and skill development, as Bihar has a maximum youth population. "Bihar's youth will work in the state with a big MSME network and make a name for themselves. The Nitish government has already announced creation of one core employment opportunity in the next five years. Bihar will contribute to the Make in India initiative in a big way as the textile, tech and tourism hub for eastern India," he added.
 
 Modi said that land of Babu Veer Kunwar Singh, the hero of 1857 revolution, and Sachidanand Sinha, the first chairman of the Constituent Assembly, would be developed in keeping with the philosophy of developing heritage.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

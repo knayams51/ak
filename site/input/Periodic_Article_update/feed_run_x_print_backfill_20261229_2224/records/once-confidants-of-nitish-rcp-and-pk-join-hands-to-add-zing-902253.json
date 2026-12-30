@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "628a4ae3466eb801b40d2ac2db28492d9e5c1d8d791703593fce7afa89b7dcfc",
+      "content_sha256": "10b3cbf73c339b5dbc63534b1c587ec6e6b04410ba194371f82ef5e9f3c5ad54",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

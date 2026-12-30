@@ -4,10 +4,10 @@
   "title": "Para-Olympics badminton gold medalist nominated for 'Player of the Year' award by BWF",
   "summary": "PATNA: Ace shuffler Pramod Bhagat who won a gold medal in the Tokyo Para-Olympics has been nominated among six international players in the para-badminton (male) category for the 'Player of the Year Prize' by the Badminton World Federation",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2021-11-12T17:17:46.000Z",
   "modified_at": "2021-11-12T17:17:46.000Z",
-  "word_count": 292,
+  "word_count": 269,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "7f8478b501ca7d7af98885daff642c9753c6020caa400a51c46cd11990909e80",
+      "content_sha256": "6a7f90117501124b0648504990e62c74ffe963072e0ab89cc1b293e279749954",
       "last_verified_at": "2026-12-30T03:55:23.504Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,14 +1,14 @@
 {
   "id": "101782908532126",
   "slug": "bihar-misses-july-1-deadline-for-211-new-colleges-hindustan-times-532126",
-  "title": "Bihar misses July 1 deadline for 211 new colleges | Hindustan Times",
+  "title": "Bihar misses July 1 deadline for 211 new colleges",
   "summary": "The ambitious scheme announced the NDA government is a part of Saat Nischay-3 flagship programme and aims to expand higher education to every block of the state",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-07-01T12:22:11.000Z",
   "modified_at": "2026-07-01T12:22:11.000Z",
-  "word_count": 633,
-  "reading_time_minutes": 4,
+  "word_count": 611,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-misses-july-1-deadline-for-211-new-colleges-101782908532126.html",
       "original_article_id": "101782908532126",
       "published_at": "2026-07-01T12:22:11.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-misses-july-1-deadline-for-211-new-colleges-101782908532126.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "d3412342de6a4ca20787d457a3f81018a381bed8b895cd02169db5edf781655f",
+      "content_sha256": "c3efc4f2bbb2d8afe96263836a838c2537c72db45fb300bf848b5d5e614c355e",
       "last_verified_at": "2026-08-29T12:46:16.236Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

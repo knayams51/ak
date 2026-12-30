@@ -1,6 +1,6 @@
 # Nitish to share Bihar’s ‘turnaround’ story with diaspora
 
-**Patna** — PATNA: Having got himself relieved from the additional work foad as the JD(U} president. chief minister Nitish Kumar is now set to crmbosk on anew outreach beginaing with interaction with the prople from Bihar and Jharkhand liv ing in north Amxrica.
+**Patna** — Having got himself relieved from the additional work foad as the JD(U} president. chief minister Nitish Kumar is now set to crmbosk on anew outreach beginaing with interaction with the prople from Bihar and Jharkhand liv ing in north Amxrica.
 
 Oa January 16. the BiharJtattthand Association of Nocth America, in collaboration with po bona hit in New York. has organised an tateraction of the diaspora with Kurnar. who will be the keynote speaker at the online programme through Zoom. k will also be availabic on social
 

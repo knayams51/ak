@@ -1,13 +1,13 @@
 {
   "id": "944ca409f674f7d9",
   "slug": "bihars-revolutionary-matuk-falls-in-love-with-aap-india-news-74f7d9",
-  "title": "Bihar's 'revolutionary' Matuk falls in love with AAP | India News",
+  "title": "Bihar's 'revolutionary' Matuk falls in love with AAP",
   "summary": "Bihar's (in)famous 'love guru', Matuknath Choudhary, whose decision to leave his first wife to live with his student Julie in 2006 hit the headlines, desperately wants to join the Aam Aadmi Party (AAP). | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2014-01-15T19:40:42.000Z",
   "modified_at": "2014-01-15T19:42:29.000Z",
-  "word_count": 271,
+  "word_count": 249,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-s-revolutionary-matuk-falls-in-love-with-aap/story-CwZIYC2pgksoCEiB1CkYjM.html",
       "original_article_id": "944ca409f674f7d9",
       "published_at": "2014-01-15T19:40:42.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-s-revolutionary-matuk-falls-in-love-with-aap/story-CwZIYC2pgksoCEiB1CkYjM.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "5623379290873ef70825b314cb8886465e812033755cacdbe3bc96774d052535",
+      "content_sha256": "d75496d7af55b89da687b71623832cb740cffaa4540410078a7a2896c5ca9099",
       "last_verified_at": "2026-08-29T12:46:16.532Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

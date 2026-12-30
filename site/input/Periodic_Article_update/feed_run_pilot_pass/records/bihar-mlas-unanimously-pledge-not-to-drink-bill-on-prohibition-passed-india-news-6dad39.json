@@ -1,13 +1,13 @@
 {
   "id": "4c9115ea8d6dad39",
   "slug": "bihar-mlas-unanimously-pledge-not-to-drink-bill-on-prohibition-passed-india-news-6dad39",
-  "title": "Bihar MLAs unanimously pledge not to drink, bill on prohibition passed | India News",
+  "title": "Bihar MLAs unanimously pledge not to drink, bill on prohibition passed",
   "summary": "Bihar legislators vowed on Wednesday to stay away from liquor and inspire others, before they unanimously passed a law to initiate alcohol prohibition in the state. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2016-03-30T15:46:31.000Z",
   "modified_at": "2016-03-30T15:46:55.000Z",
-  "word_count": 465,
+  "word_count": 443,
   "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-mlas-unanimously-pledge-not-to-drink-bill-on-prohibition-passed/story-dbVe7ByxzPzy37lY61wOLN.html",
       "original_article_id": "4c9115ea8d6dad39",
       "published_at": "2016-03-30T15:46:31.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-mlas-unanimously-pledge-not-to-drink-bill-on-prohibition-passed/story-dbVe7ByxzPzy37lY61wOLN.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "3ca75793bb4e869c60141a75cd653555ab35d6b2a35aae08d912c040eebf42d6",
+      "content_sha256": "b8363c46e0375dcfc4ef26a66aefbea2ba4f02bd67bc83cb45587f351a5b58b5",
       "last_verified_at": "2026-08-29T12:46:16.518Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

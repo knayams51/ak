@@ -1,6 +1,6 @@
 # Bihar: Modi targets RJD-Congress, warns against attempt to steal 'Jananayak' tag
 
-**Patna** — Patna: Prime Minister Narendra Modi on Saturday hit out at the RJD-Congress combine for derailing the education system in Bihar and said that the NDA government under chief minister Nitish Kumar worked hard to bring it on track.
+**Patna** — Prime Minister Narendra Modi on Saturday hit out at the RJD-Congress combine for derailing the education system in Bihar and said that the NDA government under chief minister Nitish Kumar worked hard to bring it on track.
 
 He was speaking after unveiling various youth-centric initiatives worth more than ₹62, 000 crore, including push to ITIs for youth skilling, education and entrepreneurship, through video conferencing from Delhi. Chief minister Nitish Kunar attended the function in Patna with his cabinet colleagues.
 
@@ -33,5 +33,3 @@ Highlighting the welfare schemes for youth and constitution of the Youth Commiss
 "The previous government had done nothing. We started in earnest in 2005 and worked on all the aspects. We have been focussed on establishing rule of law and inclusive development. We have provided around 50 lakh jobs and employment opportunities in the last five years and plan to double it in the next five," he added.
 
 Deputy CMs Samrat Choudhary and Vijay Kumar Sinha, union minister Lalan Singh, Rajya Sabha MP and JD-U working president Sanjay Jha, water resources minister Vijay Kumar Choudhary and several other dignitaries were present on the occasion. Many beneficiaries also narrated their stories before the PM.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

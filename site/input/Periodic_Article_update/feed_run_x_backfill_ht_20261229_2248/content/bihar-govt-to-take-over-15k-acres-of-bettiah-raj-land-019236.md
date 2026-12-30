@@ -21,5 +21,3 @@ Harendra Kishor Singh was the last zamindar of Bettiah Raj who died in March 189
 Additional chief secretary Dipak Kumar Singh siad that the land was earlier also under the board of revenue through the Court of Wards, but now it would be directly under the government for use in community welfare schemes. "The Bill empowers the Bihar government to make the best use of the land of Bettiah Raj," he added.
 
 The Vidhan Sabha also passed the Goods and Service Tax (2nd amendment) Bill, 2024 by voice vote. Moving the Bill, Deputy CM Samrat Choudhary, who holds the finance portfolio, said the bill was the need of the hour, as an ordinance was already in place amending the 2017 Act.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

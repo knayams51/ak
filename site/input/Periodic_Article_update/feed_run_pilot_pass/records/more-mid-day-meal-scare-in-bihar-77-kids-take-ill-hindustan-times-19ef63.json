@@ -1,13 +1,13 @@
 {
   "id": "090792846519ef63",
   "slug": "more-mid-day-meal-scare-in-bihar-77-kids-take-ill-hindustan-times-19ef63",
-  "title": "More mid-day meal scare in Bihar: 77 kids take ill | Hindustan Times",
+  "title": "More mid-day meal scare in Bihar: 77 kids take ill",
   "summary": "Just days after the July 16 Masrakh (Chhapra) mid-day meal (MDM) tragedy, which claimed 23 lives, around 77 children fell ill after eating their meals schools in Arwal and Jamui districts of Bihar on Wednesday. The first incident was stated to be a case of indigestion, whereas 'foul play' was suspected in Jamui. Arun Kumar reports.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2013-07-31T16:33:36.000Z",
   "modified_at": "2013-07-31T16:38:22.000Z",
-  "word_count": 536,
+  "word_count": 514,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/more-mid-day-meal-scare-in-bihar-77-kids-take-ill/story-IDbtqzEiZmtI6J2u6wPG3M.html",
       "original_article_id": "090792846519ef63",
       "published_at": "2013-07-31T16:33:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/more-mid-day-meal-scare-in-bihar-77-kids-take-ill/story-IDbtqzEiZmtI6J2u6wPG3M.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "bf57ed371a15a9eaecbd1c129cb786941bb20cdbce79854643240423e3c347fa",
+      "content_sha256": "5db5586ac129b981650fb23b278916496d0b3b46c2ccc62983ddf705ac1f7b1f",
       "last_verified_at": "2026-08-29T12:46:16.537Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

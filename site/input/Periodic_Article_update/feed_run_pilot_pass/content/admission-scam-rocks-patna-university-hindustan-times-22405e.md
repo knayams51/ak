@@ -1,4 +1,4 @@
-# Admission scam rocks Patna University | Hindustan Times
+# Admission scam rocks Patna University
 
 **Patna** — In a major development, Patna University on Friday suspended former Coordinator of the Department of Business Administration (BBA) PC Verma and replaced prof-in-charge of Patna College Ran Bijay Kumar for serious lapses in the admission process. It also decided to refer the admission process for vigilance probe.
 
@@ -13,5 +13,3 @@ Patna University VC Shyam Lal said that the action had been taken on the basis o
 "The admissions were carried out keeping the university in dark. The university had no communication in this regard. By the time the letter of the minister reached me, the process had been initiated. There is a system in place for everything and nobody can avoid them. What is more, the department approached the minister directly and took suo motu action," said the VC.
 
 The problem started after the Department of BBA increased the number of seats from 60 to over 200 on the basis of a letter from HRD Minister Hari Narain Singh, addressed to the Vice Chancellor. Singh suggested that in view of demand, the seats should be increased. On that basis, seats were increased without following the laid down procedures of the university.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

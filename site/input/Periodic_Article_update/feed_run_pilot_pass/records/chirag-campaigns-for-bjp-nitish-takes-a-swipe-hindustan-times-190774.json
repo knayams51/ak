@@ -1,13 +1,13 @@
 {
   "id": "101667231190774",
   "slug": "chirag-campaigns-for-bjp-nitish-takes-a-swipe-hindustan-times-190774",
-  "title": "Chirag campaigns for BJP, Nitish takes a swipe | Hindustan Times",
+  "title": "Chirag campaigns for BJP, Nitish takes a swipe",
   "summary": "Chirag, who did a roadshow in Mokama on his birthday, said he and his father late Ram Vilas Paswan were uneasy even in 2017 when Nitish Kumar had switched sides and realigned with BJP.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-10-31T15:46:30.000Z",
   "modified_at": "2022-10-31T15:46:30.000Z",
-  "word_count": 349,
+  "word_count": 327,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/chirag-campaigns-for-bjp-nitish-takes-a-swipe-101667231190774.html",
       "original_article_id": "101667231190774",
       "published_at": "2022-10-31T15:46:30.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/chirag-campaigns-for-bjp-nitish-takes-a-swipe-101667231190774.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "d510a5970f5b7c2aaaebf9bdc15d46eb62cbe4650b0a5bd4f3dcfb1007acc4ef",
+      "content_sha256": "db7270fd05545e9ed368dcccae29f5fef32cd546090e51555724c95b0145ff3c",
       "last_verified_at": "2026-08-29T12:46:16.448Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

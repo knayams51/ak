@@ -13,5 +13,3 @@ RL Chongthu, secretary to the governor, has instructed that the draft statutes p
 The SHEC has also been vested with the responsibility of suggesting a roadmap to the chancellor as well as the Bihar government for implementation of the new education policy (NEP) in the higher education sphere.
 
 SHEC was constituted under the Bihar State Higher Education Council Act, 2018. The bill had been passed by the Bihar assembly in March 2018 itself, but it got the governor's nod in January 2020.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

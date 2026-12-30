@@ -1,6 +1,6 @@
 # BJP's Prem Kumar unanimously elected Bihar Speaker, deputy Speaker poll on Dec 4
 
-**PATNA** — PATNA: Senior Bharatiya Janata Party (BJP) leader Prem Kumar was unanimously elected Speaker of the Bihar Legislative Assembly through voice vote on Tuesday.
+**Patna** — Senior Bharatiya Janata Party (BJP) leader Prem Kumar was unanimously elected Speaker of the Bihar Legislative Assembly through voice vote on Tuesday.
 
 Chief minister Nitish Kumar and leader of Opposition, Tejashwi Prasad Yadav, in keeping with the tradition, took Prem Kumar to the dais where he occupied the Speaker's chair.
 
@@ -31,5 +31,3 @@ Parliamentary affairs minister Vijay Kumar Sinha recalled how he was the last Sp
 Tejashwi said it was a matter of happiness that Prem Kumar came from Gayaji, the land of Vishnu and Buddh. "I am confident that you will take both sides along, as the Opposition is also part of the government and it has its defined role of showing the mirror. We all have the same responsibility here and we will keep raising the issues of the people to make unemployment, migration and poverty-free Bihar. There is no personal enmity, only Bihar's interest," he added.
 
 Leaders of various other parties also spoke on the occasion.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,8 +1,6 @@
 # Kushwaha among 12 picked for Legislative Council
 
-**Patna** — PATNA
-
-A day after the Bihar Cabinet authorised chief minister Nitish Kumar for shortlisting names for nomination to the state's Legislative Council, the long pending decision was promptly taken on Wednesday with the announcement of 12 names. The list has been approved by the Governor's secretariat and notified in the gazette.
+**Patna** — A day after the Bihar Cabinet authorised chief minister Nitish Kumar for shortlisting names for nomination to the state's Legislative Council, the long pending decision was promptly taken on Wednesday with the announcement of 12 names. The list has been approved by the Governor's secretariat and notified in the gazette.
 
 Later in the day, all 12 were sworn in.
 
@@ -37,5 +35,3 @@ Nominations from the Governor's quota include two ministers, Ashok Choudhary and
 The other 10
 
 Others nominated are Upendra Kushwaha, Prof Ram Bachan Rai, Sanjay Kumar Singh, Lalan Kumar Sarraf, Rajendra Prasad Gupta, Sanjay Singh, Devesh Kumar, Pramod Kumar, Ghanshyam Thakur and Nivedita Singh.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

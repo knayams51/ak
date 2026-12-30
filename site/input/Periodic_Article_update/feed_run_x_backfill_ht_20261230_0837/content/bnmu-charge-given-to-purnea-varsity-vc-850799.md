@@ -21,5 +21,3 @@ Apart from BNMU, the universities having vacancy at the top over the next one we
 After the appointment of VCs, the process for appointment of pro-VCs would be taken up. Along with the six VCs completing their term this month, the tenure of seven Pro-VCs will also end.
 
 They were all appointed on September 19, 2020, by the Raj Bhawan just ahead of the Election Commission notification for Bihar Assembly elections to end the long spell ad hocism.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

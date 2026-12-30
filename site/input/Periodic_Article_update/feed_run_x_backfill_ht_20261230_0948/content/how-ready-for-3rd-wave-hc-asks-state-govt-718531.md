@@ -1,8 +1,6 @@
 # How ready for 3rd wave, HC asks state govt
 
-**Patna** — PATNA
-
-The Patna High Court on Tuesday sought to know how well the state prepared learning from the past in view of the anticipated third wave of Covid-19 pandemic and its likely impact on children.
+**Patna** — The Patna High Court on Tuesday sought to know how well the state prepared learning from the past in view of the anticipated third wave of Covid-19 pandemic and its likely impact on children.
 
 "Our focus is on the rural areas and that we have made clear from day one. All that we say that the Centre's digital programme for death registration be put in place, as it will help the state in forward planning, be it in terms of infrastructure, testing in rural areas, oxygen requirement or extending social welfare schemes. If correct and up-to-date data is not there, how can the state plan?" the bench of Chief Justice Sanjay Karol and Justice Sanjay Kumar asked advocate general Lalit Kishore.
 
@@ -21,5 +19,3 @@ The bench was also particular about the figures of testing in the rural areas an
 To a court's query on supply of liquified medical oxygen, the AG said the requirement had come down significantly and the state was also in the process of setting up its own generation plants and involving private parties. However, the bench asked if the oxygen situation in the state was good enough to handle the anticipated third wave.
 
 There was another application filed with regard to decongestion of prisons in the state. However, the court said it should be filed as an independent petition and before that the petitioner, Sameer Kumar, should draw the attention of the authorities towards the issue.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

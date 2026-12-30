@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2021-03-11T04:52:34.245Z",
   "modified_at": "2021-03-11T04:52:34.245Z",
-  "word_count": 408,
-  "reading_time_minutes": 3,
+  "word_count": 407,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -51,10 +51,13 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "6c36633efeba74843ffc12199e3ff0acc7fe71e96812e330b2d55f3c77acbd11",
+      "content_sha256": "d9b844b137c1622d1a3ef23fe4a8679ca8572e3ec4475b60b1b8661999233166",
       "last_verified_at": "2026-12-30T04:18:53.765Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Thin adjacent column sliver trimmed from right margin; full headline and body preserved."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

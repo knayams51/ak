@@ -1,6 +1,6 @@
 # Bihar migrants rushing home pose a serious threat
 
-**PATNA** — PATNA: Bihar has been relatively better off so far amid the raging fear of novel coronavirus (Covid-19) outbreak and the growing threat perception over potential community transmission.
+**Patna** — Bihar has been relatively better off so far amid the raging fear of novel coronavirus (Covid-19) outbreak and the growing threat perception over potential community transmission.
 
 However, the state has a huge migrant population both at home and abroad, which is a cause for worry.
 
@@ -45,5 +45,3 @@ Gujarat 4.79
 Rest of India 13.25
 
 Source: Tata Institute of Social Sciences
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

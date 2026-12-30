@@ -1,4 +1,4 @@
-# Mobs punishing criminals, administration: experts | Hindustan Times
+# Mobs punishing criminals, administration: experts
 
 **Patna** — Mob violence in Bihar has developed a disconcerting pattern of late. Be it a road accident, petty theft or snatching bid, the result in invariably the same: perpetrators of the crime, if caught, are dealt "instant justice" by an unforgiving mob.
 
@@ -11,5 +11,3 @@ Psychologists attribute this trend to growing intolerance and insecurity, which 
 Professor Prabha Shukla of the Institute of Psychological Research and Service, Patna University, says growing incidents of mob violence are all examples of "extreme behaviour". "It is a reaction against crime as well as the administration. People had very high expectations from the police, but those have not been met. They also find redressal a lengthy and uncertain process."
 
 Dr Iftikhar Hussain of Patna College says a growing sense of insecurity often results in incidents of mob violence. "They take the law into their own hands as they either don't trust the system or just want to vent their frustration. Most of them happen to be restless youth bereft of any opportunity."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Pay scale for 1.78 lakh teachers to be appointed through BPSC finalised | Hindustan Times
+# Pay scale for 1.78 lakh teachers to be appointed through BPSC finalised
 
 **Patna** — Bihar government's high-powered committee has finalised a better pay scale for the new lot of 1.78 lakh teachers to be appointed through the Bihar Public Service Commission (BPSC), people familiar with the matter said. The proposal will likely be tabled before the cabinet on Tuesday, they said.
 
@@ -21,5 +21,3 @@ The number of vacancies identified includes 85,477 in primary schools, 1,745 in 
 This is a major policy shift of the Nitish Kumar-led government, which had stuck with the appointments through PRIs and ULBs all through since 2006, despite concerns expressed over quality and controversies surrounding the alleged doctoring of documents landing in the Patna high court. The vigilance probe is on under high court monitoring for the last seven years.
 
 In the election year, the appointment of 1.78 lakh teachers is in keeping with the Grand Alliance government's announcement to give at least 10 lakh jobs. The Rashtriya Janata Dal made joblessness a big issue during the 2020 state assembly election.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

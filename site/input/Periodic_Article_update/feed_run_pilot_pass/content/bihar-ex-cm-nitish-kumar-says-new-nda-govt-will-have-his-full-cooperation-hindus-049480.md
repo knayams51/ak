@@ -1,4 +1,4 @@
-# Bihar: Ex-CM Nitish Kumar says new NDA govt will have his full cooperation | Hindustan Times
+# Bihar: Ex-CM Nitish Kumar says new NDA govt will have his full cooperation
 
 **Patna** — Nitish Kumar on Tuesday resigned as Bihar's chief minister after a decades-long tenure, marking a significant political transition in the state, but assured full cooperation and guidance to the incoming government led by the Bharatiya Janata Party (BJP).
 
@@ -13,5 +13,3 @@ Recalling the formation of the NDA government on November 24, 2005, for the firs
 "We have been continuously engaged in development work. A lot of work has also been done for women and youth. The government has worked for the development of all sections of society from the very beginning - whether Hindus, Muslims, upper castes, backward classes, extremely backward classes, Dalits, or Mahadalits," he added.
 
 BJP's Samrat Choudhary has been elected as the legislative party leader in Bihar at the NDA meeting in Patna, paving way for him to take oath as the next chief minister of the state.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

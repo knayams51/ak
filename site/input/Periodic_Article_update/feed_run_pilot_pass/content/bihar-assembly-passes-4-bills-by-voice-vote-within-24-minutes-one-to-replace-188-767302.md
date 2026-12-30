@@ -1,4 +1,4 @@
-# Bihar Assembly passes 4 bills by voice vote within 24 minutes, one to replace 1887 British era Act | Hindustan Times
+# Bihar Assembly passes 4 bills by voice vote within 24 minutes, one to replace 1887 British era Act
 
 **Patna** — Bihar Legislative Assembly on Tuesday passed four Bills with voice vote within 24 minutes. All the bills were moved by parliamentary affairs minister Vijay Kumar Choudhary.
 
@@ -33,5 +33,3 @@ Under the present legislation the members of Empowered Standing Committee are no
 Bihar Civil Court Bill 2026
 
 Coming 114 year an after Bihar became a state, the new bill replaces the old British law of 1887 (Bengal, Agra and Assam Civil Courts Act) in line with the specific judicial requirements of Bihar. Till now, Bihar worked under the Act of 1887.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

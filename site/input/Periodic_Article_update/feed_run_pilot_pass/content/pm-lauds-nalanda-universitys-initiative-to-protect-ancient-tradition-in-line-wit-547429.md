@@ -1,4 +1,4 @@
-# PM lauds Nalanda University's initiative to protect ancient tradition in line with tech era | Hindustan Times
+# PM lauds Nalanda University's initiative to protect ancient tradition in line with tech era
 
 **Patna** — Prime Minister Narendra Modi during his monthly radio programme "Mann Ki Baat" on Sunday appreciated the meaningful contribution of Nalanda University to address critical questions beyond rapid technological advancement and innovation.
 
@@ -25,5 +25,3 @@ Conceived as a platform for dissertation defence and scholarly debate, it revive
 Nalanda University VC Prof Sachin Chaturvedi said that PM's recognition of the institution's efforts is both a matter of pride and a source of inspiration, as it strives to revitalise India's intellectual traditions and carry forward Nalanda's enduring legacy of knowledge, dialogue, and coexistence -- a legacy that shaped the intellectual landscape of Asia for centuries.
 
 "We are committed to further strengthening our efforts to connect India's ancient knowledge traditions with contemporary global discourses," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

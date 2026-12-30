@@ -1,4 +1,4 @@
-# Nitish unable to act on his own, I want my share: Kushwaha | Hindustan Times
+# Nitish unable to act on his own, I want my share: Kushwaha
 
 **Patna** — Janata Dal-United (JD-U) parliamentary board chairman Upendra Kushwaha, who has been upset with his own party leadership, on Tuesday attacked Bihar chief Minister Nitish Kumar once again, saying he was not more "able to act on his own".
 
@@ -25,5 +25,3 @@ Kumar's presence at the rally had set the tone for his separation from the undiv
 He also referred to the alleged attack on his vehicle in Ara, which the district administration refuted, and showed a short clip. "The subdivisional officer and the subdivisional police officer have said in their preliminary report that there was no such incident. Therefore, I wanted to show you the video clip. I urge the chief secretary and DGP to get the incident of stone pelting on my vehicle probed at their level," he said.
 
 Kushwaha had founded Rashtriya Lok Samata Party (RLSP) in 2013 and his party won three Lok Sabha seats in 2014 as part of the BJP-led National Democratic Alliance (NDA). He himself became a union minister but quit NDA ahead of 2019 parliamentary polls in which he fought from two seats and lost from both. After drawing a blank also in 2020 Bihar assembly polls, he merged his party with Kumar's JD-U in March 2021 and was later made an MLC (member of legislative council).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "c15eb5d17e48de21",
   "slug": "bihar-completes-board-exam-in-7-days-india-news-48de21",
-  "title": "Bihar completes Board exam in 7 days | India News",
+  "title": "Bihar completes Board exam in 7 days",
   "summary": "Bihar was followed by Jharkhand and West Bengal boards, which took 10 days to complete the process, reports Arun Kumar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-01-25T16:08:00.000Z",
   "modified_at": "2007-01-25T22:11:00.000Z",
-  "word_count": 359,
+  "word_count": 337,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-completes-board-exam-in-7-days/story-wxy83bEEBK8n4arRIN0HPN.html",
       "original_article_id": "c15eb5d17e48de21",
       "published_at": "2007-01-25T16:08:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-completes-board-exam-in-7-days/story-wxy83bEEBK8n4arRIN0HPN.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "89346ea5772dfd27f5902873cfddba97ace61e03e21ee8960b93281a5de87fc5",
+      "content_sha256": "0cb205654b165bce9cbe7f653f031178ada070f49dd6d46a054d55205001665e",
       "last_verified_at": "2026-08-29T12:46:16.584Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

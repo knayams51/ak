@@ -1,13 +1,13 @@
 {
   "id": "101776347703906",
   "slug": "entire-bihar-with-pm-on-33-quota-for-women-samrat-hindustan-times-703906",
-  "title": "Entire Bihar with PM on 33% quota for women: Samrat | Hindustan Times",
+  "title": "Entire Bihar with PM on 33% quota for women: Samrat",
   "summary": "The entire Bihar stands with his decision and the PM is working to strengthen all the sisters of the country, said the CM",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-16T13:55:03.000Z",
   "modified_at": "2026-04-16T13:55:03.000Z",
-  "word_count": 283,
+  "word_count": 261,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/entire-bihar-with-pm-on-33-quota-for-women-samrat-101776347703906.html",
       "original_article_id": "101776347703906",
       "published_at": "2026-04-16T13:55:03.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/entire-bihar-with-pm-on-33-quota-for-women-samrat-101776347703906.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6df4c554fd4f38a441576fd68884d2273eba6c404f1e86b1469f668a82c18201",
+      "content_sha256": "0d906d6728402be4acbed380182386581a753952cc4c9350561eb8ddf5c24cf2",
       "last_verified_at": "2026-08-29T12:46:16.308Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

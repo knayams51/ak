@@ -1,13 +1,13 @@
 {
   "id": "101770140348089",
   "slug": "bihar-tables-347l-cr-budget-with-focus-on-7-resolves-fulfilment-hindustan-times-348089",
-  "title": "Bihar tables ₹3.47L-cr budget with focus on 7-Resolves fulfilment | Hindustan Times",
+  "title": "Bihar tables ₹3.47L-cr budget with focus on 7-Resolves fulfilment",
   "summary": "The finance minister said the budget had its focus on imaan, gyaan, vigyaan, armaan aur samman (faith, knowledge, science and respect) to contribute to a developed Bihar in keeping with the Nitish government's motto of development with justice",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-03T21:42:06.000Z",
   "modified_at": "2026-02-03T21:42:06.000Z",
-  "word_count": 594,
+  "word_count": 572,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-tables-3-47l-cr-budget-with-focus-on-7-resolves-fulfilment-101770140348089.html",
       "original_article_id": "101770140348089",
       "published_at": "2026-02-03T21:42:06.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-tables-3-47l-cr-budget-with-focus-on-7-resolves-fulfilment-101770140348089.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "9e97c145e58241d0810c2ed5d68d4ab3f36535f2352429b5ba2bd3a7b4a0430c",
+      "content_sha256": "1c22e0a9aeadcb3422173d3bdda3ee559447109469ccfa11edd8bc977835ac21",
       "last_verified_at": "2026-08-29T12:46:16.402Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

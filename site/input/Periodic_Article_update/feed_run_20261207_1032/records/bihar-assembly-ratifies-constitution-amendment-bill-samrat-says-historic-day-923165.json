@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-12-07T10:22:02.000Z",
   "modified_at": "2026-12-07T10:22:02.000Z",
-  "word_count": 614,
-  "reading_time_minutes": 4,
+  "word_count": 592,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-101796638923165.html",
       "original_article_id": "101796638923165",
       "published_at": "2026-12-07T10:22:02.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-assembly-ratifies-constitution-amendment-bill-samrat-says-historic-day-101796638923165.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a67766f9d7f24ea489e9fd7ea694e12fdd9597647f2dfa0362019151bc96c12b",
+      "content_sha256": "b0b7ab38f8dc908dda00a2017c73d042b2d582665d9c43b6ad845362a13e66eb",
       "last_verified_at": "2026-12-07T10:32:19.403Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

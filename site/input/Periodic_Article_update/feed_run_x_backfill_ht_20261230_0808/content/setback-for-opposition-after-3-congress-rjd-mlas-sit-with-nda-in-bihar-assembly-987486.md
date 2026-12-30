@@ -1,6 +1,6 @@
 # Setback for Opposition after 3 Congress, RJD MLAs sit with NDA in Bihar assembly
 
-**PATNA** — PATNA: Bihar's grand alliance (GA) suffered a setback on Tuesday after three lawmakers - two from the Congress and one from the Rashtriya Janata Dal (RJD) - shifted to the treasury benches during the ongoing budget session, the change in seats seen as a precursor to crossing over to the state's ruling National Democratic Alliance (NDA).
+**Patna** — Bihar's grand alliance (GA) suffered a setback on Tuesday after three lawmakers - two from the Congress and one from the Rashtriya Janata Dal (RJD) - shifted to the treasury benches during the ongoing budget session, the change in seats seen as a precursor to crossing over to the state's ruling National Democratic Alliance (NDA).
 
 This is the second batch of opposition lawmakers to signal a change of heart this month
 

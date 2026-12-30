@@ -1,4 +1,4 @@
-# How JP's 'Total Revolution' brewed in Bihar | Hindustan Times
+# How JP's 'Total Revolution' brewed in Bihar
 
 **Patna** — Sinhasan Khali Karo Ki Janata Aati Hai! When Lok Nayak Jai Prakash Narayan roared with these lines of legendary Hindi poet Ramdhari Singh 'Dinkar' from the stage of Delhi's iconic Ram Leela Maidan, the janata (public) of the country rose with their echo. It however unnerved Prime Minister Indira Gandhi who was facing salvos of public anger. Out of despair, she imposed what historians now recall as the dark chapter in Indian history - the Emergency, declared on June 25, 1975.
 
@@ -43,5 +43,3 @@ The Allahabad High Court's June 12, 1975 verdict setting aside the election of I
 On June 25, 1975 in his historic speech at Delhi's Ramleela Maidan, he exhorted the police and government officials not to obey illegal and immoral orders, which became another trigger for Indira Gandhi, who was already grappling with the surcharged atmosphere.
 
 And from Ram Leela Maidan, JP roared with Dinkar's 'Sinhasan Khali Karo…' The throne shook. But it was not vacated until 1977 when janata voted out its occupant.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

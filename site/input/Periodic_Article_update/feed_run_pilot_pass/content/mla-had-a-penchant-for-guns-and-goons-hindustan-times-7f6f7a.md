@@ -1,4 +1,4 @@
-# MLA had a penchant for guns and goons | Hindustan Times
+# MLA had a penchant for guns and goons
 
 **Patna** — The law has finally caught up with Anant Singh. The JD(U) legislator from Mokama town, popularly known as Chhote Sarkar, was arrested on Thursday along with four of his associates for assaulting journalists in his house.
 

@@ -13,5 +13,3 @@ Pradhan also mentioned the recent increased tariff from the US saying that it wa
 Pradhan said that a lot of work was being done on ethanol in Bihar, but at a time when climate challenge was a serious issue globally, the focus has to be on reducing carbon emission by increasing use of renewable energy, and that is where the technology and innovation would play a key role in making it accessible as well as affordable for the masses.
 
 "As we move towards becoming a developed nation, energy consumption will rise. We are today the third largest energy consumer after the US and China. India has achieved in bringing down the cost of solar energy and is working on hydrogen power. But more will be required to be done," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

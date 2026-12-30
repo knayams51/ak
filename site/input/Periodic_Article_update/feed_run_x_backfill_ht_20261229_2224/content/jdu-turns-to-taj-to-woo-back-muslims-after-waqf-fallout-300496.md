@@ -19,5 +19,3 @@ Pasmanda Muslim Samaaj national convenor and Pasmanda Mansuri Development Resear
 "Be it 2014, when Nitish Kumar fought the Lok Sabha election on his own, or 2020, when the party fielded 11 Muslim candidates in the state elections, the party never got the support. All the 11 Muslim candidates lost in 2020, while in 2014 the party was reduced to just two seats. Between 2006 and 2014, five Muslims were sent to Rajya Sabha, including four from the Pasmanda community. He worked consistently since 2005 for Pasmanda Muslims, but had to face let down and now is the time for Muslims, especially the backwards among them, to think afresh," he added.
 
 The data of the CSDS also vouch for it. In 2019 Lok Sabha election, nearly 90% Muslims voted for the RJD-led alliance, even though the JD-U had got 78% Muslim votes when it contested the state polls in alliance with the RJD in 2015 to stop the BJP juggernaut at the peak of Narendra Modi wave.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

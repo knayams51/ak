@@ -1,4 +1,4 @@
-# fir Bihar CM inaugurates science City in Patna
+# Bihar CM inaugurates Science City in Patna
 
 **Patna** — "Charwaha Vidyalay se lekar adhunik Science City tak ke safar to Bihar ki janata ne dekha hai. Aaj hathon me lathi nahin laptop hai. Aaj vikas ka vision hai, har hath rozgaar hai (People of Bihar have seen the journey from Charwaha Vidyalay to modern Science City. Today there are laptops in hands, not lathis. Today the vision is of development and employment to every hand)," said the JD(U)'s official social handle, as CM Nitish Kumar inaugurated the APJ Abdul Kalam Science City here on Sunday.
 

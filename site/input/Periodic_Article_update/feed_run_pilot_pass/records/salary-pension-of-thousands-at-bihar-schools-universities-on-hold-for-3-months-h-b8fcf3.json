@@ -1,13 +1,13 @@
 {
   "id": "e46ba8d30ab8fcf3",
   "slug": "salary-pension-of-thousands-at-bihar-schools-universities-on-hold-for-3-months-h-b8fcf3",
-  "title": "Salary, pension of thousands at Bihar schools, universities on hold for 3 months | Hindustan Times",
+  "title": "Salary, pension of thousands at Bihar schools, universities on hold for 3 months",
   "summary": "Officials in the department of education admitted to the delay in payment of salary, but said that efforts were on to resolve the matter.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2019-06-10T08:30:59.000Z",
   "modified_at": "2019-06-10T08:30:59.000Z",
-  "word_count": 749,
+  "word_count": 727,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/salary-pension-of-thousands-at-bihar-schools-universities-on-hold-for-3-months/story-i340HjKGU1G0nSo7k9lVHO.html",
       "original_article_id": "e46ba8d30ab8fcf3",
       "published_at": "2019-06-10T08:30:59.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/salary-pension-of-thousands-at-bihar-schools-universities-on-hold-for-3-months/story-i340HjKGU1G0nSo7k9lVHO.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "96d23a3337c13cbe9f3390f931679d17da5c6668c21078ab97d2a7c0757bfc63",
+      "content_sha256": "93cc2d074559998e7c42bf22a35b5f0c933759a32f13fd4ab7e8101f6824bbc9",
       "last_verified_at": "2026-08-29T12:46:16.481Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

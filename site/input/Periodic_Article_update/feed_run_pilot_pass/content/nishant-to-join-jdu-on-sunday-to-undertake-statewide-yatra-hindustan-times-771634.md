@@ -1,4 +1,4 @@
-# Nishant to join JD(U) on Sunday, to undertake statewide Yatra | Hindustan Times
+# Nishant to join JD(U) on Sunday, to undertake statewide Yatra
 
 **Patna** — The formal induction of Chief Minister Nitish Kumar's son Nishant Kumar into the JD(U) in keeping with the sentiments of party workers will be completed on Sunday, said party spokesman Neeraj Kumar.
 
@@ -41,5 +41,3 @@ The maximum number of cabinet berths is constitutionally capped at 15% of an Ass
 The NDA swept to power in the recently held Bihar polls by winning 202 seats, with the BJP bagging 89 seats, JD(U) 85, LJP(RV) 19, HAM(S) 5 and RLM 4. The present Nitish cabinet has 27 ministers, including the CM.
 
 In the morning, both deputy CMs Samrat Choudhary and Vijay Kumar Sinha met Nitish Kumar separately at the latter's residence reportedly for discussions on future course.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # Tejashwi’s remark on minister rocks House
 
-**Patna** — PATNA: Miler Legietative Ma ritty teteeed uprienous siwnan or) Mostny Curbing the Steno of Oovcane 1 A rage oe whe Prawed . he et fet HALOS WIR) Ihe reneey to te eg Ne ge eon Ting
+**Patna** — Miler Legietative Ma ritty teteeed uprienous siwnan or) Mostny Curbing the Steno of Oovcane 1 A rage oe whe Prawed . he et fet HALOS WIR) Ihe reneey to te eg Ne ge eon Ting
 
 Vijey Berner Steers lnteroon: fern thet Ue Onee was ep and pated tena) ond Srey. bar al» Dd Morree
 

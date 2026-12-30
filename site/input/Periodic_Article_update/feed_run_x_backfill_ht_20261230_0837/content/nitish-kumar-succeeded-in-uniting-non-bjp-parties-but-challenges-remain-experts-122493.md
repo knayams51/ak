@@ -27,5 +27,3 @@ Responding to this, Janata Dal-United spokesperson Neeraj Kumar said that the an
 "It happened at the peak of their popularity in 2015 when Bihar showed it at the state level and now is the time to replicate it at the national level. History will repeat itself," said the JD-U spokesperson.
 
 The Opposition leaders' meeting is underway at CM Nitish Kumar's residence in Patna.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

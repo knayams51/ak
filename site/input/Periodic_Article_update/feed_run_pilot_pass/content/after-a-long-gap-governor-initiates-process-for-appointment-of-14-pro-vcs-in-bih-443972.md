@@ -1,4 +1,4 @@
-# After a long gap, Governor initiates process for appointment of 14 Pro-VCs in Bihar | Hindustan Times
+# After a long gap, Governor initiates process for appointment of 14 Pro-VCs in Bihar
 
 **Patna** — After a gap of several years, the secretariat of Governor-cum-Chancellor on Monday initiated the exercise for the appointment of Pro-Vice Chancellors in 14 state universities in Bihar.
 
@@ -23,5 +23,3 @@ Buxar MP Sudhakar Singh said that in Bihar's premiere Patna University, the noti
 JD-U MP Sanjeev Kumar Singh said that the inordinate delay in promotions certainly looked deliberate to create room for outsiders and old guards, who benefit from status quo. "I have been consistently raising the issue in the Legislative Council. There should be a calendar for promotions, just like the gazette notification of exam calendar. It is high time the arbitrariness is put to an end and accountability fixed for undue delays to allow fair play," he added.
 
 Social analyst Prof N K Choudhary said the bulk appointments to the key positions in the state universities would be the first test both for the Chancellor as well as the Samrat government. "The state of higher education is not hidden from anyone, as there is very little room for further slide. What kind of people are appointed will definitely give an indication for the future, as leadership is the first step for developing the required systems for revival. I hope things change for the better," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

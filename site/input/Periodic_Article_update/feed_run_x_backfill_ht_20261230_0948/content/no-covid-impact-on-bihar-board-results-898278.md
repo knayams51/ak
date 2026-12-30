@@ -1,8 +1,6 @@
 # No Covid impact on Bihar Board results
 
-**Patna** — PATNA
-
-Amid the Covid-19 pandemic, Bihar School Examination Board (BSEB) has become first school board in the country to hold examinations and the first to publish results, while several other boards, including CBSE and ICSE, are still in the process of conducting exams, which could stretch up to May.
+**Patna** — Amid the Covid-19 pandemic, Bihar School Examination Board (BSEB) has become first school board in the country to hold examinations and the first to publish results, while several other boards, including CBSE and ICSE, are still in the process of conducting exams, which could stretch up to May.
 
 The board has received laurels, but it has also raised a question mark over the school education system in the state, as it was the first Class 12 board exams conducted without any teaching in schools due to health emergency situation caused by pandemic and the institutions had to be converted into quarantine centres.
 
@@ -27,5 +25,3 @@ Rajiv Kumar, principal of SAV, which swept Board results earlier, said the resul
 Shashi Pratap Shahi, principal of AN College, an NAAC 'A' grade institution, the reason for lesser-known colleges doing well was not difficult to understand. "In our colleges, students from poor socio-economic strata study, while the lesser known institutions provide room to non-attending students engaged in coaching. We have regular classes. Even during pandemic, we conducted online education," he said.
 
 College of Commerce principal Tapan Shandilya said, "It is disappointing not to find any student in the top five, as intake to our institution is also on higher marks. It means the quality of students is also good in our institution. It's beyond my comprehension."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

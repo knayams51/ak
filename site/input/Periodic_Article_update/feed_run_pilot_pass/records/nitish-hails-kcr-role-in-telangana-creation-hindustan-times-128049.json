@@ -1,13 +1,13 @@
 {
   "id": "101661962128049",
   "slug": "nitish-hails-kcr-role-in-telangana-creation-hindustan-times-128049",
-  "title": "Nitish hails KCR role in Telangana creation | Hindustan Times",
+  "title": "Nitish hails KCR role in Telangana creation",
   "summary": "Nitish Kumar said the kind of work Rao had done in his state after playing the lead role in Telangana's creation was unparalleled.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-08-31T16:08:47.000Z",
   "modified_at": "2022-08-31T16:08:47.000Z",
-  "word_count": 298,
+  "word_count": 276,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-hails-kcr-role-in-telangana-creation-101661962128049.html",
       "original_article_id": "101661962128049",
       "published_at": "2022-08-31T16:08:47.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-hails-kcr-role-in-telangana-creation-101661962128049.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "ad827e3aaff3e103560a3b02bdfc222b80af95aaaeb45129548cc6f330f03a39",
+      "content_sha256": "9ceec405505e5a630841bda621178ad4bcc398c6fa7323e1bf95ce548d1c8869",
       "last_verified_at": "2026-08-29T12:46:16.450Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

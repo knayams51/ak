@@ -1,13 +1,13 @@
 {
   "id": "101770921594130",
   "slug": "decks-cleared-for-tre-4-for-46k-vacancies-bpsc-to-issue-advertisement-hindustan--594130",
-  "title": "Decks cleared for TRE-4 for 46k vacancies, BPSC to issue advertisement | Hindustan Times",
+  "title": "Decks cleared for TRE-4 for 46k vacancies, BPSC to issue advertisement",
   "summary": "Bihar's Teachers' Recruitment Examination (TRE-4) is set to proceed, filling around 46,000 vacancies after a long delay, with details to follow.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-13T00:16:16.000Z",
   "modified_at": "2026-02-13T00:16:16.000Z",
-  "word_count": 297,
+  "word_count": 275,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/decks-cleared-for-tre-4-for-46k-vacancies-bpsc-to-issue-advertisement-101770921594130.html",
       "original_article_id": "101770921594130",
       "published_at": "2026-02-13T00:16:16.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/decks-cleared-for-tre-4-for-46k-vacancies-bpsc-to-issue-advertisement-101770921594130.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1df19953157b45543f701974b67f8fc2ad83ccc1ccc86bb437cca7a5a87601b4",
+      "content_sha256": "4e32d710ceecdee1cd88cf3cc269989ad093a736380b6a5e0cae22a6210327e2",
       "last_verified_at": "2026-08-29T12:46:16.393Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

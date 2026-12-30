@@ -1,4 +1,4 @@
-# Bihar Legislative Council polls: Jan Suraaj, Samrat announcements add zing to battle for 8 seats | Hindustan Times
+# Bihar Legislative Council polls: Jan Suraaj, Samrat announcements add zing to battle for 8 seats
 
 **Patna** — The Bihar Legislative Council elections for eight seats - four each from the graduate and teachers' constituencies - scheduled in November has started getting intense even before the formal announcement of date.
 
@@ -51,5 +51,3 @@ It was later noticed that the many of the teachers working in such colleges for 
 A senior official of the department said the last time grant was released for unaided colleges was for the 2014-17 session. "There is a provision of annual grant of around ₹250-crore for unaided institutions, but that also invariably remains stuck," he added.
 
 Aware of the sensitivity, the Opposition leaders have also been making an issue out of it, which may prove decisive in the election due to the sheer number of such teachers. There are over 300 such colleges.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

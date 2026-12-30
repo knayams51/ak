@@ -4,11 +4,11 @@
   "title": "'How dare he': Governor's public rebuke for top Bihar official at Patna event",
   "summary": "Bihar governor Rajendra Vishwanath Arlekar referred to letters sent by the education department to Raj Bhavan over the past few months",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-09-05T11:56:49.000Z",
   "modified_at": "2023-09-05T11:56:51.000Z",
-  "word_count": 649,
-  "reading_time_minutes": 4,
+  "word_count": 626,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "868143f56b1934ea7f3492483b185170e4538df57f787169fe246d6f7872d86e",
+      "content_sha256": "b534312c6c8546b7678fc9949b38e149378f7d57b6472e00cdecd9d7be7ed02d",
       "last_verified_at": "2026-12-30T03:07:07.440Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

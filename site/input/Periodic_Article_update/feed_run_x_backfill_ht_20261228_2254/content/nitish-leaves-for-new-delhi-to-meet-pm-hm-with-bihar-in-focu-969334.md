@@ -17,5 +17,3 @@ Nabin was a minister in the Nitish cabinet, but he resigned last week following 
 "Besides, next phase of Cabient expansion is also due and Nitish may like to have consultations on the likely faces and Bihar's roadmap," said another JD-U leader.
 
 He may also go in for his routine health check up in Delhi. He had earlier undergone eye surgery at the All India Institute of Medical Sciences (AIIMS).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

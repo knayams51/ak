@@ -1,6 +1,6 @@
 # JD(U) looks to get seat advantage over BJP
 
-**PATNA** — PATNA: The two main constituents of the National Democratic Alliance (NDA) in Bihar, the Janata Dal (United) and the Bharatiya Janata Party, are likely to fight slightly over 100 seats each in the assembly elections scheduled later this year, with the former pushing to get a symbolic advantage of even a seat or two to underscore that chief minister Nitish Kumar will remain in charge, senior NDA leaders aware of developments said on Wednesday.
+**Patna** — The two main constituents of the National Democratic Alliance (NDA) in Bihar, the Janata Dal (United) and the Bharatiya Janata Party, are likely to fight slightly over 100 seats each in the assembly elections scheduled later this year, with the former pushing to get a symbolic advantage of even a seat or two to underscore that chief minister Nitish Kumar will remain in charge, senior NDA leaders aware of developments said on Wednesday.
 
 Bihar has 243 seats, of which the NDA holds 131 and the Opposition holds 111.
 
@@ -25,5 +25,3 @@ In 2020, the JD(U) had contested 115 seats, but won just 43. The BJP contested 1
 "The overriding thing is that the NDA is strong and united with a common objective of forming the government with a decisive mandate ...When the time comes, seat sharing will also be announced and it will be smooth like it was during the Lok Sabha election," said Union minister of state for home Nityanand Rai.
 
 JD-U working president Sanjay Jha said that seat-sharing might be an issue for the Opposition but it was no problem for the NDA, where there was no question on the proven track record of Prime Minister Narendra Modi and CM Nitish Kumar. "There was no issue just a year ago during the Lok Sabha election and the cohesion within the NDA has only grown," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

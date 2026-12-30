@@ -1,4 +1,4 @@
-# Looking ahead: Amid political flux, Bihar hopes for better education, health care | Hindustan Times
+# Looking ahead: Amid political flux, Bihar hopes for better education, health care
 
 **Patna** — Bihar will hope for a turnaround in its fortunes after a difficult 2021 when it had to struggle with the double whammy of second wave of Covid-19 pandemic with huge migration and annual scourge of floods, which took a heavy toll on a state that has perennially remained at the bottom of development ladder on virtually all important indices despite its consistent 10% growth story.
 
@@ -37,5 +37,3 @@ After a long wait, the Patna High Court got eight judges, while four were transf
 Unemployment
 
 Bihar has huge demographic dividend, but in the absence of quality education and employment opportunities, it threatens to become a demographic disaster. According to 2018 report of the sample registration system (SRS), the working age population (15-59 years) increased from 57.2% to 59.7% between 2013 and 2018, but due to lack of opportunities, the state continues to witness increased migration. Unemployment was a big poll issue in the 2020 Assembly elections and it will remain a big challenge for the state devoid of big industries and companies. The SRS report says Bihar is the youngest state with 57.2% population below 25 years of age. "Making the youth employable is the key to state's fortunes. Else, it could turn out to be counter-productive," said DM Diwakar, former director of AN Sinha Institute of Social Studies.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

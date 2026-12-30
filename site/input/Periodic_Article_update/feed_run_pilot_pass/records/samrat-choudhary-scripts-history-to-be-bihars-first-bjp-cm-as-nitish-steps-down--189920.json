@@ -1,13 +1,13 @@
 {
   "id": "101776167189920",
   "slug": "samrat-choudhary-scripts-history-to-be-bihars-first-bjp-cm-as-nitish-steps-down--189920",
-  "title": "Samrat Choudhary scripts history, to be Bihar's first BJP CM as Nitish steps down | Hindustan Times",
+  "title": "Samrat Choudhary scripts history, to be Bihar's first BJP CM as Nitish steps down",
   "summary": "Samrat Choudhary, who has been the state's deputy CM since January 2024, is set to take the oath of office on Wednesday morning.",
-  "byline": "Vijay Swaroop, Arun Kumar",
+  "byline": "Vijay Swaroop and Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-14T11:46:29.000Z",
   "modified_at": "2026-04-14T11:46:29.000Z",
-  "word_count": 492,
+  "word_count": 448,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/samrat-choudhary-scripts-history-as-bihar-s-first-bjp-cm-as-nitish-moves-to-centre-101776167189920.html",
       "original_article_id": "101776167189920",
       "published_at": "2026-04-14T11:46:29.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/samrat-choudhary-scripts-history-as-bihar-s-first-bjp-cm-as-nitish-moves-to-centre-101776167189920.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "e28ff76398b096c68157efffb7768acd86af1a2958031a376b1d8af974bc63aa",
+      "content_sha256": "6317a7f98b250f48face7c2f4311346d47671d68fc26fb8b03fe03e4bf9b0a54",
       "last_verified_at": "2026-08-29T12:46:16.313Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

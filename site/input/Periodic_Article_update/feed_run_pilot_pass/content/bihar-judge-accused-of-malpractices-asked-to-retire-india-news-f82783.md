@@ -1,4 +1,4 @@
-# Bihar judge accused of malpractices asked to retire | India News
+# Bihar judge accused of malpractices asked to retire
 
 **Patna** — In a rare move, the district judge of Jehanabad, Ajay Kumar Srivastava, has been compulsorily retired from service on the directive of Patna high court.
 
@@ -23,5 +23,3 @@ The committee noted that in lieu of notice, Srivastava be paid three-month allow
 The standing committee comprised chief justice RM Doshit, justice Iqbal Ahmed Ansari, justice Navin Sinha, justice Samrendra Pratap Singh, justice Ajay Kumar Tripathi, justice Mihir Kumar Jha and justice Akhilesh Chandra.
 
 Except Chandra, all the judges were present at the January 7 meeting.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

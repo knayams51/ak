@@ -21,5 +21,3 @@ Warning against Covid-19 spurt
 Kumar said Covid-19 situation is Bihar was well under control, but had started showing signs of increase in the state too. "The number of active Covid cases was less than 300 till a few days ago, but now it has crossed 500 here also. Holi is approaching and we need to be extra cautious, as many people will return to their native places ignorant about whether they are infected or not. It can be known only through testing. I have done detailed meeting with officials in this regard and constant vigil needs to be maintained," he said.
 
 Kumar said that without getting complacent, people need to draw lessons from the eight states, where the situation has worsened. "In Maharashtra, it seems to have crossed even the last year's stage. Many other states are also witnessing increase. Awareness should be created to ensure that Holi celebration is restricted and not in mass gatherings," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101767034363747",
   "slug": "bihar-edu-dept-seeks-clarity-on-ministers-selection-as-asst-prof-india-news-363747",
-  "title": "Bihar edu dept seeks clarity on minister's selection as asst prof | India News",
+  "title": "Bihar edu dept seeks clarity on minister's selection as asst prof",
   "summary": "Bihar education department seeks clarification on appointing minister Ashok Chaudhary as Assistant Professor due to scrutiny of his PhD degree. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-12-29T23:16:06.000Z",
   "modified_at": "2025-12-29T23:16:06.000Z",
-  "word_count": 527,
+  "word_count": 505,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/bihar-edu-dept-seeks-clarity-on-minister-s-selection-as-asst-prof-101767034363747.html",
       "original_article_id": "101767034363747",
       "published_at": "2025-12-29T23:16:06.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-edu-dept-seeks-clarity-on-minister-s-selection-as-asst-prof-101767034363747.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c718c106aaf0c6170fe319558b519bbca0b783e1afaaa35f79be24f2ad23f93c",
+      "content_sha256": "826c4cd7aee19d1c0ee4b2af08b10d42edb280d1fbaf95cc68daca37e14207f9",
       "last_verified_at": "2026-08-29T12:46:16.405Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

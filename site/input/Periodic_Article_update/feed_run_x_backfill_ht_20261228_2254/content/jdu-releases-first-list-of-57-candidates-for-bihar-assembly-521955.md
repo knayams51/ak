@@ -1,6 +1,6 @@
 # JD(U) releases first list of 57 candidates for Bihar assembly election
 
-**PATNA** — PATNA: Even as tussle over ticket distribution continues in the National Democratic Alliance (NDA) in Bihar, the Janata Dal (United), which has got 101 seats for 243 member state assembly, released its first list of 57 candidates, including on four seats said to be allocated to Chirag Paswan's Lok Janshakti Party (LJP(RV).
+**Patna** — Even as tussle over ticket distribution continues in the National Democratic Alliance (NDA) in Bihar, the Janata Dal (United), which has got 101 seats for 243 member state assembly, released its first list of 57 candidates, including on four seats said to be allocated to Chirag Paswan's Lok Janshakti Party (LJP(RV).
 
 On Wednesday morning, Rashtriya Lok Morcha (RLM) president and Rajya Sabha MP, Upendra Kushwaha, reached Delhi to meet Union home minister Amit Shah to resolve his demands for more seats after his late Tuesday night meeting with junior home minister Nityanand Rai remained inconclusive.
 
@@ -35,5 +35,3 @@ A senior JD (U) leader said that JD (U) being a key ally of the NDA had everythi
 He said JD (U) swapped some sitting seats with the BJP to accommodate key leaders. While it left its sitting Tarapur seat for BJP leader and deputy CM Samrat Choudhary, BJP's sitting Kahalgaon seat is set to go to JD (U)'s Shubhanand Mukesh, son of former Bihar Congress president Sadanand Singh, who had joined JD (U) in 2021 after failing to retain the seat his father had represented eight times.
 
 Similarly, there is also a likelihood of swap on the Karakat, Dinara, Sasaram, Barauli and Gopalganj seats to set the equation right and the final picture would be reflected in the second list.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

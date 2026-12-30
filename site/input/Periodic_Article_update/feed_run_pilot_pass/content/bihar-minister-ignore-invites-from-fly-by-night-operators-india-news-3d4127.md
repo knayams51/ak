@@ -1,4 +1,4 @@
-# Bihar minister: Ignore invites from fly-by-night operators | India News
+# Bihar minister: Ignore invites from fly-by-night operators
 
 **Patna** — Bihar finance minister Abdul Bari Siddiqui has advised state ministers and members of legislative assembly not to attend functions organised by chit fund companies and non-banking financial companies (NBFCs) with doubtful credentials.
 
@@ -15,5 +15,3 @@ BJP leaders Prem Kumar and Vijay Kumar Sinha, however, wanted that the officials
 Kumar, who is also the leader of opposition in assembly, said a house committee had also submitted its report on mushrooming chit fund companies in the past, but no action was taken. "There have been several instances of chit fund companies disappearing with money," he added.
 
 Siddiqui said it was a model Bill to protect the interest of depositors. "The licencing authority for NBFCs is the RBI, but they are required to inform the concerned district magistrates before starting their operation, which they often don't do," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

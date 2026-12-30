@@ -17,5 +17,3 @@ With the demand for adjournment motion rejected by the Speaker, Tejaswhi insiste
 Four ministers, including parliamentary affairs minister Vijay Kumar Choudhary, deputy chief minister Tar Kishore Prasad, energy minister Bijendra Prasad Yadav and rural development minister Shravan Kumar, leader of opposition Tejashwi Prasad Yadav, Congress legislature party leader Ajeet Sharma, former chief minister Jitan Ram Manjhi of HAM-S and other legislature party leaders attended the meeting at 10 am.
 
 Ahead of the meeting, BJP spokesman Nikhil Anand hit out at Tejashwi for making an issue out of nothing to discredit prohibition which was actually aimed at the betterment of the society. "The way the Opposition is doing propaganda about prohibition, it seems it is hand in glove with the liquor mafia. They should try to contribute in making prohibition a success for the larger good of the society they are also part of," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

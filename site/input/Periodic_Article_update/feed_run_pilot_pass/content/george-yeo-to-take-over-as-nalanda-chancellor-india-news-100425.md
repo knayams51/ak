@@ -1,4 +1,4 @@
-# George Yeo to take over as Nalanda Chancellor | India News
+# George Yeo to take over as Nalanda Chancellor
 
 **Patna** — Former foreign minister of Singapore, George Yeo has been made the new Chancellor of Nalanda University. He succeeds the first chancellor, Nobel laureate Prof Amartya Sen.
 
@@ -13,5 +13,3 @@ A highly-placed source said, the board was keen on having Sen as the Chancellor 
 Sen had himself withdrawn his candidature for a second term citing 'political interference' amidst speculations that Centre would not like him to continue due to his anti-Narendra Modi statements in the run up to parliamentary elections in 2014. Yeo takes over at a time when Nalanda University has a whole lot of work to do, including development of its sprawling campus close to the ruins of the ancient seat of learning in Nalanda, and shape academic plans for the future, which were being pursued in depth and detail under Sen.
 
 Sen could not be reached for his comments, as he was on board a flight from England to the US. Nalanda University VC Gopa Sabharwal said, "With Yeo, the university would strive for further growth. "He is a man of vision and one who has been part of the Nalanda journey from the very outset," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

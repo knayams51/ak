@@ -1,7 +1,7 @@
 {
   "id": "f274d7ed063244c2",
   "slug": "patna-jail-erupts-in-inmates-anger-hindustan-times-3244c2",
-  "title": "Patna jail erupts in inmates' anger | Hindustan Times",
+  "title": "Patna jail erupts in inmates' anger",
   "summary": "About 400 inmates of Beur Central Jail, irked by ill treatment, take control of the inner wing of the high-security prison for nearly eight hours, report Arun Kumar & Ramashankar.",
   "byline": "Arun Kumar and Ramashankar",
   "dateline": "Patna",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/patna-jail-erupts-in-inmates-anger/story-o7NeJwn0smUNFtOQp1KneL.html",
       "original_article_id": "f274d7ed063244c2",
       "published_at": "2007-12-18T19:06:59.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/patna-jail-erupts-in-inmates-anger/story-o7NeJwn0smUNFtOQp1KneL.html",
@@ -47,7 +48,11 @@
     "verification": {
       "content_sha256": "fedb703e6a3bd3c21f63e28b9529c4130bc42855eb15d85acfc0dd3bae5a6636",
       "last_verified_at": "2026-08-29T12:46:16.559Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -17,5 +17,3 @@ Hearing a bunch of petitions challenging exclusion of M.Ed in special education 
 In another case, the HC also observed that as per the advertisement for appointment, the 50% of the vacancies were to be filled with teachers in government schools through limited competitive exams, not just regular teachers appointed on prescribed pay scale prior to 2006. The court said "the rule does not make distinction between the government teacher or the regular teacher or 'niyojit' teacher".
 
 The bench of Justice Anil Kumar Upadhyay also gave direction to the BPSC to reconsider the case of the petitioners and alike in the light of the rule and adopt corrective measures within period of 60 days. "Any other construction on the basis of the advertisement or any letter issued by the Principal Secretary, Education Department is contrary to the rule and is unsustainable," it added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

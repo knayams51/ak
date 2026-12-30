@@ -4,11 +4,11 @@
   "title": "Renotify OBC seats as general category for urban local body elections': Patna HC",
   "summary": "The two-judge Patna high court also asked the State Election Commission to \"review its functioning as an autonomous and independent body, not bound by the dictates of the Government of Bihar\".",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2022-10-04T11:37:22.000Z",
   "modified_at": "2022-10-04T11:37:22.000Z",
-  "word_count": 445,
-  "reading_time_minutes": 3,
+  "word_count": 422,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "0023991b59eaf6d843c0596da392f483de20a87b48fda4e6b5525d7d077702c2",
+      "content_sha256": "9dabeae182ee9f5d71bee8c7f0c514a9fb7d2daa3fadd17c3c396bdca89abd5b",
       "last_verified_at": "2026-12-30T03:34:25.940Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

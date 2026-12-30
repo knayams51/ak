@@ -23,5 +23,3 @@ Bihar deputy chief minister Vijay Kumar Sinha, who had earlier indicated that th
 Bihar minister Ramkripal Yadav said the law was taking its own course and that the court had made its observations based on the case record.
 
 Lalu Prasad served as Union railway minister during the UPA government from 2004 to 2008.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

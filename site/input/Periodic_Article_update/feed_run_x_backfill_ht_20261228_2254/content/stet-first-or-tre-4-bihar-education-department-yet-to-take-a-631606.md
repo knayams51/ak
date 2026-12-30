@@ -33,5 +33,3 @@ The court had directed the petitioners to file a fresh representation before the
 Bihar government has carried out large-scale recruitment in schools, the biggest employer in the state, in the last two years to fulfil its big job-creation promise, as unemployment and large-scale vacancies had hurt it badly in 2020 after the Opposition RJD played it up.
 
 In TRE-1 & 2, 1.70-lakh and 70000 teachers were appointed, while in TRE-3 against 87774 vacancies, only 66603 could be filled, while the rest positions remained vacant and would be carried forward in TRE-4.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

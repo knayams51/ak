@@ -25,5 +25,3 @@ Social analyst DM Diwakar said if the migrants chose to return, it could pose a 
 "The pandemic has aggravated the rate of unemployment and created an unprecedented situation of forced return of migrants to their native states. Now a repeat could be more difficult," he said.
 
 Citing a 2020 report 'Mapping Inequality in Bihar" by AN Sinha Institute of Social Studies and Oxfam India, he said despite double digit growth, Bihar remains at the bottom in terms of development indicators, grappling with land, assets and income inequality, low productivity, limited opportunities of decent work and low demographic development with inter-state and inter-district disparities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

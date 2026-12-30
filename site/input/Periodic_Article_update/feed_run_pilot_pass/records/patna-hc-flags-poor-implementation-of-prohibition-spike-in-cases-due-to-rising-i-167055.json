@@ -1,14 +1,14 @@
 {
   "id": "101771435167055",
   "slug": "patna-hc-flags-poor-implementation-of-prohibition-spike-in-cases-due-to-rising-i-167055",
-  "title": "Patna HC flags poor implementation of prohibition, spike in cases due to rising illicit liquor trade | Hindustan Times",
+  "title": "Patna HC flags poor implementation of prohibition, spike in cases due to rising illicit liquor trade",
   "summary": "The observation came from the bench of Justice Purnendu Singh on Tuesday while hearing a petition of a 19-year-old boy seeking pre-arrest bail in connection with alleged recovery of 55 litres of liquor from his motorcycle",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-18T17:19:26.000Z",
   "modified_at": "2026-02-18T17:19:26.000Z",
-  "word_count": 663,
-  "reading_time_minutes": 4,
+  "word_count": 641,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-flags-poor-implementation-of-prohibition-spike-in-cases-due-to-rising-illicit-liquor-trade-101771435167055.html",
       "original_article_id": "101771435167055",
       "published_at": "2026-02-18T17:19:26.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-flags-poor-implementation-of-prohibition-spike-in-cases-due-to-rising-illicit-liquor-trade-101771435167055.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "9eef5164718191b1b333b6af67663eefded626cb5b434e56b172538617253d37",
+      "content_sha256": "cb7588eee0370f82ad2a65d424289562d0fbd86d966708d0cea072af7350c9f7",
       "last_verified_at": "2026-08-29T12:46:16.386Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

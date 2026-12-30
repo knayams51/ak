@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-11-28T03:01:15.000Z",
   "modified_at": "2026-11-28T04:25:25.000Z",
-  "word_count": 303,
+  "word_count": 281,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-profit-row-101795832922688.html",
       "original_article_id": "101795832922688",
       "published_at": "2026-11-28T03:01:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-minister-ashok-choudhary-resigns-as-assistant-professor-after-office-of-profit-row-101795832922688.html",
@@ -45,9 +46,15 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b3f85bcd23eb084c40f17c24649010a91468ab7f48419905e75fcec985a5c3f4",
+      "content_sha256": "e6d14755043b261778a246f0060dedeac48f13c4b8d261f6b52681fc19b1e2cb",
       "last_verified_at": "2026-11-28T09:28:57.253Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "bihar-minister-steps-down-as-asst-professor-after-facing-bac-999656-p2",
+  "companion_label": "Print Clipping"
 }

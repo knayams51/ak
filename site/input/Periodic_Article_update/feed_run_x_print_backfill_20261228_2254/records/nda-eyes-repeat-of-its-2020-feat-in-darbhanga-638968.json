@@ -2,7 +2,7 @@
   "id": "x_1985901290539638968",
   "slug": "nda-eyes-repeat-of-its-2020-feat-in-darbhanga-638968",
   "title": "NDA eyes repeat of its 2020 feat in Darbhanga",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "Darbhanga was a high= scoring district for the National Democratic Alliance (NDA) in 2020 polls when it bagged 9 out of 10 seats here.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-11-05T02:45:38.583Z",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "949a866d94c5571c57698d13c67d048ba1fb6906544107240f32b4c0915fd798",
+      "content_sha256": "ff63efadee8602226110d5e7ba7fb954c31dc05cb39166f3855bee9d0fc56caa",
       "last_verified_at": "2026-12-28T17:24:43.647Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

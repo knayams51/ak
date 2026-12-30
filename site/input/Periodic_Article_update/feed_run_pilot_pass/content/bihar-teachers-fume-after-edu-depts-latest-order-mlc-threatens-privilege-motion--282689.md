@@ -1,4 +1,4 @@
-# Bihar: Teachers fume after edu dept's latest order, MLC threatens privilege motion | Hindustan Times
+# Bihar: Teachers fume after edu dept's latest order, MLC threatens privilege motion
 
 **Patna** — Bihar education department's "gag" order issued Tuesday, warning teachers of schools and colleges of action for ventilating their grievances against office orders in public, has drawn sharp reactions from teachers' bodies, which have described it as an "affront to their democratic rights and freedom of expression".
 
@@ -33,5 +33,3 @@ In October last year, the department of education's stand-off with the Chancello
 The latest gag order has also created unease among school teachers, as the department has started serving show cause notices to them even for a comment on social media posts. "You liked a post and commented it was the arbitrariness of the officials. This is indiscipline. Send your reply to the show cause within 24 hours, failing which disciplinary action would be recommended against you to the competent authority," said the show cause served to a school teacher, Md Ayaaz Murtaza, by Patna district education officer Amit Kumar.
 
 Rajya Sabha member Sushil Kumar said strange things were happening in Bihar as Nitish Kumar had lost control. "Snatching democratic rights of teachers is unheard of. If students protest against BPSC, they are threatened. If teachers speak up, they are intimidated. It is worse than emergency. The education department is creating more controversies than actually delivering anything positive. It's causing one embarrassment after another for the government. Education minister is sidelined," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

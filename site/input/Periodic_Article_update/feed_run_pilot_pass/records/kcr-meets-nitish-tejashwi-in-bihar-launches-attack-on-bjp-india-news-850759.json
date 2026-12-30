@@ -1,13 +1,13 @@
 {
   "id": "101661969850759",
   "slug": "kcr-meets-nitish-tejashwi-in-bihar-launches-attack-on-bjp-india-news-850759",
-  "title": "KCR meets Nitish, Tejashwi in Bihar, launches attack on BJP | India News",
+  "title": "KCR meets Nitish, Tejashwi in Bihar, launches attack on BJP",
   "summary": "Telangana chief minister K Chandrashekar Rao, popularly known as KCR, on Wednesday supported Bihar chief minister Nitish Kumar's call for a united opposition ahead of 2024 Lok Sabha elections to ensure a \"Bharatiya Janata Party (BJP)-mukt Bharat\". | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-08-31T18:17:30.000Z",
   "modified_at": "2022-08-31T19:52:24.000Z",
-  "word_count": 727,
+  "word_count": 705,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/kcr-meets-nitish-tejashwi-in-bihar-launches-attack-on-bjp-101661969850759.html",
       "original_article_id": "101661969850759",
       "published_at": "2022-08-31T18:17:30.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/kcr-meets-nitish-tejashwi-in-bihar-launches-attack-on-bjp-101661969850759.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "3dcf33400cb01ed971d6f04924a1d6fdb9ebf48ad69d7041fba151d9372c149c",
+      "content_sha256": "9a1218fd320399663a9ad842bdce1d2ae06d695fe904cd21c09fa42aca2933bb",
       "last_verified_at": "2026-08-29T12:46:16.449Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

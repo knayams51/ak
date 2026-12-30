@@ -15,5 +15,3 @@ In a letter to the district programme officer (establishment), the district educ
 "They can give joining letter to their controlling officers through whatsapp, clearly mentioning the strike period and the date of assuming duty. The application will be approved the day they report after the schools reopen," said the letter, adding that verbal approval from the additional chief secretary, department of education, rK Mahajan, has been obtained on phone.
 
 It is not known how many teachers have reported on duty, but the Bihar education project council (BEPC) did release ₹802.74-crore for salary payment to primary teachers for the month of March on Wednesday, but with a rider that that full payment should be made only to those who have not been on strike. "For those who have rejoined, payment be made for the period except the strike duration," said a BEPC letter to all the DEOs and DPOs.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

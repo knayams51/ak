@@ -19,5 +19,3 @@ For months now, there has been a standoff between the department and the Raj Bha
 While Pathak has been insistent on vice chancellors attending the meetings called by the department by any secretary, director or deputy director to review the functioning and expenditure of their universities, the Governor, who is also the Chancellor of state universities, has made it clear that he could not do so. As a result, neither Pathak has been attending senate meetings/meeting called by Chancellor nor have VCs been attending department's meetings.
 
 Even during Holi and Eid, thousands of working and retired employees had to go without salary and pension.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

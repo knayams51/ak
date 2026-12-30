@@ -27,5 +27,3 @@ A senior BJP leader said that what Nitish Kumar had said about dynastic politics
 Poll strategist Prashant Kishor said the Bihar CM has a clear formula. "If he has to go with the BJP, he talks against dynastic politics and if he has to go with the RJD, he speaks against communalism."
 
 Manjhi said the sole objective of Lalu was to install Tejashwi as CM, which Kumar would never allow.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

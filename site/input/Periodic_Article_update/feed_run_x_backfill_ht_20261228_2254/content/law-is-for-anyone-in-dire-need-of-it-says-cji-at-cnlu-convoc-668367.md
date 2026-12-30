@@ -25,5 +25,3 @@ Earlier, the CJI inaugurated and laid the foundation stone various infrastructur
 He inaugurated an alternative dispute resolution (ADR) building with an auditorium, and digitally inaugurated judges' guest house in Gayaji. He also inaugurated the "e-ACR Nyay" platform, a digital platform developed to modernise and streamline the internal processes and improve efficiency and transparency.
 
 He also laid the foundation stone of the annexe building of the Advocate General's office, an administrative block, a multi-level car parking, a dedicated IT building, a residential complex and a hospital building. Later, he also laid the foundation stone of Bihar Judicial Academy building in Potahi under Punpun block in Patna.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

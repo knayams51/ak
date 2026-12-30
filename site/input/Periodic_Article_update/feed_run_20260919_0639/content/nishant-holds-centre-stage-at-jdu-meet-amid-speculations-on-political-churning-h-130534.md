@@ -1,4 +1,4 @@
-# Nishant holds centre stage at JD(U) meet amid speculations on political churning | Hindustan Times
+# Nishant holds centre stage at JD(U) meet amid speculations on political churning
 
 **Patna** — The one-day orientation programme of the Janata Dal (United) - the first by the party - was inaugurated by party president and Rajya Sabha member Nitish Kumar at the JD(U) state headquarters on Friday to sensitise the people's representatives about the legislative procedures, the success of state's inclusive growth model and their role.
 
@@ -23,5 +23,3 @@ Away from the event, Anant Singh and MLC Neeraj Kumar intensified the war of wor
 The meeting also did not revolve around the JD(U) working president's proposal to replace the letter 'U' (united) in JD(U) with 'N' (Nitish) to make it JD(N), but many leaders like Lesi Singh, Zama Khan, Neeraj Kumar and others backed it.
 
 "The timing of the orientation programme when there is no session of the legislature scheduled did raise a lot of questions if everything was alright in the JD(U) and if the party was in any hurry to establish Nishant in the face of growing assertiveness of the BJP and offers from the RJD and the Congress to walk out of the NDA. But a feeble Nitish may not go that far where things could get difficult for his son as well as his party," said political analyst NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

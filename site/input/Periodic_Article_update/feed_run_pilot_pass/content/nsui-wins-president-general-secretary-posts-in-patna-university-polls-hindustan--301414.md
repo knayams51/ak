@@ -1,6 +1,6 @@
-# NSUI wins president, general secretary posts in Patna University polls | Hindustan Times
+# NSUI wins president, general secretary posts in Patna University polls
 
-**Patna** — Patna: The National Students' Union of India (NSUI) bagged both the president and general secretary posts in the Patna University Students' Union (PUSU) election. The election results were announced late Saturday night.
+**Patna** — The National Students' Union of India (NSUI) bagged both the president and general secretary posts in the Patna University Students' Union (PUSU) election. The election results were announced late Saturday night.
 
 Last year, the Akhil Bhartiya Vidyarthi Parishad (ABVP) had bagged the president's post, defeating NSUI.
 
@@ -27,5 +27,3 @@ Magadh Mahila and BN College witnessed just 21% polling, while Patna Women's Col
 Besides, 22 candidates won the seats of councillor for different faculties and colleges. Seven of them were elected unopposed as they were the sole candidates.
 
 Purnea MP Pappu Yadav also congratulated NSUI for winning both the posts of president and general secretary. "This is a result of the efforts to get justice for the NEET aspirant girl, who died under mysterious circumstances," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

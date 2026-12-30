@@ -1,4 +1,4 @@
-# Bihar AG PK Shahi resigns, successor may be named today | Hindustan Times
+# Bihar AG PK Shahi resigns, successor may be named today
 
 **Patna** — Bihar's Advocate General PK Shahi tendered his resignation from the post on Sunday. It will be effective from Monday and the notification for his replacement is likely to be issued the same day (today).
 
@@ -15,5 +15,3 @@ The Advocate General serves as the state's principal legal advisor and holds off
 Conventionally, the AG steps down to give the new CM the freedom to appoint a legal officer who aligns with the new administration's policies. Their positions are considered co-terminus with the serving government.
 
 Asked about his successor, Shahi said he had no idea. "Whoever the government wants will be there. I sent my resignation today in accordance with the constitutional convention," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Bihar: Samrat Choudhary takes oath as CM, becomes first BJP leader at the helm | Hindustan Times
+# Bihar: Samrat Choudhary takes oath as CM, becomes first BJP leader at the helm
 
 **Patna** — Former deputy chief minister Samrat Choudhary was sworn in on Wednesday as the state's first BJP chief minister of an NDA government, along with two JD(U) deputy chief ministers, at a low-key ceremony in Patna.
 
@@ -37,5 +37,3 @@ Experts also pointed out that Bihar's fiscal stress is rooted in difficulties in
 "The state government came out with huge supplementary budgets amounting to nearly half of the original budget allocation in 2025-26. This has raised concerns about fiscal management and sustainability under the existing setup. Since February, treasury operations across district offices have reportedly been under unofficial restrictions," they added.
 
 The Opposition has linked the financial crunch to large-scale, unplanned expenditures during the recent Assembly elections, which were not accounted for in the original budget, further straining the state's finances.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

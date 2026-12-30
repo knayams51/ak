@@ -1,14 +1,14 @@
 {
   "id": "101776620200461",
   "slug": "defeat-of-womens-reservation-bill-a-dark-chapter-of-democracy-hindustan-times-200461",
-  "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy' | Hindustan Times",
+  "title": "'Defeat of Women's Reservation Bill a dark chapter of democracy'",
   "summary": "Bihar CM Samrat Choudhary criticized the Congress-led Opposition for the defeat of the Women's Reservation Bill, calling it a setback for women's empowerment.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-19T21:30:15.000Z",
   "modified_at": "2026-04-19T21:30:15.000Z",
-  "word_count": 846,
-  "reading_time_minutes": 5,
+  "word_count": 824,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/defeat-of-women-s-reservation-bill-a-dark-chapter-of-democracy-101776620200461.html",
       "original_article_id": "101776620200461",
       "published_at": "2026-04-19T21:30:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/defeat-of-women-s-reservation-bill-a-dark-chapter-of-democracy-101776620200461.html",
@@ -47,9 +48,15 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "cba1e36b455317cf4570bdc9477d6c14279e0c206d327e5a158ee7108e294916",
+      "content_sha256": "eddaead1cae54b33dd37efb2a4bd2511d1335eca8a8a06b1cc2d3e2a5504a4f8",
       "last_verified_at": "2026-08-29T12:46:16.301Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "cm-tears-into-oppn-for-bjps-legislative-setback-787301",
+  "companion_label": "Print Clipping"
 }

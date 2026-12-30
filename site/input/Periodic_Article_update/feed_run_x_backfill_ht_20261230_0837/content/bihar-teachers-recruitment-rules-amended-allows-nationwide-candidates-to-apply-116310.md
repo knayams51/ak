@@ -29,5 +29,3 @@ The existing lot of teachers appointed through panchayati raj institutions and u
 He said that the teachers having worked in schools since 2006 have only one demand - the status of government employees.
 
 "The government is just whiling away time. The school teachers are banking on the court to set things right," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

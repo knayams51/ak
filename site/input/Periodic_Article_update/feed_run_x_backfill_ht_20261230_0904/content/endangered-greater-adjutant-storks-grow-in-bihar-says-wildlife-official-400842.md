@@ -47,5 +47,3 @@ He said it was refreshing to see prompt action on part of the Bihar government t
 Mishra said what Bihar government did is something states like Gujarat and Rajasthan are struggling to do despite growing threat to nearly extinct great Indian bustard. It is said that barely 200 great Indian bustards are now left in India.
 
 "They are found in Gujarat and Rajasthan, but the efforts to do underground wiring in their habitation area is yet to yield positive result despite electrocution threat. The matter has also reached the Supreme Court. I have documented it in my recent scientific communication. Bihar's quick action is a reminder for other states to act fast for protecting species from extinction," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

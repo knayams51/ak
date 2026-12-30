@@ -1,6 +1,6 @@
 # ‘After high growth trajectory, Bihar needs more reforms’
 
-**Patna** — PATNA: Fifteenth Finance Commission chairman and former Rajya Sabha MP NK Singh on Friday said that Bihar’s turnaround in the last 15 years, especially in improving road connectivity, power availability, reduction in gender gap in schoots and a cormsiszently high growth trajectory, was quite remarkable and it could be platform for the state to unleash its imuc potential,
+**Patna** — Fifteenth Finance Commission chairman and former Rajya Sabha MP NK Singh on Friday said that Bihar’s turnaround in the last 15 years, especially in improving road connectivity, power availability, reduction in gender gap in schoots and a cormsiszently high growth trajectory, was quite remarkable and it could be platform for the state to unleash its imuc potential,
 
 He was speaking a webinar on his book “Postraits of Power 4 A Conversation aa, NK
 

@@ -1,4 +1,4 @@
-# Back dated retirement of principals: Chancellor seeks report from Bihar VCs | Hindustan Times
+# Back dated retirement of principals: Chancellor seeks report from Bihar VCs
 
 **Patna** — Stung by the continuance in office of several principals beyond the specified age of superannuation, as per the provisions of the Bihar state universities' (amendment) act, 2012 and PU (amendment) act, 2012, the Patna Raj Bhawan has sought clarification from all the vice chancellors concerned.
 
@@ -23,5 +23,3 @@ The chancellor has also asked the VCs to seek clarifications from the principals
 An affected principal said he would send whatever information the VC concerned would seek. "There have been instances when a principal was retired by the governing body, but following a show cause notice from the VC, the order had to be quashed.
 
 "Besides, in Magadh University alone, nearly 10 principals have retired after attaining the age of 65 years since 2012, while in BBA Bihar University, one principal went on to become VC after retiring at 65 , he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

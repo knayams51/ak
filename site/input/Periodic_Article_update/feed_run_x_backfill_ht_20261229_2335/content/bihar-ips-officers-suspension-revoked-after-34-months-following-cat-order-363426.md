@@ -1,6 +1,6 @@
 # Bihar IPS officer's suspension revoked after 34 months following CAT order
 
-**Patna** — Patna: The Bihar government on Wednesday revoked the suspension of IPS officer Rakesh Dubey, 34 months after he was suspended as Bhojpur superintendent of police (SP), following the Central Administrative Tribunal's (CAT) order.
+**Patna** — The Bihar government on Wednesday revoked the suspension of IPS officer Rakesh Dubey, 34 months after he was suspended as Bhojpur superintendent of police (SP), following the Central Administrative Tribunal's (CAT) order.
 
 Dubey was suspended as the Bhojpur SP in June 2021 on the alleged charges of working with the sand mafia.
 
@@ -19,5 +19,3 @@ Dubey had moved the tribunal against the action taken by the Bihar government.
 The tribunal also directed that the inquiry into the charges against the officer be completed within three months.
 
 "We recognise that apart from initiation of disciplinary proceedings on account of certain allegations contained in the article of charges, no adverse orders have been passed by the respondents. The proceedings are only at the stage of inquiry, although we recognise that for more than two and half years, the inquiry has not progressed, which may have caused harassment to the applicant. Further laxity cannot either be displayed or allowed," the order mentioned.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

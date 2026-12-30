@@ -23,5 +23,3 @@ FUTB working president KB Sinha said the delay in payment of salary was neither 
 Sinha said it was not just about salary and pension, even dearness allowance was not up to date in universities, even though government staff avail it from the day it is notified.
 
 "The seventh pay arrears of pensioners are still unpaid in universities. There is no mechanism for release of salary and pension grants on monthly basis after assessing the requirements in consultation with the universities. Once fresh grant is released, there will be another wait for the next. Unfortunately, the key positions of registrars/finance officers are also under additional charge in some universities," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

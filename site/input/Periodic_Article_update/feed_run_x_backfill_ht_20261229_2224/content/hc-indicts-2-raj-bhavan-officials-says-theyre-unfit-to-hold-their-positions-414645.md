@@ -1,6 +1,6 @@
 # HC indicts 2 Raj Bhavan officials, says they're 'unfit' to hold their positions
 
-**PATNA** — PATNA: Two senior officials at the Bihar governor's secretariat who "deliberately concealed crucial facts" and led the Chancellor into passing an erroneous order are unfit for their positions and should be sent for appropriate training, the Patna high court said on Wednesday
+**Patna** — Two senior officials at the Bihar governor's secretariat who "deliberately concealed crucial facts" and led the Chancellor into passing an erroneous order are unfit for their positions and should be sent for appropriate training, the Patna high court said on Wednesday
 
 Justice Anjani Kumar Sharan's observations came on a petition by Kumari Anjana, who was sacked as Aryabhatt Knowledge University (AKU) deputy registrar in January 2024 on the ground that she did not possess the required experience at the time of her appointment nearly a decade earlier.
 
@@ -21,5 +21,3 @@ In view of the allegations, the court summoned the two officials along with the 
 The bench held "that the concerned officials (were) unfit for their respective positions and should be sent for appropriate training".
 
 A senior AKU official said that it was unfortunate that a relatively new university had to grapple with issues related to appointments and absorption of non-teaching staff into teaching cadre despite the fact that barely 10% appointments have taken place on duly sanctioned vacancies.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

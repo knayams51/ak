@@ -1,4 +1,4 @@
-# Bihar guv cancels old advts for appointment of four VCs midway, to start fresh process | Hindustan Times
+# Bihar guv cancels old advts for appointment of four VCs midway, to start fresh process
 
 **Patna** — In a sudden development, the Bihar Governor's Secretariat has cancelled the advertisements inviting applications for the appointment of vice-chancellors in four state universities. The notifications in this regard have been issued.
 
@@ -29,5 +29,3 @@ Even on Tuesday, the BSUSC notified cancellation of its recommendation for an EW
 The commission itself admitted in its notification that Pandey got through despite less aggregate marks, without elaborating how it could happen, and withdrew its recommendations to accommodate Rabindra Kumar with a revised result in the EWS category.
 
 "The result could be revised as one of the petitioners could approach the court for justice and he proved right. Many others might not have approached the court, but such instances point to serious irregularities, as the BSUSC failed to discharge its basic duty of screening of documents even post selection. Many genuine candidates may have been left out at the beginning itself due to manipulated documents. All these facts are under Governor's consideration," said a Raj Bhawan official.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

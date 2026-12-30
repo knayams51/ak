@@ -1,6 +1,6 @@
 # 'How dare he': Governor's public rebuke for top Bihar official at Patna event
 
-**PATNA** — PATNA: Bihar governor Rajendra Vishwanath Arlekar on Tuesday sharply criticised a top state education department official at a Patna university event for challenging the authority of the chancellor and trying to curtail the autonomy of universities but made it clear that his views on the official's recent actions did not imply he had differences with chief minister Nitish Kumar.
+**Patna** — Bihar governor Rajendra Vishwanath Arlekar on Tuesday sharply criticised a top state education department official at a Patna university event for challenging the authority of the chancellor and trying to curtail the autonomy of universities but made it clear that his views on the official's recent actions did not imply he had differences with chief minister Nitish Kumar.
 
 Arlekar referred to letters sent by the education department to Raj Bhavan over the past few months and stressed that a secretary-rank official challenging the authority of the chancellor and the autonomy of universities was unheard of. The governor is the ex-officio chancellor of state universities.
 
@@ -23,5 +23,3 @@ The governor said the administration and officials needed to have the right appr
 Arlekar said his remarks did not signal that there were differences between the chief minister and him. "I read in the media about a showdown between Raj Bhawan and the government. There is nothing like this. I and the chief minister can sit and discuss, but an officer should know what he should do. There is no better day than the Teacher's Day to resolve to make a coordinated effort to improve the system," he added.
 
 The chief minister said he was an alumnus of Patna university and always favoured its development. This is why he had batted for central university status. "But it could not happen. We still want it to get central university status, as it is the seventh-oldest university in the country," Kumar said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Bihar oxygen crisis: Hospitals lack cryogenic tanks, not enough tankers to lift Central allotment | Hindustan Times
+# Bihar oxygen crisis: Hospitals lack cryogenic tanks, not enough tankers to lift Central allotment
 
 **Patna** — Bihar's capital city, Patna, is among the few towns in the country with four medical college hospitals, besides hundreds of private nursing homes and other hospitals. However, amid the surge in Covid-19 patients, only three of such health facilities have cryogenic storage tank - a basic requirement for big hospitals, a central government report has found.
 
@@ -19,5 +19,3 @@ With most of the hospitals dependent on oxygen cylinders for the supply, the iss
 The three-member technical team had been constituted by the Centre on the directive of the Patna HC to examine the facilities available at the hospitals in Patna. The team was headed by Dr Umesh Kumar Bhadani of AIIMS, Patna.
 
 Two days ago, the Indian Medical Association (IMA) wrote to chief minister Nitish Kumar about the selective supply of oxygen to some big private hospitals and said that lack of oxygen supply could force closure of around 90 private hospitals in the city, causing risk to the lives of admitted Covid and non-Covid patients.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

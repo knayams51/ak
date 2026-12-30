@@ -1,4 +1,4 @@
-# JD(U) won't disintegrate like TMC, UBT: Sanjay Jha | Hindustan Times
+# JD(U) won't disintegrate like TMC, UBT: Sanjay Jha
 
 **Patna** — Janata Dal-United (JD-U) working president and Rajya Sabha member Sanjay Kumar Jha on Monday dismissed speculation that the disintegration of parties such as the Trinamool Congress (TMC) in West Bengal, Shiv Sena (UBT) in Maharashtra, or the Biju Janata Dal (BJD) in Odisha could have a similar impact on JD(U), an ally of the BJP in the NDA.
 
@@ -17,5 +17,3 @@ He said the fragility of the INDIA alliance and the selfish interest of its cons
 Yet, with age catching up, Nitish Kumar is often equated with Naveen Patnayak, as both try to keep their parties in contention. Both struggled with second-rung leadership, but Nitish Kumar made a belated effort in the nick of time to let his once reluctant son, now health minister Nishant Kumar, join politics and now the entire party seems to be rallying around him.
 
 "Nishant Kumar is the future of the party. He is in the government. He will get the reins of the party whenever Nitish Kumar finds the time right. He has the rich legacy of his father to draw strength from. So, for JD(U) there are no worries, as its new generation leadership is also getting ready," said Jha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # Budget session begins, Speaker appeals for a smooth run
 
-**Patna** — PATNA: The Builget session of the Bihar kyistature starting Frtday is likety hed mi phe the Legistative Assembly's Speaker Vijay Kumar Stoha's appeal at ihe all purty nevelng for cooperation in running the House smwoottity to cosure mecavingful debates and discus sions.
+**Patna** — The Builget session of the Bihar kyistature starting Frtday is likety hed mi phe the Legistative Assembly's Speaker Vijay Kumar Stoha's appeal at ihe all purty nevelng for cooperation in running the House smwoottity to cosure mecavingful debates and discus sions.
 
 Tite Budaxt session will com tracnoe with the ackiress af gover nor Phage Chauhan to the joint sitting of the Bihar Legislative Assembly and the Bihar Lepistative Council at the central hall of the extended building af ihe Bihar Vikthen Sabha. Later, (he conmomic survey report will be mon February 22.depuay cit
 

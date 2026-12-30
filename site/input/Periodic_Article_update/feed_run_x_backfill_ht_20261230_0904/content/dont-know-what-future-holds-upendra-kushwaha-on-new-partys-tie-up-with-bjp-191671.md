@@ -1,6 +1,6 @@
 # 'Don't know what future holds': Upendra Kushwaha on new party's tie-up with BJP
 
-**PATNA** — PATNA: Bihar lawmaker and former union minister Upendra Kushwaha on Monday announced his exit from the ruling Janata Dal-United and the launch of a new party, Rashtriya Lok Janata Dal (RLJD), with another sharp attack on chief minister Nitish Kumar.
+**Patna** — Bihar lawmaker and former union minister Upendra Kushwaha on Monday announced his exit from the ruling Janata Dal-United and the launch of a new party, Rashtriya Lok Janata Dal (RLJD), with another sharp attack on chief minister Nitish Kumar.
 
 Kushwaha, 63, who recently turned into Kumar's harshest critic within the party, said the Rashtriya Lok Janata Dal (RLJD) will take forward the legacy of Kapoori Thakur, a socialist leader and an icon of backward politics, that he said was under threat due to Nitish Kumar's 'helplessness'.
 
@@ -21,5 +21,3 @@ Asked about speculation that he could arrive at an arrangement with the BJP, Kus
 JD-U president Lalan Singh welcomed Kushwaha's exit, underlining that the party wasn't surprised and always expected him to jump ship.
 
 "It is good that he has announced a new party. Our best wishes to him. But wherever he goes, he should stay there peacefully. JD-U gave him a lot of respect right from day one, but he has a habit of hopping and skipping for his personal ambition. He wants everything for himself and that is what is reflected in his political journey so far. We knew what he was up to for the last few months, as it is what we expected of him," Singh said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

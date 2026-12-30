@@ -1,13 +1,13 @@
 {
   "id": "101775391348871",
   "slug": "process-for-next-govt-after-nitishs-rs-oath-on-april-10-bihar-bjp-chief-hindusta-348871",
-  "title": "Process for next govt after Nitish's RS oath on April 10: Bihar BJP chief | Hindustan Times",
+  "title": "Process for next govt after Nitish's RS oath on April 10: Bihar BJP chief",
   "summary": "Bihar CM Nitish Kumar will take Rajya Sabha oath on April 10, starting new government formation. His successor remains uncertain amid ongoing development efforts.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-05T12:15:48.000Z",
   "modified_at": "2026-04-05T12:15:49.000Z",
-  "word_count": 530,
+  "word_count": 508,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/process-for-next-govt-after-nitish-oath-on-april-10-bihar-bjp-chief-101775391348871.html",
       "original_article_id": "101775391348871",
       "published_at": "2026-04-05T12:15:48.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/process-for-next-govt-after-nitish-oath-on-april-10-bihar-bjp-chief-101775391348871.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "750afbfe6d313f34e576bda23a0a423437ea36d86a71184eae78c2c50aa29735",
+      "content_sha256": "c9fba116aab9380231507b032c846b36f5cee39b480d1d8c3cbecc06ab75ab77",
       "last_verified_at": "2026-08-29T12:46:16.322Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

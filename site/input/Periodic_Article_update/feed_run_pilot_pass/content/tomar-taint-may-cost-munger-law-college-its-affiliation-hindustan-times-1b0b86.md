@@ -1,4 +1,4 @@
-# Tomar taint may cost Munger law college its affiliation | Hindustan Times
+# Tomar taint may cost Munger law college its affiliation
 
 **Patna** — Biswanath Singh Institute of Legal Studies, Munger, which hit the headlines following a controversy over the degree issued to former Delhi law minister Jitender Singh Tomar, may have to face the music and even lose its affiliation to the Tilka Manjhi Bhagalpur University (TMBU). Controversy over the degree issued to former Delhi law minister Jitender Singh Tomar has snowballed into a major issue.
 
@@ -19,5 +19,3 @@ A senior official of the university said, the backdated registration of Tomar wa
 Dubey said the matter pertained to a period when he was not at the helm of affairs. "We have, therefore, started taking precautionary measures now and asked all the affiliated colleges to stick to the norms laid down under the Bihar state universities' Act. Besides, our effort is to get to the bottom of the matter to establish as to for how long it had been going on, who all benefited from it and who all connived for it," he added.
 
 The VC said following the recommendations of the committee, further action would be initiated. "On our part, we are treading cautiously. We have given advertisement about disaffiliation of three affiliated institutions for the information of general public, as it has come to light that some institutions continue to take admission even after disaffiliation," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

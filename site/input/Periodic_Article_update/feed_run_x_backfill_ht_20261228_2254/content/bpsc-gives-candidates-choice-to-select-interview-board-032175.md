@@ -31,5 +31,3 @@ However, the BPSC chairman ruled out total cancellation, calling the allegations
 The matter went to the Supreme Court, which dismissed petitions seeking the cancellation of the entire PT exam and the Mains Exam scheduled from April 25, 2025.
 
 The Patna HC had earlier asked BPSC to go in for structural reforms, improve the security system for exams and refrain from engaging with coaching centres, as it did during students' protest.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

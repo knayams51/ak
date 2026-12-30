@@ -1,6 +1,6 @@
 # Social scientist Shaibal Gupta passes away, condolences pour in
 
-**Patna** — PATNA: Eminent social scicntist and cosnimentator Dr Shalbal Gupta. member secretary of the Asian Development Research Institute (ADRI), died Tharsday at 7.07 pis. He was67,
+**Patna** — Eminent social scicntist and cosnimentator Dr Shalbal Gupta. member secretary of the Asian Development Research Institute (ADRI), died Tharsday at 7.07 pis. He was67,
 
 Thre Inst rites will be perfornved in Paina on Friday.
 

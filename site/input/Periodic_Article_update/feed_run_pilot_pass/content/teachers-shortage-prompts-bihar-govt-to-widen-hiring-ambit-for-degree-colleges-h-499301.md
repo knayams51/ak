@@ -1,4 +1,4 @@
-# Teachers' shortage prompts Bihar govt to widen hiring ambit for degree colleges | Hindustan Times
+# Teachers' shortage prompts Bihar govt to widen hiring ambit for degree colleges
 
 **Patna** — With the time running out for the appointment of teachers in 211 new degree colleges, the ambit has been widened to cover class 9-12 teachers fulfilling required eligibility criteria and may be widened further.
 
@@ -29,5 +29,3 @@ He said that with the opportunity to already working and eligible school teacher
 A group of teachers also went to the education department to submit their petition.
 
 On the other hand, the Federation of University Service Teachers' Association of Bihar (FUTAB) working President Kanhaiya Bahadur Sinha and general secretary Sanjay Kumar Singh, MLC have urged the department of education as well as the Chancellor's secretariat to ensure that teachers from universities and colleges are not deputed whimsically and without consent, especially in distant blocks in disregard to their seniority and health issues, and there should be a clear guidelines in this regard.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

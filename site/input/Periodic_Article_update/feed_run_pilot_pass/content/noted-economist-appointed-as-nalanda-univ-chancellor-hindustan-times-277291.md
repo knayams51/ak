@@ -1,6 +1,6 @@
-# Noted economist appointed as Nalanda Univ chancellor | Hindustan Times
+# Noted economist appointed as Nalanda Univ chancellor
 
-**PATNA** — PATNA: Renowned economist Arvind Panagariya, a professor at Columbia and Padma Bhushan awardee, has been appointed the chancellor of Nalanda University (NU), said university officials aware of the matter.
+**Patna** — Renowned economist Arvind Panagariya, a professor at Columbia and Padma Bhushan awardee, has been appointed the chancellor of Nalanda University (NU), said university officials aware of the matter.
 
 The University received communication about Panagariya's appointment as the chancellor from the Ministry of External Affairs, Government of India on Friday evening.
 
@@ -13,5 +13,3 @@ Professor Panagariya is widely regarded as an expert on the Indian economy. Curr
 NU vice-chancellor Professor Sunaina Singh, during whose term the sprawling campus of the university has come up, expressed his gratitude to the President of India and External Affairs Minister for the appointment of Prof Panagariya as the Chancellor of Nalanda University.
 
 "A young University will benefit immensely from his scholarship, experience, and academic erudition," said Sunaina Singh, who is also having an extended tenure amid speculations that she might get another term.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

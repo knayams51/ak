@@ -4,10 +4,10 @@
   "title": "Stop deploying teachers for recruitment process: Bihar chief secy to districts",
   "summary": "BPSC responded to the missive from the state's top bureaucrat and issued instructions to pause the verification of documents of candidates.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-09-07T13:24:16.000Z",
   "modified_at": "2023-09-07T13:25:18.000Z",
-  "word_count": 354,
+  "word_count": 331,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "4c5342634060bbb56a183047bd9c86d030c3788205d38417262478c00d529de0",
+      "content_sha256": "0b5128bc01df0bdba668f47082c6f4ac15b0301380e2965d182417820095bd72",
       "last_verified_at": "2026-12-30T03:07:07.440Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

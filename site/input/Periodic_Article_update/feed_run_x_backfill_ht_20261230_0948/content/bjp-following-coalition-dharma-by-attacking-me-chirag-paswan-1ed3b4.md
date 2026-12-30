@@ -25,5 +25,3 @@ Manoj Jha, the main opposition Rashtriya Janata Dal (RJD)'s Rajya Sabha (RS) mem
 The 243-member Bihar legislative assembly goes to polls on October 28, November 3 and 7. Election results will be declared on November 10.
 
 (With inputs from PTI)
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

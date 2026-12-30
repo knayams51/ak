@@ -1,13 +1,13 @@
 {
   "id": "86665192ef3835d2",
   "slug": "centre-approves-rs-3300-cr-for-implementation-of-sarva-shiksha-abhiyaan-in-bihar-3835d2",
-  "title": "Centre approves Rs 3,300-cr for implementation of Sarva Shiksha Abhiyaan in Bihar | India News",
+  "title": "Centre approves Rs 3,300-cr for implementation of Sarva Shiksha Abhiyaan in Bihar",
   "summary": "Of this, Rs 1,300 crore would be used on civil works, including construction of school buildings and classrooms while the rest will be for teachers' salary, training et al, reports Arun Kumar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-05-23T16:06:16.000Z",
   "modified_at": "2007-05-23T16:14:04.000Z",
-  "word_count": 463,
+  "word_count": 441,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/centre-approves-rs-3-300-cr-for-implementation-of-sarva-shiksha-abhiyaan-in-bihar/story-knQkHpSr8nN1qxdQ7vlu3J.html",
       "original_article_id": "86665192ef3835d2",
       "published_at": "2007-05-23T16:06:16.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/centre-approves-rs-3-300-cr-for-implementation-of-sarva-shiksha-abhiyaan-in-bihar/story-knQkHpSr8nN1qxdQ7vlu3J.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "05f5d6a3311594a6ead7cd663a7bc62c561c6ef14dc709922ef4a1f9e3a4e97d",
+      "content_sha256": "9838ab08c1852b044fd83b83bd900e49ddd058999148665961953434bf1bf0e4",
       "last_verified_at": "2026-08-29T12:46:16.575Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# CM Nitish releases ₹10k each to another 10L women in Bihar | Hindustan Times
+# CM Nitish releases ₹10k each to another 10L women in Bihar
 
 **Patna** — Chief minister Nitish Kumar on Friday released yet another tranche of the ₹10,000 seed money each to 10-lakh women under the Mukhyamantri Mahila Rojgar Yojana, an initiative of the Bihar government to boost entrepreneurship among women.
 
@@ -15,5 +15,3 @@ Notably, the scheme was launched in September, about a month before assembly pol
 It was seen as one of the factors behind the landslide of the NDA, though RJD, Congress and Jan Suraaj had also promised their own incentive schemes for women during the election.
 
 The Bihar cabinet had cleared the scheme on August 29. Under the scheme, one woman in each family will get the first instalment of ₹10,000 to start a business of her own choice and later the assistance could go up to ₹ 2-lakh following assessment of the business ventures.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

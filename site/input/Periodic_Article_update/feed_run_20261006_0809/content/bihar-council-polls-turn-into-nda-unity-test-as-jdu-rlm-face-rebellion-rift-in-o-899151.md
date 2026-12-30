@@ -1,4 +1,4 @@
-# Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too | India News
+# Bihar Council polls turn into NDA unity test as JD(U), RLM face rebellion; rift in Oppn too
 
 **Patna** — Senior JD(U) leader and Union minister Rajiv Ranjan alias Lalan Singh on Monday admitted that the differences between Mokama MLA Anant Kumar Singh and the party's official candidate from the Patna Graduates' seat for the Bihar Legislative Council elections, Neeraj Kumar, were the result of past actions, as "there is always a reaction to any action".
 
@@ -29,5 +29,3 @@ But the differences are visible not only in the NDA, where the JD(U) and the BJP
 RJD national working president Tejashwi Yadav downplayed the differences, stating that constituent parties in the Opposition have traditionally contested Graduates' and Teachers' constituency elections separately.
 
 The last date for filing nominations is October 6. The elections are scheduled for October 23, while the results will be announced on October 27.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

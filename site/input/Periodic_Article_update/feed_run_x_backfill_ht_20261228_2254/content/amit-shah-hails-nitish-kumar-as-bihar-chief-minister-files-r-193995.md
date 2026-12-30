@@ -13,5 +13,3 @@ The BJP-led National Democratic Alliance (NDA) swept back to power in Bihar in 2
 For the fifth seat, Kushwaha is up against Rashtriya Janata Dal's Amarendra Dhari Singh, who also filed his nomination on Thursday. Even abstentions would harm Singh's prospects.
 
 Elections for Rajya Sabha seats are scheduled on March 16. Scrutiny of nomination papers will take place on March 6. Candidates will be allowed to withdraw their nominations until March 9.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

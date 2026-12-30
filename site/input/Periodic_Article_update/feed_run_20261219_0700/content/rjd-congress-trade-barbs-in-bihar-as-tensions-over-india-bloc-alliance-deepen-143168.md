@@ -21,5 +21,3 @@ Former All India Congress Committee (AICC) member Kishore Kumar Jha said the RJD
 Amid the exchanges, National Democratic Alliance (NDA) leaders described the RJD-Congress partnership as an electoral arrangement rather than an ideological alliance. BJP state president Sanjay Saraogi said, "These people are publicly exposing the truth about their alliance, while the voters have already exposed them. Had they won a seat less, Tejashwi Yadav would not even have become Leader of the Opposition."
 
 JD(U) national media panelist Nikhil Mandal said the dispute had reached a point where RJD leaders were questioning Rahul Gandhi's identity. "Well, Rahul Gandhi is the LoP in the Lok Sabha. The RJD had chosen him as its leader. He was made a star campaigner in Bihar. Now that the political need is over, they are refusing to even recognise him," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

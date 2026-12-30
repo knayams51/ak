@@ -1,4 +1,4 @@
-# After big poll mandate in 2025, Nitish-led NDA govt in Bihar has to walk the talk in 2026 | Hindustan Times
+# After big poll mandate in 2025, Nitish-led NDA govt in Bihar has to walk the talk in 2026
 
 **Patna** — After a mammoth mandate like the one National Democratic Alliance (NDA) got in the Bihar 2025 Assembly elections, it is quite natural for any government to be ready for the high tide of expectations.
 
@@ -55,5 +55,3 @@ Bihar is often talked about as a state with concentrated wealth without producti
 "Corruption seeping into day to day life is a big issue and it is expected that the government will do the needful to check it. When a common man suffers in the circle or block offices or a police station, it becomes a talking point and ultimately puts the high ups in bad light for allowing such things to happen right under their nose. The weight of the huge mandate demands ease of living and reining in corruption is the first step in that direction," said a social activist Ranapratap Singh.
 
 People have overwhelmingly endorsed Nitish Kumar-style of governance and Narendra Modi's commitment to make Bihar a hub in eastern India, but now is the time for the government to live up to their expectations. The crackdown on of-quoted rampant corruption in the revenue and land reforms department, especially since the commencement of the land survey, has already created a lot of buzz as well as protests, and it remains to be how minister Vijay Kumar Sinha is able to do the clean up.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

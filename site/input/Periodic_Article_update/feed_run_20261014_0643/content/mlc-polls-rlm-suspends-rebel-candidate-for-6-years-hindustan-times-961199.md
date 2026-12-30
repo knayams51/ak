@@ -1,4 +1,4 @@
-# MLC polls: RLM suspends rebel candidate for 6 years | Hindustan Times
+# MLC polls: RLM suspends rebel candidate for 6 years
 
 **Patna** — Rashtriya Lok Morcha (RLM), a smaller partner of the ruling National Democratic Alliance (NDA) in Bihar, has suspended its general secretary Ram Pukar Sinha, who is contesting the Bihar Legislative Council election from the Saran Teacher seat, where JD(U)'s Anand Pushkar is the joint NDA candidate.
 
@@ -21,5 +21,3 @@ Besides RLM, another NDA partner, the JD(U), is witnessing the intra-party feud 
 The JD(U) has however deployed senior leaders to canvass for Neeraj. Deputy CM Vijay Kumar Choudhary, Health minister Nishant Kumar, BJP state chief Sanjay Saraogi, JD(U) state chief Umesh Kushwaha and several others would campaign for Neeraj .
 
 "From Tuesday, mega campaigning will begin, starting from Nawada in the morning and Biharsharief in the afternoon. People who respect Nitish Kumar and love to listen to Nishant Kumar will be there. On Thursday, the leaders will hold rally at Barh and address workers at Patna JD(U) office," said JD(U) leader Neeraj Kumar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

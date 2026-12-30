@@ -1,8 +1,6 @@
 # Bihar Special Armed Police Bill passed: Oppn runs riot, cops walk in to evict members
 
-**Patna** — PATNA
-
-Bihar Special Armed Police Bill, 2021, was on Tuesday passed by the state's Legislative Assembly without any debate amid unprecedented scenes during which police had to be called in to evict protesting members of the Opposition, which termed it as a "black bill", ransacked tables and surrounded the Speaker's chair.
+**Patna** — Bihar Special Armed Police Bill, 2021, was on Tuesday passed by the state's Legislative Assembly without any debate amid unprecedented scenes during which police had to be called in to evict protesting members of the Opposition, which termed it as a "black bill", ransacked tables and surrounded the Speaker's chair.
 
 After over half a dozen adjournments, when the House resumed around 7.30 pm, in-charge home minister Bijendra Prasad spoke on the Bill and described the Opposition protests unfounded and the scenes in the House unwarranted. "There is nothing in the Bill that is not there. It is just to reduce dependence of central paramilitary force and create state's own specialised force, which will also create job opportunities for youth," he said.
 
@@ -17,5 +15,3 @@ Earlier, as the standoff continued well past the scheduled time of 5 pm and the 
 This angered leader of opposition Tejaswhi Prasad Yadav, who even had an argument with the city SP over forcible removal of the Opposition leaders. He also got on to the dais arguing with police. Later, the police swarmed the well, set the chairs and table, but protests continued by the Opposition. The Speaker's chair was surrounded at 7.32 pm, not by marshals but by police, a first in the Bihar Assembly.
 
 The Opposition later staged a walkout, while the Bill was passed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

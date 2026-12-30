@@ -1,4 +1,4 @@
-# Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state | Hindustan Times
+# Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state
 
 **Patna** — Bihar chief minister Nitish Kumar has undertaken many political Yatras in the past. The restart of his 16th, named "Samriddhi Yatra", the second leg of which ended in Samastipur on January 29 ahead of the Budget session, form Tuesday is significant for more reasons than one.
 
@@ -45,5 +45,3 @@ Former director of AN Sinha Institute of Social Studies DM Diwakar said that Nit
 However, Diwakar said that the crisis in the JD(U) is that the party leaders are in a hurry to propel Nishant for their own survival and keep party's social base intact, which Nitish Kumar had methodically weaved through his development politics to make new additions and take it much beyond his 3% caste base.
 
 "Had Nishant joined politics in 2020, things would have been different by now. Political heirs learn the political trade through electoral politics, but Nishant will have to wait for four years to have first brush with electoral politics. It is premature to say how he shapes up, for it is not going to be easy once Nitish moves to Delhi and JD(U) having no defined second line," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

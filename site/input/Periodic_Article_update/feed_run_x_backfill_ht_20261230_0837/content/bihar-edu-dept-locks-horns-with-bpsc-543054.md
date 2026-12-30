@@ -27,5 +27,3 @@ However, a day later, the BPSC responded, maintaining that document verification
 BPSC chairman Atul Prasad had also expressed his displeasure with a tweet Friday morning, though he did not address any individual or department.
 
 "Govt deputes its officers and changes later. It doesn't concern us at all. But on this pretext, elements who tried to get our teachers recruitment - document verification cancelled should try harder," he had tweeted.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

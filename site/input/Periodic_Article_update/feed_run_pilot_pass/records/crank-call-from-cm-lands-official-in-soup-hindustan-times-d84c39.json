@@ -1,13 +1,13 @@
 {
   "id": "df24512775d84c39",
   "slug": "crank-call-from-cm-lands-official-in-soup-hindustan-times-d84c39",
-  "title": "'Crank call' from CM lands official in soup | Hindustan Times",
+  "title": "'Crank call' from CM lands official in soup",
   "summary": "Call it a misunderstanding or sheer bad luck, but being \"rude\" to Chief Minister Nitish Kumar has led to Saharsa district magistrate NK Chaudhary's transfer, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-08-28T21:16:01.000Z",
   "modified_at": "2007-08-28T21:17:10.000Z",
-  "word_count": 245,
+  "word_count": 223,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/crank-call-from-cm-lands-official-in-soup/story-AvzLdD30AR7Zd1sKhgU48O.html",
       "original_article_id": "df24512775d84c39",
       "published_at": "2007-08-28T21:16:01.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/crank-call-from-cm-lands-official-in-soup/story-AvzLdD30AR7Zd1sKhgU48O.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "234f86b0f0fe1c1569791d5b807877b603b2ba40058e1cd233d5e1281053a4fa",
+      "content_sha256": "2735c945a4110dd0cf27e22386d28fecac0c4791d96586a2c45a6fd0029437c0",
       "last_verified_at": "2026-08-29T12:46:16.567Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

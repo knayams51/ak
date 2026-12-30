@@ -1,13 +1,13 @@
 {
   "id": "101774357918237",
   "slug": "nitish-elected-jdu-president-unopposed-for-another-term-hindustan-times-918237",
-  "title": "Nitish elected JD(U) president unopposed for another term | Hindustan Times",
+  "title": "Nitish elected JD(U) president unopposed for another term",
   "summary": "This time, he has been elected party chief at a time when the state is headed towards political transition after his decision to move to national politics.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-24T13:11:57.000Z",
   "modified_at": "2026-03-24T13:11:57.000Z",
-  "word_count": 776,
+  "word_count": 754,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-elected-jd-u-president-unopposed-for-another-term-101774357918237.html",
       "original_article_id": "101774357918237",
       "published_at": "2026-03-24T13:11:57.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-elected-jd-u-president-unopposed-for-another-term-101774357918237.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6dc5ad78642354c1b150120900b07a5f8346d7dfef100361a1b7e50b2a395705",
+      "content_sha256": "44c1aaa460fa8062206c37e71e569ac4a0a754b14f22c2b84460e2a723dac911",
       "last_verified_at": "2026-08-29T12:46:16.340Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

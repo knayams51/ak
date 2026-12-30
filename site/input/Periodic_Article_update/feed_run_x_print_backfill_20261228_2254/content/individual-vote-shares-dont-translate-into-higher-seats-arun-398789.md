@@ -1,4 +1,4 @@
-# Individual vote shares don't translate into higher seats Arun Kumar Accardant CeanlhWsA wee
+# Individual vote shares don't translate into higher seats
 
 **Patna** — Bihar elections are over, and the results have been accordant to the established electoral arithmetic in the state for the last five state elections, with alliance having a more broader voter base acquiring the higher number of winners and not the individual might of parties as displayed by their vote share.
 

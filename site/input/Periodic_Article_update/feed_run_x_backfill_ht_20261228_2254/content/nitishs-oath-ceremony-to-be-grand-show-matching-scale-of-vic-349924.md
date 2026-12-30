@@ -19,5 +19,3 @@ BJP state chief Dilip Jaiswal said that everything was being worked out ahead of
 The term of the Bihar assembly ends on November 22. The election process has to be concluded before that. Legislature party meetings of all the allies and the joint meeting of the NDA will be held on Monday and Tuesday to elect their leader. Nitish Kumar will subsequently stake his claim with a joint letter of support.
 
 A BJP leader said that the Cabinet berths will be allocated as per the old formula based on seats. He added there could be one berth for six seats. The NDA won 202 of the 243 seats. The Rashtriya Janata Dal got its lowest-ever tally of 25.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

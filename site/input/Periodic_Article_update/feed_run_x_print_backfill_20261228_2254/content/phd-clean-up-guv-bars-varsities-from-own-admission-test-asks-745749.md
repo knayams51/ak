@@ -1,4 +1,4 @@
-# PhD clean-up: Guv bars varsities from own admission test, asks to adopt NET score —
+# PhD clean-up: Guv bars varsities from own admission test, asks to adopt NET score
 
 **Patna** — In a major decision to clean up the process of awarding PhD degrees in Bihar, Governor Lt Gen (Rtd) Syed Ata Hasnain has prohibiting the state universities from conducting their own entrance tests for admission and mandatorily adopt UGC-NET score as the basis for admission to PhD programmes.
 

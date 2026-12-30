@@ -1,6 +1,6 @@
 # JD(U) releases final 44 candidates, completes 101-seat slate for Bihar polls
 
-**Patna** — Patna: Janata Dal (United) on Thursday released its second list of 44 candidates, completing the ticket distribution for all its 101 seats for the upcoming Bihar assembly election, while chief minister Nitish Kumar headed to Samastipur and Darbhanga to kick off the party's poll campaign.
+**Patna** — Janata Dal (United) on Thursday released its second list of 44 candidates, completing the ticket distribution for all its 101 seats for the upcoming Bihar assembly election, while chief minister Nitish Kumar headed to Samastipur and Darbhanga to kick off the party's poll campaign.
 
 The second list includes four Muslims - Jama Khan from Chainpur, Saba Zafar from Amour, Manzar Alam from Jokihat, and Shagufta Azeem from Araria - from the Muslim community, unlike the first list of 57 candidates released on Wednesday. It also continues the social equation with a focus on Lav-Kush, Other Backward Class (OBC), and Extremely Backward Class (EBC), and has nine women, making it 13 out of 101 seats the party is contesting as part of the National Democratic Alliance (NDA).
 
@@ -21,5 +21,3 @@ Vibha Devi, who switched over to JD(U) last week, has been fielded from Nawada. 
 He also attacked the INDIA bloc for trying to mislead the masses by distributing symbols but releasing a list of candidates. "And people are watching their choice of candidates, with the incarcerated Reetlal Yadav fielded from Danapur and Md Shahabuddin's son from Siwan. It has sent the message that they can never change their spots," he added.
 
 ✅ *Edits made: fixed spelling errors ("Babybarhi" → "Babubarhi," "Kunar" → "Kumar"), improved punctuation and article usage, clarified numerical references, and made minor grammatical corrections without altering quotes.*
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

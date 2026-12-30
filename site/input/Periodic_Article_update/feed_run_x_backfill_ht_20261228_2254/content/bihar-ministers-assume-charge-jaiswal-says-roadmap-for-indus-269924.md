@@ -15,5 +15,3 @@ Jaiswal added that various avenues would be explored to attract diverse industri
 WRD minister Vijay Choudhary, who also holds the building construction portfolio, held a review meeting with officials on Sunday. The WRD was with him earlier as well. He stressed the need to involve more young engineers in scheme implementation to build a new work culture infused with youthful energy. "The effort is to consolidate and strengthen the existing system and ensure timely and effective implementation of schemes for realising optimal potentials," he said.
 
 With the Rabi season approaching, he directed officials to maximise irrigation potential to ensure uninterrupted water supply to the tail end of canals. He said flood-protection work should begin early and embankment areas should be expanded. "The main identity of WRD is with a strong irrigation network and effective flood protection and constant monitoring," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

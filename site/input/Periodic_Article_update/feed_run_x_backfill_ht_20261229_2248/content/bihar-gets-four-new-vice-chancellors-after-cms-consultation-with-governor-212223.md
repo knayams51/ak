@@ -19,5 +19,3 @@ The interaction of the fifth university, Pataliputra University, is awaited, sai
 In August, 2024, Raj Bhawan had handed over additional charge of three state universities till the appointment of VCs. Lalit Narayan Mithila University (Darbhanga) Sanjay Kumar Choudhary was given the additional charge of Munger University. In Purnea university and Nalanda Open University (NOU), the charge of VC was handed over to rhe respective Pro-VCs.
 
 The chancellor's secretariat had invited applications for the post of VC in June 2024 itself, and the process of interaction was completed during the tenure of former Governor Rajendra Vishwanath Arlekar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101778255988501",
   "slug": "jd-u-bjp-swap-health-edu-depts-after-2-decades-amid-challenges-hopes-hindustan-t-988501",
-  "title": "JD-U, BJP swap health, edu depts after 2 decades amid challenges, hopes | Hindustan Times",
+  "title": "JD-U, BJP swap health, edu depts after 2 decades amid challenges, hopes",
   "summary": "Bihar's cabinet sees BJP-JD(U) ministry swap, with JD(U) taking health and BJP handling education, aiming for reforms amid ongoing challenges.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-08T15:59:48.000Z",
   "modified_at": "2026-05-08T15:59:49.000Z",
-  "word_count": 1188,
+  "word_count": 1166,
   "reading_time_minutes": 6,
   "topic": {
     "id": "higher-education-reforms",
@@ -35,7 +35,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/jdu-bjp-swap-health-edu-depts-after-2-decades-amid-challenges-hopes-101778255988501.html",
       "original_article_id": "101778255988501",
       "published_at": "2026-05-08T15:59:48.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/jdu-bjp-swap-health-edu-depts-after-2-decades-amid-challenges-hopes-101778255988501.html",
@@ -48,9 +49,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "9a4735d02001d3a33eb7cf9d70b7fe41174ec743475efa9242894a8f7258619b",
+      "content_sha256": "c2c9dc0156cc504256ccdba6e3f9ff9b7c0e1722f0e34ef339a582a5f741d262",
       "last_verified_at": "2026-08-29T12:46:16.280Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

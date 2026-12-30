@@ -3,12 +3,12 @@
   "slug": "delimitation-bill-ratified-by-5-states-more-to-follow-670776",
   "title": "Delimitation bill ratified by 5 states; more to follow",
   "summary": "At least 13 more states are expected to consider the bills this week. Maharashtra tabled its resolution on Monday and is expected to vote Tuesday.",
-  "byline": "Shruti Tomar, Arun Kumar, Srinivasa Rao Apparasu, Biswa Kalyan Purkayastha, Thomas Ngangom",
+  "byline": "Shruti Tomar, Arun Kumar, Srinivasa Rao Apparasu, Biswa Kalyan Purkayastha and Thomas Ngangom",
   "dateline": "Patna",
   "published_at": "2026-12-08T00:53:05.000Z",
   "modified_at": "2026-12-08T00:53:05.000Z",
-  "word_count": 1739,
-  "reading_time_minutes": 9,
+  "word_count": 1440,
+  "reading_time_minutes": 7,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html",
       "original_article_id": "101796690670776",
       "published_at": "2026-12-08T00:53:05.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "073e96183a57fe2cdb2cdb2e69116808dad8535c103d2625257a21590a6561fc",
+      "content_sha256": "a77e2a2453881f371f27568cf5ba4771218ab529470ef5223349f2020296d641",
       "last_verified_at": "2026-12-08T12:23:10.804Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

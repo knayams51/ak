@@ -4,11 +4,11 @@
   "title": "Bihar migrants rushing home pose a serious threat",
   "summary": "PATNA: Bihar has been relatively better off so far amid the raging fear of novel coronavirus (Covid-19) outbreak and the growing threat perception over potential",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2020-03-21T13:05:02.000Z",
   "modified_at": "2020-03-21T13:05:02.000Z",
-  "word_count": 415,
-  "reading_time_minutes": 3,
+  "word_count": 392,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "13049771a87e035f7c224c5a7a54f7ed03f85e235fa7bdb7c27fc0deb4f2c479",
+      "content_sha256": "a0bf0af07148b599d134b8536714969fd2286a7e5bcd35dbde3b1ae3490635e6",
       "last_verified_at": "2026-12-30T04:34:31.721Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

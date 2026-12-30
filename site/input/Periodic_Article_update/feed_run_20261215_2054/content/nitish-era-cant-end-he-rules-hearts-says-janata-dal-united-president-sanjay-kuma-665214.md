@@ -13,5 +13,3 @@ Jha did not comment on the RJD issuing a notice to the three MPs who voted for t
 On health minister Nishant Kumar's role, Jha reiterated that he was the party's future. "He has been winning the trust of the people in a short span of time with his work. He is also working for the party with sincerity and simplicity. He is moving step by step, and the entire party is with him. He has to take forward the huge legacy of Nitish Kumar," he added.
 
 Jha said only Nitish could look beyond his son and pick him to hold the party president's post. "In other parties, nobody sees beyond family, but Nitish Kumar is different. I feel overwhelmed that he chose me," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

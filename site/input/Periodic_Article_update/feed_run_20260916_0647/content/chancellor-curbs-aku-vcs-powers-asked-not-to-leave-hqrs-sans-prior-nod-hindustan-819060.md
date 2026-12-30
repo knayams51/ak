@@ -1,4 +1,4 @@
-# Chancellor curbs AKU VC's powers, asked not to leave hqrs sans prior nod | Hindustan Times
+# Chancellor curbs AKU VC's powers, asked not to leave hqrs sans prior nod
 
 **Patna** — A day after taking taking tough stand against Aryabhatt Knowledge University (AKU) VC Sharad Kumar Yadav, Bihar Lok Bhawan on Tuesday restrained him from taking any policy or financial decisions. The Governor, who is the Chancellor of state universities, also restrained the VC from leaving headquarters without prior approval of the Chancellor.
 
@@ -17,5 +17,3 @@ The ACS had written to the registrar after getting to know that the VC had proce
 The Lok Bhawan had set up a high-level committee on July 27 to investigate the alleged financial and other irregularities and submit a report within 15 days.
 
 The committee comprised special secretary (higher education department) Pawan Kumar Sinha, joint secretary (home department) Md Jameel, deputy director (prosecution) Ravikant Dev and deputy secretary (education department) Ramanuj Prasad Singh.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

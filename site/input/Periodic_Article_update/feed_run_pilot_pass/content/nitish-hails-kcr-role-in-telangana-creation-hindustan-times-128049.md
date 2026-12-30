@@ -1,4 +1,4 @@
-# Nitish hails KCR role in Telangana creation | Hindustan Times
+# Nitish hails KCR role in Telangana creation
 
 **Patna** — Telangana chief minister K Chandrashekhar Rao on Wednesday gave a cheque of ₹10 lakh each to the families of five soldiers from Bihar who were killed in a clash with the Chinese in the Galway Valley in 2020 and ₹5 lakh each to the kin of 12 labourers who died in a fire at the scrap factory in Hyderabad, at a function in Patna which was attended by Bihar CM Nitish Kumar and his deputy Tejashwi Prasad Yadav.
 
@@ -9,5 +9,3 @@ Nitish Kumar said the kind of work Rao had done in his state after playing the l
 Kumar said funding to states was dropping, but publicity continued. "A backward state like Bihar needed special status. I kept demanding it. Had Bihar got special status, its growth would have been different by now and added momentum to the country's progress. The media is also giving one-sided publicity. They criticise all and praise just one," he said.
 
 In his address, deputy CM Tejashwi Prasad Yadav said that what Rao had done was an example of how all states could participate in each other's moments of joy and sorrow.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

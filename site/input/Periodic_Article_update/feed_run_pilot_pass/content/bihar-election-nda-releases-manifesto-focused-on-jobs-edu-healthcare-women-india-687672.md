@@ -1,4 +1,4 @@
-# Bihar election: NDA releases manifesto focused on jobs, edu, healthcare, women | India News
+# Bihar election: NDA releases manifesto focused on jobs, edu, healthcare, women
 
 **Patna** — The ruling National Democratic Alliance (NDA) on Friday released its 'Sankalp Patra' (manifesto) for the Bihar assembly election, with a focus on creating 10 million jobs, education, healthcare, infrastructure, and women empowerment.
 
@@ -27,5 +27,3 @@ Nadda said that the NDA manifesto comprised doable things, as it is based on gro
 Janata Dal (United) working president Sanjay Kumar Jha said the NDA manifesto reflects an aspirational Bihar, which is now set for a major leap. "It is all because of Nitish Kumar-led NDA that Bihar today is aspiring, as it has moved out of the era of despondency due to the state's inclusive and holistic development and is set for take off to be developed and prosperous."
 
 RJD lawmaker Manoj Jha said the NDA came up with its manifesto just days before the electioneering ends, under opposition pressure. "We released the manifesto early and with clear commitments from Tejashwi Yadav, which is getting traction among the masses, and that built pressure. And still it lacks clarity and commitment."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

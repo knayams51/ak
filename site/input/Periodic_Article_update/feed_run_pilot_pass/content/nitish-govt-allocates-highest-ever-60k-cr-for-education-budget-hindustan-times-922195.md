@@ -1,4 +1,4 @@
-# Nitish govt allocates highest ever ₹60K-cr for education budget | Hindustan Times
+# Nitish govt allocates highest ever ₹60K-cr for education budget
 
 **Patna** — The Bihar Vidhan Sabha on Thursday passed the education department's budget of ₹60,204.60-crore, the highest allocation to any department in the 2026-27 budget, by voice vote amid Opposition boycott in the midst of minister's reply over quality of education.
 
@@ -17,5 +17,3 @@ The minister also reiterated the government's plan to open model schools and deg
 Earlier, former education minister Chandrashekhar credited leader of Opposition Tejashwi Prassd Yadav for triggering recruitment, getting TRE-1 &2 conducted, starting "medal Lao, naukri pao' for sportspersons and making so up-economic survey possible during the 17-month period when RJD was in power, but it evoked vociferous protests from the treasury benches.
 
 "I have won the election against odds due to God's will to take on the hypocrites. Is it not true that Tejashwi had first proposed free electricity, which the government later implemented? Is it not true that the plan to open model schools in every district on the lines of Simultala Awasiya Vidyalay was taken during his term? There was also a move to appoint teacher for Simultala through BPSC, but even the school society's meeting could not he held," he said, as the treasury benches tried to shout his down.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

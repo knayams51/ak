@@ -47,5 +47,3 @@ Maternity leave extended to180 days
 Paternity leave of 15 days introduced
 
 Additional weightage to ad hoc teachers In recruitment
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

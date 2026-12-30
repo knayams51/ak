@@ -1,4 +1,4 @@
-# CM Nitish Kumar bats for judiciary's role in establishing rule of law in Bihar | Hindustan Times
+# CM Nitish Kumar bats for judiciary's role in establishing rule of law in Bihar
 
 **Patna** — Chief Justice of India SA Bobde on Saturday praised Chief Minister Nitish Kumar's "deep insight into the purpose of law, the purpose of the courts and his interpretation of the principles of theory of the separation of power without mentioning it."
 
@@ -25,5 +25,3 @@ Prasad also threw light on the social media guidelines, making it clear while th
 Prasad said that soon the Centre would set up all India judicial service to have quality intake in the judicial system on the lines of Indian Administrative Service (IAS) and the Indian Police Service (IPS). "The idea to have a particular number of additional district judges through open competition. Subordinate judiciary, those with seven-year experience and fresh law graduates can also sit for the exam," he added.
 
 Others who spoke on the occasion included the judges of the Supreme Court, Justice Navin Sinha, Justice Indira Bannerjee, Justice Hemant Kumar and chief justice of the Patna HC, Justice Sanjay Karol. A large number of former and present chief justices, judges and legal luminaries were present on the occasion.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

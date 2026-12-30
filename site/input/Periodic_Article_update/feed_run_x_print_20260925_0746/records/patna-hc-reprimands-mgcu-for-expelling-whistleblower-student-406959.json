@@ -47,10 +47,12 @@
       "clipping_asset_path": "documents/clippings/patna-hc-reprimands-mgcu-for-expelling-whistleblower-student-406959.jpg"
     },
     "verification": {
-      "content_sha256": "aec7cc7a2989b6617037f3463b690dd98496676c3bc63dd92a114050ce7cc33b",
+      "content_sha256": "0868471ad4f88a4d05fd24d45e53aca51b64e333cd62dddbd4e8463639c8df98",
       "last_verified_at": "2026-09-25T02:16:54.788Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# Bihar's coaching chaos stems from 'feeble' implementation of 2010 Act | Hindustan Times
+# Bihar's coaching chaos stems from 'feeble' implementation of 2010 Act
 
 **Patna** — The saga of firing and subsequent legal battle between two popular educators of Patna - Faisal Khan aka Khan Sir and Roushan Anand - has brought to fore the sordid side of commercial coaching in the state, highlighting that the regulations prescribed for reining in such institutes remain merely on paper. Interestingly, as the present mayhem peaked, chief minister Samrat Choudhary announced "similar regulations" which are in force since 2010 via the Bihar Coaching Institute (Control & Regulation) Act in 2010 and the rot lies in feeble implementation rather than the policy itself.
 
@@ -29,5 +29,3 @@ Sanjiv Singh, JD(U) MLC from Kosi teachers' constituency, said that it was a fac
 A teacher of a coaching institute, who did not want to be quoted, said that adherence to norms would help all - the students, the institutes as well as the government - and prevent such ugly incidents.
 
 "I have no qualms in admitting that students are virtually being lured and trapped. Coaching can at best be topping on the cake if the basics are sound. If a student has weak foundation, coaching can create complex in him, as it becomes hard to catch up with the speed. Some coaching institutes also don't cover the syllabus," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

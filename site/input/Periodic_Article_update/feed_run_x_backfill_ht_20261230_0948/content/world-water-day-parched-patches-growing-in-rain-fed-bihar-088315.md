@@ -1,8 +1,6 @@
 # World Water Day: Parched patches growing in rain-fed Bihar
 
-**Patna** — PATNA
-
-Declining annual rainfall and its erratic pattern are threatening water security in water surplus Bihar, a state crisscrossed by rivers.
+**Patna** — Declining annual rainfall and its erratic pattern are threatening water security in water surplus Bihar, a state crisscrossed by rivers.
 
 Kicking off the awareness campaign for "Jal Jeevan Hariyali" environment conservation programme on Earth Day in August 2019, Chief Minister Nitish Kumar had underlined the vagaries of nature Bihar was grappling with due to constantly falling annual rainfall statistics, which dropped from 1200-1500 mm to 800-900 mm in 40 years.
 
@@ -37,5 +35,3 @@ Bihar has just 950 million cubic metres of storage capacity in its 22 dams, whic
 Drier years ahead
 
 In 1991, average per capita availability of water in Bihar was around 5,342 cubic metres/year, which dropped to 1,594 cubic metres in 2001 and could reach 1006 cubic metres in 2025 and further to less than half at 635 cubic metres in 2050.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

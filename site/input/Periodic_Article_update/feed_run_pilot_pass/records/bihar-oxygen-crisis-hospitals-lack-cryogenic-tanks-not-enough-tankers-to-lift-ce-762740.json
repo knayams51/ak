@@ -1,13 +1,13 @@
 {
   "id": "101619691762740",
   "slug": "bihar-oxygen-crisis-hospitals-lack-cryogenic-tanks-not-enough-tankers-to-lift-ce-762740",
-  "title": "Bihar oxygen crisis: Hospitals lack cryogenic tanks, not enough tankers to lift Central allotment | Hindustan Times",
+  "title": "Bihar oxygen crisis: Hospitals lack cryogenic tanks, not enough tankers to lift Central allotment",
   "summary": "Even old and big hospitals like PMCH, IGIMS and the state's first dedicated Covid-19 hospital NMCH don't have the facility.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2021-04-29T10:22:42.000Z",
   "modified_at": "2021-04-29T10:22:42.000Z",
-  "word_count": 463,
+  "word_count": 441,
   "reading_time_minutes": 3,
   "topic": {
     "id": "social-issues-health-culture",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-oxygen-crisis-hospitals-lack-cryogenic-tanks-not-enough-tankers-to-lift-central-allotment-101619691762740.html",
       "original_article_id": "101619691762740",
       "published_at": "2021-04-29T10:22:42.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-oxygen-crisis-hospitals-lack-cryogenic-tanks-not-enough-tankers-to-lift-central-allotment-101619691762740.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a0ad85a506eedc69360fa9518f8735beb94e2c22dba13cb6127e652d6a1f5815",
+      "content_sha256": "c6c9a9dbaf6ce6e6f49b6ace3c26ea7baf0898d9b5df82cea73ae1e71b3bac09",
       "last_verified_at": "2026-08-29T12:46:16.473Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

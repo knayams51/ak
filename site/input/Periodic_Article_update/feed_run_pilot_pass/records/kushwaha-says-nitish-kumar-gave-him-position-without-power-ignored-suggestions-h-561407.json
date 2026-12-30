@@ -1,14 +1,14 @@
 {
   "id": "101675162561407",
   "slug": "kushwaha-says-nitish-kumar-gave-him-position-without-power-ignored-suggestions-h-561407",
-  "title": "Kushwaha says Nitish Kumar gave him position without power, ignored suggestions | Hindustan Times",
+  "title": "Kushwaha says Nitish Kumar gave him position without power, ignored suggestions",
   "summary": "He said he also respects Kumar and therefore wanted the chief minister to be alert and handle things well or else the party will be damaged",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2023-01-31T10:56:00.000Z",
   "modified_at": "2023-01-31T10:58:01.000Z",
-  "word_count": 410,
-  "reading_time_minutes": 3,
+  "word_count": 388,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/kushwaha-says-nitish-kumar-given-him-position-without-power-ignored-suggestions-101675162561407.html",
       "original_article_id": "101675162561407",
       "published_at": "2023-01-31T10:56:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/kushwaha-says-nitish-kumar-given-him-position-without-power-ignored-suggestions-101675162561407.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f6baace6417706ea34064ff5880c62f4443daea15a488809988456a0d8a3923d",
+      "content_sha256": "dfc1698e30154f73028fe9596e55317a5341a1c02c54ea4cc605f788475c7e5f",
       "last_verified_at": "2026-08-29T12:46:16.445Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

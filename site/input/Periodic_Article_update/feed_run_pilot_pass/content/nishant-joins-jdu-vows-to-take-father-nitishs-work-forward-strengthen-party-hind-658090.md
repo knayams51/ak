@@ -1,4 +1,4 @@
-# Nishant joins JD(U); vows to take father Nitish's work forward, strengthen party | Hindustan Times
+# Nishant joins JD(U); vows to take father Nitish's work forward, strengthen party
 
 **Patna** — Nishant Kumar, the son of Bihar chief minister Nitish Kumar, formally joined his father's Janata Dal (United) at the party's office in Patna on Sunday, marking the beginning of his political career amid strong support from party leaders and workers.
 
@@ -27,5 +27,3 @@ While Nishant's entry into politics marks the beginning of his journey in the un
 Pushpendra, former professor and chairman of the Patna centre of the Tata Institute of Social Sciences (TISS), said there had been understandable apprehension within the JD(U) about the party's future after Nitish Kumar, as its leadership has long revolved around him without a clearly defined second line.
 
 "Under such circumstances, the party leaders and workers feel that the one person who can save the JD(U) and take the party forward is Nishant, who has the advantage of being the son of Nitish Kumar for whole-hog acceptance. In such parties, only a family member can act as a glue to keep the party united. But for Nishant, it will be a challenge to carry forward Nitish Kumar's legacy once the initial euphoria subsides and the new regime takes control," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

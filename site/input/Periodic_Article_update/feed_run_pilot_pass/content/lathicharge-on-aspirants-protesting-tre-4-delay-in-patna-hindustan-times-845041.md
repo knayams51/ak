@@ -1,4 +1,4 @@
-# Lathicharge on aspirants protesting TRE-4 delay in Patna | Hindustan Times
+# Lathicharge on aspirants protesting TRE-4 delay in Patna
 
 **Patna** — Thousands of aspirants demanding the release of advertisement for the fourth phase of teachers' recruitment exam (TRE-4)by the Bihar Public Service Commission (BPSC) on Friday took to the streets in Patna leading to blockade and the police had to resort to lathicharge to contain the situation and clear the road.
 
@@ -21,5 +21,3 @@ In TRE-1 & 2, 170,000 and 70,000 teachers were appointed, while in TRE-3 against
 New education minister Mithilesh Tiwari said that agitation was not the solution. "The government is sensitive. I have just joined. I will look into the matter, discuss it with the aspirants and resolve it," he added.
 
 Leader of Opposition Tejashwi Prasad Yadav had a dig at the government over lathi charge. "The NDA leaders made their children ministers without participating in the electoral process. But lakhs of youth of Bihar, who have studied hard for years, were promised before the elections that TRE-4 vacancies would be released. But even 6 months after the formation of the government, the advertisement has not come out. When they raise their genuine demand and remind them of their promise, they get beaten up," he said, while talking to media persons.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# Balirajgarh excavation can uncover 2,000-year-old roots: ASI expert | Hindustan Times
+# Balirajgarh excavation can uncover 2,000-year-old roots: ASI expert
 
 **Patna** — With the Archaeological Survey of India (ASI) giving its nod for fresh, major excavations at Balirajgarh in Bihar's Madhubani district, former regional director of Archaeological Survey of India (ASI), Eastern Zone, Dr Phanikant Mishra said there should be clear objective of the excavation resuming after 16 years in an area of around 122 acres .
 
@@ -21,5 +21,3 @@ He said that it was important to re-examine the existing cultural phases, explor
 "I am of the view that Singhorgarh, Chankigarh (west Champaran ) Balirajgarh and Janakpur are all of the same age and needs a collective scientific excavation so that hidden history is brought to light," he said, adding the excavation could help clarify Balirajgarh's role in the Videha kingdom and its historical significance, and give valuable Insights on the site's association with Asura king Balirajgarh and its cultural implications.
 
 He said there should be a thorough survey of the site to identify potential areas of interest and stratigraphic excavation in selected trenches should be undertaken to address specific research questions.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# NIRF Rankings 2025: IIT Patna lone Bihar presence in overall ranking, state institutions fumble yet again | Education
+# NIRF Rankings 2025: IIT Patna lone Bihar presence in top 100
 
 **Patna** — NIRF Rankings 2025: Indian Institute of Technology, Patna is the only institution from Bihar featuring in the top 100 of the overall ranking of the National Institutional Framework Ranking (NIRF), released on Thursday.
 
@@ -25,5 +25,3 @@ Bihar's premiere Patna University, the seventh oldest university of the country,
 No university in the state in the overall ranking for universities of the country tells the story of state higher education institutions that still takes pride in the legacy of Nalanda University and Vikramshila University, the ancient seats of learning that drew students and scholars from across the globe.
 
 "Bihar institutions have witnessed systemic decline over the years and cosmetic treatment will not serve the purpose. It is not that the state institutions cannot improve, but the problem is nobody is interested beyond investment for infrastructure. Quality leadership has been thoroughly lacking that has a cascading effect," said social analyst Professor N.K Chaudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

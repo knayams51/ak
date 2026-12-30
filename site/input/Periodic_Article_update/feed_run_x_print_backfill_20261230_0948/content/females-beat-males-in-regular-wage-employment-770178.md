@@ -1,6 +1,6 @@
 # Females beat males in regular wage employment
 
-**Patna** — PATNA: The females in Bihar fared much better than males in 2018-19 as far as regular wage/ salaried employment is concerned, though they were still way behind their counterparts in states like Assam, Punjab, Kerala and even Haryana, according to the Bihar Economic Survey 2020-21 which wes tabled te the Bier Legislative Assembly on Friday.
+**Patna** — The females in Bihar fared much better than males in 2018-19 as far as regular wage/ salaried employment is concerned, though they were still way behind their counterparts in states like Assam, Punjab, Kerala and even Haryana, according to the Bihar Economic Survey 2020-21 which wes tabled te the Bier Legislative Assembly on Friday.
 
 Among the male workforce, just 9.7% enjoyed regular cehinlod coughvennea vibe ure among the female workforce was 21.8%, marginally Jowert than the national average of 219%, .
 

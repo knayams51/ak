@@ -1,4 +1,4 @@
-# Patna University, cradle of Bihar politics, fights off a thoroughfare | Hindustan Times
+# Patna University, cradle of Bihar politics, fights off a thoroughfare
 
 **Patna** — In the heat and dust of Lok Sabha elections in Bihar, Patna University (PU), the seventh oldest university in the country and cradle of Bihar politics that has produced leaders like Nitish Kumar, Lalu Prasad, Ram Vilas Paswan, Sushil Modi, Ashwinin Choubey and many others, is simmering for a different reason.
 
@@ -21,5 +21,3 @@ Urging the VC not to transfer the land, PUTA has written that movement of heavy 
 PU VC Rash Bihari Prasad Singh said that he would discuss the matter with the government. "Many people have met me and voiced their concerns. They have cited genuine problems, as adjacent buildings will have to be demolished to make room for a public road bisecting the campus. I will request the government," he added.
 
 A few years ago, the girls of Bihar's premiere Magadh Mahila College had in 2013 staged protest against blockage of the college gate due to mega infrastructure projects planned in the vicinity, much to the annoyance of the state government. The government, however, prevailed and earlier this year assured construction of a multi-storied state-of-the-art building and 800-bed hostel for the college to assuage the ruffled feelings.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

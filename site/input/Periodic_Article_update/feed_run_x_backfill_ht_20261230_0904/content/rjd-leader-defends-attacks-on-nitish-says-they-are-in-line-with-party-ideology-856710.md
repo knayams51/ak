@@ -19,5 +19,3 @@ Political analysts said Singh's attacks were part of a strategy to unsettle Kuma
 When Sudhakar Singh was the agriculture minister, he described Kumar's agricultural road map utter failure even as the state government has maintained it has transformed the farm sector. Sudhakar promised a probe into the road map before he was sacked.
 
 Bhartiya Kisan Union leader Rakesh Tikait has backed Singh and threatened an agitation in Bihar if the government did not restore the mandi system.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

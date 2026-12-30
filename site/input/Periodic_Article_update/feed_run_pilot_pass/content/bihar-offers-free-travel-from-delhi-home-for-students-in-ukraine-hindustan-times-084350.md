@@ -1,4 +1,4 @@
-# Bihar offers free travel from Delhi home for students in Ukraine | Hindustan Times
+# Bihar offers free travel from Delhi home for students in Ukraine
 
 **Patna** — Bihar chief minister Nitish Kumar Friday evening said his government will bear the travel expenses of people from the state who are expected to land on the Indian soil on Saturday upon rescue from war-ravaged Ukraine.
 
@@ -51,5 +51,3 @@ rescm-bi@nic.in
 + 911123088124
 
 email- situationroom@mea.gov.in
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

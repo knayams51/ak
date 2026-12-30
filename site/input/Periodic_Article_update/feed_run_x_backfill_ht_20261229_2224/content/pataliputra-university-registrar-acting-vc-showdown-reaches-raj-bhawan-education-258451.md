@@ -35,5 +35,3 @@ The matter was also raised in the Bihar Assembly by BJP MLA Arun Kumar Sinha and
 However, the compliance was never done and later the restraint order was withdrawn and the principals were allowed to continue in a weird turn of events. Jha said it was also a reason why he was being put under pressure to sign the files for the removal of some principals.
 
 "I told him that this would require Chancellor's direction and in any case the principals appointed by the Bihar state university commission would be there soon. The VC is holdings additional charge and outsiders keep moving in the university camps us till 11 pm. Without registrar's knowledge, files go out of office. Old security guards and supervisors are being removed to create room for new appointments. Any institution can function with basic working discipline only . I hope Raj Bhagwan will see if its own directions are being followed or not," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

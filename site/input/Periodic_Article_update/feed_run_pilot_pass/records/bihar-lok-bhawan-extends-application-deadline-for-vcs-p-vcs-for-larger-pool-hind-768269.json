@@ -1,13 +1,13 @@
 {
   "id": "101782993768269",
   "slug": "bihar-lok-bhawan-extends-application-deadline-for-vcs-p-vcs-for-larger-pool-hind-768269",
-  "title": "Bihar Lok Bhawan extends application deadline for VCs, P-VCs for larger pool | Hindustan Times",
+  "title": "Bihar Lok Bhawan extends application deadline for VCs, P-VCs for larger pool",
   "summary": "Bihar Governor's secretariat extends application deadline for vice chancellors and pro-vice chancellors to July 21, aiming for significant reforms in higher education.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-07-02T12:02:47.000Z",
   "modified_at": "2026-07-02T12:02:49.000Z",
-  "word_count": 493,
+  "word_count": 471,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-lok-bhawan-extends-application-deadline-for-vcs-p-vcs-for-larger-pool-101782993768269.html",
       "original_article_id": "101782993768269",
       "published_at": "2026-07-02T12:02:47.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-lok-bhawan-extends-application-deadline-for-vcs-p-vcs-for-larger-pool-101782993768269.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "4a67d9d8817308a68cfa912fe2f831b84e5b1d91e4dd84631b7ffa8986661492",
+      "content_sha256": "8a8eb880238aedf2576ed15bb7fd398894d0742d02470ee15e6722a03dd04845",
       "last_verified_at": "2026-08-29T12:46:16.233Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -11,5 +11,3 @@ Kumar announced that ₹10,000 each would be provided to education workers for s
 Kumar said that the initiatives would boost the morale of vikas mitras and education workers, and they will perform their duties with greater enthusiasm and dedication. "Our government is continuously working for the uplift of the deprived sections of society by following the principle of development with justice."
 
 This month, Kumar announced an increase in the honorarium of Anganwadi workers and Anganwadi helpers numbering around 200,000. The honorarium was also increased for cooks preparing mid-day meals schemes in the government schools, guards, physical education, health instructors, and home guards.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

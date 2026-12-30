@@ -1,4 +1,4 @@
-# BIHAR NOTIFIES ESTABLISHMENT OF DINAKR UNIV IN BEGUSARAI
+# Bihar notifies establishment of Dinkar Univ in Begusarai
 
 **Patna** — aranba @ hindustantimes com
 

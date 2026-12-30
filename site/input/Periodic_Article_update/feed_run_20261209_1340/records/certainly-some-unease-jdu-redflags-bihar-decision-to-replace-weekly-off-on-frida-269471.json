@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-12-09T07:44:29.000Z",
   "modified_at": "2026-12-09T07:45:26.000Z",
-  "word_count": 478,
+  "word_count": 456,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-friday-101796802269471.html",
       "original_article_id": "101796802269471",
       "published_at": "2026-12-09T07:44:29.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/certainly-some-unease-jdu-redflags-bihar-decision-to-replace-weekly-off-on-friday-101796802269471.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0dd31567a9a8631eeca1319316d14d67c9029a45f5d130e8c6629ba2924e7531",
+      "content_sha256": "0b0be8b93a3b6459b08dc436c95688dae9b0ac94039f3894b118f0b8b4997f9b",
       "last_verified_at": "2026-12-09T13:40:10.491Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

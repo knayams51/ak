@@ -1,13 +1,13 @@
 {
   "id": "101648658516134",
   "slug": "smooth-passage-for-amended-liquor-ban-law-in-bihar-assembly-hindustan-times-516134",
-  "title": "Smooth passage for amended liquor ban law in Bihar Assembly | Hindustan Times",
+  "title": "Smooth passage for amended liquor ban law in Bihar Assembly",
   "summary": "The Bihar Prohibition and Excise (Amendment) Bill, 2022, which dilutes some of the stringent provisions of the liquor prohibition law that is in force in the state since April 2016, was passed by the Legislative Assembly on Tuesday without any opposition from a surprisingly thinly attended Opposition benches in the House.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-03-30T16:41:55.000Z",
   "modified_at": "2022-03-30T16:41:55.000Z",
-  "word_count": 918,
+  "word_count": 896,
   "reading_time_minutes": 5,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/smooth-passage-for-amended-liquor-ban-law-in-bihar-assembly-101648658516134.html",
       "original_article_id": "101648658516134",
       "published_at": "2022-03-30T16:41:55.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/smooth-passage-for-amended-liquor-ban-law-in-bihar-assembly-101648658516134.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7f40214f7774a1d6e020a3c4d3d65d744dd3f99469ebea60954a1b2e019fcd81",
+      "content_sha256": "c4d55eab344d8c9f6233c1d4b0d5f0c2b76404b98e50a27c79be52c5b299e1b5",
       "last_verified_at": "2026-08-29T12:46:16.460Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

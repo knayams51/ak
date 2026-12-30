@@ -1,4 +1,4 @@
-# Governor calls VCs meet on April 3, vests financial power in acting registrars | Hindustan Times
+# Governor calls VCs meet on April 3, vests financial power in acting registrars
 
 **Patna** — Bihar Governor Rajendra Vishwanath Arlekar has called a meeting of vice chancellors of all state universities on April 3 at the Raj Bhawan to discuss the road map for higher education and find a way for its improvement, officials in his officer said.
 
@@ -19,5 +19,3 @@ Soon after assuming charge as Governor, Arlekar had created a flutter by restrai
 However, a final decision on the matter is still awaited.
 
 "The Chancellor should end the uncertainty at the earliest. Either they should be asked to go back to their respective colleges, where there is acute shortage of teachers, or asked to continue. Ad hoc arrangements and deferred decisions have already done enough harm to universities over the years," said KB Sinha, the working president of the federation of working teachers' association of Bihar (FUTAB).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

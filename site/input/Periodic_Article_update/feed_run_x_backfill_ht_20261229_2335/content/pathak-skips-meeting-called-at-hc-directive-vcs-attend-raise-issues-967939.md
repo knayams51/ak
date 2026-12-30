@@ -21,5 +21,3 @@ In the absence of Pathak, special secretary (education) Baidyanath Yadav gave a 
 He also talked about five-year perspective plan, which the universities said it was for them to do and the department could only give guidelines. When he pointed out that there were around 83,000 grievances across all state universities, the universities said it was due to lack of clarity on the payment of guest faculties and difficulties in payment of retirement due.
 
 On the issue of library automation, the VCs said that there was no permanent librarian and assistant librarian and teachers were on deputation.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -31,5 +31,3 @@ However, social analyst Prof NK Choudhary said that polarisation was clear but t
 "The fight is close but polarised. JSP and AIMIM would make some impact, but they largely remain an unknown entity. How much they are able to make inroads will be interesting to see," he added.
 
 The second phase of assembly polls will be held on November 11, and the votes will be counted on November 14.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

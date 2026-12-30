@@ -4,10 +4,10 @@
   "title": "7 new ministers likely to take oath in expanded Nitish cabinet today",
   "summary": "This will be the second Cabinet expansion, following the first in March 2024, just before the Lok Sabha election announcement, when 21 ministers were inducted, adding to the nine already in place",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-02-26T10:06:31.000Z",
   "modified_at": "2025-02-26T10:06:32.000Z",
-  "word_count": 559,
+  "word_count": 536,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "70ca9bf39164cdc19a1c9ffea70616ebfcbfc6d1db032c6261e480adbba0a905",
+      "content_sha256": "867070a7b4867dccf1bfdcf6a2691511442034b0dbdba53141ca1559c59f3321",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

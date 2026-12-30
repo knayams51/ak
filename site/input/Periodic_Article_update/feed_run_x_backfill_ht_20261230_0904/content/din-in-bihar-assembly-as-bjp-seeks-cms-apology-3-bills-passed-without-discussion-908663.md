@@ -27,5 +27,3 @@ CM Nitish Kumar and his deputy Tejashwi Prasad Yadav also arrived in the House i
 Further attacking Nitish-led government, Sinha said, "The intentions of the government are not clean. It fielded a candidate who is into liquor business from Kurhani seat, which went to by-polls recently. The liquor business is thriving under the patronage of the current government."
 
 He said over 14 hooch tragedies were reported in the last few months in the state and despite poor falling prey, the government was unmoved and unprepared to set its system into order, while the CM was "losing mental balance".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

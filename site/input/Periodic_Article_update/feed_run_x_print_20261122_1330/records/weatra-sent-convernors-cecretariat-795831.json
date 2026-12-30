@@ -1,13 +1,13 @@
 {
   "id": "x_2124369756983795831",
   "slug": "weatra-sent-convernors-cecretariat-795831",
-  "title": "weatra sent CONVERNOR’S CECRETARIAT",
-  "summary": "Strange things are happening in Bihar’s higher education, is how a senior academician and former VC put it with this notification. Faculty development programme is an old practice, but bureaucratic control as ‘panacea’ is not.",
+  "title": "Governor's Secretariat Letter: Faculty Development Program (FDP) in Bihar Universities",
+  "summary": "Official letter from the Governor's Secretariat (BSU-42/2026-2804, dated Nov 20, 2026) directing Commissioners to participate in NEP-2020 Faculty Development Programmes across Bihar universities.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-11-22T05:09:53.603Z",
   "modified_at": "2026-11-22T05:09:53.603Z",
-  "word_count": 227,
+  "word_count": 240,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -52,10 +52,13 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "fb22d29ddb59efb19f803642a2430f683b535809762c8ba141b2e151acfc08e5",
+      "content_sha256": "a6826ca852f09236b18a5b5fb3214ed8465ec49fca6c96cf7bf2d03a0fc5458b",
       "last_verified_at": "2026-11-22T08:00:39.470Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "document_note": "Primary official government letter (not a newspaper broadsheet clipping) shared by Arun Kumar on X."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

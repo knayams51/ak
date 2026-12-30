@@ -1,13 +1,13 @@
 {
   "id": "101779370552835",
   "slug": "patna-hc-takes-serious-view-of-saharsa-mid-day-meal-poisoning-asks-sp-to-head-si-552835",
-  "title": "Patna HC takes serious view of Saharsa mid-day meal poisoning, asks SP to head SIT | Hindustan Times",
+  "title": "Patna HC takes serious view of Saharsa mid-day meal poisoning, asks SP to head SIT",
   "summary": "The incident occurred at a government middle school in Baluaha village (Mahishi block) of Saharsa when children fell ill after consuming mid-day meal containing a suspected de\"small snake\"",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-21T13:35:52.000Z",
   "modified_at": "2026-05-21T13:35:52.000Z",
-  "word_count": 938,
+  "word_count": 916,
   "reading_time_minutes": 5,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-takes-serious-view-of-saharsa-mid-day-meal-poisoning-asks-sp-to-head-sit-101779370552835.html",
       "original_article_id": "101779370552835",
       "published_at": "2026-05-21T13:35:52.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-takes-serious-view-of-saharsa-mid-day-meal-poisoning-asks-sp-to-head-sit-101779370552835.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "fc21ce0d77c2fa4b27bc53d08aad5752670b353eedb2853801fdf89e46214df6",
+      "content_sha256": "2cf513b06294b9b2d6d02b7327de811da0a62717c4e0d131c4ffd34969cc5c15",
       "last_verified_at": "2026-08-29T12:46:16.270Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

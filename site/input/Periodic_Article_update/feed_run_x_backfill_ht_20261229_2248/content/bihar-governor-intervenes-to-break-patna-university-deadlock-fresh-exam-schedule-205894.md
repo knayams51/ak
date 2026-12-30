@@ -19,5 +19,3 @@ The Chancellor asked the university to utilise available funds for meeting genui
 The university had through a communique on December 7 cancelled all exams till further orders due to indefinite strike and lockdown. The appeal of the university to the employees to return to work on Monday has also remained unheeded, but now the strike is set to be resolved and new exam schedule will be announced.
 
 Earlier, the students' agitation in support of their demand for pending students' union election and allotment of hostels, which had been closed following unrest, had affected the university. Then also Arlekar had to hold a meeting with the university top brass and students' leaders on November 28 at the Raj Bhawan to break the impasse.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -23,5 +23,3 @@ However, advocate Yogesh Chandra Verma said that there are many issues that need
 "The biggest problem is that land records are not updated and still in the name of grand parents or great grand parents, while many families shifted outside. There are also many people who were made to settle on land during various social movements or by the government, but have no documents that it is theirs despite their possession," he added.
 
 Maintaining that the government should have first set its records right before starting the survey, Verma said that as far as locking of land to prevent further registry is concerned, it could dilute the objective of survey, as the separation of power mandates the executive cannot decide the title rights and it could be done only through established legal procedure.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

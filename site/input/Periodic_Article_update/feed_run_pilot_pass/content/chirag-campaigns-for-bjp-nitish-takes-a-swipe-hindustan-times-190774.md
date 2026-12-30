@@ -1,4 +1,4 @@
-# Chirag campaigns for BJP, Nitish takes a swipe | Hindustan Times
+# Chirag campaigns for BJP, Nitish takes a swipe
 
 **Patna** — As soon as LJP (Ramvilas Paswan) chief and Jamui MP Chirag Paswan set out on Monday to campaign for BJP candidates for the November 3 Mokama and Gopalganj bypolls , announcing that the talks of alliance were also on between the two parties, Bihar chief minister Nitish was quick to point out that it was a known thing since 2020 Assembly polls.
 
@@ -11,5 +11,3 @@ Chirag, on the other hand, said the contradictions in the Grand Alliance (GA) we
 Chirag, who did a roadshow in Mokama on his birthday, said he and his father late Ram Vilas Paswan were uneasy even in 2017 when Nitish Kumar had switched sides and realigned with BJP. "Nitish Kumar was always uncomfortable with the growing stature of my father. In Mokama, LJP had also contested earlier and secured good votes. We are firmly with BJP," he said.
 
 Chirag has been vocal in his opposition to Nitish Kumar. "I admit I fought in 2020 to cut JD-U to size. I was never there to help JD-U," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

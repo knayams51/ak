@@ -1,8 +1,6 @@
 # Testing hub RMRI battles machine snag, infected staff
 
-**Patna** — PATNA
-
-The sudden upsurge in the Covid-19 cases has taken its toll not only on people, but also on the state's biggest RT-PCR testing facility at the Rajendra Memorial Research Institute (RMRI), a unit of the Indian Council of Medical Research (ICMR).
+**Patna** — The sudden upsurge in the Covid-19 cases has taken its toll not only on people, but also on the state's biggest RT-PCR testing facility at the Rajendra Memorial Research Institute (RMRI), a unit of the Indian Council of Medical Research (ICMR).
 
 A large number of its scientists and staff have themselves tested positive, perhaps due to continuous testing of swabs, mainly from Patna. To make things more difficult, one of the machines, COBAS-6800, has also developed snag, bringing down the number of tests daily for the last three days. It has come down from 4,000-4,500 tests carried every day till 4-5 days ago to around 1,500-2,000.
 
@@ -15,5 +13,3 @@ Apart from COBAS, RMRI also has Magnapure automatic RNA extraction machine given
 Pandey said infection was a reality in the prevailing situation. "But both ICMR and Bihar government are extending help by way to manpower. ICMR has accepted our proposal for increase in manpower till June, which would most likely be extended up to September. The Bihar government has also provided 17-18 employees for data entry and have also asked for further requirement," he said.
 
 A senior official said that due to major increase in positivity rate, the number of samples has increased, while several staff members have also tested positive. "This may be the reason behind some delay in test reports, but things will be alright. On Saturday, there were around 2,860 pending samples. The government is consciously trying to augment resources. Another COBAS machine at AIIMS has also arrived," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

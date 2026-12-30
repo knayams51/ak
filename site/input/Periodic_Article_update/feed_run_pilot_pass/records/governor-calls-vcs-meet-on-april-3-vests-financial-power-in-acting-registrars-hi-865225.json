@@ -1,13 +1,13 @@
 {
   "id": "101680282865225",
   "slug": "governor-calls-vcs-meet-on-april-3-vests-financial-power-in-acting-registrars-hi-865225",
-  "title": "Governor calls VCs meet on April 3, vests financial power in acting registrars | Hindustan Times",
+  "title": "Governor calls VCs meet on April 3, vests financial power in acting registrars",
   "summary": "This will the first meeting of VCs with the Governor, who is the Chancellor of the state universities.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2023-03-31T17:14:24.000Z",
   "modified_at": "2023-03-31T17:14:36.000Z",
-  "word_count": 396,
+  "word_count": 374,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-calls-meeting-of-vice-chancellors-to-discuss-roadmap-for-higher-education-and-financial-powers-vested-in-acting-registrars-of-8-state-universities-101680282865225.html",
       "original_article_id": "101680282865225",
       "published_at": "2023-03-31T17:14:24.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-calls-meeting-of-vice-chancellors-to-discuss-roadmap-for-higher-education-and-financial-powers-vested-in-acting-registrars-of-8-state-universities-101680282865225.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "2f71df63fe7dd93ef8faa8cab0afd9d5d40cd6301a383be3a646372dd25ae555",
+      "content_sha256": "391832225968f6737e694c109c07a8972a5115ab5a8075e96f33396e117e6777",
       "last_verified_at": "2026-08-29T12:46:16.437Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

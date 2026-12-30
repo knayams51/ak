@@ -9,5 +9,3 @@ Earlier, the Lok Bhawan's officer on duty (OSD-Judicial) had noted that leave co
 Citing the state universities' act, the OSD-J said Choudhary cannot take a leave of absence as an assistant professor since his appointment was made while he was still a legislator and was to complete his probation.
 
 Choudhary has been an MLC since March 17, 2021 and his term would end on March 16, 2027. The Bihar minister claimed that he was appointed as the assistant professor after clearances from the government. "I applied for the post as there was no bar on MLA/MLC from applying. Just because I am Ashok Choudhary, some people are after me," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

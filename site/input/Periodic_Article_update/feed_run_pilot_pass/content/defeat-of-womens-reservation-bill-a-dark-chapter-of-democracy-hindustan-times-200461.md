@@ -1,4 +1,4 @@
-# 'Defeat of Women's Reservation Bill a dark chapter of democracy' | Hindustan Times
+# 'Defeat of Women's Reservation Bill a dark chapter of democracy'
 
 **Patna** — Bihar CM Samrat Choudhary on Sunday said the defeat of the Women's Reservation Bill was a "dark chapter for democracy", as an opportunity created by the Narendra Modi-led NDA government to empower women had been lost due to the double-faced Congress-led Opposition.
 
@@ -27,5 +27,3 @@ Leader of Opposition Tejashwi Prasad Yadav said Samrat Choudhary mighty have bec
 On the other hand, Dy CM Vijay Kumar Choudhary, Union minister Jitan Ram Manjhi, JD(U) leader Shravan Kumar joined other NDA leaders in backing the Bill and said the people would give a befitting reply to the Opposition.
 
 "I don't what kind of mindset the Opposition has shown by opposing the Bill for women's reservation. They have stopped women from reaching Vidhan Sabha and Lok Sabha. Now, the women will stop such parties from reaching the Vidhan Sabha. NDA is one on women's quota," said the dy CM.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

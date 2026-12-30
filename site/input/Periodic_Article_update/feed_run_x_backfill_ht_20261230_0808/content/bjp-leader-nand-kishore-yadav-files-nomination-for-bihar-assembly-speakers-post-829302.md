@@ -19,5 +19,3 @@ Yadav could be elected given numbers favouring the National Democratic Alliance 
 Yadav started his political journey in 1978 when he became the councillor of the Patna Municipwl Corporation and deputy mayor of Patna in 1982.
 
 He became the BJP's Patna Mahanagar president in 1983 and Bihar BJP Yuva Morcha president in 1990.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

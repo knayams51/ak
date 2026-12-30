@@ -4,10 +4,10 @@
   "title": "PM Modi back in Bihar this weekend, will address 3 more election rallies",
   "summary": "BJP leaders said PM Modi was scheduled to be back in Bihar to address three more rallies on May 25 that would raise the total count of his Bihar rallies to 15",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2024-05-22T12:53:47.000Z",
   "modified_at": "2024-05-22T15:14:49.000Z",
-  "word_count": 363,
+  "word_count": 362,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "0a0db11c65f3fcc40ce47eacff8b89f72718b6d893825e4d19d20b8def2ade23",
+      "content_sha256": "e7e1ecdc22e91283542d28aa210574a597cef410b4380fd4eecab2a45a750a09",
       "last_verified_at": "2026-12-29T18:05:33.435Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

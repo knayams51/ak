@@ -27,5 +27,3 @@ In digital access Bihar atudents seem to match the nation level or do even bette
 ASER 2024: Elementary age group shows substantial improvement in basic arithmetic & reading skills since 2018
 
 Similar to the overall national trend, the proportion of rural young children age 3-5 enrolled in any type of pre-school alao increased between 2018-2024. In 2024, nationally, 67% of children age 3 and 58% of children age 4 were enrolled in anganwadis in rural India. In Bihar. percentage of children enrolled in anganwadis is higher than the national average at 68.9% (age 3) and 66.9% (age 4).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

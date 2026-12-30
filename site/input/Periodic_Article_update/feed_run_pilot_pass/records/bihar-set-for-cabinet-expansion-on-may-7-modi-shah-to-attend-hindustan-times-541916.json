@@ -1,14 +1,14 @@
 {
   "id": "101777987541916",
   "slug": "bihar-set-for-cabinet-expansion-on-may-7-modi-shah-to-attend-hindustan-times-541916",
-  "title": "Bihar set for cabinet expansion on May 7; Modi, Shah to attend | Hindustan Times",
+  "title": "Bihar set for cabinet expansion on May 7; Modi, Shah to attend",
   "summary": "According to insiders in the NDA bloc, as per an agreed upon formula, the BJP and the JD(U) would have 16 berths each, two would go to the LJP-RV and one each to HAM-S and RLM",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-05T13:25:41.000Z",
   "modified_at": "2026-05-05T13:25:41.000Z",
-  "word_count": 865,
-  "reading_time_minutes": 5,
+  "word_count": 843,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-set-for-cabinet-expansion-on-may-7-modi-shah-to-attend-101777987541916.html",
       "original_article_id": "101777987541916",
       "published_at": "2026-05-05T13:25:41.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-set-for-cabinet-expansion-on-may-7-modi-shah-to-attend-101777987541916.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f64b713b737d1980470e9b8473c63366f358db3cb3ff6884314f7d794a705009",
+      "content_sha256": "5c2d3a9abe47168c1b39db816ac315280e704c275e395ed833dccbf82cce0208",
       "last_verified_at": "2026-08-29T12:46:16.287Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

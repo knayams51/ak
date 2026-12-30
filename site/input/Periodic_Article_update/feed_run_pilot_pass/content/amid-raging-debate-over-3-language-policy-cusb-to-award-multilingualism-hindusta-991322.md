@@ -1,4 +1,4 @@
-# Amid raging debate over 3-language policy, CUSB to award multilingualism | Hindustan Times
+# Amid raging debate over 3-language policy, CUSB to award multilingualism
 
 **Patna** — Central University of South Bihar (CUSB) has come up with a novel initiative to recognise employees and students having knowledge of maximum Indian languages and reward them.
 
@@ -23,5 +23,3 @@ The VC said that the students are free to choose any two languages given in 8th 
 The issue of three language policy has also reached the Supreme Court of India through a Public Interest Litigation (PIL) challenging its sudden implementation. The court asked the Centre and CBSE to clarify their stance within four weeks, but it has not stayed the implementation of the policy.
 
 The CBSE has mandated that Class 9 students must study three languages starting July 1, 2026. The policy stipulates that at least two of the three languages must be native Indian languages. This has led to questions being raised over the sudden implementation.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

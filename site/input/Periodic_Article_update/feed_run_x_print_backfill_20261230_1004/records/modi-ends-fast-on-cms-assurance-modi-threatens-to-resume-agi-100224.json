@@ -39,7 +39,10 @@
       "platform": "X / Twitter",
       "x_status_url": "https://x.com/ArunkrHt/status/1178871815378100224",
       "tweet_commentary": "After yesterday’s rescue mission in Rajendra Nagar, a friend sent this picture of 2005.",
-      "archive_status": "verified_clipping"
+      "archive_status": "verified_clipping",
+      "archival_throwback": true,
+      "original_print_date_note": "Early-1990s archival Patna print clipping (stamped 'PATNA, Sept 24'; exact year not printed on scan). Stored date 2019-10-01 reflects X throwback post date.",
+      "published_date_precision": "tweet_share_date_only_archival_clip"
     },
     "document_provenance": {
       "has_clipping_image": true,
@@ -50,10 +53,13 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "076574909c7862fce6e6ed4aacd0a86c26877fcb063277e4040380a31f43fa69",
+      "content_sha256": "d34461e93cc60de9012d61b94453dc433e06b5beb7d9c69a54195154f5ae657a",
       "last_verified_at": "2026-12-30T04:34:31.721Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Scan lightly deskewed (-0.5 deg) and outer margin trimmed; full rotated lead panel, continuation columns and photo caption preserved."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

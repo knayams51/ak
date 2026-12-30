@@ -25,5 +25,3 @@ Bihar Rural Livelihoods Promotion Society (BRLPS) chief executive officer (CEO) 
 "During the Covid-19 pandemic, we got masks made by Jeevika. We have made an assessment that there are over 25,000 'Didis' with tailoring expertise. Besides, we will also use those who were involved in tailoring outside state and have returned," he said, adding Jeevika Didis had given a good account of themselves in financial management, availing bank loans of over ₹14,000 crore.
 
 A detailed guideline regarding the supply of school uniforms would soon be issued following consultation among the education, finance, rural development and industry departments.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -21,5 +21,3 @@ The issue has assumed political overtones, with leader of opposition Tejaswhi Pr
 The Madhya Pradesh government has sent 150 buses to bring back some 3,000 students from Kota, a hub for coaching centres that prepare students for competitive examinations. This follows the Uttar Pradesh government's repatriation of 6,000 students from Kota.
 
 However, these moves have been criticised in some quarters as a violation of the guidelines of the lockdown at a time when the government has been insisting that even Indians stranded abroad should stay put to prevent the spread of the coronavirus.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

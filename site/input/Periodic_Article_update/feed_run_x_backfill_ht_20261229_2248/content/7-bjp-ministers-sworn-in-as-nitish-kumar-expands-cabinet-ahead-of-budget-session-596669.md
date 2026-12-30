@@ -1,6 +1,6 @@
 # 7 BJP ministers sworn in as Nitish Kumar expands cabinet ahead of budget session
 
-**PATNA** — PATNA: Seven new Bharatiya Janata Party (BJP) leaders were sworn in as ministers in Nitish Kumar's government on Wednesday.
+**Patna** — Seven new Bharatiya Janata Party (BJP) leaders were sworn in as ministers in Nitish Kumar's government on Wednesday.
 
 Bihar governor Arif Mohammad Khan administered the oath of office to the new ministers at the Raj Bhawan, with Bihar chief minister Nitish Kumar, deputy chief ministers, Vidhan Sabha speaker, Legislative Council chairman, and other dignitaries in attendance.
 
@@ -33,5 +33,3 @@ Moti Lal Prasad, from the economically backward class (EBC), is a BJP MLA from t
 Krishan Kumar Mantoo, from the Kurmi caste, represents the Amnour seat in Saran. He was previously with JD(U), winning in 2010 but losing in 2015 to the BJP. He later joined the BJP and won again in 2020.
 
 This will be the second cabinet expansion, following the first in March 2024, just before the Lok Sabha election announcement, when 21 ministers were inducted, adding to the existing nine. Nitish Kumar was sworn in as chief minister for the ninth time on January 28, 2024, along with eight ministers after walking out of the Indian National Developmental Inclusive Alliance (INDIA).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

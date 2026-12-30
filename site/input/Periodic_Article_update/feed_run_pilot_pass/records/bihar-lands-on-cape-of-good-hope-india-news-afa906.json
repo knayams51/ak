@@ -1,13 +1,13 @@
 {
   "id": "c46300d66dafa906",
   "slug": "bihar-lands-on-cape-of-good-hope-india-news-afa906",
-  "title": "Bihar lands on ?Cape of Good Hope' | India News",
-  "summary": "First comes Nitish?s phenomenal acceptance level in the State, with 81 per cent respondents from Bihar rating him the best, reports Arun Kumar. | India News",
+  "title": "Bihar lands on 'Cape of Good Hope'",
+  "summary": "First comes Nitish's phenomenal acceptance as the leader who changed Bihar's image in less than 15 months.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-02-19T17:49:00.000Z",
   "modified_at": "2007-02-19T17:49:00.000Z",
-  "word_count": 483,
+  "word_count": 461,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-lands-on-cape-of-good-hope/story-c5FXezd09rxZxwx3I899nO.html",
       "original_article_id": "c46300d66dafa906",
       "published_at": "2007-02-19T17:49:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-lands-on-cape-of-good-hope/story-c5FXezd09rxZxwx3I899nO.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "bd3272eb1231399d0cd911b8c51136e5cd13ac1ce320c48d6ae1b35a26b40aba",
+      "content_sha256": "311bad539a0ce2141248054892b10c2b611e28ae43fdd195fa41bdaa3f9bdf27",
       "last_verified_at": "2026-08-29T12:46:16.578Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

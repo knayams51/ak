@@ -1,6 +1,6 @@
 # INTACH to start conservation of rare Mithila manuscripts
 
-**Patna** — PATNA: The Indian National Trust for Art and Culture Heritage (INTACH), New Delhi, set up tn 1984 to spcartwad heritage awareness and comscrvation in India, will conserve the rare acer se fntechwten
+**Patna** — The Indian National Trust for Art and Culture Heritage (INTACH), New Delhi, set up tn 1984 to spcartwad heritage awareness and comscrvation in India, will conserve the rare acer se fntechwten
 
 In the phase, is will start conservation of manuscripts in the DardDhanga region, which abounds in rare and ancient manuscripts and idols.
 

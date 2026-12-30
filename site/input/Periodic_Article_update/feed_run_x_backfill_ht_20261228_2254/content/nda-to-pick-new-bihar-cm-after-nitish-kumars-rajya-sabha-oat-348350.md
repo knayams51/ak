@@ -17,5 +17,3 @@ There has been no formal word about Kumar's successor in Patna.
 Deputy chief minister Vijay Kumar Sinha on Sunday played down speculation about the race for the top post. "Bihar has an NDA government, and it will continue to have one. In the NDA, there is no 'elder' or 'younger' brother; a brother is a brother," Sinha said, refusing to comment on specific names.
 
 "The decision will be taken when the time comes, and the position falls vacant. The process is known to all. Once he resigns, the process of forming a new government will get underway. There is no need to hurry things up as Bihar will continue to have an NDA government," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

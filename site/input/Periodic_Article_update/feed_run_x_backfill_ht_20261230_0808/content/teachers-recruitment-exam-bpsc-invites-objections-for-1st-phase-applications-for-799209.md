@@ -23,5 +23,3 @@ The notification says the teacher aspirants had given undertaking regarding the 
 "Due to this there was loss of time and manpower, disruption in the process and a mindset to procure jobs with wrong intention can also not be ruled out,"' it added.
 
 A woman candidate, who did not want to be named, said that with no time given for counselling, which started from the next day of results, and the period coinciding with Durga Puja, she decided to forego it. "I had thought appointment through state commission would mean a proper appointment letter first, but here they announced they would issue provisional appointment letter. Then, the document verification will continue. All this is scary. Now that I don't want to join, they still want clarification - something unheard of anywhere," she added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

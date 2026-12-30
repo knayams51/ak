@@ -17,5 +17,3 @@ Deputy chief minister Samrat Choudhary is seen among the contenders to succeed K
 Former AN Sinha Institute of Social Studies director DM Diwakar said the bigger challenge for the BJP will start post-transition, as the new chief minister will succeed Kumar, who has had unmatched credentials in successfully running the coalition and the administration.
 
 Diwakar said that the new chief minister's actions would be compared with Kumar from day one, and there lies the challenge. "Perhaps that explains why the BJP is not hurrying in announcing the name, though it may have made up its mind in consultation with the JD(U) and other allies. The contours of the new government must be ready, but the picture would be clear only after Kumar's resignation."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

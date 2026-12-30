@@ -1,4 +1,4 @@
-# Patna HC takes serious view of Saharsa mid-day meal poisoning, asks SP to head SIT | Hindustan Times
+# Patna HC takes serious view of Saharsa mid-day meal poisoning, asks SP to head SIT
 
 **Patna** — The Patna High Court has directed the Saharsa Superintendent of Police (SP) to head the special investigation team (SIT) to investigate the case of alleged poisoning of mid-day meal that had left around 300 children sick and hospitalised on May 7.
 
@@ -45,5 +45,3 @@ After that, a string of similar incidents was reported from various districts an
 However, the Comptroller and Auditor General (CAG) of India has consistently raised concerns regarding the implementation and financial management of the Mid-Day Meal (MDM) / PM POSHAN scheme in Bihar, flagging structural gaps and procedural lapses.
 
 In the past, inflated school enrolment and attendance to avail higher allocation for MDM had also surfaced, leading to a drive to crackdown on proxy registers in schools and deletion of names of 'ghost' students. In 2018, the government ordered the recovery of a ₹8.68-crore penalty from headmasters. In 2020, over 2 million names were struck off the rolls by the education department, suspected to be non-existent due to continued absence.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

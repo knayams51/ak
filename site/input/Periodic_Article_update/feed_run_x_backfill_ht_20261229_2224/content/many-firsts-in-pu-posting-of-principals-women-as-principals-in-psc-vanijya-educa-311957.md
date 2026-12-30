@@ -25,5 +25,3 @@ The principal of the BN College, Raj Kishor Prasad, has remained unchanged. The 
 Prof Yogesh Verma has been appointed principal of Patna Law College. He is a professor at the Plsame college.
 
 In Pataliputra University also, the process is in advanced stage.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

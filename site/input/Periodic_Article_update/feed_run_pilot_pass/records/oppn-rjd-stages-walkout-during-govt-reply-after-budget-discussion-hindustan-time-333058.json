@@ -1,14 +1,14 @@
 {
   "id": "101770656333058",
   "slug": "oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-hindustan-time-333058",
-  "title": "Oppn RJD stages walkout during govt reply after Budget discussion | Hindustan Times",
+  "title": "Oppn RJD stages walkout during govt reply after Budget discussion",
   "summary": "The RJD staged a walkout in Bihar's Vidhan Sabha during the budget discussion, citing dissatisfaction with the government's response and budget issues.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-09T16:58:52.000Z",
   "modified_at": "2026-02-09T16:58:53.000Z",
-  "word_count": 428,
-  "reading_time_minutes": 3,
+  "word_count": 406,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-101770656333058.html",
       "original_article_id": "101770656333058",
       "published_at": "2026-02-09T16:58:52.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/oppn-rjd-stages-walkout-during-govt-reply-after-budget-discussion-101770656333058.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "ce39db205f69f2f6972052b4991bdfaf903749c99957479a1c52c61cd1c8d042",
+      "content_sha256": "6cb0ea65d6504e0e7ff2c64628a7725c289af35f0501370f67b24b54a6f78478",
       "last_verified_at": "2026-08-29T12:46:16.395Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

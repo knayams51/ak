@@ -1,6 +1,6 @@
 # Central team to submit report to HC on ways to ramp up facilities
 
-**Patna** — PATNA: The three-member technical team constituted by ihe Centre on the directive of the Patna High Court started working from Tuesday to cxarnpond Se mcanins erulenie crac tks Gecmiicebonet Medical Sciences (KGIMS) and jAtna Modical College Hospital jo gpa eoeny a seadige couart will again bear the matecr tomorrow.
+**Patna** — The three-member technical team constituted by ihe Centre on the directive of the Patna High Court started working from Tuesday to cxarnpond Se mcanins erulenie crac tks Gecmiicebonet Medical Sciences (KGIMS) and jAtna Modical College Hospital jo gpa eoeny a seadige couart will again bear the matecr tomorrow.
 
 plgresbadisorsc, coat cases, the court tat week Sree’ Re Beene cae, india. tooend oc biker a nechale cal team by Tucsday to assess the deficiencics. if any, in the healthcare facilities in the stasc and suggest corrective meat are
 

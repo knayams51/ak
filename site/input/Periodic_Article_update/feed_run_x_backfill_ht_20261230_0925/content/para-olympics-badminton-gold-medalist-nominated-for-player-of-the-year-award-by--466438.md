@@ -1,6 +1,6 @@
 # Para-Olympics badminton gold medalist nominated for 'Player of the Year' award by BWF
 
-**PATNA** — PATNA: Ace shuffler Pramod Bhagat who won a gold medal in the Tokyo Para-Olympics has been nominated among six international players in the para-badminton (male) category for the 'Player of the Year Prize' by the Badminton World Federation.
+**Patna** — Ace shuffler Pramod Bhagat who won a gold medal in the Tokyo Para-Olympics has been nominated among six international players in the para-badminton (male) category for the 'Player of the Year Prize' by the Badminton World Federation.
 
 He has been nominated in two categories - 'Player of the Year' and 'Para-Badminton Pair of the Year' category alongside Manoj Sarkar, who had bagged bronze in the singles event.
 
@@ -13,5 +13,3 @@ Bhagat who had contracted polio in childhood did not let his disability come in 
 Bhagat became the first Indian to win gold in para-badminton as the sport made its debut at the Tokyo Para-Olympics this year. He was also awarded the Arjuna Award in 2019.
 
 The ace shuttler said that his family had shifted to Odisha quite early, though he keeps going to his native state. "I studied in Odisha, played here and now work here. As my family members live in Bihar, I keep going there. At present, my name has been nominated. The winner will be announced later," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

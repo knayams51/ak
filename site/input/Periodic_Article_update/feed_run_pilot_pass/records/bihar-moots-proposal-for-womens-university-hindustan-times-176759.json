@@ -1,13 +1,13 @@
 {
   "id": "acc451bc61176759",
   "slug": "bihar-moots-proposal-for-womens-university-hindustan-times-176759",
-  "title": "Bihar moots proposal for women's university | Hindustan Times",
+  "title": "Bihar moots proposal for women's university",
   "summary": "Buoyed by the highest growth in female literacy in the decade and significant increase in the number of girls passing class 10 and 12 board examinations, the human resource development department has mooted a proposal for setting up a women's university - only the second of its kind in the country.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2011-10-28T12:11:13.000Z",
   "modified_at": "2011-10-28T12:14:18.000Z",
-  "word_count": 489,
+  "word_count": 467,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/bihar-moots-proposal-for-women-s-university/story-GaHZ2gIKld9K4VqTheBDiL.html",
       "original_article_id": "acc451bc61176759",
       "published_at": "2011-10-28T12:11:13.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/bihar-moots-proposal-for-women-s-university/story-GaHZ2gIKld9K4VqTheBDiL.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "110a9d74fb4a5aef484fd6dc9fd820cf39bf2598f6e7ff658195776f72236e00",
+      "content_sha256": "634da1ae7e499bda671a071a2961233421f81c549daadbe103eed190f9cc6098",
       "last_verified_at": "2026-08-29T12:46:16.543Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -25,5 +25,3 @@ for offering "full support" when "a tribal woman" Droupadi Murmu was made the pr
 PM also spoke about the rise in budget allocation for the tribal communities from the earlier ₹25,000 crore to ₹1,25,000 crore.
 
 "Modi works for those who were not on anyone's priority and remained deprived for far too long. We made tribal districts aspirations, put the best officers on job and they are today doing better than many other districts," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

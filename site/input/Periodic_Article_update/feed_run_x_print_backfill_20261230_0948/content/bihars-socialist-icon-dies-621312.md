@@ -1,6 +1,6 @@
 # Bihar’s socialist icon dies
 
-**Patna** — PATNA: Veteran jeader,LokJan- BY shakti Party (LJP) patron and = union minister for consumer x tien, Ram Vilas Paswan. who = tecathed hisastataDethihos- Hy petal on Thursday. eaves tetind «6 a big void In the national politics, :
+**Patna** — Veteran jeader,LokJan- BY shakti Party (LJP) patron and = union minister for consumer x tien, Ram Vilas Paswan. who = tecathed hisastataDethihos- Hy petal on Thursday. eaves tetind «6 a big void In the national politics, :
 
 His son and MP Chirag Pas- : wan gave the news through his ; tweet.
 

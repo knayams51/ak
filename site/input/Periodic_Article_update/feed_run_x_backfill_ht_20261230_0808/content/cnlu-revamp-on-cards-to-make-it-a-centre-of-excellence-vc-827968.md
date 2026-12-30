@@ -17,5 +17,3 @@ He said that the emphasis would be on integration of knowledge and more research
 Before joining CNLU on August 3, Mustafa was at the Aligarh Muslim University (AMU), Aligarh and is the recipient of both Commonwealth Scholarship as well as Fulbright Fellowship. He was conferred on the SAARC's 'Best Law Teacher Award' in 2014. He has delivered lectures in almost 32 countries of the world like USA, UK, Australia, Germany, China, Germany, Israel etc. He also runs the popular Youtube channel namely Legal Awareness WebSeries.
 
 "My effort is to align the university to the needs of the students. Therefore, I not only engage classes, but also sit in others' lectures. From day one, I have asked the students that they can meet me freely. The students raised the issue of lack of specialist teachers and the academic council has approved induction of new teachers," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

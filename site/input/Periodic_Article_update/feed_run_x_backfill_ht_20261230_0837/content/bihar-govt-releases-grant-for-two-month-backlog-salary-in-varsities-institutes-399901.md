@@ -23,5 +23,3 @@ Federation of University Teachers' Association of Bihar (FUTAB) working presiden
 "After retirement, teachers have to wait for months for their legitimate dues. They should not be made to run around and forced to take recourse to courts," he said.
 
 "The former additional chief secretary (education) had told the Patna high court that a mechanism will be worked out to ensure regular payment of pension and retirement benefits. The governor had also asked the universities to streamline it. Sooner it is done, better it will be," Sinha added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

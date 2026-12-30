@@ -27,5 +27,3 @@ Sasaram MLA Rakesh Kumar Gupta of the RJD said, "Neither Hindus nor Muslims were
 Ram Navami violence in Bihar's Nalanda and Sasaram districts led to the death of one person and injuries to at least 10 people.
 
 Chief minister Nitish Kumar had announced ₹5 lakh compensation for the family of the deceased and blamed 'some people indulging in 'gadbad' (wrongdoing)... trying to disrupt communal harmony'.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

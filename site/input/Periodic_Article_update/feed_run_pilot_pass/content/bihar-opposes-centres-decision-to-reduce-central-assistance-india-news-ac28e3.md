@@ -1,4 +1,4 @@
-# Bihar opposes centre's decision to reduce central assistance | India News
+# Bihar opposes centre's decision to reduce central assistance
 
 **Patna** — The Centre's move to reduce assistance under the Sarva Shiksha Abhiyaan (SSA) from the existing 75 per cent to 50 per cent will deal a serious blow to the ongoing teachers' recruitment drive in the State. While Bihar has completed the first phase of recruitment of nearly 1.20 lakh, the second phase for over one lakh teachers is yet to begin.
 
@@ -15,5 +15,3 @@ The SSA was designed in 2001 for all the children in the 6-14 age group. It is t
 When contacted, HRD Commissioner-cum-Secretary Dr MM Jha said that it was important to consider Bihar's case in the light of the ground realities prevailing here. "For the first time in 2006-07, Bihar was able to make full use of the funds under SSA. The fund remained unutilized three years in succession prior to that, when the State neither had teachers nor schools," he added.
 
 Jha said that Bihar had just started the exercise to revamp school education through a slew of measures. "Any cut at this stage is bound to have an adverse impact. For other States, it will not make much of a difference, as they have achieved almost 80 per cent of the target. Bihar needs at least three years to catch up with them. We are trying to argue Bihar's case vigorously with the Planning Commission," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

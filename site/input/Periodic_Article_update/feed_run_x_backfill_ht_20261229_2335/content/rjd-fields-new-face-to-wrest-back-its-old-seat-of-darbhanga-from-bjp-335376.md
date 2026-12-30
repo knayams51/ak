@@ -37,5 +37,3 @@ Md Ayub, 59, says the divide is clear. "I used to pull manual rickshaw earlier, 
 Darbhanga has six assembly segments. In the 2020 assembly elections, BJP won one seat and JD-U two. One seat went to RJD and two to VIP.
 
 However, in 2023, all three VIP MLAs, including two from Darbhanga, joined the BJP. They were earlier with the BJP and had joined the VIP ahead of assembly elections.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

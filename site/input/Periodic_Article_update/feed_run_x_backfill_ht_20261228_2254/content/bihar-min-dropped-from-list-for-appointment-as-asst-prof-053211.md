@@ -27,5 +27,3 @@ As this generated a lot of political heat, the statute was amended in 2020, maki
 Social analyst and former head of economics department at Patna University said the development pointed to government's lack of trust in its own institutions like BSUSC and the universities, as one organ has found him fit and the other unfit to create a bizarre situation.
 
 "Earlier recommendations were sent by the commission directly to the universities. It is not to say that the institutions are working perfectly. Dropping names after commission's recommendations speaks a lot about the trust deficit, as scrutiny of documents pertaining to qualifications, research and experience takes place for awarding marks on academics ahead of interview. The 2009 UGC regulations should apply to all candidates not one," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

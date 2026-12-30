@@ -1,13 +1,13 @@
 {
   "id": "b2ff363edff9a3dd",
   "slug": "bihar-treated-bhatkal-as-damaad-bjp-hindustan-times-f9a3dd",
-  "title": "Bihar treated Bhatkal as 'damaad': BJP | Hindustan Times",
+  "title": "Bihar treated Bhatkal as 'damaad': BJP",
   "summary": "The BJP on Friday accused the Bihar government if treating the country's top terror suspects with kid gloves, as part of its larger policy of 'appeasing' such elements.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2013-08-30T22:55:34.000Z",
   "modified_at": "2013-08-30T22:57:17.000Z",
-  "word_count": 518,
+  "word_count": 496,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/bihar-treated-bhatkal-as-damaad-bjp/story-oF81Ebw9HQtU2gYL6flRyO.html",
       "original_article_id": "b2ff363edff9a3dd",
       "published_at": "2013-08-30T22:55:34.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/bihar-treated-bhatkal-as-damaad-bjp/story-oF81Ebw9HQtU2gYL6flRyO.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "4e2a5a97f4989c6e74ea7e20990feadef6781c1b83b1a558c2805c3f3e964947",
+      "content_sha256": "49570eb05cec4cc493163365e42b800a73b0b0d66e68e2c28a5a855c3c8c43ac",
       "last_verified_at": "2026-08-29T12:46:16.535Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -23,5 +23,3 @@ On the other hand, Tejashwi is set to sharpen attack on the Nitish government on
 Bihar has been known for political yatras of all hues in the election year. They are the most trusted vehicle to flex political muscles. All major political parties experiment with them. BJP leader and Union minister Giriraj Singh's had also taken out Hindu Swabhiman Yatra only a few weeks back. CPI-ML's Badlo Bihar Nyay Yatra, Vikassheel Insan Party (VIP) chief Mukesh Sahani's Nishad Sankalp Yatra also happened few months ago.
 
 The path to power in Patna is paved on the roads!
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

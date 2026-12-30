@@ -13,5 +13,3 @@ The minister reviewed the orders passed through the revenue courts management sy
 The minister said that the legal opinion of the Advocate General should be treated as guiding principle, though not binding, while dealing while delivering administrative and quasi-judicial orders.
 
 "The purpose is to usher in transparency and uniformity. The panel of advocates prepared by the law department should not be dissolved, as such actions would be treated as arbitrary and out of jurisdiction. Before delivering any order, all sides must be given adequate opportunity in hearing," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

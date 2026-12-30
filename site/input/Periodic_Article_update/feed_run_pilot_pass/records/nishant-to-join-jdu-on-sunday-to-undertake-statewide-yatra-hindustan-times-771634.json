@@ -1,13 +1,13 @@
 {
   "id": "101772821771634",
   "slug": "nishant-to-join-jdu-on-sunday-to-undertake-statewide-yatra-hindustan-times-771634",
-  "title": "Nishant to join JD(U) on Sunday, to undertake statewide Yatra | Hindustan Times",
+  "title": "Nishant to join JD(U) on Sunday, to undertake statewide Yatra",
   "summary": "Nishant Kumar, son of Bihar CM Nitish Kumar, will formally join JD(U) on Sunday, as part of a plan for political transition and future leadership.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-06T23:18:16.000Z",
   "modified_at": "2026-03-06T23:18:16.000Z",
-  "word_count": 992,
+  "word_count": 970,
   "reading_time_minutes": 5,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nishant-to-join-jd-u-on-sunday-to-undertake-statewide-yatra-101772821771634.html",
       "original_article_id": "101772821771634",
       "published_at": "2026-03-06T23:18:16.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nishant-to-join-jd-u-on-sunday-to-undertake-statewide-yatra-101772821771634.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0caff13d48da55a2d854de233860c837cbbeb5ef360969328c4e7d4d4ce858af",
+      "content_sha256": "b8ea9ccae6412c1e57ecdd39e2e90c16cbea1ff787018ff211997e0950b8a396",
       "last_verified_at": "2026-08-29T12:46:16.364Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# Patna Univ set for polls amid strict guidelines, voting on February 28 | Hindustan Times
+# Patna Univ set for polls amid strict guidelines, voting on February 28
 
 **Patna** — No printed posters or pamphlets, no use of loudspeakers, vehicles and animals, no extravagance and above all, no direct involvement of political parties … these are some of the measures for the candidates vying for the Patna University Students' Union (PUSU) elections, 2025-26.
 
@@ -35,5 +35,3 @@ Congress-backed National Students Union of India (NSUI) had made a strong presen
 The candidates backed by Prashant Kishor's Jan Suraj Party had drawn a blank to witness yet another reversal after the by-elections last year. Jan Suraj had contested four seats after withdrawing from the presidential race. Jan Suraj was in contention for two seats, but ultimately lost.
 
 The RJD student wing, which also contested independently despite the presence of NSUI and left parties, also drew a blank. ABVP's Maithil Mrinalini had last time scripted history as the first woman president of PUSU.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

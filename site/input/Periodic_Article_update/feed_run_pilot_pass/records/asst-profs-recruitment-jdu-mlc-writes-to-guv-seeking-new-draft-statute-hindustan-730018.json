@@ -1,13 +1,13 @@
 {
   "id": "101774009730018",
   "slug": "asst-profs-recruitment-jdu-mlc-writes-to-guv-seeking-new-draft-statute-hindustan-730018",
-  "title": "Asst Profs' recruitment: JD()U MLC writes to guv seeking new draft statute | Hindustan Times",
+  "title": "Asst Profs' recruitment: JD()U MLC writes to guv seeking new draft statute",
   "summary": "JD(U) MLC Sanjiv Kumar Singh has written a letter to the secretariat of new Bihar Governor Lt Gen (Rtd) Syed Ata Hasnain, who was himself Chancellor of Central University of Kashmir",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-20T12:28:49.000Z",
   "modified_at": "2026-03-20T12:28:49.000Z",
-  "word_count": 963,
+  "word_count": 941,
   "reading_time_minutes": 5,
   "topic": {
     "id": "higher-education-reforms",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/asst-profs-recruitment-jd-u-mlc-writes-to-guv-seeking-new-draft-statute-101774009730018.html",
       "original_article_id": "101774009730018",
       "published_at": "2026-03-20T12:28:49.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/asst-profs-recruitment-jd-u-mlc-writes-to-guv-seeking-new-draft-statute-101774009730018.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6441c58a1d17f94419f7363352278bbe327ff985d903f9f54af18282f9700dd2",
+      "content_sha256": "e63010d6c2402631da1f978ea7bce1dd88f7240f3e08fc34166bfbbd0119219f",
       "last_verified_at": "2026-08-29T12:46:16.348Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -41,5 +41,3 @@ Bharatiya Janata Party (BJP) leaders believe that the authorities could have don
 Jaiswal, whose house was attacked by a mob on Friday, said goons were been brought in from other places to attack BJP leaders' houses. "We also have visuals of RJD goons wearing headgear giving a wrong direction to the students' agitation. We will talk to the students and explain the schemes to them. What the police have to do is for the home secretary and the DGP to explain, not me. We are watching it," he added.
 
 Rahway Sabha MP and senior BJP leader Sushil Kumar Modi said the Bihar government should also come forward and announce priority to 'Agniveers' for state jobs on the lines of other BJP-ruled states. "The youth should not be misled by vested interests, who want to politicise the issue, and damage national property. They should not allow anti-socials to take advantage of the situation and the administration must act sternly against them," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

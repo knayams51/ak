@@ -15,5 +15,3 @@ The bill stipulates severe punishment for those involved in such malpractices, i
 For the service provider found involved, the fine proposed is ₹1 crore, besides termination of service and recovery of expenditure incurred on conducting the exams.
 
 There is also provision of up to 10 years of imprisonment, ₹1 crore fine and confiscation of property if the involvement of organised gangs is established.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

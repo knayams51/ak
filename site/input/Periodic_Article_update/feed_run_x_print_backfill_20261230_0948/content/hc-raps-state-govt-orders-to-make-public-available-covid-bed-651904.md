@@ -1,6 +1,6 @@
 # HC raps state govt, orders to make public available Covid beds at NMCH
 
-**Patna** — PATNA: The Patna High Cour has directed the state govern mee panrapigl epteone be the 500 beds at the state's firs dedicated Covid hospital Nalanda Medical College Hosp tal (NMCH) in Patna. are ope: for Covid-19 patients.
+**Patna** — The Patna High Cour has directed the state govern mee panrapigl epteone be the 500 beds at the state's firs dedicated Covid hospital Nalanda Medical College Hosp tal (NMCH) in Patna. are ope: for Covid-19 patients.
 
 Just two days ago. the cour was told that be NMCH had 16 beds and that the hospital foun it tough even to manage tha number duc to shortage of ox an supply. is acting superin tendent even threatened ¢ resign on the issue.
 

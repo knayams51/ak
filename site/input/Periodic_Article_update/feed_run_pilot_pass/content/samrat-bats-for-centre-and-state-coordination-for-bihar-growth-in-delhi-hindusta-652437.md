@@ -1,4 +1,4 @@
-# Samrat bats for Centre and state coordination for Bihar growth in Delhi | Hindustan Times
+# Samrat bats for Centre and state coordination for Bihar growth in Delhi
 
 **Patna** — Chief minister Samrat Choudhary during his Delhi visit shared Bihar's development vision with senior leaders and policymakers and said that Bihar's rapid development was a must to add pace to national growth and the time has come to do it unitedly and wholeheartedly.
 
@@ -21,5 +21,3 @@ Manoj Kumar Singh, resident Commissioner and Investment Commissioner, Government
 "Bihar is continuously working to create new possibilities in the field of investment, tourism, industry and social development," he added.
 
 Union ministers, including Giriraj Singh, Ram Nath Thakur Lalan Singh, Chirag Paswan, Rajbhushan Chaudhary; MPs Sanjay Jha, Ravi Shankar Prassad, Rajiv Pratap Rudy; senior leaders, policy makers and senior officials, attended the function.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

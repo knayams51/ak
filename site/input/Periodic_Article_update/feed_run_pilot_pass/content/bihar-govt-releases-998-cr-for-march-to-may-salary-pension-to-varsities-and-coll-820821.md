@@ -1,4 +1,4 @@
-# Bihar govt releases ₹998-cr for March to May salary, pension to varsities and colleges | Hindustan Times
+# Bihar govt releases ₹998-cr for March to May salary, pension to varsities and colleges
 
 **Patna** — The finance department on Friday finally released grant-in-aid of ₹998.84 crore for payment of salary, pension and retirement benefits to teachers and employees of 13 state universities for the period of March to May, 2026.
 
@@ -13,5 +13,3 @@ The funds will be made available to the universities through Comprehensive Finan
 The funds have been released after calculating deafness allowance at 60%, while the new teachers appointed in the last couple of years will be paid salary only after verification of their documents.
 
 The delay in payment of salary and pension to university and college staff had taken political overtones with the Opposition linking it with the financial stress in the state, while the department of education blamed it on the delay in submission of utilisation certificates by the universities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

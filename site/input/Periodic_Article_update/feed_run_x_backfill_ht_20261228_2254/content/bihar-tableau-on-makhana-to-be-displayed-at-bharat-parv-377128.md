@@ -21,5 +21,3 @@ PM Modi has been consistently highlighting makhana as a nutritious "superfood" w
 The tableaux from 17 States and Union Territories will be presented this year at the Republic Day parade, alongside 13 from Central ministries/departments, highlighting unity, self-reliance, and national progress through themes of "The Mantra Of Freedom - Vande Mataram" and "The Mantra Of Prosperity - Atma Nirbhar Bharat".
 
 Bihar's exhibit had marked its return to the Kartavya Path after an eight-year gap at the 76th Republic Day parade on January 26, 2025 with a tableau highlighting the state's rich cultural heritage through the ruins of Nalanda University, a statue of Lord Buddha in meditative Dharmachakra Mudra, and the Bodhi Tree, but this year it will miss out, as all the states get opportunity by rotation.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

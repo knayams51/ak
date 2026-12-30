@@ -21,5 +21,3 @@ In 2012 also, the government admitted there was fudging of records by some colle
 During a meeting with chancellor of universities a couple of years ago, many vice chancellors raised the issue of affiliated colleges and how they used their enormous clout and even muscle power to dictate terms.
 
 Former MU VC Qamar Hasan had once said he had apprised Raj Bhawan of the problems. "In fact, the biggest problem is that affiliated colleges don't keep track of admissions and the process goes on till the last moment before examination. We have tried to stop this practice, but it is a tough ask. The students are incited and they ransacked the MU office in protest against action. The affiliated colleges lack a transparent system," he had said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

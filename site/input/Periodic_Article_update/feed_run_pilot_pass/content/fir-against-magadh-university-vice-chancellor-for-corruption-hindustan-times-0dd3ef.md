@@ -1,4 +1,4 @@
-# FIR against Magadh University Vice Chancellor for corruption | Hindustan Times
+# FIR against Magadh University Vice Chancellor for corruption
 
 **Patna** — Magadh University Vice Chancellor BN Pandey is in serious trouble. Acting on the directives of the Human Resource Development Department, the Regional Deputy Director, Magadh Division, on Saturday, lodged an FIR against Pandey and others under various sections of Prevention of Corruption Act, SC/ST Act and IPC with the MU police station. This is a rare instance when an FIR has been lodged against any VC.
 
@@ -15,5 +15,3 @@ The VC has been charged with appointing employees on prescribed pay-scale though
 If the VC is arrested, it will bring his tenure to a premature end. Any detention beyond a period of 48 hours would lead to his removal, said sources in the Raj Bhawan. How police go about the case, however, remains to be seen. "We did not have any information regarding this development. If the matter is brought here, we will look into it," sources said. Principal Secretary, Raj Bhawan, SK Negi was not available for comments.
 
 Sources said that trouble could mount for Pandey in the days to come. An inquiry into the appointment of principals by a committee of the legislative Council is already on. Soon after the appointment, former MLC and now Pro-VC Padmasha Jha has leveled allegations of 'foul play' in appointment, though the VC refuted the allegations all along and sought Raj Bhawan permission to file defamation case against Jha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -17,5 +17,3 @@ He thanked the national agency for agreeing to reconsider the feasibility of Bag
 He said the mathematical modelling centre of Bihar was undertaking model study for intra-linking of various rivers in Bihar. "Recent model study done for interlinking of Bagmati-Ganga link has shown positive results. If the scheme is implemented, it will help free Kusheshwarsthan of flood menace caused by Bagmati, Kamala and Kosi rivers," he said, adding interlink Bagmati, Koshi & Kamala river basin of north Bihar and Punpun, Harohar basins of south Bihar would go a long way in mitigating flood and drought situations
 
 Jha said that CM Nitish Kumar had been keen on interlinking of small rivers for water conservation and irrigation facilities benefitting farmers, besides working on mission mode to face the climate challenge. He requested NWDA to appoint more officials for its regional office in Patna for better coordination between the department and the agency.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

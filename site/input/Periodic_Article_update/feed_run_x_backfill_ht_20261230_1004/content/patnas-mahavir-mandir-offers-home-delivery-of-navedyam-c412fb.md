@@ -13,5 +13,3 @@ Kunal said the online facility would be extended if the situation remained like 
 "We have already imposed a lot of restrictions. This temple is different from others like Jagannathpuri and Tirupati. On normal days, it witnesses up to 30,000-35,000 devotees on Saturdays and over 50,000 on Tuesdays. Hundreds of devotees normally visit the temple every day, unlike other temples where people plan their visit and go. But we are alert and taking all possible measures to prevent crowding," said Kunal.
 
 The temple is located adjacent to Patna Junction railway station, an area crowded with roadside vendors, taxi and bus stands.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

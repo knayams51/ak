@@ -1,4 +1,4 @@
-# 5th RS seat up for contest even as NDA eyes clan sweep in Bihar RS polls | Hindustan Times
+# 5th RS seat up for contest even as NDA eyes clan sweep in Bihar RS polls
 
 **Patna** — All eyes are now on Monday's Rajya Sabha election for five seats in Bihar, as it includes two big names - Bihar chief minister Nitish Kumar, who has announced to step down to make his debut in the Upper House, and BJP national president Nitin Nabin, a five-term MLA who will also make his debut in the House of Elders.
 
@@ -35,5 +35,3 @@ NDA leaders are confident that with 202 MLAs, they could walk away with all the 
 If the NDA manages to make inroads into the Opposition camp, the additional votes will clearly send a strong message ahead of the political transition in the state, and that makes the fifth seat as much a challenge for the BJP as for the RJD. Of the five seats going to polls, two were earlier with the RJD and it is desperate to snatch at least one.
 
 Of the five Rajya Sabha members completing their tenure on April 9, Deputy Chairman of Rajya Sabha Harivansh (JD-U) made way for Nitish Kumar, while Prem Gupta of the RJD has not been fielded as the party does not have the numbers. Current Rajya Sabha member, RJD's AD Singh is the lone Opposition candidate.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

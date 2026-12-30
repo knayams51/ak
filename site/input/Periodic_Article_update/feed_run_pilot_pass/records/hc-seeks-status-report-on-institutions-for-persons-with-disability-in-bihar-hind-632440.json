@@ -1,13 +1,13 @@
 {
   "id": "101659176632440",
   "slug": "hc-seeks-status-report-on-institutions-for-persons-with-disability-in-bihar-hind-632440",
-  "title": "HC seeks status report on institutions for persons with disability in Bihar | Hindustan Times",
+  "title": "HC seeks status report on institutions for persons with disability in Bihar",
   "summary": "The Patna high court has sought the exact status with regard to the establishment and functioning of all the institutions within Bihar falling with the ambit and scope of the Rights of Persons Disability Act, 2016",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-07-30T10:23:52.000Z",
   "modified_at": "2022-07-30T10:26:45.000Z",
-  "word_count": 489,
+  "word_count": 467,
   "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/hc-seeks-status-report-on-institutions-for-persons-with-disability-in-bihar-101659176632440.html",
       "original_article_id": "101659176632440",
       "published_at": "2022-07-30T10:23:52.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/hc-seeks-status-report-on-institutions-for-persons-with-disability-in-bihar-101659176632440.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f88781b8cdcdeb862fcb3bb9a15d7803d7e966e71d3df5e3024ca01b5c4a4d3f",
+      "content_sha256": "7a4dbd83a7502b6ea3cb2b4d1448a0b89e14add5efdad4d28dea348496496a35",
       "last_verified_at": "2026-08-29T12:46:16.454Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -31,5 +31,3 @@ Now, while the Bihar government's top brass is accompanying chief minister Nitis
 Senior BJP leader and minister Dilip Jaiswal, however, said that the Opposition was "illusionary" if it thinks that it can hype "any incident happening in a state with 14-crore population".
 
 "Bihar is thinking of 20 years ahead, and here the Opposition leaders like Pappu Yadav and others are dreaming that they can politicise any incident in the state. They should stop politicising such incidents," he told mediapersons on Sunday.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

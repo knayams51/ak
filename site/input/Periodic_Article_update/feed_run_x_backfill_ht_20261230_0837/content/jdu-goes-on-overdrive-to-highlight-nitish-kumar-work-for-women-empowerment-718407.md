@@ -25,5 +25,3 @@ Bihar minister Sanjay Jha said be it the scheme under which a girl gets over ₹
 Jha said women are the real change-makers. "Everyone will acknowledge it sooner or later. It could happen because Kumar never saw it from the political prism. He believed women-led development is the key and worked on it," said Jha.
 
 Education for women has been incentivised and made free up to the post-graduation level. Female literacy in Bihar went up from 37% in 2005-06 to 60% in 2015-16 even though it is still the lowest in the country.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,5 +1,5 @@
-# ‘Won't affect us’: RJD reacts to ‘break-up’ with Congress
+# 'Won't affect us': RJD reacts to 'break-up' with Congress
 
-**Patna** — SWRTEE NETERE RAP SP ATTDAE COPEE PRAT TY is still desperate for a tie-up with Samajwadi Party despite two SP MPs voting in support of the bill. He ackded that the RJD ts backbone of fight against BJP in the state and the $8 is weakening this fight by assailing speaking a lot and threaten: ing to break up the alliance. The RJD is not bothered about this. Instead of incrensing the alliance, if hey want
+**Patna** — RJD on Wednesday reacted to alliance partner Congress' decision to snap ties over cross-voting by RJD MPs in Parliament on the delimitation-linked bill, with its state president saying that the split would not have any impact on his party.
 
-continued oa 411
+Accusing the Congress of applying double standards to suit its interests, RJD state vice-president Tanvir Hasan said that the grand old party is still desperate for a tie-up with Samajwadi Party despite two SP MPs voting in support of the bill. He added that the RJD is backbone of fight against BJP in the state and the Congress is weakening this fight by assailing RJD. "Congress leaders are speaking a lot and threatening to break up the alliance. The RJD is not bothered about this. Instead of increasing the alliance, if they want [continued on ->11]

@@ -21,5 +21,3 @@ Social economic and caste census (SECC) - 2011 was carried out by state rural de
 In 2019, the Bihar Legislative Assembly had passed two government resolutions - one favouring caste-wise census in 2021 and another for continuing with the old 200-point roster system, which treats university as the unit, not the 13-point roster system that treats department as the unit.
 
 In 2020, ahead of the state elections, the Bihar Assembly again passed two resolutions - one against the contentious National Register of Citizens (NRC) exercise in the state and another for caste-based census in 2021. They were passed unanimously.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

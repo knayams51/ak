@@ -1,4 +1,4 @@
-# Uproar in Bihar House over 'blood test' poser on liquor prohibition | Hindustan Times
+# Uproar in Bihar House over 'blood test' poser on liquor prohibition
 
 **Patna** — With the Opposition as well as ruling dispensation demanding review of prohibition in Bihar and the issue causing uproar as soon as the second sitting began on Wednesday over "blood test poser", parliamentary affairs minister Vijay Kumar Choudhary clarified that there was no such proposal for any review and all the members had unanimously backed prohibition.
 
@@ -31,5 +31,3 @@ Prohibition was enforced in Bihar in April 2016 and now it is set to enter its 1
 Hindustani Awam Morcha (HAM) patron and union minister Jitan Ram Manjhi, who has been one of the most vocal critics of the Bihar prohibition policy from within the ruling NDA alliance, has frequently raised the issue as one against the poor.
 
 The issue of "dry intoxicants" (sukha nasha) and the rise in alternative substance abuse, following the 2016 alcohol prohibition, was also raised in the Bihar Vidhan Sabha during the ongoing budget session.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

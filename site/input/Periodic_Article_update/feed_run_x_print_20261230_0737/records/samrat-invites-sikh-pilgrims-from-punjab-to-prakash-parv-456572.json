@@ -2,13 +2,13 @@
   "id": "x_2138094128936456572",
   "slug": "samrat-invites-sikh-pilgrims-from-punjab-to-prakash-parv-456572",
   "title": "Samrat invites Sikh pilgrims from Punjab to Prakash Parv",
-  "summary": "Samrat visits Golden Temple, invites Sikhs from poll-bound Punjab to recreate 2017 Prakash Parv splendour when Modi backed Nitish on prohibition in a striking bonhomie",
+  "summary": "Bihar CM Samrat Choudhary visited the Golden Temple in Amritsar to invite Sikh pilgrims and the people of Punjab to the 360th Prakash Parv celebrations in Patna from January 8-16, 2027.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-12-30T02:05:38.863Z",
   "modified_at": "2026-12-30T02:05:38.863Z",
-  "word_count": 708,
-  "reading_time_minutes": 4,
+  "word_count": 602,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "5956e01ea83d5026e9bcd7a9e40418b5f7ae88523d75bea3cc553184cdb48bdf",
+      "content_sha256": "7bbd1fa5b4c2f514c69dc2080d63b3ae44cc0eef5d16d82eaf6be52785f7c90e",
       "last_verified_at": "2026-12-30T02:07:53.865Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

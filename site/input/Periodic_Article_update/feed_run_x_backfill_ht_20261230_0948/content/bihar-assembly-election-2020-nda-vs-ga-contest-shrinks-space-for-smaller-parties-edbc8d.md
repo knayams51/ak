@@ -17,5 +17,3 @@ Since the 2005 polls, when independents won 10 seats, their share has been consi
 Political analyst Shaibal Gupta said elections are becoming increasingly bipolar and voters do not want to waste their votes. He added smaller parties were getting marginalised not only in Bihar but also at the national level.
 
 Analyst Ajay Kumar Jha said people have begun to value their votes more with increased awareness and literacy. "Earlier also, many smaller parties did not fight election for winning, but for other considerations. Now, voters do not look beyond mainstream parties. This time, it could be even tougher for smaller parties, as their reach would be further restricted and they would not be able to match bigger parties in the use of technology."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

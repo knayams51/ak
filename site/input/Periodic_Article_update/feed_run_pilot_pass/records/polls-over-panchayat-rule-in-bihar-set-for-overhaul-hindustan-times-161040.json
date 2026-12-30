@@ -1,13 +1,13 @@
 {
   "id": "101640880161040",
   "slug": "polls-over-panchayat-rule-in-bihar-set-for-overhaul-hindustan-times-161040",
-  "title": "Polls over, panchayat rule in Bihar set for overhaul | Hindustan Times",
+  "title": "Polls over, panchayat rule in Bihar set for overhaul",
   "summary": "Bihar is set to transform rural governance by gearing its panchayati raj institutions (PRIs) towards delivering at the grassroots, state's panchayati raj minister Samrat Choudhary has said.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2021-12-30T16:02:40.000Z",
   "modified_at": "2021-12-30T16:02:40.000Z",
-  "word_count": 732,
+  "word_count": 710,
   "reading_time_minutes": 4,
   "topic": {
     "id": "social-issues-health-culture",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/polls-over-panchayat-rule-in-bihar-set-for-overhaul-101640880161040.html",
       "original_article_id": "101640880161040",
       "published_at": "2021-12-30T16:02:40.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/polls-over-panchayat-rule-in-bihar-set-for-overhaul-101640880161040.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "445eff75f51d2d7078e41f49162ef9a1194bb82b27bb374e633f45fb327aeb1d",
+      "content_sha256": "0493b1275d147e152c70ef6fd1b8163f2282caee7c68d0434d3019c20b84f98c",
       "last_verified_at": "2026-08-29T12:46:16.467Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

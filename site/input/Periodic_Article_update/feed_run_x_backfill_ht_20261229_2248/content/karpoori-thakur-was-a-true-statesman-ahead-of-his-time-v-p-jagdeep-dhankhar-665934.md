@@ -19,5 +19,3 @@ Dhankhar said Karpoori was conferred with India's highest civilian award 36 year
 Bihar Governor Arif Mohammad Khan, Union agriculture minister Shivraj Singh Chouhan, Rajya Sabha deputy chairman Harivansh, Karpoori's son and MoS (agriculture) Ramnath Thakur, MoS (home) Nityanand Rai were among those present on the occasion.
 
 "His entire life was dedicated to the poor and deprived. He made history by serving the poor. He gave identity to the backward classes and used education as a tool to empower them and end social disparities. He abolished English as a compulsory subject in matriculation and encouraged the use of mother tongue to give the poor in our villages a level-playing field," Chouhan said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

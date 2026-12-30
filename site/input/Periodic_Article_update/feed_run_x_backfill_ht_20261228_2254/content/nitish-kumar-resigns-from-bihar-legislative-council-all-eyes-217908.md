@@ -21,5 +21,3 @@ Choudhary further said that resigning from one House within 14 days of election 
 When asked about Nitish Kumar stepping down as Chief Minister, Choudhary said it would happen at the appropriate time and in accordance with constitutional provisions.
 
 Nitish Kumar is expected to resign as Chief Minister ahead of taking oath in the Rajya Sabha. However, with his resignation as MLC, attention now turns to his successor, as this could herald a significant shift in Bihar's political landscape after over two decades dominated by his leadership.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

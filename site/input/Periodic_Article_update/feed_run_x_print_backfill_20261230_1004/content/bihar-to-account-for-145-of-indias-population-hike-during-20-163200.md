@@ -1,6 +1,6 @@
 # Bihar to account for 14.5% of India’s population hike during 2011-36, says report
 
-**Patna** — PATNA: Bihar will account for 14.5%. 0f the total projected population increase in the country during 2011.36, anly second to Uttar Pradesh, which will account for 19.2%, says the population projection for india and states 2011-203 report of the nation commission on popalation, ministry of health and family welfare, which wus released eartior this week.
+**Patna** — Bihar will account for 14.5%. 0f the total projected population increase in the country during 2011.36, anly second to Uttar Pradesh, which will account for 19.2%, says the population projection for india and states 2011-203 report of the nation commission on popalation, ministry of health and family welfare, which wus released eartior this week.
 
 The report says Bihar will take the longest to achieve the replacement level total fertility rate (TFR) of 2.1, i.c, in 2039, whileother bigger states tike UP and MP will achieve it in 3325 and 2028, respectively, while India was projected to achieve it in SNSonly. By 260, the TFR is expected to reach 1.8 in the country.
 

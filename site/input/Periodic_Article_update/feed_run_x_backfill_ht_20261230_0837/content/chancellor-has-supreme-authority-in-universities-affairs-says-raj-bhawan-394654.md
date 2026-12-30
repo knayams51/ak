@@ -23,5 +23,3 @@ Chongthu has written that he has been directed to reiterate the orders and reque
 The ongoing process of the Raj Bhawan is the one initiated in line with the 2013 Supreme Court directives.
 
 The process for appointing VCs will now involve screening applications and interaction with the search committee. The incumbent VCs in several universities will complete their terms in September, and the last date for submitting applications is 27 August.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

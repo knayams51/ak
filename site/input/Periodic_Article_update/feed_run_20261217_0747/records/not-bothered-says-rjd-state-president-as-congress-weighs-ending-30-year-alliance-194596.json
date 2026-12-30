@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-12-17T03:14:28.000Z",
   "modified_at": "2026-12-17T03:14:41.000Z",
-  "word_count": 346,
+  "word_count": 324,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-in-bihar-101797476194596.html",
       "original_article_id": "101797476194596",
       "published_at": "2026-12-17T03:14:28.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-in-bihar-101797476194596.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1b340bdcca640fd3881dffe8956ba3fd329b816255770bf10a168b71f60e841d",
+      "content_sha256": "ae7c4ba86237d2ccd5d33a669243def08eabcb1c44b20a3d09fb654a7e48d195",
       "last_verified_at": "2026-12-17T07:47:06.162Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

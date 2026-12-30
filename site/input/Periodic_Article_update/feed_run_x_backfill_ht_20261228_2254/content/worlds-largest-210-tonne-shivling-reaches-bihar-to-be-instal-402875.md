@@ -15,5 +15,3 @@ The Viraat Ramayan Mandir is expected to be completed by 2030 as the largest Hin
 In 2024, the State Environment Impact Assessment Authority (SEIAA) had given clearance to the upcoming Virat Ramayan Mandir, which will have a height of 270 feet to make it the biggest, on the recommendation of the State-level Expert Appraisal Committee (SEAC).
 
 "January 17 is an auspicious day as per planetary settings and is considered as important as Shivratri. There Will showering of flower petals from helicopter as the rituals for the installation of the shivling will begin, while the consecration will happen later," said temple superintendent Sudhakaran.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

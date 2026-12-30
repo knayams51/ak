@@ -1,4 +1,4 @@
-# Gautam Krishna AFTER SDM) MIN, RJD MLA RESIGNS AS ASST PROF OVER ‘OFFICE OF PROFIT’
+# After JD(U) min, RJD MLA resigns as asst prof over 'office of profit'
 
 **Patna** — arenkr @tndustantemescom
 

@@ -1,13 +1,13 @@
 {
   "id": "101661949397555",
   "slug": "telanganas-kcr-hands-over-cheques-to-families-of-soldiers-workers-in-bihar-hindu-397555",
-  "title": "Telangana's KCR hands over cheques to families of soldiers, workers in Bihar | Hindustan Times",
+  "title": "Telangana's KCR hands over cheques to families of soldiers, workers in Bihar",
   "summary": "Telangana chief minister KCR's visit to Bihar has been seen as part of the efforts to cobble up an Opposition alliance of regional power centres to take on the BJP in 2024 general elections",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-08-31T12:36:37.000Z",
   "modified_at": "2022-08-31T14:12:38.000Z",
-  "word_count": 551,
+  "word_count": 529,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/telangana-cm-kcr-gives-aid-to-families-of-martyrs-migrant-workers-in-bihar-101661949397555.html",
       "original_article_id": "101661949397555",
       "published_at": "2022-08-31T12:36:37.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/telangana-cm-kcr-gives-aid-to-families-of-martyrs-migrant-workers-in-bihar-101661949397555.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dccedaa8d487fc3241f716a700a315f934ae0e4a29ac0f6ca206d2395874857e",
+      "content_sha256": "de9c2562e678be2e7e24848569837ef18f3274ae7dad9f7666d365a1788e0127",
       "last_verified_at": "2026-08-29T12:46:16.451Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

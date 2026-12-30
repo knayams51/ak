@@ -19,5 +19,3 @@ In a bid to check the deteriorating air quality in Patna, the government had ear
 In Patna, barring a selected few, most schools depend on outsourced transportation facility using diesel buses. Due to limited CNG filling stations and even fewer facilities for conversion of buses from diesel to CNG, the sudden ban was not found feasible and the association moved the court for relief.
 
 The state government has already phased out all diesel-run auto-rickshaws and public buses in Patna.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -8,7 +8,7 @@
   "published_at": "2023-10-09T04:09:39.342Z",
   "modified_at": "2023-10-09T04:09:39.342Z",
   "word_count": 617,
-  "reading_time_minutes": 4,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -55,7 +55,10 @@
       "content_sha256": "4e0bc1978a227f6a79e064714e9c91aa2c0cdca811c4075ee36102b16474030a",
       "last_verified_at": "2026-12-30T02:38:17.543Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Mobile screenshot status bar and viewer chrome cropped off top; masthead, headline and full body preserved."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

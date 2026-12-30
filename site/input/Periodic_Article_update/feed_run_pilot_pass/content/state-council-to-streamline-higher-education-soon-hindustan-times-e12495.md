@@ -1,4 +1,4 @@
-# State council to streamline higher education soon | Hindustan Times
+# State council to streamline higher education soon
 
 **Patna** — Higher education is back on government's priority, with a string of systemic changes in the pipeline. One of the things planned is the setting up of the state council for higher education, in keeping with requirements under the Rashtriya Uchch Shiksha Abhiyan (RUSA).
 
@@ -17,5 +17,3 @@ Sources said, the department would prepare a draft and send it to the cabinet fo
 The council forms the primary block towards building a sound planning and funding mechanism for higher education. The current provisions do not allow UGC to fund state governments or a body created by them, except educational institutions. Many state governments, including Bihar, have advocated the need for greater involvement in the process of monitoring the functioning and performance of state universities and colleges.
 
 In the face of all kinds of allegations about financial irregularities in state universities, which get funds through various government sources, the council could usher in greater control. It is envisaged as an independent and autonomous body.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

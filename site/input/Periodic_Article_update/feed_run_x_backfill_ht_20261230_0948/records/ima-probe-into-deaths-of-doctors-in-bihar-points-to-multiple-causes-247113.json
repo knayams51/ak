@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2021-06-02T20:04:06.000Z",
   "modified_at": "2021-06-02T20:04:06.000Z",
-  "word_count": 584,
+  "word_count": 562,
   "reading_time_minutes": 3,
   "topic": {
     "id": "social-issues-health-culture",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "4042c03e47ac45c56e93fe3198f699f4d9e3c4f21b186b8febc6dacc558fa35b",
+      "content_sha256": "e5c4b54830dfaee675920fd228ad6368a59ce5938d9be1ac23fe883f638dc0ad",
       "last_verified_at": "2026-12-30T04:18:53.765Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

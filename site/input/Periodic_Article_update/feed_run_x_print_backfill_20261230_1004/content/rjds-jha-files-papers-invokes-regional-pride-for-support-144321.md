@@ -1,6 +1,6 @@
 # RJD’s Jha files papers, invokes regional pride for support
 
-**Patna** — PATNA: The joint thon candidate for Ragya Sebba's deg” uty chainmnan’s cGection, RUD MP Manoj Jha. flied his nornination on Friday and raised the tssuc of regional political parties and appeaicd to all parliamentarians to “stand up and be counted in front of the people, who are woking for the leadership of the country to show then a way out of the Dieak circumstances,”
+**Patna** — The joint thon candidate for Ragya Sebba's deg” uty chainmnan’s cGection, RUD MP Manoj Jha. flied his nornination on Friday and raised the tssuc of regional political parties and appeaicd to all parliamentarians to “stand up and be counted in front of the people, who are woking for the leadership of the country to show then a way out of the Dieak circumstances,”
 
 tr a tether toall the pariiamen: poremasig apirent open lyady wrod ination, Jha sougy support thom “in favour of an accounts sey porte! phtsronp poner be tem in parties es base taeweed ean ivan ments do not have to depend on quid pro quo with the party in power at the Centre just to main: tain a non-adversarial deferral statc-union relationship”.
 

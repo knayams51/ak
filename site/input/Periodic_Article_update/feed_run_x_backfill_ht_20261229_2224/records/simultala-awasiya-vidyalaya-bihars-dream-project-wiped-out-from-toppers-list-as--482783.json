@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-03-26T06:42:01.000Z",
   "modified_at": "2025-03-27T02:18:43.000Z",
-  "word_count": 690,
+  "word_count": 668,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "b444413d8bf034390d7554044ef105eca9030cb9e78b3d6cc49a6b619a27f9b6",
+      "content_sha256": "788530cfa69ffd6e59c797b1e4961dce7663e9cc0cf3a9ae573e0c2f03da2001",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

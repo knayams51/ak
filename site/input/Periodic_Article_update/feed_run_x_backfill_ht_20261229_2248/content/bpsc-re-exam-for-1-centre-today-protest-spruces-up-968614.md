@@ -23,5 +23,3 @@ Political parties have vied with each other to show solidarity with protesting c
 The protest had flared when Kishor led protestors in what was called 'Chhatra Sansad' and when protestors marched towards CM residence, they were lathi-charged and water cannons were showered on them.
 
 While Opposition parties have stepped ahead to shepherd their cause, and Kishor has especially been among them regularly, the BPSC students are wary of them. "The political parties claim to be fighting for the students but they have derailed it by attacking one another. It has been reduced to only credit war. We never wanted politicisation, but it has been forced on us," they said in a statement.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

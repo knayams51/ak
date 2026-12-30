@@ -1,4 +1,4 @@
-# Appropriation Bill passed in Bihar assembly to clear decks for ₹3.53L-cr withdrawal | Hindustan Times
+# Appropriation Bill passed in Bihar assembly to clear decks for ₹3.53L-cr withdrawal
 
 **Patna** — The Bihar Legislative Assembly on Monday passed the Bihar Appropriation (No.2) Bill, authorising the Nitish Kumar-led government to withdraw ₹35,3045.149-crore from the state's consolidated fund for the 2026-27 fiscal year, by voice vote.
 
@@ -19,5 +19,3 @@ Earlier, RJD leader Kumar Sarvejeet said that the government was high on rhetori
 "Treasury has been closed for a month, as the government is not left with funds to carry out development work and the payment to contractor has also been stopped. Transparency International has out Bihar in the bracket of the most corrupt," he added.
 
 Outside Assembly, talking to media persons Tejashwi said that the NDA government was in power for the last 21 years and the state was ranked at the bottom of most of the parameters of the human development index, plagued with highest poverty, unemployment and migration, lowest per capita income, unmatched corruption and poor governance. "And to make things worse for the state that it has an inactive CM now," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

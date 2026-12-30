@@ -25,5 +25,3 @@ The Bihar government on October 2 released the first tranche of caste survey dat
 The Mahagathbandhan government in Bihar-- comprising the JD-U, the RJD, and the Congress-- ordered the survey based on the previous NDA government's cabinet decision on June 6, 2022, after the Centre declined its request for a headcount of social groups other than SCs, STs and religious minorities as part of the census.
 
 The first round of the caste survey was conducted between January 7 and 21. The second round started on April 15 and was scheduled to continue till May 15, but was stopped following a high court order. It started again on August 1 after the bench of chief justice K Vinod Chandran and justice Partha Sarthy removed the stay and dismissed the writ petitions against the caste survey.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

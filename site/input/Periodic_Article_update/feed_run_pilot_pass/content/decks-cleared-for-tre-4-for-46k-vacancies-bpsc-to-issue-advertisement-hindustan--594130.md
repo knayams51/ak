@@ -1,4 +1,4 @@
-# Decks cleared for TRE-4 for 46k vacancies, BPSC to issue advertisement | Hindustan Times
+# Decks cleared for TRE-4 for 46k vacancies, BPSC to issue advertisement
 
 **Patna** — With the Bihar Public Service Commission (BPSC) receiving the requisition from the general administration department (GAD) on Wednesday, decks have been cleared for the long-pending Teachers' Recruitment Examination (TRE-4).
 
@@ -19,5 +19,3 @@ The STET was eventually held in October-November, 2025 and the result published 
 CM Nitish Kumar had in July directed the education department to identify teachers' vacancies at the earliest to initiate the process for holding TRE-4.
 
 In TRE-1 & 2, 1.70-lakh and 70,000 teachers were appointed respectively, while in TRE-3 against 87,774 vacancies, only 66,603 could be filled.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

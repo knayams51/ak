@@ -1,4 +1,4 @@
-# Forged land documents could lead to FIR, 7-year jail, says Deputy CM | Hindustan Times
+# Forged land documents could lead to FIR, 7-year jail, says Deputy CM
 
 **Patna** — Revenue and land reforms minister Vijay Kumar Sinha, who is also the Deputy CM, on Friday said in the Vidhan Sabha that the government was committed to reducing land disputes and for this the government has initiated a number of concrete measures, including lodging of FIRs if use of forged documents is detected, which could lead to punishment of seven years jail.
 
@@ -25,5 +25,3 @@ This initiative integrates land records, subsidy management, crop advisory servi
 The minister said that the ongoing special land survey is also gathering momentum and there is a target of disposal of 4.6 million pending applications by March 31, 2026. "By using technology, the effort is to make the process paperless, transparent and quick, while ensuring availability of land records online," he added.
 
 He said that the department has created 3,303 new posts of revenue officials, while 8,472 posts were approved earlier and the present working strength is 3,767.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

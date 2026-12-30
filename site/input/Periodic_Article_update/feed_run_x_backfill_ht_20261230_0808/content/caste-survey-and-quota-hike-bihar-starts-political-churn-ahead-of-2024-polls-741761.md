@@ -1,6 +1,6 @@
 # Caste survey and quota hike: Bihar starts political churn ahead of 2024 polls
 
-**PATNA** — PATNA: The recent announcement by the Nitish Kumar government to hike reservation to 75% in Bihar based on the findings of the caste survey presented before the Bihar Legislative Assembly on Tuesday, has infused new energy into the run-up to the 2024 general elections.
+**Patna** — The recent announcement by the Nitish Kumar government to hike reservation to 75% in Bihar based on the findings of the caste survey presented before the Bihar Legislative Assembly on Tuesday, has infused new energy into the run-up to the 2024 general elections.
 
 Such is the political valency of the issue of Bihar's caste-driven electoral politics that all parties, including the Bharatiya Janata Party (BJP), which is in opposition in the state, unanimously supported the CM's announcement of tabling a legislation to effect this in the ongoing winter session itself.
 
@@ -35,5 +35,3 @@ The new reservation formula based on the caste survey aims for a provision of 18
 After the new reservation formula based on the caste survey findings, the other backward classes (OBCs) constituting 27% of the state's population and 33.16% of the poor families are the real beneficiaries, with their quota share going up from the existing 12% to 18%, while the quota for EBCs, who have a population share of 35.72% and account for 33.58% poor families, has increased from 18% to 25%.
 
 The reservation share of SC and ST, with a poverty rate amongst their families of 42.93% and 42.70% respectively, have gone up by 4% and 1% respectively. Out of 27,668,930 families recorded in the caste-based count, OBC, EBC and SC account for 82.51% of the state's population and constitute 86.27% of the total number of poor families with a monthly earning of less than ₹6,000.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

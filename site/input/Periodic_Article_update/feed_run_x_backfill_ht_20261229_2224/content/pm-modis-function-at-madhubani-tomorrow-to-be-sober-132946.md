@@ -23,5 +23,3 @@ The projects to be inaugurated or launched include LPG bottling plants, electrif
 The high-profile visit will also see the Prime Minister inaugurate multiple railway projects.
 
 In a significant push to regional connectivity, PM Modi will inaugurate and dedicate to the nation several railway projects through virtual mode. These include the Supaul-Pipra, Hasanpur-Bithan, Khagaria-Alauli, and Lalitgram Bypass railway lines, as well as a new low cost road over bridge (RoB) at Laheriasarai in Darbhanga. He will also flag off four new train services: Pipra-Saharsa, Saharsa-Samastipur, the Amrit Bharat Express from Saharsa to Lokmanya Tilak Terminus (Mumbai), and the Namo Bharat Rapid Rail from Jaynagar to Patna Junction.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

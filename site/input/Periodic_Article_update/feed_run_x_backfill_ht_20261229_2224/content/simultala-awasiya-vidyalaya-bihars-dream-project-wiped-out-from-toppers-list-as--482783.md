@@ -25,5 +25,3 @@ At the Class 11 level, the school has 120 seats, but the admissions have rarely 
 Col BB Singh, who has been associated with the school since its inception, said it was difficult to understand about 85-90% out-of-school migration after Class 10 and the authorities, instead of dealing with the problem head on, experimenting with the concept of lateral entry at higher classes to justify creation of posts, but the result was for all to see.
 
 "We feel pained when hear that even at the entry level the admissions are virtually hikacked by a few coaching institutes. In the beginning we have witnessed 32000 forms being sold for entry level admission in Class 6, but that has now dropped to one sixth. Recreating a Netarhat, where I also studied like many others, requires committed and passionate effort. Institution building is never easy, but it is worth the effort it requires," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

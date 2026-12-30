@@ -1,4 +1,4 @@
-# Governor house set to search VCs as 3 univs slip under ad hoc arrangement | Hindustan Times
+# Governor house set to search VCs as 3 univs slip under ad hoc arrangement
 
 **Patna** — With three state universities in Bihar again slipping under ad hoc arrangement following the end of the term of regular vice chancellors, the process of fresh appointments is set to begin.
 
@@ -25,5 +25,3 @@ However, this will be the first time during the tenure of Khan that the entire p
 While in Magadh University (Bodh Gaya) and Veer Kunwar Singh University (Ara), the regular VCs have been given extension beyond their term with restricted powers till the regular appointments, the additional charge of TM Bhagalpur University has been given to BN Mandal University (Madhepura).
 
 Most of the state universities have also been without Pro-Vice Chancellors for years, though it was regularly done till a few years ago. There is no word so far if the large-scale vacancies of Pro-VCs will also be filled in near future.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

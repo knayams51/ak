@@ -1,13 +1,13 @@
 {
   "id": "f88fe0df67ee7ac9",
   "slug": "season-of-shifting-political-loyalties-on-in-bihar-as-2019-lok-sabha-polls-near--ee7ac9",
-  "title": "Season of shifting political loyalties on in Bihar as 2019 Lok Sabha polls near | India News",
+  "title": "Season of shifting political loyalties on in Bihar as 2019 Lok Sabha polls near",
   "summary": "With a number of sulking leaders looking for opportunities to change loyalties on all sides, there are ample hints of more churning in the days to come, depending upon individual ambitions and requirements. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2018-12-31T04:49:41.000Z",
   "modified_at": "2018-12-31T10:12:02.000Z",
-  "word_count": 597,
+  "word_count": 575,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/season-of-shifting-political-loyalties-on-in-bihar-as-2019-lok-sabha-polls-near/story-kxZh53EoMcSmBUZ3oOUgzM.html",
       "original_article_id": "f88fe0df67ee7ac9",
       "published_at": "2018-12-31T04:49:41.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/season-of-shifting-political-loyalties-on-in-bihar-as-2019-lok-sabha-polls-near/story-kxZh53EoMcSmBUZ3oOUgzM.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "ef5aa2829f63aaa4bb68fa66be133d7d2e14988c73728ebd5321ebc1fa0cb578",
+      "content_sha256": "9dd8104ae37929fc3126535cb024b742b8b5c70effb436824ccfe8430a2949dc",
       "last_verified_at": "2026-08-29T12:46:16.484Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,14 +1,14 @@
 {
   "id": "101774205461378",
   "slug": "president-pm-greet-people-on-bihar-diwas-nitish-inaugurates-function-hindustan-t-461378",
-  "title": "President, PM greet people on Bihar Diwas, Nitish inaugurates function | Hindustan Times",
+  "title": "President, PM greet people on Bihar Diwas, Nitish inaugurates function",
   "summary": "Bihar Day, celebrated on March 22, was inaugurated by CM Nitish Kumar, with PM Modi praising the state's progress and heritage amid various dignitaries.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-22T23:04:00.000Z",
   "modified_at": "2026-03-22T23:04:00.000Z",
-  "word_count": 650,
-  "reading_time_minutes": 4,
+  "word_count": 628,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "social-issues-health-culture",
     "slug": "social-issues-health-culture",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/president-pm-greet-people-on-bihar-diwas-nitish-inaugurates-function-101774205461378.html",
       "original_article_id": "101774205461378",
       "published_at": "2026-03-22T23:04:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/president-pm-greet-people-on-bihar-diwas-nitish-inaugurates-function-101774205461378.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f809a14a86f1b5dc025dcc850c854055f3f3e5a049f7c6e72408b2975f1554ba",
+      "content_sha256": "eb3c0c7b9e3a1c5322f3f8d64d97d25781cb2c450a517ccc597da449b0b7010e",
       "last_verified_at": "2026-08-29T12:46:16.344Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

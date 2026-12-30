@@ -1,8 +1,6 @@
 # Teachers' recruitment: No headway on govt plea to lift stay, next hearing on May 31
 
-**Patna** — PATNA
-
-The Patna High Court on Friday scheduled for Monday the next hearing on a petition seeking 4% quota for the physically challenged persons, including visually impaired, in the recruitment of teachers in the schools of Bihar.
+**Patna** — The Patna High Court on Friday scheduled for Monday the next hearing on a petition seeking 4% quota for the physically challenged persons, including visually impaired, in the recruitment of teachers in the schools of Bihar.
 
 The court had earlier stayed the recruitment till further orders and the matter came for early hearing on Friday after a special mention by advocate genera (AG) Lalit Kishore on the request of education minister Vijay Kumar Choudhary that the government would guarantee adherence to the reservation roster in letter and spirit.
 
@@ -19,5 +17,3 @@ In 2019, the HC had sought personal affidavit from the chief secretary, indicati
 Bihar has to appoint around 1.25 lakh primary and secondary school teachers, but the court stay has come in the way. The education minister had earlier said that the government was ready to go ahead with the new recruitment process for teachers fully enforcing the reservation roster formula if the court so allowed.
 
 With the tenure of the Panchayati Raj institutions (PRIs) ending mid-June and some interim measures likely to be put in place till fresh elections are held, the legal wrangle could further delay the recruitment process.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

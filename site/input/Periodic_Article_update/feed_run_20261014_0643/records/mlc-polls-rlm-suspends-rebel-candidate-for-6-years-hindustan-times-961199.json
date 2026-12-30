@@ -1,13 +1,13 @@
 {
   "id": "101791895961199",
   "slug": "mlc-polls-rlm-suspends-rebel-candidate-for-6-years-hindustan-times-961199",
-  "title": "MLC polls: RLM suspends rebel candidate for 6 years | Hindustan Times",
+  "title": "MLC polls: RLM suspends rebel candidate for 6 years",
   "summary": "Sinha's candidature had led stirred speculations of \"tussle\" within the NDA in the run up to the legislative council elections",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-10-13T12:52:40.000Z",
   "modified_at": "2026-10-13T12:52:40.000Z",
-  "word_count": 481,
+  "word_count": 459,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/mlc-polls-rlm-suspends-rebel-candidate-for-6-years-101791895961199.html",
       "original_article_id": "101791895961199",
       "published_at": "2026-10-13T12:52:40.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/mlc-polls-rlm-suspends-rebel-candidate-for-6-years-101791895961199.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7d4093dc2ba3f9900858752e9edf6f99e7e4f2039714b2c7a1534f6cb32e703e",
+      "content_sha256": "a31dfd8fb309a5f2413c35ec06330f5e467e0669b5e50507ea9f8078f1d8eced",
       "last_verified_at": "2026-10-14T06:43:30.050Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

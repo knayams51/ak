@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-12-10T01:27:15.000Z",
   "modified_at": "2026-12-10T01:27:21.000Z",
-  "word_count": 341,
+  "word_count": 319,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/sanjay-jha-likely-to-succeed-nitish-kumar-as-jd-u-president-on-dec-13-bihar-patna-101796865759914.html",
       "original_article_id": "101796865759914",
       "published_at": "2026-12-10T01:27:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/sanjay-jha-likely-to-succeed-nitish-kumar-as-jd-u-president-on-dec-13-bihar-patna-101796865759914.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "61206c72e0de32a98e888a768ebd1730f0c7c35aa5f7e02303c4eeb6ec577617",
+      "content_sha256": "85f45c351f7119646e9c1a28adb526f4751fa4e71041c68ec608bb70693e8d3c",
       "last_verified_at": "2026-12-10T16:00:15.990Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

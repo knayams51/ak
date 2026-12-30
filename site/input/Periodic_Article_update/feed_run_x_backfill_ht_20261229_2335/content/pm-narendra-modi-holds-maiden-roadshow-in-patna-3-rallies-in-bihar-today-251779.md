@@ -17,5 +17,3 @@ In Saran, sitting BJP MP Rajiv Pratap Rudy is facing off RJD president Lalu Pras
 In Muzaffarpur, he will campaign for BJP candidate Raj Bhushan Choudhary Nishad.
 
 Modi has so far held seven rallies in Bihar, which has 40 Lok Sabha seats, of which 39 were won by the BJP-led NDA in 2019.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

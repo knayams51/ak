@@ -25,5 +25,3 @@ He accused the RJD and Congress of "protecting their families rather than the pe
 Earlier, Modi became the first Prime Minister to visit Karpoorigram, where he paid tributes to Karpoori Thakur, interacted with his family members, and was accompanied by Nitish Kumar and Karpoori's son Ramnath Thakur. CM Kumar, in his address, thanked the Prime Minister for the Centre's support in Bihar's development, noting that "the state's progress began by first restoring rule of law."
 
 All 10 NDA candidates from Samastipur were present on stage. The event also saw the participation of Samrat Choudhary, Jitan Ram Manjhi, Chirag Paswan, Upendra Kushwaha, Nityanand Rai, and Sanjay Jha. In the previous Assembly elections, the NDA had won seven of the ten seats in Samastipur district, though it could not unseat sitting MLA Md Akhtarul Islam Shahin from the Samastipur constituency.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

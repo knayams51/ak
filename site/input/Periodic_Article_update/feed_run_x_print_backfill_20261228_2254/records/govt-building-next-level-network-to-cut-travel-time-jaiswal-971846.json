@@ -2,13 +2,13 @@
   "id": "x_2021418855046971846",
   "slug": "govt-building-next-level-network-to-cut-travel-time-jaiswal-971846",
   "title": "Govt building next level network to cut travel time: Jaiswal",
-  "summary": "Road construction minister says expressways, high speed corridors to further reduce travel time in Bihar, all roads to be of minimum two lanes",
+  "summary": "Road construction minister Dilip Jaiswal outlined plans to expand highways, bridges and expressways in reply to the Assembly debate on his department's ₹8,260.16-crore budget.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-11T02:59:45.846Z",
   "modified_at": "2026-02-11T02:59:45.846Z",
-  "word_count": 612,
-  "reading_time_minutes": 4,
+  "word_count": 441,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -50,10 +50,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "2d219487439a0cec8c4365f019d874c99453afeccef184305b55af9cb787ae9b",
+      "content_sha256": "1c47b3812aa5480e372202ed8d86791def40c8b91166a692e2ce2432abc67305",
       "last_verified_at": "2026-12-28T17:24:43.558Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Adjacent HT Correspondent column masked to white to isolate target story while preserving full-width headline.",
+      "document_note": "Adjacent HT Correspondent column ('Adequate steps being taken to check menace of nilgais') excluded from transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

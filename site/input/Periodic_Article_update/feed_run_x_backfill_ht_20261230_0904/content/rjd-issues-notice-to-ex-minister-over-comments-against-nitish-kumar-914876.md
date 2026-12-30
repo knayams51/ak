@@ -27,5 +27,3 @@ Former AN Sinha Institute of Social Studies director DM Diwakar said the notice 
 He added both the RJD and JD(U) would not like to see the disintegration of the alliance. "Both have compulsions to continue with each other if they want to keep the BJP at bay. The RJD has numerical strength and it would like to have supremacy on that count. JD(U) has the leader [Kumar], who has been at the helm for close to two decades." He said that neither can do without the other.
 
 Tejashwi Yadav has denied reports of the rift within the ruling alliance even as he defended Chandrashekhar. He asked people to be mindful of the BJP's conspiracies and cautioned his party colleagues to respect all religions.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

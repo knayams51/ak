@@ -1,6 +1,6 @@
 # Chirag fails to meet Shah, but BJP formula may calm nerves
 
-**Patna** — PATNA: National Democratic Alliance (NDA) is hopeful of resotving the scat sharing issuc with Lok Janshakti Party (LJP) soon to keep the alliance intact even though LJP president Chi rag Paswan's proposed naccting with union home minister Amit Shah could nos materialize on Tuesday.
+**Patna** — National Democratic Alliance (NDA) is hopeful of resotving the scat sharing issuc with Lok Janshakti Party (LJP) soon to keep the alliance intact even though LJP president Chi rag Paswan's proposed naccting with union home minister Amit Shah could nos materialize on Tuesday.
 
 LJP sources said Chirag Paswan Was to meet Shah as there are some issues with the nature of seats.
 

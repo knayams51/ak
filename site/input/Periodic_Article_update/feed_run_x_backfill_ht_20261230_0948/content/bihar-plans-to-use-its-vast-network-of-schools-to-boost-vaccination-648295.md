@@ -1,8 +1,6 @@
 # Bihar plans to use its vast network of schools to boost vaccination
 
-**Patna** — PATNA
-
-The Bihar government has decided to use its huge network of schools to take vaccination to length and breath of the state.
+**Patna** — The Bihar government has decided to use its huge network of schools to take vaccination to length and breath of the state.
 
 In the first phase, all teachers of government and private schools and their families will be vaccinated in a mission mode at camps to be organised in the identified schools. Bihar has over 75,000 government schools covering all the panchayats and even larger number of private and affiliated schools.
 
@@ -19,5 +17,3 @@ Additional chief secretary (education) Sanjay Kumar and additional chief secreta
 Jeevika and Asha volunteers will also be involved in the exercise.
 
 The letter says that the officers concerned will prepare an action plan to organised vaccination camps in at least 3-4 schools every day to cover all the persons of the area within three months. Each camp should be able to vaccinate at least 300 beneficiaries in a day and for this awareness campaigns should be launched to make people aware about the need of getting vaccinated to be safe and also keep others safe.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

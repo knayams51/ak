@@ -29,5 +29,3 @@ Director of Primary Education, Mithilesh Mishra on Thursday wrote to all the dis
 There are large-scale vacancies also in the agriculture and health departments. Minister Mangal Pandey, who holds both portfolios, said the guidelines of the General Administrative Department (GAD) would be followed in this regard. "In view of the HC order and whatever happens in the SC, the GAD will take a call and that will be applicable to all," he added.
 
 The Bihar government had notified the new reservation laws in the gazette on November 21 after the gubernatorial assent to the bills passed unanimously by both Houses of the state Legislature. However, on June 20, the Patna High Court bench of Chief Justice K Vinod Chandran and Justice Harish Kumar had set aside the Bihar Reservation of Vacancies in Posts and Services (Amendment) Act, 2023, and The Bihar (In admission in Educational Institutions) Reservation (Amendment) Act, 2023 as ultra vires and violative of equality clause under Articles 14, 15 and 16.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

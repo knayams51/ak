@@ -1,6 +1,6 @@
 # Edu dept to clear AC/DC bills backlog
 
-**Patna** — PATNA: The education depastment has swung into action to clear the huge backlog of abstract contingent (AC) = deuikd (DC) bélis the period of 200304 to 201-59 following the Patna High Court order to the governmmens departments 0 file supplementary aff davits indicating the latest staTus. The matter is scheduled for hearing next work,
+**Patna** — The education depastment has swung into action to clear the huge backlog of abstract contingent (AC) = deuikd (DC) bélis the period of 200304 to 201-59 following the Patna High Court order to the governmmens departments 0 file supplementary aff davits indicating the latest staTus. The matter is scheduled for hearing next work,
 
 Hearing a public interest litigation (PIL) alleging misuse of public amounting to thee utilisation certificate (UC) for the fiscal 2003-04 to October 17. 2087, the bench of chicf justice Sanjay Karol and justice S Kusnar said that it would monitor the case on a weekly basis,
 

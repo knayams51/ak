@@ -1,4 +1,4 @@
-# Dad denies Phd scholar's abduction | Hindustan Times
+# Dad denies Phd scholar's abduction
 
 **Patna** — A day after news about the abduction of an American university researcher, Juhi Tyagi, by Naxalites in the extremist-affected Jamui district of Bihar flashed in the media, it turned out to be a false alarm.
 
@@ -21,5 +21,3 @@ Jushi, working on the problems of extremism, used to visit the area quite often.
 During her visits, she used to stay at Das' house at Mohlitand village and visited even remote areas for research work.
 
 She had gone missing from Nawada area under Kowakol police station of Jamui district. On Tuesday afternoon, she had gone out with one Pradeep Das on his motorcycle. Since then both of them were reported to have gone missing.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

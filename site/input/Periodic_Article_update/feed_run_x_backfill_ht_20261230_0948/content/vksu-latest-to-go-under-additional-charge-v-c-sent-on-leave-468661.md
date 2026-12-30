@@ -17,5 +17,3 @@ Earlier, there was an inquiry ordered against MU V-C by the Raj Bhawan. The post
 At present, most of the universities in Bihar are under additional charge, with one vice-chancellor holding charge of four universities or one registrar holding charge of three universities. Even principals are holding charge of two-three colleges. Lalit Narayan Mishra University's (Darbhanga) V-C SP Singh has been given the additional charge of Aryabhatta Knowledge University (AKU), Pataliputra University and Maulana Mazharul Haq Arabic and Persian University -all in Patna.
 
 Besides Singh, TM Bhagalpur University VC Neelima Gupta is also holding the additional charge of Munger University, while BRA Bihar University VC Hanuman Prasad Pandey holds the additional charge of Nalanda Open University (NOU).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

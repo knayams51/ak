@@ -21,5 +21,3 @@ He also attacked Congress and RJD over the Ram Temple. "All of you must be happy
 At Motihari, he also had a jibe at RJD leader Tejashwi Prasad Yadav, who had said that the PM would be on bed rest after June 4 results. He, however, did not take his name.
 
 "Those who are born with a silver spoon do not know what poverty its all about. I have heard that someone here is saying that after June 4, Modi will be on bed rest. I pray to God that no citizen of the country, let alone Modi, has to take bed rest. But the , what else can one expect from the heir of Jungle Raj?," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

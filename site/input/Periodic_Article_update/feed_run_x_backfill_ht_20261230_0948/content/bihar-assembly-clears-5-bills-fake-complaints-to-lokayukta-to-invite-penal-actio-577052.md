@@ -17,5 +17,3 @@ The third bill is the Bihar Municipal (amendment) Bill, 2021, which provides gre
 The fourth bill is the Bihar civil courts bill, 2021. It has been brought to have a separate civil courts bill for Bihar. Earlier, Bihar was also included in the Bengal, Agra and Assam civil courts Act, 1887 enacted during the British rule. "It is a historic day for the Bihar civil courts," said Bijendra Prasad Yadav.
 
 The House also passed the Bihar appropriation excess expenditure (1984-85) bill, 2021 to regulate the excess expenditure of ₹39910 through the consolidated fund on the recommendation of the public accounts committee
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

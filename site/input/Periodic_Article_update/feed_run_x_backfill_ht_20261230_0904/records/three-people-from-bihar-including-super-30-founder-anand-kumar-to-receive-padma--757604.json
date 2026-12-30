@@ -4,10 +4,10 @@
   "title": "Three people from Bihar, including Super 30 founder Anand Kumar, to receive Padma Shri",
   "summary": "Other than Anand Kumar, the two others are Kapildeo Prasad, a weaver from Baswan Bigaha village in Nalanda, and Subhadra Devi, a Mithila artist.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-01-25T17:12:37.000Z",
   "modified_at": "2023-01-25T17:12:37.000Z",
-  "word_count": 285,
+  "word_count": 262,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "848aa8326283898ccada9790e93705a90892e9449cac8460e228f69638d020e3",
+      "content_sha256": "468f0b9f888a7f6e0f005a101ba4e2d60277301d111c279ff304dc13285cce85",
       "last_verified_at": "2026-12-30T03:34:25.940Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

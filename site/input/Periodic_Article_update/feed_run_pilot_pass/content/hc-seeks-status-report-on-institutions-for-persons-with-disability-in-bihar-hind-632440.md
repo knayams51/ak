@@ -1,4 +1,4 @@
-# HC seeks status report on institutions for persons with disability in Bihar | Hindustan Times
+# HC seeks status report on institutions for persons with disability in Bihar
 
 **Patna** — The Patna high court has directed Bihar's principal secretary, department of education, and the state commissioner for persons with disabilities to file their separate but personal affidavits after ascertaining the exact status with regard to the establishment and functioning of all the institutions within the state falling with the ambit and scope of the Rights of Persons Disability Act, 2016.
 
@@ -15,5 +15,3 @@ An adequate number of teacher training institutions are required to be establish
 The court said fresh status with regard to the institutions established within Patna municipal limits also needs to be ascertained.
 
 Earlier this year, the same bench directed the chief secretary to take all steps for setting up the state mental health authority as per section 45 of the 2017 Mental Healthcare Act.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

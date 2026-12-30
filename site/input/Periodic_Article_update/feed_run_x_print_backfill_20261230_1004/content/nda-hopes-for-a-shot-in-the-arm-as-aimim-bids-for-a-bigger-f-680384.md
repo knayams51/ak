@@ -1,6 +1,6 @@
 # NDA hopes for a shot in the arm as AIMIM bids for a bigger footprint
 
-**Patna** — PATNA: The assembty clection is witnessing 3 paradigm shdtin
+**Patna** — The assembty clection is witnessing 3 paradigm shdtin
 
 | Baur, where AIMIMs growing
 

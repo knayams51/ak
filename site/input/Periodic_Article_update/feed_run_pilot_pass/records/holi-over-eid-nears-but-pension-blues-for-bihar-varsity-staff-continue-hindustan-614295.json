@@ -1,14 +1,14 @@
 {
   "id": "101773337614295",
   "slug": "holi-over-eid-nears-but-pension-blues-for-bihar-varsity-staff-continue-hindustan-614295",
-  "title": "Holi over, Eid nears, but pension blues for Bihar varsity staff continue | Hindustan Times",
+  "title": "Holi over, Eid nears, but pension blues for Bihar varsity staff continue",
   "summary": "Thousands of retired university employees in Bihar await pensions for over two months, despite government claims of no financial issues, raising concerns.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-12T21:42:09.000Z",
   "modified_at": "2026-03-12T21:42:09.000Z",
-  "word_count": 420,
-  "reading_time_minutes": 3,
+  "word_count": 398,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/holi-over-eid-nears-but-pension-blues-for-bihar-varsity-staff-continue-101773337614295.html",
       "original_article_id": "101773337614295",
       "published_at": "2026-03-12T21:42:09.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/holi-over-eid-nears-but-pension-blues-for-bihar-varsity-staff-continue-101773337614295.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b9184826a315e487a0678fc9227c64d75a066ad4ee208da5fcc8b1241ac51211",
+      "content_sha256": "29eda73da75fdf3f36321b313a7856aa651b5d6772d6345b9963bd5a1f34d384",
       "last_verified_at": "2026-08-29T12:46:16.357Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

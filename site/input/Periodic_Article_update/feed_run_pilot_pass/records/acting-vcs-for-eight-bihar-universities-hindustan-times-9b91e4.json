@@ -1,14 +1,14 @@
 {
   "id": "8b202e78939b91e4",
   "slug": "acting-vcs-for-eight-bihar-universities-hindustan-times-9b91e4",
-  "title": "Acting VCs for eight Bihar universities | Hindustan Times",
+  "title": "Acting VCs for eight Bihar universities",
   "summary": "Chancellor Ramnath Kovind has made interim arrangement as the process to appoint regular vice chancellors in Bihar, which will require 'effective and meaningful' consultation between Raj Bhawan and the government, may stretch over a month.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-01-31T11:37:16.000Z",
   "modified_at": "2017-01-31T11:37:16.000Z",
-  "word_count": 444,
-  "reading_time_minutes": 3,
+  "word_count": 422,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/acting-vcs-for-eight-bihar-universities/story-6jffrO5JwqOwiBQXS346yO.html",
       "original_article_id": "8b202e78939b91e4",
       "published_at": "2017-01-31T11:37:16.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/acting-vcs-for-eight-bihar-universities/story-6jffrO5JwqOwiBQXS346yO.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c099f84686023b07731f6149d76f972fc3c71dfa0b98c7a6d0955ca5d73b7038",
+      "content_sha256": "a6b77d3082ab80c2d317cfd3eac1f2fa93e1797772d195dfe48d11ff876a9fd3",
       "last_verified_at": "2026-08-29T12:46:16.516Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

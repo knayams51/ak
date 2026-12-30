@@ -15,5 +15,3 @@ As the parallel session went on, the Speaker admonished the members not to show 
 Another Congress MLA Rajesh Ram claimed that CM Kumar never walks the talk. "He says he cannot compromise with crime, corruption and communalism, but he always compromises on them. He gets the BJP workers beaten up by police when the RJD and Congress are in the government and gets RJD and Congress workers assaulted when the BJP is in the government. He is the person who is responsible for this. He is protecting an IAS officer against whom Enforcement Directorate (ED) carried out raids," he added.
 
 JD-U, however, hit back, with party spokesperson Neeraj Kumar questioning the continued absence of Leader of Opposition Tejashwi Prasad Yadav throughout the monsoon session.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

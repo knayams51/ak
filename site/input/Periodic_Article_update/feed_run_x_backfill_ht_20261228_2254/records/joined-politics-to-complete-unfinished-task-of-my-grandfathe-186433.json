@@ -4,10 +4,10 @@
   "title": "Joined politics to complete unfinished task of my grandfather, Karpoori Thakur: Jagriti Thakur",
   "summary": "Karpoori Thakur's granddaughter Jagriti Thakur speaks about what prompted her transition to politics&nbsp;",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-11-05T08:09:46.000Z",
   "modified_at": "2025-11-05T08:09:46.000Z",
-  "word_count": 555,
+  "word_count": 532,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "6dfed95ea8e3e9b6e777a066cb98ae9ee94b7ed5f3a56c0b8cf93a6aea98e9b4",
+      "content_sha256": "040496da2e5fbcaff6e49392bd1ddb850adc4d82e18c97e02fed6a51c7a0a863",
       "last_verified_at": "2026-12-28T17:24:42.975Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,6 +1,6 @@
 # Bihar abuzz with rumours of Nitish Kumar breaking alliance with RJD, joining NDA
 
-**PATNA** — PATNA: Bihar's capital was abuzz with rumours that chief minister Nitish Kumar of the Janata Dal (United) could break his alliance with Lalu Prasad Yadav's Rashtriya Janata Dal (RJD), dissolve the state assembly, and rejoin the National Democratic Alliance (NDA) led by the Bharatiya Janata Party (BJP) - with the Congress, currently part of the grand alliance ruling the state, and the fledgling INDIA bloc of opposition parties being collateral damage.
+**Patna** — Bihar's capital was abuzz with rumours that chief minister Nitish Kumar of the Janata Dal (United) could break his alliance with Lalu Prasad Yadav's Rashtriya Janata Dal (RJD), dissolve the state assembly, and rejoin the National Democratic Alliance (NDA) led by the Bharatiya Janata Party (BJP) - with the Congress, currently part of the grand alliance ruling the state, and the fledgling INDIA bloc of opposition parties being collateral damage.
 
 The official word from the JD(U) was that there is nothing wrong with the alliance, but it is clear that all is not well between it and the RJD. Both Kumar and the state's deputy chief minister (and Lalu Prasad's son) Tejashwi Yadav held meetings of their respective parties on Thursday, ostensibly to discuss the road ahead, even as state BJP leaders were summoned to Delhi to meet party chief JP Nadda and Union home minister Amit Shah.
 

@@ -17,5 +17,3 @@ Prof RN Yadav, pro-V-C at Purnea University, has been elevated as the V-C of Pur
 Prof Md Quddus of College of Commerce under Pataliputra University has been made the V-C of Maulana Mazharul Haq Arabic and Persian University. The university was under the additional charge of LN Mithila University V-C SP Singh, who also held the additional charge of two more universities.
 
 Besides, Prof Sidharth Shankar Singh has Been made pro-V-C of Kameshwar Singh Darbhanga Sanskrit University, while Prof SC Choudhary has been made the Pro-VC of Veer Kuer Singh University (Ara) and RC Mallik, a professor of English at BN Mandal University, the pro-VC of Pataliputra University, which does not have a V-C and remains under additional charge. The position of V-C in Aryabhatta Knowledge University (AKU) also remains vacant after its advertisement was cancelled twice.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

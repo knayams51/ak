@@ -23,5 +23,3 @@ The first full Budget session of the new government will conclude on February 27
 Last year's Budget had an outlay of ₹3.17 lakh crore, with an increase of ₹38,169 crore or 13.69% from the 2025-25. It was followed by supplementary budgets exceeding ₹90,000 crore.
 
 This year, experts say, apart from the explicit pre-election freebies estimated at over ₹40,000 crore, mass recruitment into government jobs has also sharply increased salary expenditure, now projected to exceed ₹50,000 crore in the current financial year. With more recruitment in the pipeline, the government pushes for job creation and plans to take the Mahila Rozgaar Yojana to the next stage by providing up to ₹2-lakh incentive to eligible woman entrepreneurs, adequate budgetary provisions would have to be made this time.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

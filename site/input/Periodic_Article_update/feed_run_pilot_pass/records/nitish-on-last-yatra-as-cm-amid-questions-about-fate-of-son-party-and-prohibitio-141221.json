@@ -1,13 +1,13 @@
 {
   "id": "101773147141221",
   "slug": "nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibitio-141221",
-  "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state | Hindustan Times",
+  "title": "Nitish on 'last yatra' as CM amid questions about fate of son, party and prohibition in state",
   "summary": "On Tuesday, Nitish embarked on the five-day third leg of his \"Samriddhi Yatra\", during which he will cross-cross 10 districts of Kosi and Seemanchal. He will return on March 14 evening visiting Begusarai and Sheikhpura on the way, while the Rajya Sabha election is on March 16.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-10T12:52:20.000Z",
   "modified_at": "2026-03-10T12:52:20.000Z",
-  "word_count": 1185,
+  "word_count": 1163,
   "reading_time_minutes": 6,
   "topic": {
     "id": "politics-elections-governance",
@@ -35,7 +35,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibition-in-state-101773147141221.html",
       "original_article_id": "101773147141221",
       "published_at": "2026-03-10T12:52:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-on-last-yatra-as-cm-amid-questions-about-fate-of-son-party-and-prohibition-in-state-101773147141221.html",
@@ -48,9 +49,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "3ba63813e857ff512a61879544d3d26c35b91088f49594777515a133f6c46676",
+      "content_sha256": "25c94b092e53cc2fcd1ba872ff67da1dd82849a6c1d128890e0b5e54826e2fc9",
       "last_verified_at": "2026-08-29T12:46:16.359Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "101781271896545",
   "slug": "after-docs-pvt-practice-ban-bihar-bars-teachers-from-tuition-coaching-hindustan--896545",
-  "title": "After docs' pvt practice ban, Bihar bars teachers from tuition, coaching | Hindustan Times",
+  "title": "After docs' pvt practice ban, Bihar bars teachers from tuition, coaching",
   "summary": "The education department has warned violating teachers of strict disciplinary action for breaching the code of conduct if they were found engaged in private coaching and tuition",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-12T13:44:56.000Z",
   "modified_at": "2026-06-12T13:44:56.000Z",
-  "word_count": 746,
+  "word_count": 724,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/after-docs-pvt-practice-ban-bihar-bars-teachers-from-tuition-coaching-101781271896545.html",
       "original_article_id": "101781271896545",
       "published_at": "2026-06-12T13:44:56.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/after-docs-pvt-practice-ban-bihar-bars-teachers-from-tuition-coaching-101781271896545.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "51b0a635600eaf73877936b14af540a88244f3bb43fba5d2e4b3b8fc2377cb72",
+      "content_sha256": "f52dfeb6ff3368e34e80569aca552c89633992dba857d2950699fef1199fb977",
       "last_verified_at": "2026-08-29T12:46:16.258Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

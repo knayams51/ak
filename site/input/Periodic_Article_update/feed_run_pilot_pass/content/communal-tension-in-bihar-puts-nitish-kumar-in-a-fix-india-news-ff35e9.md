@@ -1,4 +1,4 @@
-# Communal tension in Bihar puts Nitish Kumar in a fix | India News
+# Communal tension in Bihar puts Nitish Kumar in a fix
 
 **Patna** — When Bihar chief minister Nitish Kumar deserted the Grand Alliance to hop into the National Democratic Alliance in July 2017, it was seen as a political masterstroke to retain his supremacy over state politics. However, with the BJP surging again and the RJD-Congress combine posing a strong opposition, things don't seem to be moving in a direction of his choice.
 
@@ -15,5 +15,3 @@ The RJD parliamentarian said the chief minister wouldn't pay any heed to repeate
 Voices of dissent have begun emerging from the JD(U)'s ranks too. Denouncing Arjit's defiance, party national general secretary KC Tyagi said that "such incidents would have an adverse impact on the constituents of the NDA".
 
 However, a senior JD(U) leader claimed there was no threat to the government. "Those who think Nitish Kumar can be cornered don't know him. Anybody who tries to test his nerves will be in for a surprise," he added on the condition of anonymity.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

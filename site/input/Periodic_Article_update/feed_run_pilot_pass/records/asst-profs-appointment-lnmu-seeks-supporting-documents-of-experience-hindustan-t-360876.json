@@ -1,13 +1,13 @@
 {
   "id": "101770228360876",
   "slug": "asst-profs-appointment-lnmu-seeks-supporting-documents-of-experience-hindustan-t-360876",
-  "title": "Asst Profs appointment: LNMU seeks supporting documents of experience | Hindustan Times",
+  "title": "Asst Profs appointment: LNMU seeks supporting documents of experience",
   "summary": "The LNMU's direction to the 14 candidates out of 46 recommended has come in the Political Science subject, which was mired in controversy ahead of election",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-04T22:36:01.000Z",
   "modified_at": "2026-02-04T22:36:01.000Z",
-  "word_count": 395,
+  "word_count": 373,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/asst-profs-appointment-lnmu-seeks-supporting-documents-of-experience-101770228360876.html",
       "original_article_id": "101770228360876",
       "published_at": "2026-02-04T22:36:01.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/asst-profs-appointment-lnmu-seeks-supporting-documents-of-experience-101770228360876.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "61fd992e745f41f64d57c3493d888f63afddc2b1729933ca3a89a87c53115144",
+      "content_sha256": "07ea83dbd42a27971bc5eea1f3e3682776d4723eac090d30302411b0206b6439",
       "last_verified_at": "2026-08-29T12:46:16.399Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

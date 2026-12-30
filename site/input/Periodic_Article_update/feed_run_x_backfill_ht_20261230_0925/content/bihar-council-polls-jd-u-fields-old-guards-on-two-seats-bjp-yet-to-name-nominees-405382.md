@@ -13,5 +13,3 @@ Afaque Ahmad is a resident of Gaya, but has mostly remained in Delhi to handle p
 Of the seven Council seats going to vote on June 20, five are held by JD(U). The five JD(U) members whose Council term expires next month are - Gulam Rasool, Rannvijay Kumar Singh, Rohini Nazis, CP Sinha, and Qamar Alam.
 
 Meanwhile, the Bhartiya Janata Dal (BJP), the lead constituent of the ruling National Democratic Alliance (NDA), said its candidates for two seats it's staking claim to would file their nomination at 11 am on Thursday. "The names will be announced before that. We can recommend a panel of names, but a final decision has to be taken at the higher level," BJP's state unit president Dr Sanjay Jaiswal said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

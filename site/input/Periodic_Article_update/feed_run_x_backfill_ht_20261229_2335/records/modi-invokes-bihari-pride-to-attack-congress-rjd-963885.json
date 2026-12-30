@@ -3,11 +3,11 @@
   "slug": "modi-invokes-bihari-pride-to-attack-congress-rjd-963885",
   "title": "Modi invokes Bihari pride to attack Congress, RJD",
   "summary": "Prime Minister Narendra Modi addressed rallies at Motihari and Maharajganj in Bihar on Tuesday as part of his Lok Sabha poll campaign.",
-  "byline": "Arun Kumar, Sandeep Bhaskar",
+  "byline": "Arun Kumar and Sandeep Bhaskar",
   "dateline": "Patna",
   "published_at": "2024-05-21T15:39:23.000Z",
   "modified_at": "2024-05-21T15:39:23.000Z",
-  "word_count": 741,
+  "word_count": 719,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "8186084b92851f599ca6b238e540218423c3b6421970463325847c18235e4f15",
+      "content_sha256": "63e22925c8b5303fce1d1c2fe447a964973c9230f11ea8c3da03a829ad50dc90",
       "last_verified_at": "2026-12-29T18:05:33.435Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

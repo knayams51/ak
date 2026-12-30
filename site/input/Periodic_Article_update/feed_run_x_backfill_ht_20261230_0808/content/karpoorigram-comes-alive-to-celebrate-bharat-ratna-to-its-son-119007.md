@@ -25,5 +25,3 @@ Nityanand Thakur, Ramnath Thakur's cousin who lives in Karpooriji's ancestral ho
 At the college named after Karpoori Thakur and his parents, professor Shambhu Nath Thakur described the great socialist leader as a visionary, who could see things much ahead of time. "He had to face a lot of rough weather during his time due to his bold and path-breaking moves to give voice to the voiceless and space to the marginalised," he said.
 
 Born on January 24, 1924, Karpoori Thakur became the chief minister of Bihar twice, but could not complete his term even once. He paved the way for reservation to backward classes and did not hesitate to sacrifice his government for that. It was, however, his connect with the people and ability to feel their pulse that he never lost an election in over three decades of his political career starting with 1952, when he first got elected to Bihar assembly.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

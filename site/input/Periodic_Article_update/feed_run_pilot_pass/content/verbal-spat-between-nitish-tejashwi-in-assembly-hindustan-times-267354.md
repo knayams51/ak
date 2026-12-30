@@ -1,4 +1,4 @@
-# Verbal spat between Nitish, Tejashwi in Assembly | Hindustan Times
+# Verbal spat between Nitish, Tejashwi in Assembly
 
 **Patna** — Chief minister Nitish Kumar and Leader of Opposition Tejashwi Prasad Yadav were on Thursday engaged in sporadic verbal duels over Bihar story in Bihar Legislative Assembly, with the Opposition and treasury benches holding on to expected lines.
 
@@ -25,5 +25,3 @@ Tejashwi was not in his element and fumbled for words, struggling to complete hi
 "Had Bihar been a separate country, it would have been the poorest in the world. The state needs Special Status and special packages, but the CM has forgotten about it. We will back him fully if he utilises the advantage of double engine by taking an all-party delegation to the PM for the same. We will also urge the government to bring a fresh Bill for quota hike and urge Centre to put it in the 9th Schedule. We have done it by giving 65% reservation and they can further increase it to 85%, but the problem is that the BJP is anti-reservation," he added.
 
 Deputy CM Vijay Kumar Sinha said the pain of Tejashwi was understandable, as the era of 'jungle Raj', dynastic politics, carnage and corruption like fodder scam were things of the past. Bihar had moved ahead to script a new development tale due to strong resolve and commitment of the PM and CM, he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

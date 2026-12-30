@@ -15,5 +15,3 @@ The CM was greeted with a loud cheer when he announced that the old teachers, re
 The CM's announcement brought a huge relief to old teachers, who were jittery over the department of education's new transfer and posting policy, which was put on hold on Tuesday by education minister Sunil Kumar soon after the Patna high court gave relief to the petitioners challenging the policy.
 
 The education minister had announced that the transfer and posting of teachers would be done together for all teachers only after the completion of the five competency tests for parity, and that there could be changes in the policy.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -8,7 +8,7 @@
   "published_at": "2026-11-30T01:42:48.228Z",
   "modified_at": "2026-11-30T01:42:48.228Z",
   "word_count": 811,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

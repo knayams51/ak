@@ -1,4 +1,4 @@
-# Bihar governor issues strict guidelines to VCs to check arbitrary transfers | Hindustan Times
+# Bihar governor issues strict guidelines to VCs to check arbitrary transfers
 
 **Patna** — Bihar Lok Bhawan has issued strict guidelines with clear timeline regarding transfer of teaching staff to all the vice chancellors of the state universities and asked them to ensure strict adherence.
 
@@ -19,5 +19,3 @@ Any transfer proposed outside the annual transfer cycle and beyond the month of 
 "Cases involving transfer outside the ordinarily permissible norms or brackets shall be considered only on extreme compassionate grounds and shall require the approval of the Chancellor. Any compassionate transfer cases already pending consideration before the universities or the Chancellor's Secretariat may, however, continue to be processed in accordance with the applicable rules and procedures,"'the guidelines states.
 
 The universities have been asked to ensure that any transfer of teaching personnel does not adversely affect the teaching arrangements, student-teacher ratio, accreditation requirements, or academic interests of either the relieving or receiving institution.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101777826861371",
   "slug": "countdown-begins-for-bihar-cabinet-expansion-as-samrat-meets-shah-top-leaders-in-861371",
-  "title": "Countdown begins for Bihar cabinet expansion as Samrat meets Shah, top leaders in Delhi | Hindustan Times",
+  "title": "Countdown begins for Bihar cabinet expansion as Samrat meets Shah, top leaders in Delhi",
   "summary": "Bihar's cabinet expansion may happen on May 6, as CM Samrat Choudhary consults BJP leaders in Delhi to finalize ministerial positions.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-03T16:47:41.000Z",
   "modified_at": "2026-05-03T16:47:42.000Z",
-  "word_count": 780,
+  "word_count": 758,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/countdown-begins-for-bihar-cabinet-expansion-as-samrat-meets-shah-top-leaders-in-delhi-101777826861371.html",
       "original_article_id": "101777826861371",
       "published_at": "2026-05-03T16:47:41.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/countdown-begins-for-bihar-cabinet-expansion-as-samrat-meets-shah-top-leaders-in-delhi-101777826861371.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "e68fbdd032a66db67cfd47aaf35b141bb2e9b4b174aae3c3364bd668a423e278",
+      "content_sha256": "14db8b194a8a26c4884b37aa3dfbed5fdd4bc1c4cb2b42e0e485fdb512df48ac",
       "last_verified_at": "2026-08-29T12:46:16.290Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "101774805136492",
   "slug": "8179-pass-bihar-matric-exam-girls-excel-to-notch-top-slots-hindustan-times-136492",
-  "title": "81.79% pass Bihar matric exam; girls excel to notch top slots | Hindustan Times",
+  "title": "81.79% pass Bihar matric exam; girls excel to notch top slots",
   "summary": "In Bihar's secondary board exams, girls outperformed boys in pass rates, with two girls as joint toppers. Overall pass percentage fell to 81.79%.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-29T17:25:36.000Z",
   "modified_at": "2026-03-29T17:25:37.000Z",
-  "word_count": 573,
+  "word_count": 551,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/8179-pass-bihar-matric-exam-girls-excel-to-notch-top-slots-101774805136492.html",
       "original_article_id": "101774805136492",
       "published_at": "2026-03-29T17:25:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/8179-pass-bihar-matric-exam-girls-excel-to-notch-top-slots-101774805136492.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "e6b61fa928de584715621287fd78301cf2845e9f1ab45681e59d40da9e83f370",
+      "content_sha256": "9b9f741d9fb867ce3c8698393ce39bfbc2e2f206a1f0bb41a2a5b1aebbc0bfff",
       "last_verified_at": "2026-08-29T12:46:16.328Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -13,5 +13,3 @@ Experts said Kumar's women-led development policies may have started translating
 Janata Dal (United) leader Sanjay Kumar Jha said the caste-neutral women voters always played a decisive role due to the positive changes they have experienced under the Nitish Kumar government through social and economic empowerment. He added that the attacks on Kumar seem to have further consolidated his support.
 
 "It is unheard of for any chief minister to enjoy such pro-incumbency after 20 years in power. He campaigned hard, and the enthusiasm of women and youth was palpable. This is a lesson for new generation leaders as to how good work is rewarded. Nitish Kumar walks the talk. People trust him, and women look up to him. He made women aspirational, and now it will not stop."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

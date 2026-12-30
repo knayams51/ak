@@ -1,6 +1,6 @@
 # IMA sends a list of demands to state govt
 
-**Patna** — PATNA: The Bihar chapter of Indian Medical Association has Written to state's health minister Mangal Pandey and principal secretary Pratyaya Amrit, demanding total absorption of all MBBS doctors who have applied for general duty medical doctor in place of recruiting on Just 4,000 posts.
+**Patna** — The Bihar chapter of Indian Medical Association has Written to state's health minister Mangal Pandey and principal secretary Pratyaya Amrit, demanding total absorption of all MBBS doctors who have applied for general duty medical doctor in place of recruiting on Just 4,000 posts.
 
 The IMA has also demanded appointment of senior residents in all departments as carly as possible,
 

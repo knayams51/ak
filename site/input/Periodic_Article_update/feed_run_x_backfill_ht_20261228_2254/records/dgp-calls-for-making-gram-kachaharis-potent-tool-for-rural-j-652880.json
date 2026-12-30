@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-01-11T21:30:15.000Z",
   "modified_at": "2026-01-11T21:30:15.000Z",
-  "word_count": 669,
-  "reading_time_minutes": 4,
+  "word_count": 647,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "social-issues-health-culture",
     "slug": "social-issues-health-culture",
@@ -51,10 +51,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "fc092a114381a248c3b2c571bd029931fcd35a6ab127ee8c3d701f2f30e24c82",
+      "content_sha256": "6142e85865f992a825af9a3baeb468ca14e566f7e1325200f4eeadfbc298432b",
       "last_verified_at": "2026-12-28T17:24:42.971Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "dgp-bats-for-gram-kachaharis-as-a-potent-tool-to-resolve-dis-107394",
+  "companion_label": "Print Clipping"
 }

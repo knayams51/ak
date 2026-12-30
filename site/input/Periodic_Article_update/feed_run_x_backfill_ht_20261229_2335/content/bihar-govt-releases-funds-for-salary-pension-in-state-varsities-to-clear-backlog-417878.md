@@ -11,5 +11,3 @@ Magadh University received highest funds for backlog payment at ₹67.20 crore, 
 The government has also approved and released ₹1,148.47 crore for payment of salary and retirement benefits to teachers and employees from March to June in the new fiscal.
 
 Besides, the government has released ₹140.10 crore for guest teachers' backlog salary, who were not paid for the last 11 months, in the last fiscal.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

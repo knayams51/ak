@@ -1,4 +1,4 @@
-# After docs' pvt practice ban, Bihar bars teachers from tuition, coaching | Hindustan Times
+# After docs' pvt practice ban, Bihar bars teachers from tuition, coaching
 
 **Patna** — Close on the heels of banning private practice by government doctors to improve health services in government hospitals, the education department has now banned private tuition and coaching by the government school teachers, not the first time though.
 
@@ -29,5 +29,3 @@ A senior academician, who did not want to be quoted, said that mushrooming coach
 Ahead of 2025 elections, Bihar government had in March last year scrapped the 75% attendance rule, allowing students to receive uniform and bicycle benefits at the beginning of the academic year itself, sparking political debate. Earlier, students had to maintain 75% attendance by September 30 every year to qualify for financial incentives. In board exams also, there have been several instances of students enrolled with coaching institutes in Kota or elsewhere taking the board exams.
 
 "Education is too serious a matter to witness positive change within a short span of time with a couple of bureaucratic orders. The government should take a comprehensive view. It requires passion and devotion, which can come only through conducive environment, trust, capability and facilities. Just by wishing change or putting the blame on teachers, it cannot come. If schools don't deliver, students and parents will remain in search of other options -- good or bad," said Col (retired) BB Singh, a founding member of the Simultala Education Society.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

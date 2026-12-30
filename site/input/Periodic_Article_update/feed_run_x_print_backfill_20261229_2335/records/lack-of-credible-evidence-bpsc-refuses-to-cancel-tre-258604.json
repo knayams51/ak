@@ -8,7 +8,7 @@
   "published_at": "2024-03-18T03:14:37.100Z",
   "modified_at": "2024-03-18T03:14:37.100Z",
   "word_count": 425,
-  "reading_time_minutes": 3,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -50,10 +50,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "7ec0c69ebcfbdde337cba14af64817f1a43213d12f44b1a98c8a1a14c6b93467",
+      "content_sha256": "c580df04982af7c42ab8654a71aafc002646fc63439814f168acb0aefdbee310",
       "last_verified_at": "2026-12-29T18:05:33.435Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

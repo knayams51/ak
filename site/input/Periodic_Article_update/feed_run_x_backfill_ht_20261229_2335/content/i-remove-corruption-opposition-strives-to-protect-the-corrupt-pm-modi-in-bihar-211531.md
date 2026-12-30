@@ -27,5 +27,3 @@ Modi also took a dig at the Opposition alliance and reminded the people of "the 
 Earlier, Nitish Kumar reminded the people of the state's situation prior to 2005 when the NDA government was formed and the efforts it took to pull the state out of that situation where people preferred staying indoors after dusk. "It is after a lot of effort that Bihar has reached here and the younger generation needs to be reminded of the horrific tales to have a real assessment of the strides the state has made," he added.
 
 Union ministers Giriraj Singh, Nityanand Rai, deputy CM Samrat Choudhary, Bihar ministers Vijay Kunar Choudhary and Ashok Choudhary and Lok Janshakti Party-Ramvilas (LJP-R) chief Chirag Paswan were among a host of leaders present on the occasion. Vivek Thakur of the BJP is contesting from Nawada for the first time. The seat was earlier with the Lok Janshakti Party (LJP).
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

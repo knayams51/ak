@@ -11,5 +11,3 @@ Never a big player in Bihar politics, the AAP had drawn attention of the people 
 Earlier, the AAP had planned to contest around 100 seats and was also said to be planning to tie up with some smaller parties. Singh said under the prevailing situation the party decided not to contest.
 
 In the 2019 Lok Sabha elections, the AAP had contested three seats of Kishanganj, Bhagalpur and Sitamarhi without any success. In the 2014 Lok Sabha elections, the AAP had contested 39 of the 40 seats in Bihar, but could win none. In the 2015 assembly election in Bihar, it did not contest, but backed the anti-BJP group.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

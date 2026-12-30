@@ -1,13 +1,13 @@
 {
   "id": "101709224231462",
   "slug": "k-k-pathak-seeks-delhi-deputation-nod-likely-hindustan-times-231462",
-  "title": "K K Pathak seeks Delhi deputation, nod likely | Hindustan Times",
+  "title": "K K Pathak seeks Delhi deputation, nod likely",
   "summary": "Pathak, who was only recently praised by chief minister Nitish Kumar as an \"honest officer\", has courted numerous controversies in his less than a year of his stint in the education department.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2024-02-29T16:30:30.000Z",
   "modified_at": "2024-02-29T16:30:31.000Z",
-  "word_count": 383,
+  "word_count": 361,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/k-k-pathak-seeks-delhi-deputation-nod-likely-101709224231462.html",
       "original_article_id": "101709224231462",
       "published_at": "2024-02-29T16:30:30.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/k-k-pathak-seeks-delhi-deputation-nod-likely-101709224231462.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "516681a591dda5b7ea93f85861cb98ed67f18dc0bc5eda5df7c580c2c64c5823",
+      "content_sha256": "8de6165c43a846bd52fc49df65f1d4485648edf963dbdeee7ec99449b1b9cd7c",
       "last_verified_at": "2026-08-29T12:46:16.424Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

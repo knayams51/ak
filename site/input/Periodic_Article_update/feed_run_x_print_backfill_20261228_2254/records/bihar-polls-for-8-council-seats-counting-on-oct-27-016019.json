@@ -2,7 +2,7 @@
   "id": "x_2113929740403016019",
   "slug": "bihar-polls-for-8-council-seats-counting-on-oct-27-016019",
   "title": "Bihar polls for 8 Council seats; counting on Oct 27",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "sunk @hiadustantimes com Elections to eight Bihar Legislative Council seats on Friday recorded 43.87 per cent polling in four graduates' constituencies and 74.55 per cent in as many teachers' seats as the voting...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-10-24T09:44:59.684Z",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -49,10 +49,12 @@
       "clipping_asset_path": "documents/clippings/iit-bhu-director-amit-patra-gets-additional-charge-of-iit-pa-864682.jpg"
     },
     "verification": {
-      "content_sha256": "87da572863d2e2ca32bf7885c269c02d13ea29201f0e27edb24fb3533a501e6f",
+      "content_sha256": "b2a6aff322b71b82656e13ad5487b6b9a94400f99a7764bd4c9ea94554fb3a7f",
       "last_verified_at": "2026-09-13T11:45:33.581Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

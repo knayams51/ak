@@ -4,11 +4,11 @@
   "title": "JD(U) releases first list of 57 candidates for Bihar assembly election",
   "summary": "The JD(U)'s first list has 57 candidates with 27 new faces and 19 previous winners who have been retained",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-10-15T08:22:01.000Z",
   "modified_at": "2025-10-15T08:22:01.000Z",
-  "word_count": 828,
-  "reading_time_minutes": 5,
+  "word_count": 805,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -55,10 +55,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "15c60e30fbbc81549fabc64034a1201412d7ceaa52a8dafaea33611676a09969",
+      "content_sha256": "a24100f3aba70e231d0e03b30fe8fd827bab50e7218295db2886225b325dfde6",
       "last_verified_at": "2026-12-28T17:24:42.976Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

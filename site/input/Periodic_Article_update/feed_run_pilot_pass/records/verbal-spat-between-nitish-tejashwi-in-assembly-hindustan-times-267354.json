@@ -1,14 +1,14 @@
 {
   "id": "101770311267354",
   "slug": "verbal-spat-between-nitish-tejashwi-in-assembly-hindustan-times-267354",
-  "title": "Verbal spat between Nitish, Tejashwi in Assembly | Hindustan Times",
+  "title": "Verbal spat between Nitish, Tejashwi in Assembly",
   "summary": "In Bihar Assembly, CM Nitish Kumar and Opp. Leader Tejashwi Yadav clashed over development claims, law and order, and corruption amid ongoing debates.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-05T17:07:46.000Z",
   "modified_at": "2026-02-05T17:07:47.000Z",
-  "word_count": 682,
-  "reading_time_minutes": 4,
+  "word_count": 660,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/verbal-spat-between-nitish-tejashwi-in-assembly-101770311267354.html",
       "original_article_id": "101770311267354",
       "published_at": "2026-02-05T17:07:46.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/verbal-spat-between-nitish-tejashwi-in-assembly-101770311267354.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "71ed9086ab015c09fc4728c5d1fbbd6711a7701733f5aaf5f68d0e076e066881",
+      "content_sha256": "04b3432accec6509677330e23fee584a90958386e3e82b61c586445fea914ece",
       "last_verified_at": "2026-08-29T12:46:16.398Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

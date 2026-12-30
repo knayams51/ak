@@ -1,4 +1,4 @@
-# 32 join Samrat cabinet in Bihar with carefully crafted caste calculus | Hindustan Times
+# 32 join Samrat cabinet in Bihar with carefully crafted caste calculus
 
 **Patna** — The Samrat Choudhary cabinet in Bihar inducted 32 new ministers in an expansion pending after the oath of the chief minister and his two deputies. Among the inductees 15 are from the BJP, 13 from the JD(U), two from the LJP(RV), one each from the HAM(S) and RLM.
 
@@ -31,5 +31,3 @@ Of the 15 ministers inducted into the cabinet from the BJP, there are four from 
 From the JD(U) quota, there are four ministers each from the OBC and the EBC, three Dalits and one upper caste and one Muslim. From the LJP(RV), two ministers are Dalits and upper castes, while a Dalit and an OBC from HAM-S and RLM got berths respectively.
 
 Overall, the NDA cabinet has engaged in social engineering to give representation to all sections with an eye on future electoral needs as it has also adjusted ministers from the districts bordering neighbouring Uttar Pradesh which is slated for assembly polls early next year.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # All-party meet on Prohibition: Speaker calls meeting on March 15
 
-**Patna** — PATNA: The Bihar Legishative Assembly witnessed uproarious sxencs for ncariy 40 minutes in the second half of the session on Wednesday. with the Opposition sceling response from chief minister Nitish Kumar on cominued recovery of tiquor bottles and failure of Prohibition duc to rampant smuggling
+**Patna** — The Bihar Legishative Assembly witnessed uproarious sxencs for ncariy 40 minutes in the second half of the session on Wednesday. with the Opposition sceling response from chief minister Nitish Kumar on cominued recovery of tiquor bottles and failure of Prohibition duc to rampant smuggling
 
 Since the CM was not present, Speaker Vijay Kumar Sinha tater assured the House that an all-party mecting would be held on Monday for discussion on debate on Prohibition. It was only then that the Opposition members calmed down to allow the debate on the road construction depart: ment budect to continuc.
 

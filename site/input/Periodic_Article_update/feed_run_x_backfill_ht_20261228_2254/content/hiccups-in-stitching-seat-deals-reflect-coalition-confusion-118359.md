@@ -21,5 +21,3 @@ Multi-cornered elections can be dicey in state elections, as they have very litt
 "The 2020 election was very close as it was a direct fight. This time the multi-cornered contests have the power to make things a bit tricky and that could be the reason behind confusion despite clarity over the substantial number of seats that BJP, RJD and JD(U) would fight for. The alliances want to hold on and yet the main players are not ready to spare extra space due to the proclivity of smaller parties to drift post election, which could also be crucial," said Diwakar.
 
 Experts feel that time has already heralded the "match is on" and both the leading alliances have to ready their fighting forces before the delay begins to take its toll.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

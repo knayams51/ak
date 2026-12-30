@@ -33,5 +33,3 @@ Sudhakar Singh has been especially vocal on agriculture issues. Farmer leader Ra
 Bahujan Samajwadi Party's Anil Kumar is another candidate, who has the potential to upset the calculations for others. In fact, there are over two dozen candidates in the fray in Buxar and they could cut both ways to make or mar the prospects of the main players.
 
 "The fight will ultimately boil down to BJP vs RJD. Had Anand Mishra been contesting on BJP ticket, it would have been easier. BJP has a strong base here, but Sudhakar is seen as a hardworking, well-meaning person. Let's see who crosses the line. Voting preferences can change overnight here," said Surendra Kumar of Dinara.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

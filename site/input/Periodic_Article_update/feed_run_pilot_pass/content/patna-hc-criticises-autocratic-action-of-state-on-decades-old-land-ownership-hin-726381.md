@@ -1,4 +1,4 @@
-# Patna HC criticises 'autocratic action' of state on decades old land ownership | Hindustan Times
+# Patna HC criticises 'autocratic action' of state on decades old land ownership
 
 **Patna** — The Patna High Court has criticised the 'autocratical action' and "open defiance" of judicial pronouncements in a case involving land ownership having longstanding mutation in Jamui district.
 
@@ -18,8 +18,6 @@ The order was uploaded on Thursday.
 
 The court declared the initiation of Cancellation Case No. 39 of 2023 by the Additional Collector "legally unsustainable and bad".
 
-​Allowing the writ application, the Court strictly directed the Circle Officer of Khaira, Jamui, to start issuing rent receipts to the petitioner with immediate effect. Justice Pandey warned that any future administrative action outside a competent Civil Court would be treated as contemptuous.
+Allowing the writ application, the Court strictly directed the Circle Officer of Khaira, Jamui, to start issuing rent receipts to the petitioner with immediate effect. Justice Pandey warned that any future administrative action outside a competent Civil Court would be treated as contemptuous.
 
 "In the present matter the has observed that during the pendency of the writ application the recommendation for cancellation was given and the additional collector has gone on to institute a case for cancellation," the bench added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

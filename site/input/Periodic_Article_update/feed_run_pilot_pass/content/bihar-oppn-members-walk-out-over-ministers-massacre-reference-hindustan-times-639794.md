@@ -1,4 +1,4 @@
-# Bihar: Oppn members walk out over minister's massacre reference | Hindustan Times
+# Bihar: Oppn members walk out over minister's massacre reference
 
 **Patna** — Social welfare minister Madan Sahni on Wednesday said in Vidhan Sabha that the government would open special schools for the hearing, speech and visually impaired children in all the divisions and the plan for it was almost ready.
 
@@ -23,5 +23,3 @@ Earlier, RJD legislator Kumar Sarvjeet questioned the tendency of bringing suppl
 However, finance minister Bijendra Prasad Yadav said that the MLA, who has also been a minister, should know the rules that any CAG report is first sent to the Public Accounts committee (PAC) and there could be no discussion on it till the report is submitted.
 
 With the treasury benches often attacking the Opposition with comparisons prior to 2005, Sarvajeet said increase in the budget size was a natural process and all states had witnessed it, equating it with the change in price of gold since 2005.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

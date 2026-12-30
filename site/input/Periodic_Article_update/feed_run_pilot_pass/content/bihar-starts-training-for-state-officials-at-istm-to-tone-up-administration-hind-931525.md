@@ -1,4 +1,4 @@
-# Bihar starts training for state officials at ISTM to tone up administration | Hindustan Times
+# Bihar starts training for state officials at ISTM to tone up administration
 
 **Patna** — The Bihar government has started training for all administrative officers in phases at the Institute of Secretariat Training and Management, New Delhi, to make them aware of the rules of the All India Service (Discipline and Appeal) Rules, 1969 and the Bihar Government Servants (Classification Control and Appeal) Rules, 2005.
 
@@ -21,5 +21,3 @@ Singh said that in order to deal with this problem, a large-scale training sessi
 He said that the ISTM is the best institution in the country for training administrative functionaries, and that is why the Directorate has chosen it for training master trainers.
 
 Since its inception in 1948, the institute has imparted induction and refresher training to the Central Secretariat officers, officers from Group 'A' Civil Services, State Civil Services (SCS) officers, PSEs executives and has conducted orientation course for middle management level of All India Services officers posted in the Central Secretariat.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101774615107422",
   "slug": "nitish-to-leave-bihar-house-on-march-30-hindustan-times-107422",
-  "title": "Nitish to leave Bihar House on March 30 | Hindustan Times",
+  "title": "Nitish to leave Bihar House on March 30",
   "summary": "According to the Prohibition of Simultaneous Membership Rules, 1950 (under Articles 101/190 of the Constitution), a member elected to both Parliament and a State Legislature must resign from one within 14 days. He was elected to the Rajya Sabha on March 16.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-27T12:38:27.000Z",
   "modified_at": "2026-03-27T12:38:27.000Z",
-  "word_count": 508,
+  "word_count": 486,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-to-leave-bihar-house-on-march-30-101774615107422.html",
       "original_article_id": "101774615107422",
       "published_at": "2026-03-27T12:38:27.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-to-leave-bihar-house-on-march-30-101774615107422.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "157c3d7f0d5c2fe5701f58b4d841a0f418b9a03a847f3c2fd06a169e4caf5049",
+      "content_sha256": "a3b5ec3fcb234ddec62c0169283ceb22c284dc3e0fa1e52f87c3109f2ae476d7",
       "last_verified_at": "2026-08-29T12:46:16.335Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

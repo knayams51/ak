@@ -15,5 +15,3 @@ As per the guidelines of the Integrated Child Protection Scheme (ICPS), for the 
 Stung by the findings of the TISS social audit, which earned the entire state a bad name across the globe and the CBI investigation into it is still on, the department of social welfare has taken a range of steps to improve the quality of care being provided across child care institutions (CCIs).
 
 "The audit was an eye-opener for the department also and it immediately got down to a massive exercise to improve the system, viz. revision of entire inspection and monitoring system of CCIs by the state as well as the district administration, zero tolerance to any incident of abuse of children inside CCIs and development of better infrastructure and child-friendly environment etc. Exposure visits of caregivers of CCIs to Bangalore, Pune, Hyderabad, Indore and Tripura were also undertaken to learn best practices," said the official, adding that adequate funds have also been given to care homes.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

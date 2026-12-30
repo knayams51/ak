@@ -4,10 +4,10 @@
   "title": "HC indicts 2 Raj Bhavan officials, says they're 'unfit' to hold their positions",
   "summary": "Justice Sharan said the two officials, who were summoned along with the original records, failed to provide satisfactory answers posed by the court",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-03-06T13:06:54.000Z",
   "modified_at": "2025-03-06T13:06:54.000Z",
-  "word_count": 564,
+  "word_count": 541,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "43fd0f66f2c2ca4ee854af8daab4df3781fc2d22b00194d27d875a39d416cea5",
+      "content_sha256": "393634b6a5cd7481a7349d002e7f9fb80330daf7561266c944bbe0a024ff0aeb",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "f5f86e2a1161d6ad",
   "slug": "bjp-president-amit-shah-sets-agenda-for-bihar-polls-india-news-61d6ad",
-  "title": "BJP president Amit Shah sets agenda for Bihar polls | India News",
+  "title": "BJP president Amit Shah sets agenda for Bihar polls",
   "summary": "BJP president Amit Shah on Friday laid down the blueprint for the party's strategy to conquer Bihar in the assembly elections scheduled later this year, with special focus on getting the basics right. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-01-23T19:32:16.000Z",
   "modified_at": "2015-01-23T20:52:35.000Z",
-  "word_count": 339,
+  "word_count": 317,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bjp-president-amit-shah-sets-agenda-for-bihar-polls/story-g9y7VVUZHlEt0Vzz1GXp5N.html",
       "original_article_id": "f5f86e2a1161d6ad",
       "published_at": "2015-01-23T19:32:16.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bjp-president-amit-shah-sets-agenda-for-bihar-polls/story-g9y7VVUZHlEt0Vzz1GXp5N.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "ecf8fdd58e9f81810af4e78c1833c954fb0f1819f12ac442531c64ffc0a1ae1f",
+      "content_sha256": "1c7010d2737b8cfc91541707a291e3b77e64abc4ec814bf4d551aae08837853f",
       "last_verified_at": "2026-08-29T12:46:16.531Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -4,10 +4,10 @@
   "title": "Setback for Opposition after 3 Congress, RJD MLAs sit with NDA in Bihar assembly",
   "summary": "The three MLAs, two of the Congress and one of the RJD, who shifted to the treasury side have not made a formal announcement about changing their party",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2024-02-27T14:26:27.000Z",
   "modified_at": "2024-02-27T15:54:33.000Z",
-  "word_count": 515,
+  "word_count": 514,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "46b6983856e80d804c3fee92d56d8d6b320db1f1251ada2b30d3be90a0411a71",
+      "content_sha256": "734739bc2b088481764eb6b4f21a3febbaada7b4ef33623b066124b39e1f01ed",
       "last_verified_at": "2026-12-30T02:38:17.543Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

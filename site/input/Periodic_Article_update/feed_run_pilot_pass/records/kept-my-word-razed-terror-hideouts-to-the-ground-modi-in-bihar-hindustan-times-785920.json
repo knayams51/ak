@@ -1,14 +1,14 @@
 {
   "id": "101748604785920",
   "slug": "kept-my-word-razed-terror-hideouts-to-the-ground-modi-in-bihar-hindustan-times-785920",
-  "title": "Kept my word, razed terror hideouts to the ground: Modi in Bihar | Hindustan Times",
+  "title": "Kept my word, razed terror hideouts to the ground: Modi in Bihar",
   "summary": "On his last visit to Bihar on April 24, PM Modi vowed to punish those responsible for the deadly terror strike in Kashmir that had killed 26 people.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-05-30T11:33:05.000Z",
   "modified_at": "2025-05-30T11:33:05.000Z",
-  "word_count": 612,
-  "reading_time_minutes": 4,
+  "word_count": 590,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/kept-my-word-razed-terror-hideouts-to-the-ground-modi-in-bihar-101748604785920.html",
       "original_article_id": "101748604785920",
       "published_at": "2025-05-30T11:33:05.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/kept-my-word-razed-terror-hideouts-to-the-ground-modi-in-bihar-101748604785920.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "d406b5d5274457879406837eab5e2f5ad465930102d32e9ca6573b5a3d26c4e8",
+      "content_sha256": "6b50703511bd070033abddefe3b748c3e53325689ba1bc50ff02b76109066bdb",
       "last_verified_at": "2026-08-29T12:46:16.417Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

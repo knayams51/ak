@@ -8,7 +8,7 @@
   "published_at": "2025-02-10T03:03:58.621Z",
   "modified_at": "2025-02-10T03:03:58.621Z",
   "word_count": 867,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -58,5 +58,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

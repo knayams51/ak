@@ -1,4 +1,4 @@
-# Patna HC flags mental health issues, seeks state response on steps taken | Hindustan Times
+# Patna HC flags mental health issues, seeks state response on steps taken
 
 **Patna** — The Patna High Court on Wednesday issued detailed guidelines with regard to facilities provided to people with mental health issues across the state and sought response from the state government.
 
@@ -23,5 +23,3 @@ The court observed that all medical colleges and district hospitals in Bihar nee
 Citing the provisions under the Mental Healthcare Act, 2017, the order has also flagged that the approach road leading to BIMHAS needs to be widened to four-lane and operation of the Balu Ghat (sand mining site) and sand storage facilities in the vicinity of the hospital needs to be halted immediately for the safety of patients and advocated development of a playground on a priority basis and repair of boundary walls to prevent unauthorised access.
 
 The report has also underlined the need of police assistance and coordination with the other states to register FIRs and track the families of de-institutionalized persons, and to include the details of such persons in national missing persons databases.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

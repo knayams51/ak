@@ -21,5 +21,3 @@ The death rate in Bihar is less than the national average both in rural and urba
 Dr Vikash R. Keshri, public health expert, The George Institute for Global Health, India, said the latest SRS report indicates an encouraging trend in reduction in IMR in Bihar.
 
 "Over four years from 2015 to 2019, IMR for Bihar has declined by 13 points (42 to 29) as compared to 7-point reduction at the national level (from 37 to 30). This indicates the success of targeted public health intervention in the state. However, a wide gap in IMR for male and female, and high birth rate are points of concern which need immediate attention and policy action," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

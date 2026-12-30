@@ -3,12 +3,12 @@
   "slug": "for-modi-30-ball-in-kingmakers-court-652636",
   "title": "For Modi 3.0, ball in kingmakers' court",
   "summary": "Despite being NDA allies, and party leaders insisting that they would stand by the BJP, experts say that Naidu and Kumar hold all the cards",
-  "byline": "Arun Kumar, Srinivasa Rao Apparasu",
+  "byline": "Arun Kumar and Srinivasa Rao Apparasu",
   "dateline": "Patna",
   "published_at": "2024-06-04T19:17:32.000Z",
   "modified_at": "2024-06-05T01:24:04.000Z",
-  "word_count": 878,
-  "reading_time_minutes": 5,
+  "word_count": 830,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "c33671345bc25832c942472587faa74aab6248207889f132b9238dd42ec94c0f",
+      "content_sha256": "a8c7e0d56ba0a17e9ba5110deff02e8152025bb435597be5c4ea80af3c35a562",
       "last_verified_at": "2026-12-29T18:05:33.435Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,4 +1,4 @@
-# As Nitish, BJP join hands, poll strategist Prashant Kishor makes quiet exit | India News
+# As Nitish, BJP join hands, poll strategist Prashant Kishor makes quiet exit
 
 **Patna** — Poll strategist Prashant Kishor, who was engaged by JD(U) leader Nitish Kumar for the November 2015 Bihar assembly election which the RJD-JD(U)-Congress grand alliance won by a big margin, has ceased to be advisor to the Bihar chief minister.
 
@@ -23,5 +23,3 @@ Prior to joining Nitish Kumar, Kishor shot into prominence as an election strate
 Though there is no official communication from Kishor regarding his position, it is believed he has effectively ceased to hold his position as advisor to CM and in BVM. "In the new political set up in the state, it is quite logical also," said the official.
 
 Kishor could not be contacted for his comments despite repeated attempts. A source close to him, however, admitted his tenure was over with mutual consent. "He has also spoken to the CM about the matter," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

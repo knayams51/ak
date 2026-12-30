@@ -23,5 +23,3 @@ As one would expect, in the election year he showered projects and programmes wo
 Rajya Sabha MP Sanjay Jha said that during the review the CM announced new schemes where ever needs were felt and inaugurated completed ones. "It has been one of the most successful Yatras of CM to get a feel of the way the state has witnessed positive change. He witnessed changing seasons -- from winter to spring to early hint of summer - but continued with his Yatra to meticulously review everything, which RJD can never understand. Nitish Kumar has drawn such a big line that will be hard to match for anyone," he added.
 
 Starting off on December 23 in peak winter, he capped it on February 21 in Patna, inaugurating and laying foundation stone of projects worth around ₹21,000-crore and announced new projects and schemes worth over twice the amount, many of which have also got the cabinet nod. In a poll-bound state, that is also a clear message.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

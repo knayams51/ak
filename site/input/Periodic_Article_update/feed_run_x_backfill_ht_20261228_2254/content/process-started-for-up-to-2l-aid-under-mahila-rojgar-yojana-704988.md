@@ -19,5 +19,3 @@ Kumar said so far, the amount of ₹10,000 had been transferred to the accounts 
 The operational framework of the scheme will be important to achieve the desired goals with such huge investment. The caste-based socio-economic survey conducted in 2023 had identified 9.4 million poor families. With the Mahilq Rojgar Yojana, the government wants to use women-led development to tackle the twin issue of unemployment and poverty.
 
 "The scheme is to empower and make the women of the state self-reliant. The main objective of this scheme is to provide financial assistance to the women of the state for self-employment, so that one woman from each family can establish herself as an entrepreneur," the CM said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

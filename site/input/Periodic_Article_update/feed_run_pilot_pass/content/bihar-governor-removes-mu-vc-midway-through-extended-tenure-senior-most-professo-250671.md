@@ -1,4 +1,4 @@
-# Bihar governor removes MU VC midway through extended tenure; senior- most professor given charge | Hindustan Times
+# Bihar governor removes MU VC midway through extended tenure; senior- most professor given charge
 
 **Patna** — In a sudden turn of events, Bihar Governor Lt Gen (Retd) Syed Ata Hasnain on Wednesday evening removed Magadh University Vice Chancellor SP Shahi, who was serving an extension after completing his three-year tenure, and handed over the charge to Prof. Dilip Kumar Kesari.
 
@@ -15,5 +15,3 @@ Last week, former BJP MP from Aurangabad Sushil Singh had levelled serious corru
 In fact, quite a few MU VCs also landed in trouble in the past over corruption issues. In 2022, months after being accused in a corruption case, the then MU VC Rajendra Prasad had to tender his resignation and was later arrested after former Governor Rajendra Vishwanath Arlekar gave the prosecution sanction. Several other university officials also landed in jail in the case.
 
 In 2018, the then governor Lalji Tandon, in consultation with the state government, had asked MU VC Qamar Ahsan to resign with immediate effect for "failing to discharge his duties" barely a week after being served show cause notice.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

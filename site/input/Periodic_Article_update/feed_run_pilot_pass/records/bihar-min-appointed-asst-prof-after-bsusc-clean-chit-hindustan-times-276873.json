@@ -1,13 +1,13 @@
 {
   "id": "101771264276873",
   "slug": "bihar-min-appointed-asst-prof-after-bsusc-clean-chit-hindustan-times-276873",
-  "title": "Bihar min appointed Asst Prof after BSUSC clean chit | Hindustan Times",
+  "title": "Bihar min appointed Asst Prof after BSUSC clean chit",
   "summary": "Though Choudhary finally got through, there are nearly 150 other candidates recommended for appointment in the political science subject who are not so lucky and are awaiting their turn for joining in various universities",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-16T21:42:15.000Z",
   "modified_at": "2026-02-16T21:42:15.000Z",
-  "word_count": 530,
+  "word_count": 508,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-min-appointed-asst-prof-after-bsusc-clean-chit-101771264276873.html",
       "original_article_id": "101771264276873",
       "published_at": "2026-02-16T21:42:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-min-appointed-asst-prof-after-bsusc-clean-chit-101771264276873.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a23f6a1e75a18cff92181ba793174d7615bb779cfcc271193fc2ac6548842a02",
+      "content_sha256": "be146fe2f8e3045493be70f3f1d9b53e912ab292f23c85e9d926090427bc3185",
       "last_verified_at": "2026-08-29T12:46:16.388Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

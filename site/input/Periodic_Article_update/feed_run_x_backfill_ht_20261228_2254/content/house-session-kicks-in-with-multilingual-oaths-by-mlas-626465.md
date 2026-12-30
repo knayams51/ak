@@ -29,5 +29,3 @@ A significant aspect of the 18th Vidhan Sabha is that it has just 111 MLAs who h
 Ahead of the start of the inaugural session, RJD MLA Bhai Virendra, said that the morale of his party was high, as the people had voted for them in large numbers. "We might be fewer in numbers, but that will not diminish our resolve and commitment to raise people-centric issues forcefully," he added.
 
 The lone BSP MLA Satish Kumar Singh Yadav refuted speculations of being in contact with the BJP. "I will work for development of my constituency, Ramgarh. I am in the BSP and I will remain there," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

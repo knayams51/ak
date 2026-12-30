@@ -25,5 +25,3 @@ Y D Prasad, former director of AN Sinha Institute of Social Studies and retired 
 "The Chancellor's reflection comes through the appointments made. Even the persons in the search committees need to be above board. Unfortunately, the credibility of the institutions making such appointments need to be restored first, as they took a severe beating in the last few decades," he said.
 
 Prasad said the VCs appointed must be able to command respect both of teachers and students. "Both the Chancellor and the government should focus on one thing only - revamp of higher education institutions. The tussle between Chancellor and the government is nothing but a result of sheer politics. It gets blown up if the Chancellor is from a different party. Higher education needs to be spared from it," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

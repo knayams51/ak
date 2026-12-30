@@ -2,12 +2,12 @@
   "id": "f7a3f6078c4d3b63",
   "slug": "chandrika-rai-2-more-rjd-mlas-join-jdu-4d3b63",
   "title": "Chandrika Rai, 2 more RJD MLAs join JD(U)",
-  "summary": "PATNA",
+  "summary": "Three more RJD MLAs, including former minister Chandrika Prasad Rai, the estranged father-in-law of Tej Pratap Yadav, joined the ruling JD(U) on Thursday, just three days after as many MLAs crossed over to the Nitish...",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2020-08-20T14:44:27.000Z",
   "modified_at": "2020-08-20T14:44:27.000Z",
-  "word_count": 349,
+  "word_count": 326,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -56,10 +56,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "8717a66ba084c73de69756ff1057cfc3feb5ae4bfcba1841745c8b7eb9cc0319",
+      "content_sha256": "8dbc8bc4e6659590fa9edf048ef7570743c09db56ed6fb08f923dfcf9848cb1b",
       "last_verified_at": "2026-12-30T04:34:31.721Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

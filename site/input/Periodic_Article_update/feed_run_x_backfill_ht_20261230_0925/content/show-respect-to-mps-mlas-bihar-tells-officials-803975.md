@@ -15,5 +15,3 @@ It cites the "warrant of precedence" to underline that the members of Parliament
 The letter says that the MPs, MLAs or MLCs should approach the department ministers for any information, but if they directly approach the department secretaries or district officials, their correspondence should be promptly addressed in writing. "If any information sought by the leaders is confidential or cannot be provided, it should be politely informed to them. Upon receiving any correspondence from the elected leaders, an acknowledgement or interim reply must be sent immediately," the letter says.
 
 As per the letter, the elected representatives may be provided oral information, provided they have no policy implications or government commitment and are general in nature.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

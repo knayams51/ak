@@ -1,7 +1,7 @@
 {
   "id": "x_2055471370633642004",
   "slug": "my-india-05-dy-cm-vijay-reviews-drought-flood-preparedness-i-642004",
-  "title": "My INDIA 05 Dy CM Vijay reviews drought, flood preparedness in Patna",
+  "title": "Dy CM Vijay reviews drought, flood preparedness in Patna",
   "summary": "Deputy CM reviews flood, drought preparedness with officials in Patna",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

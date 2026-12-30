@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-10-29T08:06:25.000Z",
   "modified_at": "2026-10-29T08:06:25.000Z",
-  "word_count": 560,
+  "word_count": 538,
   "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/legal-opinion-just-advisory-not-binding-can-t-prosecute-lawyers-for-it-patna-high-court-101793259718322.html",
       "original_article_id": "101793259718322",
       "published_at": "2026-10-29T08:06:25.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/legal-opinion-just-advisory-not-binding-can-t-prosecute-lawyers-for-it-patna-high-court-101793259718322.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "54bf8b23297a4a6680c0a5969616a9833e8a2687e2bdcd4479a60788ab06daca",
+      "content_sha256": "14a10724b98aadce8e8ba6f349365d6b249a8324a648ea3f75d1cb9fd0781b5b",
       "last_verified_at": "2026-10-30T07:44:38.325Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

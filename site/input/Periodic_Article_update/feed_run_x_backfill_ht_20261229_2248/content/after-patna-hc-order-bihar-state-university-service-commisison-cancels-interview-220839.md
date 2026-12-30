@@ -27,5 +27,3 @@ The single-judge bench of Justice Sanjeev Prakash Sharma had in December 2022 st
 BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on September 23, 2020, just ahead of the announcement of state assembly elections. Till the HC stayed the appointment prices, 461 candidates had been appointed.
 
 Bihar legislature had passed the Bihar state university service commission Act in 2017 to vest the power of recruitment back in the commission, which was earlier dissolved in 2007. Ahead of the Lok Sabha elections, Bihar government had constituted the commission in February 2019, but it has struggled to complete one recruitment since then despite growing vacancies in state's universities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

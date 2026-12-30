@@ -17,5 +17,3 @@ Yadav responded to another query posed by Lok Janshakti Party's Raj Kumar Singh 
 The minister cited the apex court order of status quo in matters of reservation in promotion for SC/ST and its own April 11, 2019 notification whereby the state government had stayed all promotions. "The government had started the process but following the Patna High Court order in on a contempt plea in 2019, the process was stopped," he added.
 
 However, the legislator said that there was no such order from the court to stop the promotion of all employees. He sought a copy of the government order stopping promotion. Rashtriya Janata Dal's (RJD) Alok Mehta also intervened and said that the court order was not being interpreted in the right perspective. "Sooner or later, the government will give promotion and arrear from a backdate. It is better the government grants promotion to its employees by the 2016 order," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

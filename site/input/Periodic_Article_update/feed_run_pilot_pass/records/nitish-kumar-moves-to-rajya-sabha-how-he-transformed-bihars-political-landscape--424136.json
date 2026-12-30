@@ -1,14 +1,14 @@
 {
   "id": "101772694424136",
   "slug": "nitish-kumar-moves-to-rajya-sabha-how-he-transformed-bihars-political-landscape--424136",
-  "title": "Nitish Kumar moves to Rajya Sabha: How he transformed Bihar's political landscape | Hindustan Times",
+  "title": "Nitish Kumar moves to Rajya Sabha: How he transformed Bihar's political landscape",
   "summary": "In 2025, JD-U won 85 seats at a strike rate of 85% despite Nitish Kumar's muted campaign amid concerns over his health",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-05T07:07:03.000Z",
   "modified_at": "2026-03-05T07:07:03.000Z",
-  "word_count": 666,
-  "reading_time_minutes": 4,
+  "word_count": 644,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nitish-kumar-moves-to-rajya-sabha-how-he-transformed-bihar-s-political-landscape-101772694424136.html",
       "original_article_id": "101772694424136",
       "published_at": "2026-03-05T07:07:03.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nitish-kumar-moves-to-rajya-sabha-how-he-transformed-bihar-s-political-landscape-101772694424136.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7eaff7c3f952962a6145f8eeb57153f8e23cf72822dcc580bcbfff37a753f9f9",
+      "content_sha256": "50ec963c3c999054da910645c5dbed749fc236d2a9eca50f22cb7bc728286c00",
       "last_verified_at": "2026-08-29T12:46:16.368Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

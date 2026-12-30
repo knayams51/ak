@@ -4,10 +4,10 @@
   "title": "Edu Deptt 'no' to practice of stopping teachers' salary after HC stand",
   "summary": "Additional chief secretary (education) Deepak Kumar Singh earlier this month wrote to all the district education officers (DEOs) and district programme officers (DPOs) to stop the practice of holding back teachers' salaries without any concrete reason.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2022-07-24T16:58:39.000Z",
   "modified_at": "2022-07-24T16:58:39.000Z",
-  "word_count": 761,
+  "word_count": 738,
   "reading_time_minutes": 4,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "94a430eba118c6c41acbe5e8d53e738cd2cc1f41b9537220c716c918de15128d",
+      "content_sha256": "9ad6e6798a69cbb19a45edadcc94af77237cf53717bb3c2953408ab77d188833",
       "last_verified_at": "2026-12-30T03:07:07.440Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,8 +1,6 @@
 # Summer vacation in universities, colleges from today
 
-**Patna** — PATNA
-
-In view of unprecedented surge in Coronavirus cases, the summer vacation in Bihar's universities and colleges has been advanced by a month and will now begin from Saturday (May 1).
+**Patna** — In view of unprecedented surge in Coronavirus cases, the summer vacation in Bihar's universities and colleges has been advanced by a month and will now begin from Saturday (May 1).
 
 A notification to this effect was issued by the Raj Bhawan on Friday.
 
@@ -13,5 +11,3 @@ In view of the pandemic, LNMU V-C and TMBU V-C had moved a proposal to the Raj B
 Earlier, Patna University Teachers' Association and employees' association had also approached the V-C for it.
 
 The department of education has already announced closure of all private and government and private schools, colleges and coaching institutions till May 15, though there has to be 25% attendance of teachers and staff. Any decision regarding advancing summer vacation in schools is, however, yet to be taken.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

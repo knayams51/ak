@@ -21,5 +21,3 @@ On Sunday last, locals settled in the area for years had clashed with the police
 The protests continued even on Monday till the court intervened to stay the demolition drive.
 
 As a large number of houses have been built in the area over the years, the matter took political overtones. The area comes under Digha Assembly constituency represented by the BJP. The Opposition parties also stepped in to support the locals.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

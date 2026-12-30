@@ -1,4 +1,4 @@
-# KCR meets Nitish, Tejashwi in Bihar, launches attack on BJP | India News
+# KCR meets Nitish, Tejashwi in Bihar, launches attack on BJP
 
 **Patna** — Telangana chief minister K Chandrashekar Rao, popularly known as KCR, on Wednesday supported Bihar chief minister Nitish Kumar's call for a united opposition ahead of 2024 Lok Sabha elections to ensure a "Bharatiya Janata Party (BJP)-mukt Bharat".
 
@@ -37,5 +37,3 @@ Asked who would be the opposition's prime ministerial candidate in the 2024 elec
 Nitish on August 12 had reiterated that he was not in the race to become the prime minister but is working to play a "positive" role in forging opposition unity against the BJP-led NDA at the Centre.
 
 Reacting to KCR's allegations, BJP leader Sushil Kumar Modi said: "Like Nitish, KCR's graph is also falling rapidly. The two want to unite in the hope of giving a government which the people will never accept."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

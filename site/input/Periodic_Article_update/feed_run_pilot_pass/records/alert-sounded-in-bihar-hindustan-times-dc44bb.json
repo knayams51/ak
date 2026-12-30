@@ -1,14 +1,14 @@
 {
   "id": "8aa4c04cffdc44bb",
   "slug": "alert-sounded-in-bihar-hindustan-times-dc44bb",
-  "title": "Alert sounded in Bihar | Hindustan Times",
+  "title": "Alert sounded in Bihar",
   "summary": "The government sounds an alert in view of the two-days economic blockade called by Maoists against the Centre's economic policies and creation of SEZs, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-06-25T12:34:55.000Z",
   "modified_at": "2007-06-25T12:47:58.000Z",
-  "word_count": 221,
-  "reading_time_minutes": 2,
+  "word_count": 199,
+  "reading_time_minutes": 1,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/alert-sounded-in-bihar/story-6m0ZZ2j2KzMXJXjfWuvweN.html",
       "original_article_id": "8aa4c04cffdc44bb",
       "published_at": "2007-06-25T12:34:55.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/alert-sounded-in-bihar/story-6m0ZZ2j2KzMXJXjfWuvweN.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "5e1337c6ba22366fe225d2dbb96b147e0229d525dbf67f049563cd067a52f893",
+      "content_sha256": "3553257a5ae241771ee4afe6a558c2b896d441168acc24296891ae323adce134",
       "last_verified_at": "2026-08-29T12:46:16.572Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

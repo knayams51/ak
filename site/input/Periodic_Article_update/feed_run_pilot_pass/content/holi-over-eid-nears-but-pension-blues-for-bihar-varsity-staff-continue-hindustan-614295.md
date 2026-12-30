@@ -1,4 +1,4 @@
-# Holi over, Eid nears, but pension blues for Bihar varsity staff continue | Hindustan Times
+# Holi over, Eid nears, but pension blues for Bihar varsity staff continue
 
 **Patna** — Holi is over and Eid is approaching, but not the wait for thousands of retired teachers and employees of the state universities, who have not got pension for over two months.
 
@@ -21,5 +21,3 @@ This is despite the fact that in 2023, the then ACS (education) Dipak Kumar Sing
 The HC had earlier, while hearing a contempt petition, cited the Division Bench order of 2018 with regard to modality of payment of pension to the retired employees of the universities and observed that they must get pension every month.
 
 The FUTAB leaders said that they had written to the CS in the hope that he would understand the plight of retired persons, as he himself belonged to a teacher's family
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

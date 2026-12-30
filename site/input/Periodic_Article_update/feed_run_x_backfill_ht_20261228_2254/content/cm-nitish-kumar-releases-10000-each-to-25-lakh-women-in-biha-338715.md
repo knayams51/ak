@@ -25,5 +25,3 @@ The Bihar cabinet had cleared the scheme on August 29. Under the scheme, one wom
 Jeevika CEO Himanshu Sharma said that the outlay would go further up, as the scheme would cover more eligible women.
 
 "The scheme is for all eligible women - one from each family. Those in government jobs or income tax payers cannot avail the benefits," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

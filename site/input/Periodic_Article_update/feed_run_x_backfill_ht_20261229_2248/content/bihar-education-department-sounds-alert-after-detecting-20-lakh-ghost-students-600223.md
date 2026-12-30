@@ -23,5 +23,3 @@ The decision to remove names of students remaining absent for long periods was t
 "He has been particular about attendance of students and directed removal of names from the registers if they did not report consistently for more than three days without any valid reason and remained unresponsive for a fortnight despite reminder. If at any later stage the students report, they will have to give an affidavit that they will be regular for re-admission," said a department officer.
 
 The official said that enrolment was the yardstick on which the entire educational planning in the state was done - be it the requirement of teachers, schools, classrooms or distribution of funds for mid-day meal (MDM), bicycles, books, dress etc. - and if the figures go wrong, it would be difficult to achieve the desired objective.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

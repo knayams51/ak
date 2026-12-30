@@ -19,5 +19,3 @@ The education department, led by additional chief secretary K K Pathak, has been
 The stalemate has continued even after the education department ordered to freeze the accounts of these universities earlier this year.
 
 Governor is the Chancellor of state universities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

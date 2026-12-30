@@ -1,13 +1,13 @@
 {
   "id": "101779298167908",
   "slug": "bihar-governor-initiates-process-to-appoint-vcs-of-six-universities-hindustan-ti-167908",
-  "title": "Bihar governor initiates process to appoint VCs of six universities | Hindustan Times",
+  "title": "Bihar governor initiates process to appoint VCs of six universities",
   "summary": "The Governor's secretariat on Wednesday invited applications for LN Mithila University (Darbhanga), Kameshwar Singh Darbhanga, Sanskrit University, BN Mandal University (Madhepura), BBA Bihar University (Muzaffarpur), JP University (Chapra) and Aryabhatt Knowledge University (Patna).",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-20T17:29:27.000Z",
   "modified_at": "2026-05-20T17:29:27.000Z",
-  "word_count": 750,
+  "word_count": 728,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-initiates-process-to-appoint-vcs-of-six-universities-101779298167908.html",
       "original_article_id": "101779298167908",
       "published_at": "2026-05-20T17:29:27.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-initiates-process-to-appoint-vcs-of-six-universities-101779298167908.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "ef35960b7288144d0c2c6d7b6d424651a741f6b02936da9e5234b215c00dc0fb",
+      "content_sha256": "9b7540172f6f32fe37fb4889449c6dfc8289b674ea1dca0ae94682e08a41efdf",
       "last_verified_at": "2026-08-29T12:46:16.273Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

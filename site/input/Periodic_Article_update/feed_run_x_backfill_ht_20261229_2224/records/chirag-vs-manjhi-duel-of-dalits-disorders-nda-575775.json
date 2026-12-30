@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-07-02T13:06:15.000Z",
   "modified_at": "2025-07-02T13:06:16.000Z",
-  "word_count": 784,
+  "word_count": 762,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -55,10 +55,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "6d84348eb89d5985a29108002e2c8578294aa41ab07d0eb9ff842d6f4bcacbb0",
+      "content_sha256": "2658d4050bb8b8ee37b35c8aa05474db7adcd290c8b5ec7d235eb6cd6bb0b932",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "tug-of-war-in-nda-jitan-chirag-vie-for-leadership-solicit-bi-356812",
+  "companion_label": "Print Clipping"
 }

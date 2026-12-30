@@ -25,5 +25,3 @@ That was a well thought out decision on the part of Nitish Kumar. Having fulfill
 How do you see attacks on Nitish for his health and speculations about his continuance as CM? Did it prove counter productive for the Opposition?
 
 This was sheer propaganda, and it badly boomeranged. Nitish Kumar led the NDA campaign in Bihar and he was the face. He remained more focused, committed and active, covering constituency after constituency despite bad weather and even by road. He is a leader people look up to for the way he ignited hope and aspiration in a state nobody wanted to bet on till 2005. It will be hard to find another Nitish. After 20 years as CM, he remains the only choice for the Bihar people and that speaks a lot. Even during the entire campaigning, the entire NDA was one on his projection as the face of the alliance and there was not even an iota of dissent from the people.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

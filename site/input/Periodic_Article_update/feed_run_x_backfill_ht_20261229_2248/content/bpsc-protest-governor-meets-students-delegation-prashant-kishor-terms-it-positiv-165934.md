@@ -19,5 +19,3 @@ Kishor said that the governor's initiative was praiseworthy, as he wished to mee
 Kishore, who was released from hospital Saturday evening despite his fast still continuing, also spoke on the administration's move to remove the Jan Suraj's camp from a private land in Patna. "There is some misunderstanding, perhaps. The administration felt that at the camp thousands of people could gather. We have organised camps at various places across the state in the past two years in course of the padyatra. We are sorting it out, as the camp will be at a private land," he added.
 
 On Wednesday, the Patna HC will also hear the petition of students backed by Jan Suraj seeking cancellation of exam, while on the other hand the BPSC is moving ahead with its exercise to publish results.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

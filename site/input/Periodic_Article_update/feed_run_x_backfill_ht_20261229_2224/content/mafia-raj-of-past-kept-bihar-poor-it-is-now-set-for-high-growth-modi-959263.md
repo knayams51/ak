@@ -43,5 +43,3 @@ He also laid the foundation stone for water supply, sanitation and STPs worth ov
 He also laid the foundation stone for 500 MWh Battery Energy Storage System (BESS) capacity in Bihar. Standalone BESS are being installed at 15 grid substations of the state, including Muzaffarpur, Motihari, Bettiah, Siwan among others. The capacity of the battery to be installed in each sub-station is between 20 to 80 MWh. It will save the distribution companies from buying electricity at expensive rates by feeding the already stored electricity back to the grid directly benefiting the consumers.
 
 The Prime Minister also released the first instalment to more than 53,600 beneficiaries of PMAY-U in Bihar. He handed over keys to a few beneficiaries to mark the Grih Pravesh Ceremony of more than 6,600 completed houses of PMAY U.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

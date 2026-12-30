@@ -1,4 +1,4 @@
-# As students protest poor inter results, Nitish promises early compartmental exams | Hindustan Times
+# As students protest poor inter results, Nitish promises early compartmental exams
 
 **Patna** — In the face of violent protests over a steep fall in pass percentage in intermediate (science and arts) and reports of at least three suicides coming in from districts, which took political overtones, chief minister Nitish Kumar, on Wednesday, said that the grievances of the students would be promptly addressed.
 
@@ -23,5 +23,3 @@ Last year also, after over four-lakh out of a total of 11.20-lakh examinees -32%
 This year the results have fallen to an unprecedented level, as 70% students failed in intermediate (science), while another 63% failed in arts stream, raising a question mark over the quality of school education. Sensing the huge dissatisfaction among the students, the board decided to allow compartmental exam in two subjects to give more opportunities to the students to pass.
 
 The board chairman said the results of complementary exam would be published in July itself so that students could catch up with the new academic session without much delay. "We will address all grievances of students on a priority basis. During the scrutiny, if any answer remains unevaluated, marks will be given to them," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

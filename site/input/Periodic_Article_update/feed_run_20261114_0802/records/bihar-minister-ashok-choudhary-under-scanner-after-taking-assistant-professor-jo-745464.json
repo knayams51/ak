@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-11-14T01:21:09.000Z",
   "modified_at": "2026-11-14T01:21:09.000Z",
-  "word_count": 311,
+  "word_count": 289,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/bihar-minister-ashok-choudhary-under-scanner-after-taking-assistant-professor-job-101794618745464.html",
       "original_article_id": "101794618745464",
       "published_at": "2026-11-14T01:21:09.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/bihar-minister-ashok-choudhary-under-scanner-after-taking-assistant-professor-job-101794618745464.html",
@@ -45,9 +46,15 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "16ba3d172da2998cf5c05f3e57472b8784531aca530580d785cc0c41b1316fb7",
+      "content_sha256": "c8ac5faefd7eab77d77d8660e1c93ae3bd09d2b1d72e541ab23101cecc1c2c83",
       "last_verified_at": "2026-11-14T08:02:09.744Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "bihar-minister-under-scanner-after-taking-asst-professor-job-320093",
+  "companion_label": "Print Clipping"
 }

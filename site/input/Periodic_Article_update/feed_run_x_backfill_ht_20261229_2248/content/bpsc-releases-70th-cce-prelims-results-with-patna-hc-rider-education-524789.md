@@ -21,5 +21,3 @@ However, the BPSC did not budge and stuck to its stand that it would take re-exa
 National Girl Child Day: Rahul Gandhi calls for ensuring girls' secure future
 
 The BPSC released the provisional answer key on January 8 on its website and after inviting objections released the final answer key on January 17. On January 19, the commission also uploaded the OMR sheet of the candidates and invited objections/claims of candidates by January 21. And finally the results were published.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

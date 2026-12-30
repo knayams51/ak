@@ -1,8 +1,6 @@
 # Teachers in dock yet to submit papers for verification, minister warns of action
 
-**Patna** — PATNA
-
-Bihar's education minister Vijay Kumar Choudhary has warned that the teachers appointed between 2006 and 2015 upload their eligibility documents for verification on the online portal or be ready to face action, which could render their appointments illegal.
+**Patna** — Bihar's education minister Vijay Kumar Choudhary has warned that the teachers appointed between 2006 and 2015 upload their eligibility documents for verification on the online portal or be ready to face action, which could render their appointments illegal.
 
 The fresh deadline for uploading the scanned copies of documents is July 20.
 
@@ -23,5 +21,3 @@ Earlier, director (primary education) Ranjit Kumar Singh had written to all the 
 "Prime facie, their appointment will be considered illegal and irregular and suitable action will be taken if the teachers don't comply. They will be served show cause and their service will be terminated and the process initiated for recovery of salary drawn by them as per the provisions in the public demand recovery act," said the letter from the director.
 
 The department has now decided to verify documents before issuing appointment letters to teachers. "The government is already in the process of appointing nearly 1.25 lakh teachers. Now, the effort is to monitor the recruitment process online through a system located centrally in Patna without diluting the role of PRIs and urban local bodies," said the minister.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

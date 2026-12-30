@@ -15,5 +15,3 @@ The study, however, found the number of papers per million of the population was
 The study has called for a policy intervention to address Bihar's "very limited health research output", which is also not aligned with the priorities of health systems and disease burden.
 
 "Overall, the health research output from a group of eight large states with 46% of the population of India accounted for less than 10% of total health research output of the country. Health in India is a subject matter under the jurisdiction of state governments and a significant disparity in health systems and health research output indicate skewed priorities."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

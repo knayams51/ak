@@ -1,13 +1,13 @@
 {
   "id": "a11b5a9bd7ac28e3",
   "slug": "bihar-opposes-centres-decision-to-reduce-central-assistance-india-news-ac28e3",
-  "title": "Bihar opposes centre's decision to reduce central assistance | India News",
+  "title": "Bihar opposes centre's decision to reduce central assistance",
   "summary": "The Centre's move to reduce assistance under the Sarva Shiksha Abhiyaan (SSA) from the existing 75 per cent to 50 per cent will deal a serious blow to the ongoing teachers' recruitment drive in the State, reports Arun Kumar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-04-26T14:12:52.000Z",
   "modified_at": "2007-04-26T14:15:09.000Z",
-  "word_count": 494,
+  "word_count": 472,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-opposes-centre-s-decision-to-reduce-central-assistance/story-aGAFYx7zwEOsiZx0BbuwML.html",
       "original_article_id": "a11b5a9bd7ac28e3",
       "published_at": "2007-04-26T14:12:52.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-opposes-centre-s-decision-to-reduce-central-assistance/story-aGAFYx7zwEOsiZx0BbuwML.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "5ebd53a235d31be4003d431d3a9380641e627eb3030a2c9d9e79085ec1e823cc",
+      "content_sha256": "a689e75aa5a00ef5b04a10f29433ea96e8a531b6b7e401cc0460f8dbd49f81f8",
       "last_verified_at": "2026-08-29T12:46:16.577Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

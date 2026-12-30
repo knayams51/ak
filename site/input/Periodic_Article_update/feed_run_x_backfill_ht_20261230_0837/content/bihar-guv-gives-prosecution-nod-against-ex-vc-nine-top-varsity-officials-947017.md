@@ -17,5 +17,3 @@ In its 1000-page charge sheet, SVU has given details of disproportionate income 
 Prasad had to quit and proceed on medical leave after the SVU conducted raids at his office and residence on November 17, 2021.
 
 The SVU charge sheet said that Prasad and his subordinates were involved in financial irregularities to the tune of ₹18 crore in the two universities in purchases of various items. It is the first case of its kind when top university officials have been involved in a case of financial irregularity of this magnitude and faced the music.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

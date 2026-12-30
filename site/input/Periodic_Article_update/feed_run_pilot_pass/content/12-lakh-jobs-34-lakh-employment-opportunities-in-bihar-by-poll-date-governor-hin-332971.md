@@ -1,4 +1,4 @@
-# 12 lakh jobs, 34 lakh employment opportunities in Bihar by poll date: Governor | Hindustan Times
+# 12 lakh jobs, 34 lakh employment opportunities in Bihar by poll date: Governor
 
 **Patna** — Bihar Governor Arif Mohammad Khan on Friday said that the state government's commitment to 'development with justice' was reflected through its Seven Resolves (Part-2) programme for inclusive growth, zero tolerance to corruption, generation of employment and top priority to peaceful social order, while the Centre was extending full support to add pace to state's developmental journey.
 
@@ -17,5 +17,3 @@ He said that the fourth agriculture roadmap has been launched with ₹162268-cro
 Highlighting Nitish government's achievements, the Governor said there had been a turnaround in the health and education sector as well, while the government had given special focus on women empowerment through a slew of initiatives, including 50% quota in panchayati Raj institutions and 35% in government jobs for them.
 
 As the Governor started his address, some CPI-ML workers stood up with chains in their hands in a symbolic protest over the way illegal Indian immigrants in the US have been deported with hand cuffs.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

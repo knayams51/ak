@@ -21,5 +21,3 @@ Agarwal said that at the meeting of finance officers and registrars of seven sta
 Aggarwal said the government would like to streamline payment provided the universities also supported with proper compliance of financial norms and timely submission of utilisation and budgetary details.
 
 "We have given six performa to the universities for 2025-26 Budget, which needs to be duly filled and submitted. Unfortunately only four universities have done it so far. We have urged them to submit the budgetary requirement for the 2016-27 fiscal by August, so that we could proceed further. Delaying it to December and beyond creates a lot of problems and leads to delays. If Senate meeting is required to be held twice, the universities can do it," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

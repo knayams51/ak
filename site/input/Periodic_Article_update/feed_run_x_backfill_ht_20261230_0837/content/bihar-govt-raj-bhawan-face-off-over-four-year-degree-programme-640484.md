@@ -17,5 +17,3 @@ Bihar's premier Patna Women's College has already adopted its own four-year prog
 The admission process in institutions like Patna University, Patliputra University and a few others have been almost completed.
 
 "This is sad. Such uncertainty should have been avoided. It will affect the students in the end. Institutions should not be reduced to a political tool. Bihar is already a laughing stock in the sphere of higher education due to this tendency of oneupmanship. If any good is happening from any side to make a fresh start, it should be welcomed and encouraged. For the present mess, both sides are equally to blame," said NK Choudhary, former head of department of economics at Patna University.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,8 +1,6 @@
 # Oxygen crisis: HC picks gaping gaps in state's claims
 
-**Patna** — PATNA
-
-The Patna High Court has directed the Union government and ministry of health and family welfare to take all possible measures to ensure Bihar gets 194 metric tonnes (MTs) of oxygen per day as per the quota fixed for the state and that it should not remain on papers only.
+**Patna** — The Patna High Court has directed the Union government and ministry of health and family welfare to take all possible measures to ensure Bihar gets 194 metric tonnes (MTs) of oxygen per day as per the quota fixed for the state and that it should not remain on papers only.
 
 "There is requirement of continuous supply of oxygen. In our opinion, any discontinuity shall lead to virtual collapse of the health care system. From the material available on record, shortage of medical oxygen in the state is acute and it is obligatory for the Centre and the state government to ensure that the state's quota of 194 MTs of liquid medical oxygen, as allocated by the Central government, reaches its destination physically," the bench of Justice Chakradhari Sharan Singh and Justice Mohit Kumar Shah observed Wednesday evening.
 
@@ -45,5 +43,3 @@ Only three hospitals in Pana - AIIMS, ESIC Hospital at Bihta and private Paras H
 Manpower gap
 
 As against the total number of sanctioned posts of 91,921 at various levels, 46,256 having been lying vacant at various state-run hospitals. State has now decided to hire doctors and nurses on a one-year contract through walk-in interviews.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

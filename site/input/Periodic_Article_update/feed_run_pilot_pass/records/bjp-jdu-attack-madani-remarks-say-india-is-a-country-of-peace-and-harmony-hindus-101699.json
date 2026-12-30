@@ -1,13 +1,13 @@
 {
   "id": "101764508101699",
   "slug": "bjp-jdu-attack-madani-remarks-say-india-is-a-country-of-peace-and-harmony-hindus-101699",
-  "title": "BJP, JD(U) attack Madani remarks, say India is a country of peace and harmony | Hindustan Times",
+  "title": "BJP, JD(U) attack Madani remarks, say India is a country of peace and harmony",
   "summary": "JD(U) spokesman Neeraj Kumar said that Madani's remarks may be useful to find relevance within the organisation, but they would remain totally irrelevant for the country",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-11-30T13:08:21.000Z",
   "modified_at": "2025-11-30T13:08:21.000Z",
-  "word_count": 501,
+  "word_count": 479,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bjp-jd-u-attack-madani-remarks-say-india-is-a-country-of-peace-and-harmony-101764508101699.html",
       "original_article_id": "101764508101699",
       "published_at": "2025-11-30T13:08:21.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bjp-jd-u-attack-madani-remarks-say-india-is-a-country-of-peace-and-harmony-101764508101699.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1145a02ceb64a8788bd9de209445109529bbe75fbeac34b5de9307d89cc3b806",
+      "content_sha256": "0a5694f49af7896dd3f28c74fe7282a7d159d7fc04b1b35fc64ff2881e0610ba",
       "last_verified_at": "2026-08-29T12:46:16.408Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

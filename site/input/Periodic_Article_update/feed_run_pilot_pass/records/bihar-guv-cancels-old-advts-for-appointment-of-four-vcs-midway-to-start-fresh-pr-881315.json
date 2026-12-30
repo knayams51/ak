@@ -1,14 +1,14 @@
 {
   "id": "101779976881315",
   "slug": "bihar-guv-cancels-old-advts-for-appointment-of-four-vcs-midway-to-start-fresh-pr-881315",
-  "title": "Bihar guv cancels old advts for appointment of four VCs midway, to start fresh process | Hindustan Times",
+  "title": "Bihar guv cancels old advts for appointment of four VCs midway, to start fresh process",
   "summary": "The advertisements would be issued afresh with fresh guidelines for wider publicity to give opportunities to more capable candidates who could pull the universities out of the rut, a Lok Bhavan official said",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-28T14:01:20.000Z",
   "modified_at": "2026-05-28T14:01:20.000Z",
-  "word_count": 680,
-  "reading_time_minutes": 4,
+  "word_count": 658,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-guv-cancels-old-advts-for-appointment-of-four-vcs-midway-to-start-fresh-process-101779976881315.html",
       "original_article_id": "101779976881315",
       "published_at": "2026-05-28T14:01:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-guv-cancels-old-advts-for-appointment-of-four-vcs-midway-to-start-fresh-process-101779976881315.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0a2355f77b986d981dee8bb187166a247ed628148066e9ad36e9819c5034a419",
+      "content_sha256": "febcc07a7f64dea544f2eb5647bbfd7e3b12e013d63ca6a3b0914b1e73f5df5c",
       "last_verified_at": "2026-08-29T12:46:16.267Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

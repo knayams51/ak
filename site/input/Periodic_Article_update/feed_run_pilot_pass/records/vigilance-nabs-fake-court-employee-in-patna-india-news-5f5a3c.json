@@ -1,13 +1,13 @@
 {
   "id": "3911a54bfb5f5a3c",
   "slug": "vigilance-nabs-fake-court-employee-in-patna-india-news-5f5a3c",
-  "title": "Vigilance nabs fake court employee in Patna | India News",
+  "title": "Vigilance nabs fake court employee in Patna",
   "summary": "State Vigilance Investigation Department caught a fake peshkar, Ravindra Sinha, red handed while accepting bribe of Rs 3000 from a journalist, reports Arun Kumar. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-02-15T17:38:00.000Z",
   "modified_at": "2007-02-15T17:38:00.000Z",
-  "word_count": 282,
+  "word_count": 260,
   "reading_time_minutes": 2,
   "topic": {
     "id": "state-administration-vigilance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/vigilance-nabs-fake-court-employee-in-patna/story-Il0vhToI0f3ljzSOtuNH4O.html",
       "original_article_id": "3911a54bfb5f5a3c",
       "published_at": "2007-02-15T17:38:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/vigilance-nabs-fake-court-employee-in-patna/story-Il0vhToI0f3ljzSOtuNH4O.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "4e887e0fb73c5c65703cd7042d63bf109807132c0780507045ae3ab645490427",
+      "content_sha256": "41e10dfb1a02d475d3709ae1b0bca06062579e13835d48a8b880c8e4dba90804",
       "last_verified_at": "2026-08-29T12:46:16.580Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

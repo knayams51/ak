@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-12-13T10:49:00.000Z",
   "modified_at": "2026-12-13T11:49:15.000Z",
-  "word_count": 455,
-  "reading_time_minutes": 3,
+  "word_count": 433,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/sanjay-jha-succeeds-nitish-kumar-as-jd-u-national-president-101797154686828.html",
       "original_article_id": "101797154686828",
       "published_at": "2026-12-13T10:49:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/sanjay-jha-succeeds-nitish-kumar-as-jd-u-national-president-101797154686828.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c2077b131c8ab18b12b195d74ffb7aa0550af8a850dcb7cb9461e3a575101c13",
+      "content_sha256": "abafee24f9ef9473257475da20b9fcf11cbe1a9419c7e4a37cb6dbcc8b44d833",
       "last_verified_at": "2026-12-13T15:03:01.709Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

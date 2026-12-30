@@ -17,5 +17,3 @@ Pandey said that it was unfortunate that some ventilators, which were not functi
 BJP state president Dr Sanjay Jaiswal said it was quite disappointing that, as per a recent survey, barely 60% of people use masks in towns, out of which 20% wear it on the chin. "One can well imagine the situation in rural areas," he said, adding that when the states were getting 42% of the divisible tax pool of the centre, they should also come forward to take the responsibility of vaccinating people below 45 years.
 
 He said that over 50-lakh vaccines had been damaged by the states when every vaccine was important. The Centre is doing everything to augment supply. Covaxin license has been given to five companies. When Centre will complete free vaccination of above 45 years, it will also take the load off states," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

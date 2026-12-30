@@ -1,4 +1,4 @@
-# Sunaina appointed NU VC; sexual assault accused student rusticated | India News
+# Sunaina appointed NU VC; sexual assault accused student rusticated
 
 **Patna** — PATNA President Pranab Mukherjee has appointed Sunaina Singh as the new vice chancellor of Nalanda University (NU). She is expected to take up the new assignment soon.
 
@@ -25,5 +25,3 @@ Nalanda univ turmoil
 BLURB
 
 The appointment was announced after interim VC Pankaj Mohan, allegedly trying to protect a student accused in sexual harassment case, resigned and posted open letter to students on Facebook
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

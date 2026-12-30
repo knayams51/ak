@@ -1,14 +1,14 @@
 {
   "id": "101764334297342",
   "slug": "121-fellowships-bihar-govt-to-rope-in-experts-to-improve-governance-hindustan-ti-297342",
-  "title": "121 fellowships: Bihar govt to rope in experts to improve governance | Hindustan Times",
+  "title": "121 fellowships: Bihar govt to rope in experts to improve governance",
   "summary": "The Bihar Administrative Reforms Mission, under the chairmanship of Chief Secretary Pratyaya Amrit, and the Indian Institute of Management (Bodh Gaya) on Thursday signed a memorandum of understanding (MoU) to roll out the fellowship programme",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-11-28T12:51:37.000Z",
   "modified_at": "2025-11-28T12:51:37.000Z",
-  "word_count": 651,
-  "reading_time_minutes": 4,
+  "word_count": 629,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/121-fellowships-bihar-govt-to-rope-in-experts-to-improve-governance-101764334297342.html",
       "original_article_id": "101764334297342",
       "published_at": "2025-11-28T12:51:37.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/121-fellowships-bihar-govt-to-rope-in-experts-to-improve-governance-101764334297342.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7f80da1bad20d7d8bb7ec25219085d2887c1b3b6d3d074ff3c359c6faa1e2eb7",
+      "content_sha256": "df430b6c4f56715804265c680239215de57cdac4bb5510230de6644fd4980fcc",
       "last_verified_at": "2026-08-29T12:46:16.410Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

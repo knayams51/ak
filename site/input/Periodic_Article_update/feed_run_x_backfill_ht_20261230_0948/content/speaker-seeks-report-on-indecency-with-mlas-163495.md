@@ -13,5 +13,3 @@ Sources in the Assembly secretariat said the Speaker was hurt that despite the H
 Earlier, when asked if action would be taken against policemen manhandling legislators, as seen in viral video, additional chief secretary (home) Chaitanya Prasad on Thursday said the police acted with full restraint.
 
 "The Legislative Assembly premises is under the control of the Speaker. The police went there to extend support after direction in this regard. Any inquiry can be done only on the order of the Speaker," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,8 +1,6 @@
 # HC seeks govt affidavit on Covid crisis, oxygen gap
 
-**Patna** — PATNA
-
-The Patna High Court on Thursday asked Bihar's chief secretary to file a detailed affidavit with regard to lack of infrastructure in hospitals, men and equipment, testing, availability of medicines and oxygen, disposal of bio waste and black marketing in a tabular form by Friday, when it will hear the matter again.
+**Patna** — The Patna High Court on Thursday asked Bihar's chief secretary to file a detailed affidavit with regard to lack of infrastructure in hospitals, men and equipment, testing, availability of medicines and oxygen, disposal of bio waste and black marketing in a tabular form by Friday, when it will hear the matter again.
 
 The court was particularly concerned about oxygen availability and sough to know why the state was unable to lift the quantity allocated by the Centre and what was being done to ensure that full allocation was lifted.
 
@@ -23,5 +21,3 @@ The bench also wanted to know if there was blackmarketing and hoarding and who w
 On Tuesday, the bench of Justice Chakradhari Sharan Singh and Justice Mohit Kumar Shah had made strong observations against the inept handling of the Covid crisis and went to the extent of saying that "All of us feel ashamed for what we have done", but refrained from passing any order, which was reserved for May 6.
 
 However, on Thursday, the bench was changed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# SC judge inaugurates interdisciplinary research unit at CNLU | Hindustan Times
+# SC judge inaugurates interdisciplinary research unit at CNLU
 
 **Patna** — Chanakya National Law University (CNLU), Patna, in collaboration with GIGA Innovations Technologies Pvt.Ltd., on Wednesday inaugurated the Cyber Security and Data Protection Compliance Research Unit (CS-DPCRU), a pioneering initiative dedicated to advancing research, policy development, capacity building, and industry collaboration in the fields of cyber security, data protection, privacy, and emerging technologies.
 
@@ -15,5 +15,3 @@ Speaking on the occasion, the dignitaries emphasised the growing need for robust
 The initiative reflects the shared commitment of CNLU and GIGA Innovations Technologies Pvt. Ltd. to build institutional capacity in cyber law and digital governance while contributing to India's vision of becoming a trusted digital economy and a global leader in secure and responsible technology, he added.
 
 The CS-DPCRU is expected to serve as a national centre of excellence for research, policy advocacy, professional training, and innovation in cyber security and data protection, supporting both public and private sector stakeholders in addressing contemporary digital challenges, said the registrar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

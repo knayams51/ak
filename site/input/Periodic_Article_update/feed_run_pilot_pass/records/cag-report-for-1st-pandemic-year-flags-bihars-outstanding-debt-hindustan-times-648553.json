@@ -1,13 +1,13 @@
 {
   "id": "101656604648553",
   "slug": "cag-report-for-1st-pandemic-year-flags-bihars-outstanding-debt-hindustan-times-648553",
-  "title": "CAG report for 1st pandemic year flags Bihar's outstanding debt | Hindustan Times",
+  "title": "CAG report for 1st pandemic year flags Bihar's outstanding debt",
   "summary": "The report, tabled in the Bihar Legislature on Friday, the last day of the monsoon session, says that utilisation certificates (UCs) of ₹ 92,687.31 crore were outstanding as on March 31, 2021.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-06-30T15:57:28.000Z",
   "modified_at": "2022-06-30T15:57:28.000Z",
-  "word_count": 526,
+  "word_count": 504,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/cag-report-for-1st-pandemic-year-flags-bihar-s-outstanding-debt-101656604648553.html",
       "original_article_id": "101656604648553",
       "published_at": "2022-06-30T15:57:28.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/cag-report-for-1st-pandemic-year-flags-bihar-s-outstanding-debt-101656604648553.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "3636d1d03633d23f202ffc57818295d63d9fecbaaef306e767d373247cb64a01",
+      "content_sha256": "0c347e53164adda79f0f778facbd842f113f19a9cb35244f5532dfbab7dffc51",
       "last_verified_at": "2026-08-29T12:46:16.456Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

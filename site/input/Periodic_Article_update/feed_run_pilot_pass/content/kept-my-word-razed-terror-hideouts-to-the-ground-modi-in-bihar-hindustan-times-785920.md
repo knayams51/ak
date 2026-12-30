@@ -1,4 +1,4 @@
-# Kept my word, razed terror hideouts to the ground: Modi in Bihar | Hindustan Times
+# Kept my word, razed terror hideouts to the ground: Modi in Bihar
 
 **Patna** — Prime Minister Narendra Modi on Friday said that he had delivered on his promise made during his last visit to Bihar to pursue and punish terrorists and their backers and asserted that the fight against terror was "neither over, nor has it come to a halt".
 
@@ -19,5 +19,3 @@ He said there were 125 Maoist-affected districts before 2014 when he took over a
 He also took a dig at the Congress and the RJD for "trying to cheat people with social justice while doing everything to loot and exploit the deprived sections of Dalits and the backward classes when they were in power".
 
 "Before the NDA government in Bihar, the state was devoid of basic infrastructure, roads and electricity. But that era is over now. Bihar has modern airports and high-speed trains, four- and six-lane roads crisscrossing the state, electricity, and a huge infrastructure development. All these works could have been done earlier also, but those in power looted and exploited the poor by taking away their land for jobs (in an oblique reference to the land for job case involving RJD chief Lalu Prasad Yadav). This was their style of social justice to exploit the deprived lot to ensure a lavish lifestyle for themselves. Now they are desperate for power and again trying to lure the deprived lot with social justice talk after doing the biggest injustice with them when they were in power. People need to be wary of them," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

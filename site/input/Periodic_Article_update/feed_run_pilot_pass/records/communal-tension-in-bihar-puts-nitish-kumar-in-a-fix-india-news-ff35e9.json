@@ -1,13 +1,13 @@
 {
   "id": "3b6655a3b7ff35e9",
   "slug": "communal-tension-in-bihar-puts-nitish-kumar-in-a-fix-india-news-ff35e9",
-  "title": "Communal tension in Bihar puts Nitish Kumar in a fix | India News",
+  "title": "Communal tension in Bihar puts Nitish Kumar in a fix",
   "summary": "The JD(U)'s defeat in the bypolls and a series of post-Ram Navami clashes across Bihar have dented Kumar's \"pro-development\" image in recent times. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2018-03-30T18:30:26.000Z",
   "modified_at": "2018-03-30T18:30:55.000Z",
-  "word_count": 397,
+  "word_count": 375,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -35,7 +35,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/communal-tension-in-bihar-puts-nitish-kumar-in-a-fix/story-OoyN6jVpMVmUTmVd1P9VoL.html",
       "original_article_id": "3b6655a3b7ff35e9",
       "published_at": "2018-03-30T18:30:26.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/communal-tension-in-bihar-puts-nitish-kumar-in-a-fix/story-OoyN6jVpMVmUTmVd1P9VoL.html",
@@ -48,9 +49,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "8b948487e1f69b5f0e568bcf4fc554fd66003e05b2f8692e7c8d3b8bcc6bb0d5",
+      "content_sha256": "8cca17e22c587db6f9a4de3d53b274028bc6f3604c6385d1372e152a2e1b0922",
       "last_verified_at": "2026-08-29T12:46:16.488Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

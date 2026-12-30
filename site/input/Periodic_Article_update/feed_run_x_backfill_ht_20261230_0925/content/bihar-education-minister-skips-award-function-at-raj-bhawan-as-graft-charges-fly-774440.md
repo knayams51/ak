@@ -33,5 +33,3 @@ The VC has also pointed to "murky deal" with a Lucknow-based supplier for supply
 "The supplier, however, supplied 1.60 lakh answer sheets," he has written, levelling allegations against his own university registrar for being hand in glove with his predecessor in the shady deals.
 
 Qudus said he had written to the Raj Bhawan for replacement of the registrar Dr Habibir Rahman and controller Prof Shaukat Ali, who is from Lalit Narayan Mithila University (Darbhanga). The acting VC, SP Singh, was also from LNMU.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

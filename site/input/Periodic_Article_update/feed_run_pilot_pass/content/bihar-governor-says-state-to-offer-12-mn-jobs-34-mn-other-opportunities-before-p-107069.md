@@ -1,4 +1,4 @@
-# Bihar Governor says state to offer 1.2 mn jobs, 3.4 mn other opportunities before polls | Hindustan Times
+# Bihar Governor says state to offer 1.2 mn jobs, 3.4 mn other opportunities before polls
 
 **Patna** — Bihar Governor Arif Mohammad Khan on Friday said the state government's commitment of 'development with justice' reflects in its Seven Resolves (Part-2) programme for inclusive growth, zero tolerance on corruption, employment generation and priority to peaceful social order.
 
@@ -17,5 +17,3 @@ Khan said the central government had also made major announcements in this year'
 He said the fourth agriculture roadmap has been launched with ₹1,62,268 crore approved for the development of the farm sector, as the previous three roadmaps had benefited farmers and contributed to growth in production of food grains and vegetables, and self-reliance in fishery.
 
 Highlighting the Nitish government's achievements, the Governor said there had been a turnaround in the health and education sector as well, while the government had given special focus on women empowerment through a slew of initiatives, including 50% quota in Panchayati Raj institutions and 35% in government jobs for them.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

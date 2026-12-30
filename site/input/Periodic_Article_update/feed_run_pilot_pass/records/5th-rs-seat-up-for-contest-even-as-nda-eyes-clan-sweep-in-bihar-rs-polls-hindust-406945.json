@@ -1,14 +1,14 @@
 {
   "id": "101773590406945",
   "slug": "5th-rs-seat-up-for-contest-even-as-nda-eyes-clan-sweep-in-bihar-rs-polls-hindust-406945",
-  "title": "5th RS seat up for contest even as NDA eyes clan sweep in Bihar RS polls | Hindustan Times",
+  "title": "5th RS seat up for contest even as NDA eyes clan sweep in Bihar RS polls",
   "summary": "With numbers comfortably stacked in favour of the National Democratic Alliance (NDA) for four seats and marginally short for the fifth, the Opposition has forced an election by fielding a joint candidate",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-15T16:00:06.000Z",
   "modified_at": "2026-03-15T16:00:06.000Z",
-  "word_count": 1315,
-  "reading_time_minutes": 7,
+  "word_count": 1293,
+  "reading_time_minutes": 6,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/5th-rs-seat-up-for-contest-even-as-nda-eyes-clan-sweep-in-bihar-rs-polls-101773590406945.html",
       "original_article_id": "101773590406945",
       "published_at": "2026-03-15T16:00:06.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/5th-rs-seat-up-for-contest-even-as-nda-eyes-clan-sweep-in-bihar-rs-polls-101773590406945.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "a98e207a5fa3d4bf44b03dfed52c4b2533130758e5acb5283b78584d69963f5c",
+      "content_sha256": "e01acabe052488e658618ee73b196c857d7bfa2c46363512b7bee1dbda8e6a11",
       "last_verified_at": "2026-08-29T12:46:16.351Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

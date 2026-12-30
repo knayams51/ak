@@ -1,13 +1,13 @@
 {
   "id": "06ca21e2510dd3ef",
   "slug": "fir-against-magadh-university-vice-chancellor-for-corruption-hindustan-times-0dd3ef",
-  "title": "FIR against Magadh University Vice Chancellor for corruption | Hindustan Times",
+  "title": "FIR against Magadh University Vice Chancellor for corruption",
   "summary": "Acting on the directives of the Human Resource Development Department, the Regional Deputy Director, Magadh Division, on Saturday, lodged an FIR against Magadh University Vice Chancellor BN Pandey and others under various sections of Prevention of Corruption Act, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2009-08-29T15:15:56.000Z",
   "modified_at": "2009-08-29T15:23:23.000Z",
-  "word_count": 506,
+  "word_count": 484,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/fir-against-magadh-university-vice-chancellor-for-corruption/story-2CtEqrOME7mH3aYI99WetJ.html",
       "original_article_id": "06ca21e2510dd3ef",
       "published_at": "2009-08-29T15:15:56.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/fir-against-magadh-university-vice-chancellor-for-corruption/story-2CtEqrOME7mH3aYI99WetJ.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b05c7e6d37169d119f13236bcfe50f7b912163444f782b6cc5f4ca23fce22a4f",
+      "content_sha256": "5221c1d5e15db8e75f5665576bbf5a337f1e9a1c50c61e8753916240effb781e",
       "last_verified_at": "2026-08-29T12:46:16.551Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

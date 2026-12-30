@@ -1,4 +1,4 @@
-# Bihar: Row over teachers' exam rages ahead of 'job letter' fair | Hindustan Times
+# Bihar: Row over teachers' exam rages ahead of 'job letter' fair
 
 **Patna** — Ahead of the mega show at Patna's Gandhi Maidan on November 2, when Bihar chief minister Nitish Kumar will distribute provisional appointment letters to the newly recruited teachers, war of words has intensified over alleged irregularities in the process, which the government has refused to acknowledge so far while terming the appointments "historic".
 
@@ -27,5 +27,3 @@ It has been announcing that only 12% successful candidates are from other states
 Amid all this, the BPSC issued the notification on Friday, giving tentative schedule for next phase of examination for recruitment of more teachers for Class 6-12 and for schools run under the extremely backward class welfare department from December 7-10.
 
 "The government is playing a cruel joke with the state's youth. How many times it will verify the documents? It started verifying even before recommending names and now wants to continue even after giving provisional appointment letters. It is itself not sure of what it has done. BJP has been consistently demanding a probe," said leader of Opposition Vijay Kumar Sinha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,6 +1,6 @@
 # JD(U) to contest UP polls on its own, seats to be decided later
 
-**PATNA** — PATNA: Having been denied any seat as part of the BJP-led National Democratic Alliance (NDA) in the upcoming Uttar Pradesh elections, the Janata Dal (United) has now decided to go it alone.
+**Patna** — Having been denied any seat as part of the BJP-led National Democratic Alliance (NDA) in the upcoming Uttar Pradesh elections, the Janata Dal (United) has now decided to go it alone.
 
 JD(U) general secretary KC Tyagi on Sunday said that the party would certainly contest the UP elections, though the number of seats it would fight would be decided only after consultations with party workers and leaders.
 
@@ -11,5 +11,3 @@ JD(U) had earlier expressed its desire to contest the UP polls as part of the BJ
 In 2017, JD(U) had not contested the UP elections on the pretext that it wanted to keep the secular votes intact against the BJP. The decision, however, was taken after the Congress and the Samajwadi Party had refused to accommodate JD(U) in the opposition coalition despite its alliance with the RJD in Bihar. However, the election results showed a complete wave for the BJP, taking it past the 300 seats.
 
 The JD(U), though not a big player in UP, where a number of regional parties are in the fray, holds ambitions to have a national footprint.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

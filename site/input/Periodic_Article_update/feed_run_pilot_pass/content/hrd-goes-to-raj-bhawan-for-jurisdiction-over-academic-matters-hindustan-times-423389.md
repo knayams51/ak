@@ -1,4 +1,4 @@
-# HRD goes to Raj Bhawan for jurisdiction over academic matters | Hindustan Times
+# HRD goes to Raj Bhawan for jurisdiction over academic matters
 
 **Patna** — The Chancellor's office and the Human Resource Development Department seem to be firmly set on a collision course.
 
@@ -15,5 +15,3 @@ Pathak has written that the move is aimed at restoring positive academic atmosph
 "When the Government has financial obligations towards the universities, it cannot remain a mute spectator to the goings on," the letter read. Sahni had earlier cited sub-section 7(2) and 8 of section 76 (9) of the Bihar State Universities' Act, 1976, to say in his letter to the V0C's: "The power to issue orders and guidelines with regard to academic and administrative affairs concerning universities is vested only in the Chancellor."
 
 Sources in Raj Bhawan said the letter had been received. "We will put it up before the Chancellor on Friday. The fact is that the Chancellor had to issue the letter because of KK Pathak's recent actions, which had been met adversely by the larger academic community. Else, there was no need for that letter, as the Chancellor is the supreme authority in all matters pertaining to the universities," they added.Some of the V-Cs and registrars, when contacted, refused to comment on the matter. "It is between two offices - the Government and the Chancellor. We are small fries. But yes, we will forward the secretary's letter also to Raj Bhawan for its scrutiny," a V-C said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

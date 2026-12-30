@@ -8,7 +8,7 @@
   "published_at": "2024-11-19T03:14:27.363Z",
   "modified_at": "2024-11-19T03:14:27.363Z",
   "word_count": 832,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -56,5 +56,9 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "lakhs-of-acres-locked-in-bihar-land-survey-stir-row-636359",
+  "companion_label": "HT Digital Edition"
 }

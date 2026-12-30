@@ -19,5 +19,3 @@ In a reflection of the impact of the last year's caste census, 11 of the 16 seat
 In 2019, the NDA swept Bihar, winning 39 out of the 40 Lok Sabha seats. The BJP won all 17 it contested, the JD(U) 16, the LJP six.
 
 According to the seat-sharing arrangement, the JD(U) will contest from Valmikinagar, Sitamarhi, Jhanjharpur, Supaul, Kishanganj, Katihar, Purnia, Madhepura, Gopalganj, Siwan, Bhagalpur, Banka, Munger, Nalanda, Jehanabad and Sheohar.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

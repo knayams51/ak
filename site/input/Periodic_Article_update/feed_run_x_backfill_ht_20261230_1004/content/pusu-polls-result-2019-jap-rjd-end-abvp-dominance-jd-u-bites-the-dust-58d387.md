@@ -35,5 +35,3 @@ Voter strength: 21234
 Voting %: 58.59%
 
 No. of Booths: 48
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

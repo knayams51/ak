@@ -1,4 +1,4 @@
-# Vigilance nabs fake court employee in Patna | India News
+# Vigilance nabs fake court employee in Patna
 
 **Patna** — The State Vigilance Investigation Department on Thursday caught a fake peshkar, Ravindra Sinha, red handed while accepting bribe of Rs 3000 from a journalist of an Urdu daily from the office of the Sub-Divisional Officer (SDO) in Bhagalpur.
 
@@ -17,5 +17,3 @@ This was the 16th trap case of the Bureau, in which 20 persons have so far been 
 Neelmani said Sinha had already accepted the first installment of Rs 500 from Samnani and was pestering him for more. Fed up with Sinha's demands, Samnani lodged a written complaint with the Bureau. Upon verification, the sleuths laid a trap and caught him while he was accepting the money.
 
 Email Arun Kumar: arunkr@hindustantimes.com
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

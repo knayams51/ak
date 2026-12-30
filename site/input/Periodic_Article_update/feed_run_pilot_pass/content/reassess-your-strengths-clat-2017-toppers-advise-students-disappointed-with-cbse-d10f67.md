@@ -1,6 +1,6 @@
-# Reassess your strengths, CLAT 2017 toppers advise students disappointed with CBSE, other board results | Hindustan Times
+# Reassess your strengths, CLAT 2017 toppers advise students disappointed with CBSE, other board results
 
-**Patna** — Patna: Rajat Maloo, topper in Common Law Entrance Test (CLAT) 2017 (for undergraduate programmes in law), has a message for thousands of students who have been disappointed by their Central Board of Secondary Education (CBSE) Class 12 Board results, declared recently. And his advice comes from the heart, based on his own experiences. Pranav Tripathi, CLAT (postgraduate programme) topper, too, has lessons for youngsters, thanks to repeated efforts to improve his CLAT performance.
+**Patna** — Rajat Maloo, topper in Common Law Entrance Test (CLAT) 2017 (for undergraduate programmes in law), has a message for thousands of students who have been disappointed by their Central Board of Secondary Education (CBSE) Class 12 Board results, declared recently. And his advice comes from the heart, based on his own experiences. Pranav Tripathi, CLAT (postgraduate programme) topper, too, has lessons for youngsters, thanks to repeated efforts to improve his CLAT performance.
 
 "Don't feel let down by one result. Have faith in your abilities, reassess your strengths and work accordingly," says Maloo from Jaipur, who aggregated 154.25 in CLAT.
 
@@ -15,5 +15,3 @@ Pranav Tripathi, who topped CLAT for postgraduate courses, on the other hand, wo
 Tripathi took the CLAT again this year. "I wanted to improve my rank as the top 10 get good openings of legal advisor in top public sector undertakings like ONGC, NTPC etc. I will complete my LLM this year and the top rank will help," he said during a phone call from Bangalore.
 
 Son of Vibha and Narendra Tripathi, a retired bank employee settled in Kanpur (UP), Tripathi said that he had been the top performer at NLU too. "I will complete my course this year. What is important is to keep raising one's benchmark. I think as a legal advisor I will be able to significantly contribute to the company as well as the society, which is facing a lot of labour-related issues," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

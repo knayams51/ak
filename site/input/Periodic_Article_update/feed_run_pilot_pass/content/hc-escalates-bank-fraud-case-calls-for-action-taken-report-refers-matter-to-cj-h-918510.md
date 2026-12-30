@@ -1,4 +1,4 @@
-# HC escalates bank fraud case, calls for action taken report; refers matter to CJ | Hindustan Times
+# HC escalates bank fraud case, calls for action taken report; refers matter to CJ
 
 **Patna** — In a case of large scale financial fraud involving a bank and siphoning of government funds, the Patna high court has directed the registry of the court to place the records of the case before the Chief Justice in larger public interest so that a strict measure could be taken to stop misappropriation of public money.
 
@@ -16,7 +16,7 @@ However, the court did not accept the arguments, apprehending "large-scale defal
 
 The "modus operandi" revealed a sophisticated exploitation of manual banking systems. Singh allegedly issued fake Fixed Deposit (FD) certificates to unsuspecting rural customers while never actually opening the accounts in the bank's Core Banking Solution (CBS).
 
-​In one startling instance, a customer who deposited ₹15,00,000 found that while the entry appeared in his manual passbook, the money was never credited to the bank's actual registers.
+In one startling instance, a customer who deposited ₹15,00,000 found that while the entry appeared in his manual passbook, the money was never credited to the bank's actual registers.
 
 The court noted that these frauds were so sophisticated they remained undetected for a decade, only surfacing when customers attempted to liquidate their "investments".
 
@@ -27,5 +27,3 @@ Refusing to grant anticipatory bail, the bench observed that "economic offences 
 Maintaining that the court finds it proper not to be treated lightly, the bench directed the registry of this court to place the records of the case before the Chief Justice.
 
 "Let a copy of the order be communicated to the Advocate General, Bihar; Chairman, Bihar Gramin Bank to seek instruction and Dr KN Singh, Additional Solicitor General, Union of India, so that he may communicate this order to the RBI, MHA and and Finance Ministry for placing action taken report before the appropriate Bench on or before June 18, 2026," the bench observed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

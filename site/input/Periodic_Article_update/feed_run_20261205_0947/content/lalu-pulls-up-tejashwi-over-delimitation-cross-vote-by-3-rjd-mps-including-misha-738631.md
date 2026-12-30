@@ -19,7 +19,3 @@ Bharti is also yet to comment on the the party functionaries' remarks but on Wed
 After the voting on Tuesday, Bharti had said that she and four MPs had voted against the bill.
 
 Meanwhile , Lalu's second daughter Rohini Acharya, who had shared the list of party MPs who cross-voted, said "our own had betrayed Lalu's sacrifices and hardwork". " Today, their own people have torn to shreds the years of hard work and ideology of papa and the RJD's grassroots workers," she told reporters in Patna.
-
-A journalist for 21 years, Anirban covers RJD, legislature and government beats. Has extensive experience in covering elections and writes regularly on finance, land reforms, registration, excise and socio-economic issues.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

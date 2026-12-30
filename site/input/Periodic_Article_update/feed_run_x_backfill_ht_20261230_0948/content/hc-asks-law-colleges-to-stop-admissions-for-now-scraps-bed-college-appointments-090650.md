@@ -1,8 +1,6 @@
 # HC asks law colleges to stop admissions for now, scraps B.Ed college appointments
 
-**Patna** — PATNA
-
-The Patna High Court on Monday stopped all the government and private law colleges in Bihar from taking admission for the time being due infrastructure deficiencies and lack of teachers, which, it said, were hampering proper education.
+**Patna** — The Patna High Court on Monday stopped all the government and private law colleges in Bihar from taking admission for the time being due infrastructure deficiencies and lack of teachers, which, it said, were hampering proper education.
 
 In another case, the HC also quashed the appointment of assistant professors in the state's B.Ed colleges, terming them illegal.
 
@@ -25,5 +23,3 @@ The single-judge bench of the Justice Anil Kumar Upadhyay quashed the appointmen
 The order came on Monday on a bunch of petitions by Ravi Kumar and others, which alleged that against the 478 advertised vacancies, appointments were made on 451 only and there was tampering in reservation roster.
 
 Earlier, the court had directed the state government to ensure appointments were made as per the advertisement, but there was no concrete action from the state government. Finally, the bench quashed the appointments.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

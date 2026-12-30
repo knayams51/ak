@@ -1,14 +1,14 @@
 {
   "id": "101659288195320",
   "slug": "bjp-national-executive-meet-shah-rejects-rift-with-allies-asks-party-workers-to--195320",
-  "title": "BJP national executive meet: Shah rejects rift with allies, asks party workers to aim at bigger tally in 2024 LS polls | Hindustan Times",
+  "title": "BJP national executive meet: Shah rejects rift with allies, asks party workers to aim at bigger tally in 2024 LS polls",
   "summary": "Union home minister Amit Shah, who was given a rousing reception at the airport on Sunday, made it clear that the NDA alliance in Bihar was here to stay till 2024-2025.",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2022-07-31T17:23:14.000Z",
   "modified_at": "2022-07-31T17:23:14.000Z",
-  "word_count": 678,
-  "reading_time_minutes": 4,
+  "word_count": 655,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bjp-national-executive-meet-shah-rejects-rift-with-allies-asks-party-workers-to-aim-at-bigger-tally-in-2024-ls-polls-101659288195320.html",
       "original_article_id": "101659288195320",
       "published_at": "2022-07-31T17:23:14.000Z",
-      "dateline": "PATNA"
+      "dateline": "PATNA",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bjp-national-executive-meet-shah-rejects-rift-with-allies-asks-party-workers-to-aim-at-bigger-tally-in-2024-ls-polls-101659288195320.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6de9b852ceaab45813d3d474994430f86e4d0f34c67a1928c8e9d57d8100a349",
+      "content_sha256": "6b155ec28775eaef644f70c31a6b752b0868ab98d050119f391fd1b232976a41",
       "last_verified_at": "2026-08-29T12:46:16.453Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

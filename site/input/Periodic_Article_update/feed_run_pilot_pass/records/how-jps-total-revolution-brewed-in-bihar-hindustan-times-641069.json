@@ -1,14 +1,14 @@
 {
   "id": "101751291641069",
   "slug": "how-jps-total-revolution-brewed-in-bihar-hindustan-times-641069",
-  "title": "How JP's 'Total Revolution' brewed in Bihar | Hindustan Times",
+  "title": "How JP's 'Total Revolution' brewed in Bihar",
   "summary": "Bihar is considered the cradle of political movement that culminated in the imposition of Emergency in India on June 25, 1975.&nbsp;",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-06-30T13:54:00.000Z",
   "modified_at": "2025-06-30T13:54:00.000Z",
-  "word_count": 1530,
-  "reading_time_minutes": 8,
+  "word_count": 1508,
+  "reading_time_minutes": 7,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/how-emergency-brewed-in-bihar-101751291641069.html",
       "original_article_id": "101751291641069",
       "published_at": "2025-06-30T13:54:00.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/how-emergency-brewed-in-bihar-101751291641069.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dea12fa9d2eaa6428edf3a34f0ed067cdb0d6b75017782e32ac55eb154846517",
+      "content_sha256": "b6acf37867358d1885dbd7d39d8770238c6c37da36acaf8eed3d07ee82bf1b2c",
       "last_verified_at": "2026-08-29T12:46:16.416Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

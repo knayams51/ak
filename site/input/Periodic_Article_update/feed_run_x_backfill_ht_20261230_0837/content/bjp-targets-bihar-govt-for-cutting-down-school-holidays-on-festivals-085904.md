@@ -21,5 +21,3 @@ Senior BJP leader and Rajya Sabha MP Sushil Kumar Modi said that the department 
 "As per the RTE Act, teachers cannot be engaged in non-academic activities, as they are the only employees engaged in non-academic activity around the year. That should be stopped first. There are various court orders also in this regard. Opening the schools will not serve the purpose if the students remain absent during festivals. Through festivals, children learn about their culture and tradition and that in itself is education," he said.
 
 There was no immediate reaction from the ruling Grand Alliance parties.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

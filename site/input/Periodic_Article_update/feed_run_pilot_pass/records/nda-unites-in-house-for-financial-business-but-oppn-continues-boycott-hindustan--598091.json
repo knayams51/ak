@@ -1,13 +1,13 @@
 {
   "id": "101656519598091",
   "slug": "nda-unites-in-house-for-financial-business-but-oppn-continues-boycott-hindustan--598091",
-  "title": "NDA unites in House for financial business, but Oppn continues boycott | Hindustan Times",
+  "title": "NDA unites in House for financial business, but Oppn continues boycott",
   "summary": "After Tuesday's episode in the second half, when the ruling JD(U) members also stayed away from the House, the treasury benches presented a united look, with Speaker Vijay Kumar Sinha also communicating through chits with chief minister Nitish Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-06-29T16:19:57.000Z",
   "modified_at": "2022-06-29T16:19:57.000Z",
-  "word_count": 366,
+  "word_count": 344,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nda-unites-in-house-for-financial-business-but-oppn-continues-boycott-101656519598091.html",
       "original_article_id": "101656519598091",
       "published_at": "2022-06-29T16:19:57.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nda-unites-in-house-for-financial-business-but-oppn-continues-boycott-101656519598091.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b1c264276710ed9949997282e9252e5d54f27a45b039e63f513771d3d2274155",
+      "content_sha256": "af335f6325bf17f3e9541c726505e352ff334048a80abf6abe77b0e85b5112bd",
       "last_verified_at": "2026-08-29T12:46:16.457Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

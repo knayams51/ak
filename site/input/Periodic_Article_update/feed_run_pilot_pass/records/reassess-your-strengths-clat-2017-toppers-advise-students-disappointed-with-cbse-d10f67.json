@@ -1,13 +1,13 @@
 {
   "id": "d5c0d97ca2d10f67",
   "slug": "reassess-your-strengths-clat-2017-toppers-advise-students-disappointed-with-cbse-d10f67",
-  "title": "Reassess your strengths, CLAT 2017 toppers advise students disappointed with CBSE, other board results | Hindustan Times",
+  "title": "Reassess your strengths, CLAT 2017 toppers advise students disappointed with CBSE, other board results",
   "summary": "CLAT toppers Rajat Maloo and Pranav Tripathi made concerted efforts to better themselves and succeeded in cracking the tough law entrance test",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-05-31T07:43:07.000Z",
   "modified_at": "2017-05-31T07:55:19.000Z",
-  "word_count": 480,
+  "word_count": 457,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/education/reassess-your-strengths-clat-toppers-advise-students-not-doing-well-in-cbse-other-board-exams/story-6e6uHNYzGwE1fq3Hj2GrTN.html",
       "original_article_id": "d5c0d97ca2d10f67",
       "published_at": "2017-05-31T07:43:07.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/reassess-your-strengths-clat-toppers-advise-students-not-doing-well-in-cbse-other-board-exams/story-6e6uHNYzGwE1fq3Hj2GrTN.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "b51b857bbb5a2724358879159a4cb0b66e0f07d1fd515fa094e1868c84cdefc4",
+      "content_sha256": "593f5d97d9f854ab8a14377f5b5fccd5f161a688b72837bef9a5e22782cefdc0",
       "last_verified_at": "2026-08-29T12:46:16.507Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

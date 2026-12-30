@@ -1,4 +1,4 @@
-# All eyes on JD(U) face for new Council chairman as countdown begins | Hindustan Times
+# All eyes on JD(U) face for new Council chairman as countdown begins
 
 **Patna** — in keeping with the old practice, speculations are rife that the post of the chairman of Bihar Legislative Council will once again switch over to the JD(U) in the NDA government in the coming days.
 
@@ -29,5 +29,3 @@ The JD(U) has called a big meeting in Patna on September 18. All MPs, MLAs and m
 Though being projected as an orientation programme, senior party leaders said it could also throw light on the organisational strategy needed to resurrect the party with an eye on handing over the party baton to Nishant Kumar.
 
 "Be it the Uniform Civil Code (UCC), Farakka agreement, Council chairman, change in party's name after Nitish Kumar and coronation of Nishant Kumar … there are a lot of issues, besides party's stand on political developments. The impact will gradually be visible after the meeting," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -55,7 +55,10 @@
       "content_sha256": "100d3fbd0655e13a646f0dc14ae33fa18d47d80939902f5ea4bfec3d4be750b3",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Adjacent Anirban Guha Roy bottom-right story masked to white to isolate target story while preserving full-width headline and photos."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

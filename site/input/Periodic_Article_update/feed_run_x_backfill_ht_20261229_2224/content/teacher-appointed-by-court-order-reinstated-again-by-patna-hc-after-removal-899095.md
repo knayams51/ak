@@ -19,5 +19,3 @@ In 2017, Virendra Kumar again filed an appeal challenging his appointment in 201
 The HC held that the removal was not sustainable, as it was an ex-parte order.
 
 "I note that the 2022 cancellation is an ex parte order. The law is well-settled that any action taken against a teacher working since June 12, 2010 must comply with 2020 rules. Since removal from service is a major penalty, the prescribed process must be followed. As that procedure was not followed, the said order is unsustainable in law and is accordingly set aside and quashed," the court observed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

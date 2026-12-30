@@ -1,4 +1,4 @@
-# Govt targets 10.49m houses under PMAY;
+# Govt targets 10.49m houses under PMAY
 
 **Patna** — Bihar government has identified requirement of 10.49 million houses under the Prime Minister Awas Yojana after a survey in Bihar and the list has been sent to the Centre for approval of new target, while 20-lakh families have already applied online.
 

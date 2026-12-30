@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2026-12-14T02:18:20.000Z",
   "modified_at": "2026-12-14T02:18:20.000Z",
-  "word_count": 678,
-  "reading_time_minutes": 4,
+  "word_count": 656,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/nitish-kumar-s-ideology-will-be-the-guiding-force-for-us-sanjay-jha-101797190022086.html",
       "original_article_id": "101797190022086",
       "published_at": "2026-12-14T02:18:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nitish-kumar-s-ideology-will-be-the-guiding-force-for-us-sanjay-jha-101797190022086.html",
@@ -46,9 +47,15 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6040f7769cf3f2c35325e1cdf0acf1491bfd018e082044fce4e0204d79ed6841",
+      "content_sha256": "2f150cca5abd0a49c9ebca5a78f66fd6e8058189e7af85c6c3c881bd05e4848e",
       "last_verified_at": "2026-12-14T16:23:20.761Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "sev-28-hindustan-times-sanjay-jha-elevation-set-to-consolida-658736-p2",
+  "companion_label": "Print Clipping"
 }

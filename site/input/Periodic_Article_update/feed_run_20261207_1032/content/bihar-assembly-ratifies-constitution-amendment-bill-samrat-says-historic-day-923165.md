@@ -23,5 +23,3 @@ Jan Suraj Party MLA Prashant Kishor said the bill, backed by the resolution, wou
 Deputy chief minister Vijay Kumar Chaudhary, who had introduced the resolution, dismissed claims that delimitation would hurt Bihar, saying it would narrow representation gaps. "The population difference per MP will be there even after the Bill is implemented, but will come down from around 13.5-lakh today to around 9 lakh after delimitation," he said.
 
 Choudhary said Bihar had been a trendsetter in women's empowerment as the first state to give women a 50% quota in panchayati raj elections, which many states later followed, and Prime Minister Narendra Modi also acknowledged and appreciated it on several occasions.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

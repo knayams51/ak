@@ -1,6 +1,6 @@
-# Bihar set to touch 100mn vaccination mark today | Hindustan Times
+# Bihar set to touch 100mn vaccination mark today
 
-**PATNA** — PATNA: Even as the government is gearing up to tackle the looming threat of a third wave and the new Omicron variant, the state is set to touch the 100 million mark in vaccination against Covid-19, said health officials.
+**Patna** — Even as the government is gearing up to tackle the looming threat of a third wave and the new Omicron variant, the state is set to touch the 100 million mark in vaccination against Covid-19, said health officials.
 
 On Thursday, Bihar had administered over 99 million vaccinations by afternoon and hopes to touch the 100 million mark by December 31 evening, said additional chief secretary (health) Pratyaya Amrit. The state on Thursday had recorded over 600,000 vaccinations.
 
@@ -17,5 +17,3 @@ The health and education departments will carry out the exercise, involving near
 On the day of vaccination, all the schools have been asked to organise parent-teachers meet to disseminate information about dos and don'ts in wake of a potential new wave of Covid and the advent of the highly contagious Omicron variant. Even if schools are shut due to the spread of Covid, one school in every block will be used for vaccination and one teacher of every school will be made the nodal officer for the purpose, the official added.
 
 The additional chief secretaries of health and education departments, Amrit and Sanjay Kumar have jointly written to all the district magistrates, civil surgeons, and district education officers to ensure smooth vaccination by making proper arrangements, including the availability of adequate manpower and publicity.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

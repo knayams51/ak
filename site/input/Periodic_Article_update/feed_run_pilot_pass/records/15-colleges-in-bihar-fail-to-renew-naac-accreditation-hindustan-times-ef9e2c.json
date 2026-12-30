@@ -1,13 +1,13 @@
 {
   "id": "7ae6c38b0bef9e2c",
   "slug": "15-colleges-in-bihar-fail-to-renew-naac-accreditation-hindustan-times-ef9e2c",
-  "title": "15 colleges in Bihar fail to renew NAAC accreditation | Hindustan Times",
+  "title": "15 colleges in Bihar fail to renew NAAC accreditation",
   "summary": "Fifteen Bihar colleges lost their accreditation as they failed to renew it before the expiry of its five-year validity, the National Assessment and Accreditation Council (NAAC) said on Wednesday.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2010-12-22T18:59:36.000Z",
   "modified_at": "2010-12-22T19:01:10.000Z",
-  "word_count": 288,
+  "word_count": 266,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/15-colleges-in-bihar-fail-to-renew-naac-accreditation/story-aUxuU4eexIZkVlffn4Xq8H.html",
       "original_article_id": "7ae6c38b0bef9e2c",
       "published_at": "2010-12-22T18:59:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/15-colleges-in-bihar-fail-to-renew-naac-accreditation/story-aUxuU4eexIZkVlffn4Xq8H.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "86662b57331a7354c6483ae6172179e2d2467874301e3476906bf193815e8c05",
+      "content_sha256": "62b54165254212e3952f468fe2a5c945319470178578eaa563337110eb09960a",
       "last_verified_at": "2026-08-29T12:46:16.546Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

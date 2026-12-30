@@ -1,14 +1,14 @@
 {
   "id": "101773762839702",
   "slug": "good-work-for-bihar-will-continue-nitish-during-samriddhi-yatra-before-transitio-839702",
-  "title": "Good work for Bihar will continue: Nitish during Samriddhi Yatra before transition | Hindustan Times",
+  "title": "Good work for Bihar will continue: Nitish during Samriddhi Yatra before transition",
   "summary": "Samriddhi Yatra, which commenced from January 16, may have one more phase to complete the entire state for direct feedback from the people, reviewing the ongoing schemes and preparing ground work for new initiatives",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-17T15:53:59.000Z",
   "modified_at": "2026-03-17T15:53:59.000Z",
-  "word_count": 668,
-  "reading_time_minutes": 4,
+  "word_count": 646,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/good-work-for-bihar-will-continue-nitish-during-samriddhi-yatra-before-transition-101773762839702.html",
       "original_article_id": "101773762839702",
       "published_at": "2026-03-17T15:53:59.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/good-work-for-bihar-will-continue-nitish-during-samriddhi-yatra-before-transition-101773762839702.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "cdd7ec1814cfdd1e756b5c85cb29a996bdc9f7c4754e07ddf3fb29f51ff5afcf",
+      "content_sha256": "cab3b147eb3e4df3d5f44c230e0114e79315c22e215b547f574abc7581ec1382",
       "last_verified_at": "2026-08-29T12:46:16.349Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

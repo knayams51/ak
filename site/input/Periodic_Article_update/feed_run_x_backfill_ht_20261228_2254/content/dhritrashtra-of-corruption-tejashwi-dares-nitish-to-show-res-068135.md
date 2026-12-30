@@ -1,6 +1,6 @@
 # 'Dhritrashtra of corruption': Tejashwi dares Nitish to show resources for poll promises
 
-**PATNA** — PATNA: Rashtriya Janata Dal (RJD) leader Tejashwi Prasad Yadav on Sunday said that the state was sitting on a "time bomb of corruption and unemployment", with common people suffering at every level while chief minister Nitish Kumar and the NDA were busy announcing schemes and sops far exceeding what the state's economic reality permits.
+**Patna** — Rashtriya Janata Dal (RJD) leader Tejashwi Prasad Yadav on Sunday said that the state was sitting on a "time bomb of corruption and unemployment", with common people suffering at every level while chief minister Nitish Kumar and the NDA were busy announcing schemes and sops far exceeding what the state's economic reality permits.
 
 Describing chief minister Nitish Kumar as the "Dhritrashtra of corruption" for taking no action against the corrupt officials despite huge cash recoveries from them, the leader of Opposition said that the corrupt officials who had thrived under the Nitish regime, especially DK (CM's principal secretary Deepak Kumar), were already jittery over the mere prospect of change of guard in the government after the upcoming assembly elections.
 
@@ -25,5 +25,3 @@ He said that his government would do economic justice with the deprived lot and 
 Janata Dal-United (JD-U) working president Sanjay Jha said that Nitish Kumar "is known for always walking the talk and Tejashwi is getting nervous by the response to the CM Mahila Rozgaar Yojana, which is a game changing scheme for the state's rural economy".
 
 "Tejashwi will not understand the big strides Bihar has made from where RJD had left since 2005 and how women of the state are now ready to give a boost to the rural economy. The seeds of what Nitish Kumar has announced were sown in his first term and now is the time to get the fruits. Anyway, Tejashwi is free to do wishful thinking, but the people are not going to look beyond Nitish Kumar again," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

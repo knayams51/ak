@@ -11,5 +11,3 @@ Besides, he said the work on ₹186.42-crore new Collectorate building, ₹158-c
 "The government plans to have engineering colleges in 31 districts. While 13 of them have their buildings now, the work on another 16 would be completed by December 2021. The 31 polytechnics have also been completed. The work on industrial training centres are also underway and a large chunk of work has been completed.
 
 The minister said that the Bihar state building construction corporation limited had so far got 2770 schemes with administrative approval of ₹7509 crore from 35 departments of the government and 2080 (82%) had already been completed. Along with the budget of the building construction department, the budgets of ₹8159.14-crore of social welfare department, ₹2970-25-crore of the public health engineering department and ₹406.41-crore of the transport department were also passed applying guillotine, which allows demands for grants to be put to vote at once whether they have been discussed or not.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

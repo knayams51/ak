@@ -1,4 +1,4 @@
-# Nitish to leave Bihar House on March 30 | Hindustan Times
+# Nitish to leave Bihar House on March 30
 
 **Patna** — Bihar chief minister Nitish Kumar will resign as the member of the Bihar Legislative Council on March 30 (Monday), the last day by which he can quit membership of one House to continue in another.
 
@@ -21,5 +21,3 @@ The JD(U) leader said that the yatras of Nitish Kumar have been instrumental in 
 On the RJD MP Sudhakar Singh meeting homeminister Amit Shah to raise "Bihar's deteriorating the law and order situation and corruption", Jha said the situation in Bihar was good.
 
 "Bihar has one of the best law and order situations in the country. There is no politician protection to anyone, as it happened earlier. If there is a crime incident, action follows as per law without any favour. Crime incidents happen everywhere, but what happens after that is how an administration is viewed," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

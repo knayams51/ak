@@ -33,5 +33,3 @@ The agitation has also taken political overtones, with the Leader Of Opposition 
 After the lathi charge, Tejashwi condemned the police action, saying it was strange that "the students have to study, fight for their rights, face police action and then vote for the same government".
 
 "Now a CM who has reached his retirement age is taking recourse to such action. He is playing with the future of students. He is spending ₹250-crore on yatra, but should he not first hold interaction with students. This is all happening due to coaching mafia. All the changes have been done under pressure of mafia. When we were in the government, BPSC carried out recruitment for nearly five lakh posts, but everything bf was smooth. Now the sanctity of exams has been compromised," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -17,5 +17,3 @@ Apprehending action against RJD legislators, he said if it were so, he should be
 Congress leader Ajeet Sharma and CPI-ML leader Mehboob Alam also supported his argument, demanding action against erring officers first.
 
 Former CM Jitan Ram Manjhi said that while none could appreciate the incident, it was equally important to get to the root. "Protests and dharnas have happened in the past also, but I never came across such an incident in my 36-year career as legislator. The protests in the House are symbolic and marshals were always enough to clear the area in the past, as members respected the Chair and the rules and were committed to uphold the sanctity of the House. Let the ethics committee decide the matter and all should accept it," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

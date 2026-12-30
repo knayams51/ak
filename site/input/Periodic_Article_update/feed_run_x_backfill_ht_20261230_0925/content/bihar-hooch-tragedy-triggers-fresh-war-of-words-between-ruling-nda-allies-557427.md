@@ -1,6 +1,6 @@
 # Bihar Hooch tragedy triggers fresh war of words between ruling NDA allies
 
-**PATNA** — PATNA: Another hooch tragedy in Bihar, which claimed the lives of 13 people in the state's Nalanda over the weekend, has triggered a fresh war of words between the main allies of the ruling National Democratic Alliance (NDA).
+**Patna** — Another hooch tragedy in Bihar, which claimed the lives of 13 people in the state's Nalanda over the weekend, has triggered a fresh war of words between the main allies of the ruling National Democratic Alliance (NDA).
 
 The Bharatiya Janata Party (BJP) hit out at ally Janata Dal (United) or JD (U) over poor implementation of prohibition in the state. Sanjay Jaiswal, the BJP state chief, asked JD (U) if all the members of the families of those killed in the tragedy would be sent to jail.
 
@@ -17,5 +17,3 @@ Jaiswal said the Bihar government should first act on his FIR against Sinha, get
 Former chief minister Jitan Ram Manjhi, whose party is also a part of the NDA, also wondered why Nitish Kumar has made prohibition a prestigious issue. "When Prime Minister can withdraw agriculture laws, why cannot Nitish Kumar review it? This time hooch tragedy struck in Nalanda. Earlier it happened in Gopalganj."
 
 Analyst Nawal Kishore Choudhary said the trend was apparent that both BJP and the JD (U) were trying to have an upper hand while none is in a position to dictate terms. "So, both will keep rubbing the other the wrong way on any given opportunity and carry on... Both BJP and JD (U) know their limitations in Bihar and they will not cross the line..."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

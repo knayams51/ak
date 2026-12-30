@@ -1,4 +1,4 @@
-# Maoists' economic blockade derails life | Hindustan Times
+# Maoists' economic blockade derails life
 
 **Patna** — Maoists, who have called a two-day economic blockade on Monday-Tuesday in the state, blew up railway tracks between Chetar and Richuguta areas under Dhanbad rail division on Tuesday.It led to the derailment of 22 wagons and the engine of a freight train.
 

@@ -1,4 +1,4 @@
-# Polls over, panchayat rule in Bihar set for overhaul | Hindustan Times
+# Polls over, panchayat rule in Bihar set for overhaul
 
 **Patna** — Bihar is set to transform rural governance by gearing its panchayati raj institutions (PRIs) towards delivering at the grassroots, state's panchayati raj minister Samrat Choudhary has said.
 
@@ -31,5 +31,3 @@ Eco-friendly
 The department has embarked on an ambitious mission to revitalise wells and around 82,000 of them have been identified for the purpose. The minister said all new Panchayat Bhawans would now use fly ash bricks and blocks only. Earlier, traditional bricks were used, which were not eco-friendly.
 
 "Each Panchayat Bhawan costs around ₹1-1.5 crore. Around 3,000 Panchayat Bhawans are being built and more will be required. Environment protection requires major work and that can be done at the panchayat level only," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

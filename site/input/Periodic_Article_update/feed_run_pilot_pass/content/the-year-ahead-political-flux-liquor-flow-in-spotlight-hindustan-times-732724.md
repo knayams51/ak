@@ -1,4 +1,4 @@
-# The year ahead: Political flux, liquor flow in spotlight | Hindustan Times
+# The year ahead: Political flux, liquor flow in spotlight
 
 **Patna** — Bihar can only hope for a turnaround in 2023 after a challenging 2022, which saw a sudden change in government that stripped BJP of power, a number of hooch tragedies, frequent protests by job aspirants, embarrassing leak of question papers of state's top competitive exams, complete disarray in state universities due to delayed academic sessions and below par agriculture growth, which clouded the state's positives like the inauguration of the Ganga water supply project for the vast arid regions of central Bihar and cabinet nod to fill large-scale vacancies in police.
 
@@ -33,5 +33,3 @@ While 2021 exposed Bihar's health infrastructure, 2022 did not see any alarm and
 Educational scenario
 
 Bihar did well in the school education sector in the beginning to improve access and virtually end gender disparity at the secondary well with the much talked about cycle scheme for girls. School infrastructure also improved. But quality of education remains a concern. The situation of state universities and colleges is alarming, with academic sessions running late by up to 2-3 years, defeating the very purpose of degrees. Bihar now has a number of premier national institutions of higher learning, but the state needs to have its own colleges and universities in order. The biggest challenge in 2023 for the Raj Bhawan and the government would be to streamline the academic sessions. The year should also see much needed appointments materialise without controversies, as the Patna High Court has already stayed appointments over quota ambiguity. The selection process, however, goes on. Bihar's universities are seriously understaffed.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

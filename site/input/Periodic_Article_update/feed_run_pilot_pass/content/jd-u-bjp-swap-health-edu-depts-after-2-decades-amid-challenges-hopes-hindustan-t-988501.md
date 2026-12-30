@@ -1,4 +1,4 @@
-# JD-U, BJP swap health, edu depts after 2 decades amid challenges, hopes | Hindustan Times
+# JD-U, BJP swap health, edu depts after 2 decades amid challenges, hopes
 
 **Patna** — The Bihar cabinet expansion has seen a rare BJP-JD(U) swap of ministries. For the first time in two decades, the two major parties of the ruling NDA bloc have exchanged health and education portfolios. Now, the JD(U) has health and the BJP has the education department, which is split into two - education and higher education.
 
@@ -41,5 +41,3 @@ As one of the biggest departments, accounting for over 20% of the budget, educat
 The education department is big, with several directorates - Primary, Secondary, Mass Education - and specialised bodies like Bihar Education Project Council, Bihar State Educational Infrastructure Development Corporation (BSEIDC), State Council of Educational Research and Training (SCERT), Bihar School Examination Board, functioning under it, while for higher education there is a separate department now.
 
 "Ultimately, everything boils down to quality. The reality is before everyone. The student credit card scheme has fumbled with recent blacklisting of institutions, labs hardly work in most of the institutions and despite growing supervision mechanism for teachers and plenty of incentives the desired trust in the school system is yet to be restored to make it a sought after destination for students and parents, as chief minister Samrat Choudhary said at the very outset," said a retired headmaster.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

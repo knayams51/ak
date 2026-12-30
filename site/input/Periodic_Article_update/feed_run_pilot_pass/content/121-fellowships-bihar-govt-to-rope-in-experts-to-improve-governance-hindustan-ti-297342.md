@@ -1,4 +1,4 @@
-# 121 fellowships: Bihar govt to rope in experts to improve governance | Hindustan Times
+# 121 fellowships: Bihar govt to rope in experts to improve governance
 
 **Patna** — In a pioneering initiative, Bihar government is set to launch a two-year fellowship scheme for 121 selected fellows under the CM Fellowship Scheme with the objective of making governance, policy and decision making more effective and transparent by involving young and experienced subject experts in various fields.
 
@@ -25,5 +25,3 @@ IIM (Bodh Gaya) director Dr Vinita S Sahay said that the signing of the MoU was 
 "We hope the best Bihar talents from across the country come forward to use the fellowship as a tool to transform governance through public policy, e-governance, and public service delivery reforms with their expertise. It is a very good programme providing rare opportunities. IIM Ahmedabad also has a mentorship programme, Sardar Patel Good Governance Fellowship and I look forward to having the best of talents. The professionals from Bihar are doing great jobs everywhere and this is the time they could contribute for their state by getting directly involved in governance," she added.
 
 This shortlisting of candidates will be done through screening of applications based on eligibility, written assignments, and a personal interview with a panel of IIM Bodh Gaya faculty. Online applications will be invited in the first week of December and results will be out in the first week of March. The attachment of fellows with government offices, including CM Office, will be done in April after training.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

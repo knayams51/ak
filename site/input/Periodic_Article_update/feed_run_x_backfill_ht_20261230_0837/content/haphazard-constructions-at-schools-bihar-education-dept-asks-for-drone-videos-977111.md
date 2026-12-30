@@ -33,5 +33,3 @@ Pathak's initiative also earned praise from the state's education minister Chand
 "No body can dispute his (Pathak's) ability to get work done. One may have differences with his style, but he gets things delivered and that is what is important," Shivanand Tiwari, senior leader of the Rashtirya Janata Dal (RJD), which holds the education portfolio in the Grand Alliance (GA) government, told a television channel.
 
 BJP spokesman Nikhil Anand said that Pathak has shown how badly education was managed all these years. "Else, he may not have to do so much hard work to get even the basics right. It is the government schools where the wards of poor study," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

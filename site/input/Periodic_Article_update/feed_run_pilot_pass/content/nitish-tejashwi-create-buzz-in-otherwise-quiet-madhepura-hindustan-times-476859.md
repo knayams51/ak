@@ -1,4 +1,4 @@
-# Nitish, Tejashwi create buzz in otherwise quiet Madhepura | Hindustan Times
+# Nitish, Tejashwi create buzz in otherwise quiet Madhepura
 
 **Patna** — Known as the cradle of socialist ideology and represented in the past by former Bihar chief ministers BP Mandal of the Mandal Commission fame and Lalu Yadav, Madhepura is a prestigious seat, where Mahagathbandhan candidate Kumar Chandradeep of the RJD is making his electoral debut against the sitting MP Dinesh Chandra Yadav of the JD-U, who is the NDA nominee.
 
@@ -27,5 +27,3 @@ Kuldip Razak, Sarpanch of Dhurgaon, said Yadavs alone could not make any differe
 Ashok Kumar, a college teacher, said that the voting in Madhepura seemed to be clearly in the name of Modi - both for and against. "The development in Madhepura in terms of medical college, engineering college, polytechnic, roads and bridges is apparent and that does affect voting. The five-kg free ration is also an attraction for the poor, who are yet to taste economic justice. However, despite all this, unemployment and migration remain the stark reality, which no political party wants to address," he said.
 
 There are eight candidates in the fray in Madhepura after seven nominations were rejected. The election will be held on May 7.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

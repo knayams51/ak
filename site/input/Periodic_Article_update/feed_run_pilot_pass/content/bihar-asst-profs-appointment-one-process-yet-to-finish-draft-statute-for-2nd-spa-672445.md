@@ -1,4 +1,4 @@
-# Bihar asst profs' appointment: One process yet to finish, draft statute for 2nd sparks debate | Hindustan Times
+# Bihar asst profs' appointment: One process yet to finish, draft statute for 2nd sparks debate
 
 **Patna** — While the ongoing appointment of assistant professors since 2020 is yet to be completed and is saddled with hundreds of court cases, the move for fresh appointments in the state universities with new rules involving a written test has triggered a debate.
 
@@ -53,5 +53,3 @@ Consistently embroiled in one controversy after another, the appointment process
 Due to inordinate delay, the appointments have hardly made any significant change in the health of seriously understaffed universities due to regular retirements and none finding place in the NIRF ranking. Even today, the working strength in state universities is estimated to be barely around 6,000 against the old sanctioned strength of 13,000.
 
 BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on September 23, 2020, just ahead of the announcement of state polls. The previous recruitment process through BPSC had also lingered for around five years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

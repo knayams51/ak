@@ -1,8 +1,6 @@
 # Decision on further steps on Sunday, says CM after all-party meeting
 
-**Patna** — PATNA
-
-The Bihar government will announce further measures to contain the spread of coronavirus on Sunday after seeking reports from all the district magistrates, chief minister Nitish Kumar said on Saturday as he emerged from the all-party meeting called by Governor Phagu Chouhan to discuss the situation.
+**Patna** — The Bihar government will announce further measures to contain the spread of coronavirus on Sunday after seeking reports from all the district magistrates, chief minister Nitish Kumar said on Saturday as he emerged from the all-party meeting called by Governor Phagu Chouhan to discuss the situation.
 
 According to sources, though there was no unanimity at the meeting on enforcing a lockdown, BJP's state president Sanjay Kumar Jaiswal suggested a weekend lockdown advancing summer vacation in schools to April 18.
 
@@ -29,5 +27,3 @@ He had tweeted minutes before the meeting started: "Last year also, I was contin
 Representatives of Congress, HAM-S, CPI-ML, CPI, VIP and others also joined the meeting, which was held online.
 
 CPI-ML wanted the age bar vaccination removed and said it did not favour lockdown due to bitter experience last time.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

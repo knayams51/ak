@@ -29,5 +29,3 @@ In the evening, Modi led a 2.5-kilometre road show in Patna, from Dinkar Golamba
 The absence of Bihar Chief Minister Nitish Kumar from the event was noted, though JD(U) MLC Neeraj Kumar said, "The CM was busy in election campaigning across the state... So, he could not adjust to PM Modi's itinerary… That's the only reason for his giving the roadshow a miss."
 
 (With inputs from Ruchir Kumar)
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

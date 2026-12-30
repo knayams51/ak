@@ -1,8 +1,6 @@
 # HC keeps lens on deaths, state seeks time to compile
 
-**Patna** — PATNA
-
-The Patna High Court, which has been hearing a suo motu public interest litigation (PIL) on Covid management in Bihar, on Tuesday said it was important that every death, Covid or non-Covid, was reported and documented, as it could go a long way in helping the state prepare for the third wave of the coronavirus pandemic.
+**Patna** — The Patna High Court, which has been hearing a suo motu public interest litigation (PIL) on Covid management in Bihar, on Tuesday said it was important that every death, Covid or non-Covid, was reported and documented, as it could go a long way in helping the state prepare for the third wave of the coronavirus pandemic.
 
 Referring to its May 17 order, the bench of Chief Justice Sanjay Karol and Justice Sanjay Kumar said the official website for death registration must be updated with information compiled from every village, panchayat, block, district or town. Instead of information regarding the infrastructure available in districts, the correct figure of deaths should be reported as it would give an overall view of the ground situation, the bench said.
 
@@ -21,5 +19,3 @@ The bench said while what the AG's observation sounded good, the court would not
 The bench said while the state's stated policy was "test, track and treat", what percentage of its population was actually being tested. "If 1.25 lakh tests are being conducted in a state with a population over 10 crore, what percentage it comes to population wise compared to Delhi, Maharashtra or other states? The state is working, but it needs to work more, have more equipment and infrastructure," it said.
 
 The bench was also informed that the state government had withdrawn from the ESIC Hospital, Bihta, where 76 beds were manned by the Army and 50 by the hospital authorities. The court asked if the ESIC hospital under one management would be able to serve better. "Bihta is an important hospital to cater to rural population. With cases of black/white fungus rising, it would require dedicated wards. As is emerging, the cases are rising in rural areas due to indiscriminate use of steroids and drugs by quacks," the court said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101771779944460",
   "slug": "univ-admin-to-decide-on-patna-university-student-union-polls-today-hindustan-tim-944460",
-  "title": "Univ admin to decide on Patna University Student Union polls today | Hindustan Times",
+  "title": "Univ admin to decide on Patna University Student Union polls today",
   "summary": "Patna University may decide on student union elections today after a postponement due to violence; students apologize and seek no legal action.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-22T17:05:44.000Z",
   "modified_at": "2026-02-22T17:05:45.000Z",
-  "word_count": 791,
+  "word_count": 769,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/univ-admin-to-decide-on-patna-university-student-union-polls-today-101771779944460.html",
       "original_article_id": "101771779944460",
       "published_at": "2026-02-22T17:05:44.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/univ-admin-to-decide-on-patna-university-student-union-polls-today-101771779944460.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "83954af267f6e6119edb7d9f25d7cc053e423463692d0a7a95e799c479231be9",
+      "content_sha256": "fa79a611ed2fcaed5eeb6771f4d033952a6091b4d2aa597072bd1cd463f17702",
       "last_verified_at": "2026-08-29T12:46:16.377Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

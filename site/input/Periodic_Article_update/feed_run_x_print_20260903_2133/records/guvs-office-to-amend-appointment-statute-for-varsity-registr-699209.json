@@ -2,7 +2,7 @@
   "id": "x_2094346199050699209",
   "slug": "guvs-office-to-amend-appointment-statute-for-varsity-registr-699209",
   "title": "Guv’s office to amend appointment statute for varsity registrars",
-  "summary": "Print broadsheet report published in Hindustan Times (Patna)",
+  "summary": "arunkr@hindustantines.com Bihar's Chancellor's secretariat is set to amend the statute to remove the clause that made their tenure co-terminus with the recommending vicechancellors of universities.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-09-03T16:03:16.322Z",
@@ -54,5 +54,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "101773672572530",
   "slug": "bihar-rs-polls-nda-sweeps-all-5-seats-as-4-rjd-cong-mlas-abstain-from-voting-hin-572530",
-  "title": "Bihar RS polls: NDA sweeps all 5 seats as 4 RJD-Cong MLAs abstain from voting | Hindustan Times",
+  "title": "Bihar RS polls: NDA sweeps all 5 seats as 4 RJD-Cong MLAs abstain from voting",
   "summary": "NDA won with a sound strategy for the fifth seat, while the Opposition could not ensure voting by all its 41 legislators after four of them abstained.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-16T14:49:32.000Z",
   "modified_at": "2026-03-16T16:51:21.000Z",
-  "word_count": 1195,
+  "word_count": 1173,
   "reading_time_minutes": 6,
   "topic": {
     "id": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-rs-polls-nda-sweeps-all-5-seats-as-4-rjd-cong-mlas-abstain-from-voting-101773672572530.html",
       "original_article_id": "101773672572530",
       "published_at": "2026-03-16T14:49:32.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-rs-polls-nda-sweeps-all-5-seats-as-4-rjd-cong-mlas-abstain-from-voting-101773672572530.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "00823e5e8993ccfc2870007098abd85ceaa2a3b613ac5384a6c31885089defd1",
+      "content_sha256": "45c611bf258f3986c7ff77bed0e998aa89323896efd4852aa6755fd788cf6b6f",
       "last_verified_at": "2026-08-29T12:46:16.352Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

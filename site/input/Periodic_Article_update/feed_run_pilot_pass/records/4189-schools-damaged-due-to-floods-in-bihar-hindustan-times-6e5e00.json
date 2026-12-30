@@ -1,13 +1,13 @@
 {
   "id": "d2e27683966e5e00",
   "slug": "4189-schools-damaged-due-to-floods-in-bihar-hindustan-times-6e5e00",
-  "title": "4,189 schools damaged due to floods in Bihar | Hindustan Times",
+  "title": "4,189 schools damaged due to floods in Bihar",
   "summary": "The worst affected are the primary and secondary schools, which are located in the interiors and have a small infrastructure compared to high schools, reports Arun Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-08-08T15:12:35.000Z",
   "modified_at": "2007-08-08T16:18:42.000Z",
-  "word_count": 370,
+  "word_count": 348,
   "reading_time_minutes": 2,
   "topic": {
     "id": "social-issues-health-culture",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/4-189-schools-damaged-due-to-floods-in-bihar/story-wjhrLsIs8R1Sswf4LHeHNO.html",
       "original_article_id": "d2e27683966e5e00",
       "published_at": "2007-08-08T15:12:35.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/4-189-schools-damaged-due-to-floods-in-bihar/story-wjhrLsIs8R1Sswf4LHeHNO.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6f4ad8bd7ec452a9daa4503da057cdf1d3c88f383ef4e9408f86c8483057c6af",
+      "content_sha256": "3937a363d944d3a22f7aa1b791d1e55c957040124f9f18f8ffeb20b204454ba3",
       "last_verified_at": "2026-08-29T12:46:16.568Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

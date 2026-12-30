@@ -1,4 +1,4 @@
-# JD(U) leaders to meet Amit Shah to discuss Uniform Civil Code | Hindustan Times
+# JD(U) leaders to meet Amit Shah to discuss Uniform Civil Code
 
 **Patna** — Janata Dal (United) leaders will soon meet Union home minister Amit Shah to discuss the issue of Uniform Civil Code (UCC) in states, party's working president Sanjay Jha said on Monday, a day after Shah asserted that the BJP-led NDA governments in 21 states will introduce UCC before 2029.
 
@@ -25,5 +25,3 @@ Bihar minister and senior BJP leader Ram Kripal Yadav backed Shah's statement an
 BJP state chief Sanjay Saraogi termed UCC a necessity for the country and blamed the Congress for creating controversy over it. "The Congress should not worry. The UCC is a necessity for this country, and that is why it is being implemented in different states. It has already been implemented in Uttarakhand, and it should be implemented in other states, too," Saraogi said.
 
 The RJD, meanwhile, sought clarification from the NDA allies. "The NDA allies should come clean on it if they are all ready to accept the BJP ideology," said RJD spokesperson Ejaz Ahmad.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

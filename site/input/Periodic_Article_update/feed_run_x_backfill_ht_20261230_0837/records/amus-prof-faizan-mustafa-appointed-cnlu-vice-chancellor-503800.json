@@ -4,11 +4,11 @@
   "title": "AMU's Prof Faizan Mustafa appointed CNLU vice chancellor",
   "summary": "Prof Faizan Mustafa was vice chancellor of NALSAR at Hyderabad before returning last year to Aligarh Muslim University's law faculty",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2023-07-18T12:31:43.000Z",
   "modified_at": "2023-07-18T12:32:15.000Z",
-  "word_count": 210,
-  "reading_time_minutes": 2,
+  "word_count": 187,
+  "reading_time_minutes": 1,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "0b1ade60d86026e90ba0e4d3316b42e1add9b1f792a10bb1df50b8014dd012aa",
+      "content_sha256": "55bc4d5ada90fa496c56b5a3e89c7f7b38a814df78995216a9ef978ea05c32b8",
       "last_verified_at": "2026-12-30T03:07:07.440Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

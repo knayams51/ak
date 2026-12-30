@@ -1,13 +1,13 @@
 {
   "id": "101781784616260",
   "slug": "sd-sanjay-appointed-new-advocate-general-of-bihar-hindustan-times-616260",
-  "title": "SD Sanjay appointed new Advocate General of Bihar | Hindustan Times",
+  "title": "SD Sanjay appointed new Advocate General of Bihar",
   "summary": "A cabinet notification to this effect was issued by Bihar's law department on Thursday. He took charge on Thursday itself.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-18T12:10:15.000Z",
   "modified_at": "2026-06-18T12:10:15.000Z",
-  "word_count": 750,
+  "word_count": 728,
   "reading_time_minutes": 4,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/sd-sanjay-appointed-new-advocate-general-of-bihar-101781784616260.html",
       "original_article_id": "101781784616260",
       "published_at": "2026-06-18T12:10:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/sd-sanjay-appointed-new-advocate-general-of-bihar-101781784616260.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "bc9f7b949a2324be2a820304f3515e119d4799402e384e794cb4cace2b78c0eb",
+      "content_sha256": "ae1192fe371e10096291a68a9d4062a7d2e91796b02467be62b9903e54b5041f",
       "last_verified_at": "2026-08-29T12:46:16.253Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

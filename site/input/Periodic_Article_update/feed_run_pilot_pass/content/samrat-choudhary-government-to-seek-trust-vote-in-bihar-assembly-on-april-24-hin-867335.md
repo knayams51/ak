@@ -1,4 +1,4 @@
-# Samrat Choudhary government to seek trust vote in Bihar Assembly on April 24 | Hindustan Times
+# Samrat Choudhary government to seek trust vote in Bihar Assembly on April 24
 
 **Patna** — The newly formed Samrat Choudhary government will seek a confidence vote during the second session of the 18th Bihar Legislative Assembly on April 24, despite the National Democratic Alliance (NDA)'s continuing majority, a Vidhan Sabha official said.
 
@@ -15,5 +15,3 @@ The Samrat Cabinet at present has a strength of just three - with two deputy chi
 In Bihar, the cabinet can have a maximum of 36 ministers, including CM, but the Nitish cabinet also worked with a truncated strength of 26.
 
 In the Bihar Assembly, BJP is the largest party with 89 members, followed by JD-U (84) and LJP (19). RJD, had emerged as the largest party in 2020, has managed to get just 25 seats to be eligible for the LoP position, while NDA enjoys a brute majority with 202 seats in the 243-member House.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

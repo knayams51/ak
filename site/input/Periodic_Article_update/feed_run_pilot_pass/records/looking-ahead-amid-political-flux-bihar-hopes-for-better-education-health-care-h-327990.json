@@ -1,14 +1,14 @@
 {
   "id": "101640963327990",
   "slug": "looking-ahead-amid-political-flux-bihar-hopes-for-better-education-health-care-h-327990",
-  "title": "Looking ahead: Amid political flux, Bihar hopes for better education, health care | Hindustan Times",
+  "title": "Looking ahead: Amid political flux, Bihar hopes for better education, health care",
   "summary": "Though Bihar's progress over the last 16 years cannot be dismissed - it has far better road connectivity, round-the-clock power supply and significantly higher per capita power consumption and infrastructure growth - but it is mostly in the context of where the state stood prior to 2005.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2021-12-31T15:08:47.000Z",
   "modified_at": "2021-12-31T15:08:47.000Z",
-  "word_count": 1261,
-  "reading_time_minutes": 7,
+  "word_count": 1239,
+  "reading_time_minutes": 6,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -34,7 +34,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/looking-ahead-amid-political-flux-bihar-hopes-for-better-education-health-care-101640963327990.html",
       "original_article_id": "101640963327990",
       "published_at": "2021-12-31T15:08:47.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/looking-ahead-amid-political-flux-bihar-hopes-for-better-education-health-care-101640963327990.html",
@@ -47,9 +48,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c4edcd07aa4adb5c4e4e00e0125f9bd09c8eb738089e3cc87bda46015581c9f9",
+      "content_sha256": "e87118fb8ced5ea1b400d98a3a5e2367b38c57ee3c992199fe3081a8693b4f86",
       "last_verified_at": "2026-08-29T12:46:16.464Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -1,13 +1,13 @@
 {
   "id": "101779767828492",
   "slug": "samrat-discusses-higher-education-issues-with-governor-ahead-of-new-deptt-review-828492",
-  "title": "Samrat discusses higher education issues with Governor ahead of new deptt review | Hindustan Times",
+  "title": "Samrat discusses higher education issues with Governor ahead of new deptt review",
   "summary": "The issue of unending controversies on the ongoing recruitment of assistant professors by the Bihar State University Service Commission (BSUSC) also figured during the discussions between the Governor and the CM.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-26T03:57:07.000Z",
   "modified_at": "2026-05-26T03:57:08.000Z",
-  "word_count": 525,
+  "word_count": 503,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/samrat-discusses-higher-education-issues-with-governor-ahead-of-new-deptt-review-101779767828492.html",
       "original_article_id": "101779767828492",
       "published_at": "2026-05-26T03:57:07.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/samrat-discusses-higher-education-issues-with-governor-ahead-of-new-deptt-review-101779767828492.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0ec1e00bb90ffc48702b703f9a4d8e3dbff836524402da9ca76d06d14ec0ec44",
+      "content_sha256": "5356fe35ccb8473146affa3ef3b2061b55b4882cc345b91652f8c62c8d9f2cca",
       "last_verified_at": "2026-08-29T12:46:16.268Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

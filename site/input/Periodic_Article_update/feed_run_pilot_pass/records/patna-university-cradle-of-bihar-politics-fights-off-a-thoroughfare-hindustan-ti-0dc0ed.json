@@ -1,13 +1,13 @@
 {
   "id": "37a14ad10b0dc0ed",
   "slug": "patna-university-cradle-of-bihar-politics-fights-off-a-thoroughfare-hindustan-ti-0dc0ed",
-  "title": "Patna University, cradle of Bihar politics, fights off a thoroughfare | Hindustan Times",
+  "title": "Patna University, cradle of Bihar politics, fights off a thoroughfare",
   "summary": "The issue relates to the development of Krishnaghat road to connect with upcoming Ganga Path along the Ganga river for which PU has been asked to transfer land.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2019-03-30T10:36:15.000Z",
   "modified_at": "2019-03-30T10:36:15.000Z",
-  "word_count": 683,
+  "word_count": 661,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/patna-university-cradle-of-bihar-politics-fights-off-a-thoroughfare/story-Tq251W0MGwfFlFmDXgSJLL.html",
       "original_article_id": "37a14ad10b0dc0ed",
       "published_at": "2019-03-30T10:36:15.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/patna-university-cradle-of-bihar-politics-fights-off-a-thoroughfare/story-Tq251W0MGwfFlFmDXgSJLL.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dcf26b1053fa7be309385e2e9fc3894f10067cceb4fb3ac4a85867680da368b7",
+      "content_sha256": "d21a655480458e80a8a4903b0a6f4bd690ef6399277c1ff4c01184058b7e8ad9",
       "last_verified_at": "2026-08-29T12:46:16.483Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

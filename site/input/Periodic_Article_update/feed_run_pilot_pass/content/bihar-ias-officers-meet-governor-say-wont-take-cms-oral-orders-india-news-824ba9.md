@@ -1,4 +1,4 @@
-# Bihar IAS officers meet governor, say won't take CM's oral orders | India News
+# Bihar IAS officers meet governor, say won't take CM's oral orders
 
 **Patna** — The administrative machinery in Bihar is in turmoil, as the top civil echelon on Sunday decided not to accept any verbal instructions, even from the chief minister. The middle rung of civil and police administration is cut up for different reasons.
 

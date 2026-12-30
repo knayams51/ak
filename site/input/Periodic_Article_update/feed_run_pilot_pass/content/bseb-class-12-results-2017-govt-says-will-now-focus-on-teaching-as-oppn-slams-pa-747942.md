@@ -1,4 +1,4 @@
-# BSEB Class 12 results 2017: Govt says will now focus on teaching as Oppn slams 'pathetic' system | Hindustan Times
+# BSEB Class 12 results 2017: Govt says will now focus on teaching as Oppn slams 'pathetic' system
 
 **Patna** — The dismal performance of students in Class 12 or intermediate examination conducted by the state-run Bihar School Examination Board (BSEB) has the opposition up in arms and experts questioning the quality of education being imparted in its schools.
 
@@ -89,5 +89,3 @@ Commerce
 2015 | 91
 
 2014 | 83
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

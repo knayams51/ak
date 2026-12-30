@@ -1,13 +1,13 @@
 {
   "id": "101780061991322",
   "slug": "amid-raging-debate-over-3-language-policy-cusb-to-award-multilingualism-hindusta-991322",
-  "title": "Amid raging debate over 3-language policy, CUSB to award multilingualism | Hindustan Times",
+  "title": "Amid raging debate over 3-language policy, CUSB to award multilingualism",
   "summary": "VC KN Singh said that at a time when implementation of 3-Language Policy of the ministry of education, government of India is a much debated issue, multilingualism should not be seen as a handicap, but a welcome requirement",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-29T13:39:50.000Z",
   "modified_at": "2026-05-29T13:39:50.000Z",
-  "word_count": 566,
+  "word_count": 544,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/amid-raging-debate-over-3-language-policy-cusb-to-award-multilingualism-101780061991322.html",
       "original_article_id": "101780061991322",
       "published_at": "2026-05-29T13:39:50.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/amid-raging-debate-over-3-language-policy-cusb-to-award-multilingualism-101780061991322.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "0f51d10c7f2f327a4d1e7996818a94f97cb0113e96a661c7948873ce75ab5a99",
+      "content_sha256": "44d965cfb06660f6544a6f5f0789243e8651f8858bb37f7a2e82955f302884dd",
       "last_verified_at": "2026-08-29T12:46:16.266Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

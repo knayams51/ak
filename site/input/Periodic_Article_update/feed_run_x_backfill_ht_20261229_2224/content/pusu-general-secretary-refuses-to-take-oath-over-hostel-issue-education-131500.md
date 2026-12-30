@@ -17,5 +17,3 @@ Saloni, who fought as an independent candidate and won by a big margin polling t
 Other central panel members who took oath included the vice president Dheeraj Kumar, joint secretary Somya Srivastava and treasurer Rohan.
 
 Known as the cradle of politics, which blossomed during the students' movement under Loknayak Jai Prakash Narayan PUSU elections always draw a lot of attention, though its relevance in mainstream election has significantly diminished due to lack fo space for youth on the bigger platform of state politics in the last three decades.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

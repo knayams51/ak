@@ -1,4 +1,4 @@
-# Bihar set for cabinet expansion on May 7; Modi, Shah to attend | Hindustan Times
+# Bihar set for cabinet expansion on May 7; Modi, Shah to attend
 
 **Patna** — With the results of assembly polls in four states and one Union Territory declared, the stage is set for the awaited cabinet expansion in Bihar. The extended cabinet of the Samrat Choudhary government will take oath at Patna's historic Gandhi Maidan on May 7 with Prime Minister Narendra Modi, home minister Amit Shah and many other senior leaders of the BJP and the NDA in attendance.
 
@@ -33,5 +33,3 @@ The oath ceremony former CM Nitish Kumar on November 20, 2025 was also held at t
 Union minister Giriraj Singh said that the new cabinet will be formed keeping all factors in account, including social equations, to speed up Bihar's progress.
 
 Soon after the elections were over, Choudhary was in New Delhi for two days to hold consultations with top BJP leaders, including Shah, to finalise the list of the BJP's cabinet inductees. He also met former CM and Rajya Sabha MP Nitish Kumar for consultations on the cabinet extension.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

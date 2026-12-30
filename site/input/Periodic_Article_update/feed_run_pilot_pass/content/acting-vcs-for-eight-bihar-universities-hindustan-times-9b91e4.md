@@ -1,4 +1,4 @@
-# Acting VCs for eight Bihar universities | Hindustan Times
+# Acting VCs for eight Bihar universities
 
 **Patna** — With the process to appoint regular vice chancellors in Bihar unlikely to be completed before February-end, chancellor Ramnath Kovind on Tuesday made ad hoc arrangements giving charge of eight state universities to seniormost professors from the date the term of respective VCs will end.
 
@@ -23,5 +23,3 @@ Raj Kishore Jha, senior most professor in the department of economics, Lalit Nar
 In Tilka Manjhi Bhagalpur University (TMBU), Kshemendra Kumar Singh, department of industrial relations and personnel management (IRPM), will take over from RS Dubey, who will complete his tenure on February 7.
 
 Kusum Kumari of the department of philosophy will take charge of Magadh University, Bodh Gaya, from Mohammad Ishtiaque.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

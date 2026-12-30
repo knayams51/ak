@@ -1,14 +1,14 @@
 {
   "id": "101645890084350",
   "slug": "bihar-offers-free-travel-from-delhi-home-for-students-in-ukraine-hindustan-times-084350",
-  "title": "Bihar offers free travel from Delhi home for students in Ukraine | Hindustan Times",
+  "title": "Bihar offers free travel from Delhi home for students in Ukraine",
   "summary": "Information and public relations department minister Sanjay Jha said 21 Bihar students from Ukraine were being evacuated by MEA through Bucharest and they were due to arrive in New Delhi on February 26 morning.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2022-02-26T15:41:24.000Z",
   "modified_at": "2022-02-26T15:41:24.000Z",
-  "word_count": 414,
-  "reading_time_minutes": 3,
+  "word_count": 392,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-offers-free-travel-from-delhi-home-for-students-in-ukraine-101645890084350.html",
       "original_article_id": "101645890084350",
       "published_at": "2022-02-26T15:41:24.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-offers-free-travel-from-delhi-home-for-students-in-ukraine-101645890084350.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "2f7342932bea419e3ab05be8bf125bc04a7f75cb14815a8a423de2a220a5d63e",
+      "content_sha256": "6af016313a95c03986869f0518b4b179e0bad1109946867e9b71da8b7a11139b",
       "last_verified_at": "2026-08-29T12:46:16.462Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -17,5 +17,3 @@ Congress leader Ajeet Sharma questioned how the police were allowed to enter Hou
 Communist Party of India (Marxist-Leninist) general secretary Deepankar Bhattacharya called the developments in the assembly "complete murder of democracy and Constitution". "This is what has happened in Uttar Pradesh also. It is all a blueprint of the RSS [Rashtriya Swayamsevak Sangh] to make an autocratic state. But Bihar will never accept it." Bhattacharya added what the police could be used for was demonstrated both inside the House as well as outside.
 
 Political analyst NK Choudhary said the visuals from the House clearly showed a collapse of the democracy, but the initiation certainly was from the Opposition as they held Sinha captive and did not allow him to conduct House proceedings. "But there was an overreaction to it. There should have an attempt to find a political solution to the impasse. The Opposition also needed to behave responsibly..."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

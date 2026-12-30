@@ -1,4 +1,4 @@
-# Girls dominate Bihar Class 12 results, 85.19% pass | Hindustan Times
+# Girls dominate Bihar Class 12 results, 85.19% pass
 
 **Patna** — Girls dominated the Bihar intermediate results announced by the Bihar School Examination Board (BSEB) on Monday. There are 19 girls among 26 students in the top 5 in all the three streams -- Science, Arts and Commerce.
 
@@ -23,5 +23,3 @@ Board chairman Anand Kishor took pride in the fact that for the eighth year in s
 Interestingly, the Central Board Of Secondary Education (CBSE) and Indian Certificate of Secondary Education (ICSE), the two national school boards, have their exams stretching up to mid-April, and the results would come in May, as always.
 
 Though the Bihar Board has as usual announced results ahead of other boards, but the students would have to wait for admission in the reputed institutions, which are all aligned to national boards. Many state boards also publish results in May.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

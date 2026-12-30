@@ -1,4 +1,4 @@
-# Jitan Ram Manjhi quits NDA, to join RJD-led Grand Alliance in Bihar | India News
+# Jitan Ram Manjhi quits NDA, to join RJD-led Grand Alliance in Bihar
 
 **Patna** — Hindustani Awami Morcha-Secular (HAM-S) president Jitan Ram Manjhi said on Wednesday he has cut his ties with the NDA and will join the Rashtriya Janata Dal-led Grand Alliance in Bihar, in what could be a major setback to the ruling coalition in the state ahead of a bypoll and Rajya Sabha elections.
 
@@ -33,5 +33,3 @@ Backing his claim for a respectable number of seats, Manjhi said a few days ago 
 "In his first attempt, late Kanshi Ram's party contested all the parliamentary seats and got just 2.25 lakh votes, but later built on. I am learning from him. I will work on the areas where HAM has a sizeable presence," he said.
 
 "I don't have any lust for any post, as I have already been CM once. My effort is to pay back to the society with whatever time and energy I have been left with, as things need to change for the poor across all sections."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

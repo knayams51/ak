@@ -4,10 +4,10 @@
   "title": "Bihar Hooch tragedy triggers fresh war of words between ruling NDA allies",
   "summary": "The Bharatiya Janata Party (BJP) hit out at ally Janata Dal (United) or JD (U) over poor implementation of prohibition in the state",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2022-01-17T09:42:37.000Z",
   "modified_at": "2022-01-17T09:42:37.000Z",
-  "word_count": 472,
+  "word_count": 449,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -52,10 +52,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "f8dad1dcac9079d5f95f26be097a741ce468915288b010568e9279aa5ff1980b",
+      "content_sha256": "16db0c84720a3125c80e93aa509307c05479430ade7b892e7a348a2e965d72e9",
       "last_verified_at": "2026-12-30T03:55:23.504Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -8,7 +8,7 @@
   "published_at": "2026-01-21T03:26:10.797Z",
   "modified_at": "2026-01-21T03:26:10.797Z",
   "word_count": 2038,
-  "reading_time_minutes": 11,
+  "reading_time_minutes": 10,
   "topic": {
     "id": "social-issues-health-culture",
     "slug": "social-issues-health-culture",
@@ -50,10 +50,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "344fc81860d105beb5894fc616508f25d2186f65b4a852c46e39f8743b6331f1",
+      "content_sha256": "4d6d62ae0c59691a3ae6fef3f9369a228c875607d8a4fd3541bd67925368f74e",
       "last_verified_at": "2026-12-28T17:39:40.499Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

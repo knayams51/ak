@@ -23,5 +23,3 @@ Shaibal Gupta of Asian Development Research Institute said that the government w
 "It will have to be doubled in the present context. Besides, there is growing need for disbursal of small loans and increase absorption in agriculture, fishery, construction, small-scale industries and allied activities. From food processing to farm mechanization, there is a lot of scope," said Shaibal Gupta of Asian Development Research Institute
 
 Tata Institute of Social Sciences, Patna centre director Pushpendra said that sustaining the reverse migration for a month at quarantine centres was quite possible for the government with its resources. "After that most of the labourers will get engaged in paddy sowing. The challenges will increase after that period and the government will have to keep its plan ready," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

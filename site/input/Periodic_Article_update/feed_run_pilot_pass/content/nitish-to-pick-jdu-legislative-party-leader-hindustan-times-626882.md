@@ -1,4 +1,4 @@
-# Nitish to pick JD(U) legislative party leader | Hindustan Times
+# Nitish to pick JD(U) legislative party leader
 
 **Patna** — Janata Dal (United) legislators have authorised former chief minister Nitish Kumar to name a legislative party leader and deputy leader in the Vidhan Sabha, JD(U) spokesman and MLC Neeraj Kumar said on Monday.
 
@@ -25,5 +25,3 @@ In the changed political circumstances in Bihar, this meeting is also being view
 With 84 members in the 243-member Bihar Legislative Assembly, the JD(U) is a formidable force and the second largest party.
 
 Among those present at the meeting were Union minister and former JD(U) national president Rajiv Ranjan Singh alias Lalan Singh, JD(U) working president and Rajya Sabha MP Sanjay Jha, and deputy chief ministers Vijay Kumar Chaudhary and Bijendra Prasad Yadav.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -31,5 +31,3 @@ Earlier this month, an endeavour to groom woman leaders by a social organization
 Congress MLA Amita Bhushan too pitched for at least 33% reservation for women in the legislature. "Rest they can do themselves, as they have amply proved with whatever opportunities have come their way. It is high time all the political parties came forward to give women the representation they deserve and stop rhetoric. Women today are ready to take the mantle, but they are being denied their rights," she says.
 
 RJD MLA EjyaYadav said it was for the woman to take the initiative to make a place for themselves the male-dominated field. "They need to have the leadership quality and family support, as politics requires a lot of sacrifice. Things are gradually changing, but it will take time, as nothing comes easy," she says.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

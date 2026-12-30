@@ -1,4 +1,4 @@
-# 'Crank call' from CM lands official in soup | Hindustan Times
+# 'Crank call' from CM lands official in soup
 
 **Patna** — Call it a misunderstanding or sheer bad luck, but being "rude" to Chief Minister Nitish Kumar has led to Saharsa district magistrate NK Chaudhary's transfer.
 
@@ -7,5 +7,3 @@ After receiving a number of complaints about tardy flood relief in Saharsa at hi
 "The CM's secretary called thrice but I couldn't understand where the calls were coming from. It was all a misunderstanding," Chaudhary said, adding that he would go to Patna to clear it all up.
 
 In another development, Bettiah Sub-Divisional Police Officer Sajay Kumar was transferred after he was found guilty of lodging a false FIR against Pradeep Chandra Dubey, the brother of BJP MLA Satish Chandra Dubey, Home Secretary Afzal Amanullah said. The matter had led to a furore in the state BJP with several party leaders demanding action against the SDPO.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

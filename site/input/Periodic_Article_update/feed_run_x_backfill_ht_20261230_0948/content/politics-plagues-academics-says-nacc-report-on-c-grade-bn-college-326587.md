@@ -1,8 +1,6 @@
 # Politics plagues academics, says NACC report on 'C-grade' BN College
 
-**Patna** — PATNA
-
-After the 156-year-old Patna College, the oldest institution under Patna University and once known as "Oxford of the East", was ranked 'C' in 2019 by the National Assessment and Accreditation Council (NAAC), another premier institution of Bihar, 132-year-old BN College has also slid significantly from 'B++' to be ranked 'C' two years later.
+**Patna** — After the 156-year-old Patna College, the oldest institution under Patna University and once known as "Oxford of the East", was ranked 'C' in 2019 by the National Assessment and Accreditation Council (NAAC), another premier institution of Bihar, 132-year-old BN College has also slid significantly from 'B++' to be ranked 'C' two years later.
 
 One of the key weaknesses cited in the NAAC report for abysmal show of BN College, set up in 1889, is that "many of the faculty members are actively engaged in the political activities of the state that affects the academic work of the college", a well-known fact that heads of several colleges in the state talk about in private but are unable to raise it in public for the fear of backlash.
 
@@ -43,5 +41,3 @@ Patna Science College: B
 Magadh Mahila College: B+
 
 Vanijya Mahavidyalay: Disqualified
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

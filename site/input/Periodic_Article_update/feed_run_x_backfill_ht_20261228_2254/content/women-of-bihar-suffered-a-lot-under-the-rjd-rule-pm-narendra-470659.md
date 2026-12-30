@@ -29,5 +29,3 @@ Modi stressed that the free ration distribution scheme under the PM Garib Kalyan
 "It was a big relief for mothers and sisters. The scheme is still on, benefiting 8.5-crore people. Our government also started giving PM houses to families mostly in the name of women to make them real 'maalkin' (owners). For your health concerns there are Atushmaan Bharat, Matri Vandana and health check up schemes," he added.
 
 Modi also reminded the women of the drop in prices of all essential items due to reduction in GST rates during the festive season as a big relief to their household budget.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

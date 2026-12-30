@@ -1,7 +1,7 @@
 {
   "id": "x_2105115374991880262",
   "slug": "new-lawyers-in-bihar-to-get-5k-monthly-stipend-from-october-880262",
-  "title": "NEW LAWYERS IN BIHAR TO GET %5K MONTHLY STIPEND FROM OCTOBER",
+  "title": "New lawyers in Bihar to get ₹5K monthly stipend from October",
   "summary": "Stipend for young lawyers soon, Spl PP for speedy trial of Ritlal Yadav: AG",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -54,5 +54,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

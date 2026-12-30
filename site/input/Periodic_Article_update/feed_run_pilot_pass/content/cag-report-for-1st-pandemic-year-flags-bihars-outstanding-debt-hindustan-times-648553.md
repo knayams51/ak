@@ -1,4 +1,4 @@
-# CAG report for 1st pandemic year flags Bihar's outstanding debt | Hindustan Times
+# CAG report for 1st pandemic year flags Bihar's outstanding debt
 
 **Patna** — A report by Comptroller and Auditor General (CAG) of India on Bihar's finances for the fiscal 2020-21, which coincided with the first wave of Covid-19 pandemic and led to a lot of restrictions, has flagged the state's outstanding debt and high pendency of utilisation certificates for funds, saying the latter "is fraught with risk of misappropriation of fund and fraud".
 
@@ -17,5 +17,3 @@ Earlier, data of the union ministry of statistics and programme implementation (
 Sudhanshu Kumar, economist & associate professor, Centre for Economic Policy and Public Finance (CEPPF), Patna, said the report corresponds to the year affected by the Covid-19 pandemic, which severely affected the finances of many of the state governments across the country.
 
 "Although the stress is visible on the government finances through the audited numbers, the overall management of the state finances in Bihar is sustainable for the given level of expenditure. The state government could manage a higher level of expenditure with the help of transfers from the central government and the borrowings. Increasing outstanding debt leads to increase in interest payments, and the cost of borrowing is expected to increase further in the coming time with the monetary policy decision of increasing policy interest rates. The interest payments are part of the revenue account, which was in deficit during the year. The state has limited means to generate revenue from own sources, and therefore, further significant jump in the government expenditure requires special fiscal assistance from the central government," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

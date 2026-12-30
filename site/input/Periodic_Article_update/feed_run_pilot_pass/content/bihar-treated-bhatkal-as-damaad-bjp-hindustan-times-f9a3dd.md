@@ -1,4 +1,4 @@
-# Bihar treated Bhatkal as 'damaad': BJP | Hindustan Times
+# Bihar treated Bhatkal as 'damaad': BJP
 
 **Patna** — The BJP on Friday accused the Bihar government if treating the country's top terror suspects with kid gloves, as part of its larger policy of 'appeasing' such elements.
 
@@ -29,5 +29,3 @@ BJP vice-president CP Thakur said the Bihar government's soft approach towards t
 Modi and Thakir said Bhatkal and his IM were the key suspects even in the serial bomb blasts in Bodh Gaya. "Now that the NIA is probing the case, it will interrogate the terrorists in that connection. But Bihar cannot shy away from its responsibility in allowing it to happen".
 
 BJP MP from Darbhanga Kirti Azad said the attitude of "extolling terrorists would prove dangerous for the country".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

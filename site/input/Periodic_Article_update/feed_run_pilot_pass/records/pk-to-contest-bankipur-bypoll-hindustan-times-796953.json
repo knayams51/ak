@@ -1,14 +1,14 @@
 {
   "id": "101783252796953",
   "slug": "pk-to-contest-bankipur-bypoll-hindustan-times-796953",
-  "title": "PK to contest Bankipur bypoll | Hindustan Times",
+  "title": "PK to contest Bankipur bypoll",
   "summary": "Jan Suraaj Party announced Prashant Kishor as its candidate for Bankipur bypoll on July 30, aiming for political change in Bihar post-2025 elections.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-07-05T11:59:56.000Z",
   "modified_at": "2026-07-05T11:59:57.000Z",
-  "word_count": 861,
-  "reading_time_minutes": 5,
+  "word_count": 839,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/pk-to-contest-bankipur-bypoll-101783252796953.html",
       "original_article_id": "101783252796953",
       "published_at": "2026-07-05T11:59:56.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/pk-to-contest-bankipur-bypoll-101783252796953.html",
@@ -46,9 +47,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "864667e9f5b3cac868fd1efafbebb7ebaa818c6c506e4df09f70e2dbe67670d5",
+      "content_sha256": "7bd92052df88b18847f12c5aee3b98811372378bd0270efb24eb1dfe3726ad9a",
       "last_verified_at": "2026-08-29T12:46:16.231Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -33,5 +33,3 @@ On January 23, BPSC released the PT results. Out of 328990 candidates who took t
 Unaffected by continuing protests, flying allegations on social media and Opposition parties' support to the students, the BPSC also announce the dates for the Mains exam from April 25-30, except April 27, at Patna centres, along with the HC rider, even as the hearing in the case continued.
 
 BPSC all along stuck to its stand that there would be no re-test of the 70th combined competitive examination for all the students, while the government never showed any inclination to intervene, even as the students and their representatives remained firm on re-test citing gross irregularities.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

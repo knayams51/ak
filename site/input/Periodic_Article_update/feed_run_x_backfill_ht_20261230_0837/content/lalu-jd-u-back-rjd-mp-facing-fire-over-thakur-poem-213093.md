@@ -29,5 +29,3 @@ The former MP was even more scathing. "If it comes to our pride, we can lay down
 Poll strategist Prashant Kishor blamed RJD for orchestrating all this, saying it was an attempt to spread caste hatred in the society. "How it is possible that their MP is saying all this and Tejashwi Prasad Yadav has no idea," he said.
 
 RJD spokesman Rishi Mishra is learnt to have written to union home minister Amit Shah, seeking security for Jha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -21,5 +21,3 @@ The Deputy CM said that the water holding capacity of the rivers is continuously
 "Due to the silt, the river bed is constantly rising, which has led to the new highest water point (HFL) and unbridled siltation could affect the health of rivers.
 
 For the first time in the country, the Bihar Water Resources Restoration and Silt Management Policy 2026 has been made and there was need for a similar policy at the national level, he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

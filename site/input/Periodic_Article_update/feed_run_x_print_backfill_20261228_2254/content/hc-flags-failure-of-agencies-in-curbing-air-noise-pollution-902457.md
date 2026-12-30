@@ -1,4 +1,4 @@
-# HC flags failure of agencies in curbing air, noise pollution -
+# HC flags failure of agencies in curbing air, noise pollution
 
 **Patna** — Taking a stern view of rising noise and environmental pollution in the state capital, the Patna high court on Friday expressed displeasure over the tardy implementation of statutory regulations and poor enforcement mechanism.
 

@@ -19,5 +19,3 @@ Congress MLC and spokesperson Premchandra Mishra said the testing ratio in Bihar
 JD-U spokesman Neeraj Kumar, however, said any decision on elections rested with the EC. "Everyone knows it (coronavirus) is contagious. EC will also consider everything. Tejaswhi needs to look within before giving sermons. He is himself undertaking cycle yatras and addressing people through video conferencing, but asking others to refrain from it," he said.
 
 State BJP spokesperson Nikhil Anand said the RJD seemed to be in a mood to evade the electoral field after seeing the writing on the wall. "When, why and how the election will be held is for the EC to decide and RJD should not try to interfere with that. In these times (of pandemic), all the parties and people should work together to deal with it," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

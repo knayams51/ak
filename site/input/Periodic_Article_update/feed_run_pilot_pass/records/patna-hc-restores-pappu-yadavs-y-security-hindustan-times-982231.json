@@ -1,13 +1,13 @@
 {
   "id": "101779211982231",
   "slug": "patna-hc-restores-pappu-yadavs-y-security-hindustan-times-982231",
-  "title": "Patna HC restores Pappu Yadav's Y+ security | Hindustan Times",
+  "title": "Patna HC restores Pappu Yadav's Y+ security",
   "summary": "The Patna High Court restored Purnea MP Pappu Yadav's security to 'Y+' and directed the Bihar government to reassess his security cover.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-19T21:30:07.000Z",
   "modified_at": "2026-05-19T21:30:07.000Z",
-  "word_count": 376,
+  "word_count": 354,
   "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/patna-hc-restores-pappu-yadav-s-y-security-101779211982231.html",
       "original_article_id": "101779211982231",
       "published_at": "2026-05-19T21:30:07.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/patna-hc-restores-pappu-yadav-s-y-security-101779211982231.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "dae6c8be1245701ee3a10958781f14ae5ad142ab606697d05b09da0c095bb7f1",
+      "content_sha256": "f831f15bd2ad6dcacd75eb93c09b466ba595a54ec962d16d27bf6e1284814794",
       "last_verified_at": "2026-08-29T12:46:16.274Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

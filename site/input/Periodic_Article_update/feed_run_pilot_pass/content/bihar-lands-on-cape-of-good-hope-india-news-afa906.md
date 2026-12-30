@@ -1,4 +1,4 @@
-# Bihar lands on ?Cape of Good Hope' | India News
+# Bihar lands on 'Cape of Good Hope'
 
 **Patna** — If Nitish Kumar continues to maintain his position at the top of the popularity charts prepared by different surveys to rate Chief Ministers of the country, here is how. The recent nation-wide survey conducted by ORG-Marg and AC Nielsen, which bracketed Nitish with Gujarat Chief Minister Narendra Modi as the best-performing CM, has identified the areas and segments where Nitish has made the real difference. The survey was commissioned by India Today.
 
@@ -19,5 +19,3 @@ However, there were certain areas like garbage disposal, drinking water availabi
 In the power sector, 36 per cent of the respondents believed there was improvement, compared to 22 per cent thinking it had deteriorated. Another 29 per cent did not find any change. The survey included 11 parameters, including Railways and telephone (landline/mobile) both of which are Central subjects.
 
 Email Arun Kumar:arunkr@hindustantimes.com
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

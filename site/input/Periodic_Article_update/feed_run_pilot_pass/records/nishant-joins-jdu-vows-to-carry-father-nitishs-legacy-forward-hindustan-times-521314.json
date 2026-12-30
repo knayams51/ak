@@ -1,14 +1,14 @@
 {
   "id": "101772971521314",
   "slug": "nishant-joins-jdu-vows-to-carry-father-nitishs-legacy-forward-hindustan-times-521314",
-  "title": "Nishant joins JD(U); vows to carry father Nitish's legacy forward | Hindustan Times",
+  "title": "Nishant joins JD(U); vows to carry father Nitish's legacy forward",
   "summary": "'I will work for the party as an active member. My father has decided to go to the Rajya Sabha and I respect his decision. I will try to live up to the faith that the people and the party have shown in me,' said Nishant Kumar after his induction into JD(U)",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-08T12:05:20.000Z",
   "modified_at": "2026-03-08T12:05:20.000Z",
-  "word_count": 823,
-  "reading_time_minutes": 5,
+  "word_count": 801,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/nishant-joins-jd-u-vows-to-carry-father-nitish-s-legacy-forward-101772971521314.html",
       "original_article_id": "101772971521314",
       "published_at": "2026-03-08T12:05:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/nishant-joins-jd-u-vows-to-carry-father-nitish-s-legacy-forward-101772971521314.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "517adf3778972dca505747a706526b51f8e18be2a212421a5042212c2e0f19df",
+      "content_sha256": "7ed79a73f89204582c377410e6610f097f0b241c13575c002ebac45e2dcf0cc3",
       "last_verified_at": "2026-08-29T12:46:16.361Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

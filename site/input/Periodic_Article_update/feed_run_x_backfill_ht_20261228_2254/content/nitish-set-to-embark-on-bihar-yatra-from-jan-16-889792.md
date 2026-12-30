@@ -17,5 +17,3 @@ In the past, Kumar had embarked on several yatras, including 'Nyay Yatra', 'Adhi
 Preparations have already begun in the districts that the CM would visit in the first phase, with agenda aligned with the 7-Resolve-3, which focuses on industrialisation, job creation, women's empowerment, infrastructure and status of ongoing projects. The starting district will be West Champaran.
 
 Social analyst Prof NK Choudhary said that Nitish Kumar has been known for going on Yatras. "Now, his Yatra will also send a message that he remains in command amid speculations about his health. With the Opposition virtually wiped out, Nitish Kumar remains more comfortably placed than ever," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

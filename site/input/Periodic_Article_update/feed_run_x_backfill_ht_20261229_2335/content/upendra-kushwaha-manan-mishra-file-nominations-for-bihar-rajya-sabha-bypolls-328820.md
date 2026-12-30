@@ -1,6 +1,6 @@
 # Upendra Kushwaha, Manan Mishra file nominations for Bihar Rajya Sabha bypolls
 
-**Patna** — Patna: Former Union minister Upendra Kushwaha and Bar Council of India (BCI) chairman Manan Kumar Mishra filed on Wednesday their nominations as the Bharatiya Janata Party (BJP) candidates at the Bihar Legislative Assembly for the bypolls on two Rajya Sabha seats.
+**Patna** — Former Union minister Upendra Kushwaha and Bar Council of India (BCI) chairman Manan Kumar Mishra filed on Wednesday their nominations as the Bharatiya Janata Party (BJP) candidates at the Bihar Legislative Assembly for the bypolls on two Rajya Sabha seats.
 
 With the last date of filing on August 21, both the candidates are set to be elected unopposed, as the opposition has not fielded any candidate.
 
@@ -15,5 +15,3 @@ Mishra thanked the BJP leadership for giving him the opportunity and said that h
 The two vacant seats include one of the BJP and another of the Rashtriya Janata Dal (RJD) after BJP leader Vivek Thakur was elected from Nawada, and RJD MP Misa Bharti was elected from Pataliputra seats.
 
 This will be the second stint for Kushwaha in the Rajya Sabha. Earlier, he was a member of the Lok Sabha, the Bihar Vidhan Sabha, and the Vidhan Parishad. For Mishra, it will be the first entry to the Rajya Sabha.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

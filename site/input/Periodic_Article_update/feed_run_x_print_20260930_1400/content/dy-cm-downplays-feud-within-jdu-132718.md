@@ -1,4 +1,4 @@
-# Dy CM downplays feud’ within JD(U)
+# Dy CM downplays 'feud' within JD(U)
 
 **Patna** — arunhs @hndustantenes.com
 

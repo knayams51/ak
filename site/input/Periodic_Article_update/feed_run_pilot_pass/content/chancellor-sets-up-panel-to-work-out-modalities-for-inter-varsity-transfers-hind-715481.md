@@ -1,4 +1,4 @@
-# Chancellor sets up panel to work out modalities for inter-varsity transfers | Hindustan Times
+# Chancellor sets up panel to work out modalities for inter-varsity transfers
 
 **Patna** — In view of growing number of applications requesting inter-university transfer of teachers, the Chancellor's Secretariat has constituted a committee to work out the modalities in keeping with the provisions laid down in the Bihar State Universities' Act, 1976.
 
@@ -23,5 +23,3 @@ This exercise of appointment to various teaching posts in a university is done t
 On the other hand, recruitment to the various non-teaching posts is made treating one single university as a separate and distinct cadre with only intra-university transfer obligations/considerations.
 
 There are 13 state universities governed by the BSU Act, 1976, besides the PU, the AKU, the BASU and the BAU-all of which are regulated by their own and separate Acts passed by the State Legislature.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

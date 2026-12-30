@@ -3,11 +3,11 @@
   "slug": "pm-modis-function-at-madhubani-tomorrow-to-be-sober-132946",
   "title": "PM Modi's function at Madhubani tomorrow to be sober",
   "summary": "PM Modi's visit to Madhubani on National Panchayati Raj Day will include addressing PRIs, inaugurating projects, and responding to recent terror attacks.",
-  "byline": "Arun Kumar, Bishnu K Jha",
+  "byline": "Arun Kumar and Bishnu K Jha",
   "dateline": "Patna",
   "published_at": "2025-04-23T13:32:12.000Z",
   "modified_at": "2025-04-23T13:32:13.000Z",
-  "word_count": 515,
+  "word_count": 493,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "0f6a92a6dcf6311ce327592e3dd185f5ae59a1d22f20fb2fd96f1fad19f69519",
+      "content_sha256": "09d15c6c9257a9e7646782a88922530e3b35bc993951874400fe97d05cf702a0",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

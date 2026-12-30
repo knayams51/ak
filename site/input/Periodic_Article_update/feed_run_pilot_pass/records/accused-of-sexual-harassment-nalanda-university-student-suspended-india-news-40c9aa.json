@@ -1,13 +1,13 @@
 {
   "id": "1108a4c7e740c9aa",
   "slug": "accused-of-sexual-harassment-nalanda-university-student-suspended-india-news-40c9aa",
-  "title": "Accused of sexual harassment, Nalanda University student suspended | India News",
+  "title": "Accused of sexual harassment, Nalanda University student suspended",
   "summary": "Upon approval from NU chancellor Dr Vijay Bhatkar, the accused student was put under suspension, confirmed NU communications director Smita Polite. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-03-29T16:15:06.000Z",
   "modified_at": "2017-03-29T17:07:34.000Z",
-  "word_count": 326,
+  "word_count": 304,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/accused-of-sexual-harassment-nalanda-university-student-suspended/story-Hjt4kq32IPNQoRFSf2bObJ.html",
       "original_article_id": "1108a4c7e740c9aa",
       "published_at": "2017-03-29T16:15:06.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/accused-of-sexual-harassment-nalanda-university-student-suspended/story-Hjt4kq32IPNQoRFSf2bObJ.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "87e6a644fa323d184052a4f34fd3e4c23890f52d9f23cd2856344fc06d45ef66",
+      "content_sha256": "d033918b97796595798ef35fdae1bbe73b519de304a8f9f1b75557f612792ac9",
       "last_verified_at": "2026-08-29T12:46:16.511Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

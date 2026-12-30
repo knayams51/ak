@@ -13,5 +13,3 @@ Maintaining that the scheme will be helpful in recharging the falling water tabl
 The trial run of supplying the Ganga water to Gangaji Rajgrih Reservoir, constructed in Rajgir, was completed on July 7; to Tetar reservoir in Gaya on October 8, while the same was achieved for the tank reservoir and water treatment plant at Abgilla on October 14. The surplus Ganga water is lifted and transported through pipeline to an intake well-cum-pump house near Hathidah ghat in Mokama area of Patna and then taken to the arid towns through pipeline where storage points have been developed.
 
 Though some experts are apprehensive about the viability of the project in the long run and its impact on the Mokama tal area, which is the pulse producing region, besides the river ecology, Jha said the project was started only after extensive study and would have only positives.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

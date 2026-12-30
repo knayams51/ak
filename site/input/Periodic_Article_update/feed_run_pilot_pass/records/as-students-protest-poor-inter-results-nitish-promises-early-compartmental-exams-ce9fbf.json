@@ -1,14 +1,14 @@
 {
   "id": "e1d58ead6ece9fbf",
   "slug": "as-students-protest-poor-inter-results-nitish-promises-early-compartmental-exams-ce9fbf",
-  "title": "As students protest poor inter results, Nitish promises early compartmental exams | Hindustan Times",
+  "title": "As students protest poor inter results, Nitish promises early compartmental exams",
   "summary": "With a pass percentage of just 35, the Bihar school examination board intermediate results, declared on Tuesday, have triggered a series of suicides by examinees who failed the test.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-05-31T15:32:38.000Z",
   "modified_at": "2017-05-31T15:32:38.000Z",
-  "word_count": 603,
-  "reading_time_minutes": 4,
+  "word_count": 581,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/as-students-protest-poor-inter-results-nitish-promises-early-compartmental-exams/story-UEbyFjKnqkH5kZjKJJSMyL.html",
       "original_article_id": "e1d58ead6ece9fbf",
       "published_at": "2017-05-31T15:32:38.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/as-students-protest-poor-inter-results-nitish-promises-early-compartmental-exams/story-UEbyFjKnqkH5kZjKJJSMyL.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "fa3635571d9b2d328f7826c83cbfd483447046d202c89c061c5603f9a428350f",
+      "content_sha256": "10047a311797763cab550997913aad3c2d045e67c80b9a98796072cca8e82776",
       "last_verified_at": "2026-08-29T12:46:16.497Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

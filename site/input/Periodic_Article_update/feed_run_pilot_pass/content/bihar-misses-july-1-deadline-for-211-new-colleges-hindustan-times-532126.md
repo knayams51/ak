@@ -1,4 +1,4 @@
-# Bihar misses July 1 deadline for 211 new colleges | Hindustan Times
+# Bihar misses July 1 deadline for 211 new colleges
 
 **Patna** — The Bihar government's ambitious plan to start 211 new colleges to ensure a college in each of the state's 534 blocks from July 1 hasn't materialised and the government will soon come up with a schedule for the project, a senior official in the department of higher education said.
 
@@ -27,5 +27,3 @@ A former vice chancellor, however, said that rushing things might create more pr
 Last month, the Chancellor's Secretariat prepared a draft statute for engaging fixed-term faculty in six subjects in the 211 proposed degree colleges in blocks, which don't have such colleges, under the concerned state universities of Bihar and circulated it for opinion.
 
 Apart from general academic qualifications, the statute mandated that a candidate must have qualified the National Eligibility Test (NET) for Assistant Professors conducted by the UGC/CSIR twice a year or an equivalent examination conducted by the UGC in the concerned subject or have a PhD in accordance with the UGC (Minimum Standards and Procedures for Award of PhD Degree) Regulations.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

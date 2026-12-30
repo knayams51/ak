@@ -19,5 +19,3 @@ Governor Rajendra Vishwanath Arlekar said that it was important to have timely e
 Earlier, CUSB VC KN Singh, in his welcome address, said that the institution started in 2009 and shifted to its own campus barely five years ago and it was striving for excellence. "CUSB got the highest A++ grade from NAAC this year, has adopted the New Education Policy (NEP) and has started new courses in artificial intelligence (AI) and data science to cater to 21st century needs. The Centre has also provided ₹100-crore assistance to the university, which is trying to be the growth engine of the region," he added.
 
 On the occasion, 1142 students of Undergraduate (UG), Postgraduate (PG) and M.Phil./Ph.D. level, who passed out during 2018, 2019 and 2020, were awarded degrees, while the toppers also received Chancellor Gold Medal, School Gold Medal and Department Gold Medal.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

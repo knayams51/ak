@@ -4,10 +4,10 @@
   "title": "Nitish Kumar meets Bihar governor, will take oath for 10th time tomorrow morning",
   "summary": "Nitish Kumar was elected as leader of the newly elected MLAs of the five-party alliance on Wednesday",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-11-19T13:54:58.000Z",
   "modified_at": "2025-11-19T13:54:59.000Z",
-  "word_count": 399,
+  "word_count": 376,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "ee30c51ccb77c7dbc9b8eda79ff4c858f69e5491951696685c75bccee622cd6c",
+      "content_sha256": "70a4b95baa37dffb7512c112546b9ccb5c76c9c6785d4e6de515eb83fd84eefa",
       "last_verified_at": "2026-12-28T17:24:42.973Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

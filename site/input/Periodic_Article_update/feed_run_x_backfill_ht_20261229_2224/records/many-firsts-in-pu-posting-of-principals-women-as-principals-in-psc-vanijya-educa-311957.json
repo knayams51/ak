@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2025-07-03T03:19:51.000Z",
   "modified_at": "2025-07-03T03:19:53.000Z",
-  "word_count": 462,
-  "reading_time_minutes": 3,
+  "word_count": 440,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "33251e5777a71fa946bf04649aebb7bbe0636942806fc2a5bb5cf903f1442c80",
+      "content_sha256": "4d2d1a2af38a6366b99c5b53fa7985d072ff3f46ce455093bcef74239c33d7bf",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "many-firsts-in-pu-postings-as-5-colleges-get-new-principals-830521",
+  "companion_label": "Print Clipping"
 }

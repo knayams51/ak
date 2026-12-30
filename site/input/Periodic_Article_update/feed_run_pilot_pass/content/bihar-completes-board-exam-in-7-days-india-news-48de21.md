@@ -1,4 +1,4 @@
-# Bihar completes Board exam in 7 days | India News
+# Bihar completes Board exam in 7 days
 
 **Patna** — The Bihar School Examination Board (BSEB) has achieved a unique feat of completing the secondary examination process in the shortest time in the country. It completed the process in just seven days, way ahead of the Central Board of Secondary Education (CBSE), which took 24 days, and other state school boards.
 
@@ -13,5 +13,3 @@ In terms of pass percentage, Bihar finished seventh with 70.07 per cent, which i
 Bihar, however, finished sixth in terms of pass percentage of girls, with 71.29 per cent. Tamil Nadu again finished at the top with 80.73 per cent girls clearing the exams. In terms of pass percentage of Scheduled Caste students, Bihar was ranked seventh, with 62.73 per cent. Nagaland had the highest pass percentage of SC students with 90.32 per cent, followed by Jharkhand (68.50 per cent).
 
 At the senior secondary level (Plus Two), however, Bihar was ranked 14th both in terms of number of days taken for completing the examination process and declaration of results. It took 32 days for completing the process and 53 days for declaration of results. CBSE took 32 days to complete the exam process and 51 days for declaration of results.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

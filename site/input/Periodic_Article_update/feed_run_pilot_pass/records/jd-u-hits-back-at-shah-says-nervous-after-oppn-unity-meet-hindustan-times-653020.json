@@ -1,14 +1,14 @@
 {
   "id": "101688053653020",
   "slug": "jd-u-hits-back-at-shah-says-nervous-after-oppn-unity-meet-hindustan-times-653020",
-  "title": "JD-U hits back at Shah, says nervous after Oppn unity meet | Hindustan Times",
+  "title": "JD-U hits back at Shah, says nervous after Oppn unity meet",
   "summary": "Shah called Bihar chief minister Nitish Kumar as \"paltu (one who takes frequent U-turns)\" and the June 23 Opposition unity meeting in Patna a gathering of \"dynasts soaked in corruption\".",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2023-06-29T15:47:32.000Z",
   "modified_at": "2023-06-29T15:47:34.000Z",
-  "word_count": 415,
-  "reading_time_minutes": 3,
+  "word_count": 393,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/jdu-slams-home-minister-amit-shah-for-disparaging-remarks-against-cm-nitish-kumar-calls-out-lies-and-rhetoric-101688053653020.html",
       "original_article_id": "101688053653020",
       "published_at": "2023-06-29T15:47:32.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/jdu-slams-home-minister-amit-shah-for-disparaging-remarks-against-cm-nitish-kumar-calls-out-lies-and-rhetoric-101688053653020.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "bdc7308f76f2feb7c1faab0e0e9a85ca08e652b18b3185408af62b42d87246fd",
+      "content_sha256": "ef74bc989ca49deaf666f657dc57a0d45d3370f1368f38835985a756bc4e2cc5",
       "last_verified_at": "2026-08-29T12:46:16.430Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

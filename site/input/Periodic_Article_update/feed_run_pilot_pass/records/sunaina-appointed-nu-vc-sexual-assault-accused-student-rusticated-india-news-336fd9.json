@@ -1,13 +1,13 @@
 {
   "id": "6af3a5cbe9336fd9",
   "slug": "sunaina-appointed-nu-vc-sexual-assault-accused-student-rusticated-india-news-336fd9",
-  "title": "Sunaina appointed NU VC; sexual assault accused student rusticated | India News",
+  "title": "Sunaina appointed NU VC; sexual assault accused student rusticated",
   "summary": "President, who is also the visitor of NU, signed the letter appointing Sunaina Singh, at present vice chancellor of the English and Foreign Language University (EFLU), Hyderabad, on Tuesday. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2017-03-30T05:39:27.000Z",
   "modified_at": "2017-04-28T09:18:33.000Z",
-  "word_count": 571,
+  "word_count": 549,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/nalanda-univ-turmoil-sunaina-appointed-vc-sexual-assault-accused-student-rusticated/story-QrrA7q1hzYDa84M1kbNP6M.html",
       "original_article_id": "6af3a5cbe9336fd9",
       "published_at": "2017-03-30T05:39:27.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/nalanda-univ-turmoil-sunaina-appointed-vc-sexual-assault-accused-student-rusticated/story-QrrA7q1hzYDa84M1kbNP6M.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "c6209c7e42514c19b6b955fa843fd527f5cde9eddcbcfb7c0a30b7ddf3b0f77e",
+      "content_sha256": "5993faeca4b0883e579333e66a93f4fd8d80a8e163cbc5ab16e6b75a1a5a440e",
       "last_verified_at": "2026-08-29T12:46:16.510Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

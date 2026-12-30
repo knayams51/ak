@@ -11,5 +11,3 @@ Choudhary said that in the past, the use of Ganga water was banned for years by 
 The deputy CM said that permission for the proposed Pirpanti thermal power plant in Bihar and the nuclear power plant at Siwan and Banka was also uncertain.
 
 "If the Ministry of Jal Shakti does not allow Bihar to use Ganga water all through the year, the end of international treaty will not have much meaning for Bihar. At present, use of Ganga water is allowed only for four months in Bihar. The state needs permission to use Ganga water throughout the year for its irrigation, energy and industrial needs," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

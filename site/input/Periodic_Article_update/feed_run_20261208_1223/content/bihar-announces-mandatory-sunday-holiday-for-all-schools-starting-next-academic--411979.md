@@ -15,5 +15,3 @@ Tiwari said the government would sanction posts of Urdu and Sanskrit teachers in
 Tiwari said that there is no room for any confusion or controversy, as he has talked to leaders of all communities and all seem one on uniformity and quality in education.
 
 Janata Dal (United) spokesman Rajiv Ranjan Prasad said there was no need for the minorities to feel uncomfortable or insecure. "I assure the minorities that I will discuss the matter with the chief minister [Samrat Choudhary]."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

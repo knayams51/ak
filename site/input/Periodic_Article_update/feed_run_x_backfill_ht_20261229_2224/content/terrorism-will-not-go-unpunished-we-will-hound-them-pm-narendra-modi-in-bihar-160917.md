@@ -21,5 +21,3 @@ Maintaining that peace and safety were the two prerequisites for development, th
 PM Modi was in Bihar for the National Panchayati Raj Day programme where he laid the foundation stone worth ₹1,170-crore of development projects, including LPG bottling plant and rail unloading facility.
 
 He also inaugurated projects worth ₹5030-crore, including rail lines and bridges, flagged off four trains, distributed benefits worth ₹930-crore to two-lakh self-help groups and approval letters to 15-lakh new beneficiaries under the PM Awas Yojana - Gramin and keys of houses to 1.54 lakh beneficiaries under PAAU -G and PM AY-U.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

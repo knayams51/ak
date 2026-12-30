@@ -1,4 +1,4 @@
-# Lalu attacks Centre, state on Bihar's unending flood woes | Hindustan Times
+# Lalu attacks Centre, state on Bihar's unending flood woes
 
 **Patna** — Amidst devastating flood across Bihar and the JD(U) launching 'Nitish Samvad' across the state, RJD chief Lalu Prasad Yadav on Tuesday took to X to attack the Centre and the state government.
 
@@ -19,5 +19,3 @@ Meanwhile, deputy CM Vijay Choudhary, a senior JD(U) leader, accused Yadav and t
 Choudhary said the obligation to release 1500 cusecs of water from Bihar during the lean period should be abolished, as it adversely affected many parts of the state. "This water can be used to fulfil the essential needs of Bihar like industrial development, drinking water and irrigation," he added.
 
 "Nitish Kumar has been consistently raising water issues of Bihar at various platform. He has been highlighting the need to review Farakka agreement and the Centre's assurance is a positive indication," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

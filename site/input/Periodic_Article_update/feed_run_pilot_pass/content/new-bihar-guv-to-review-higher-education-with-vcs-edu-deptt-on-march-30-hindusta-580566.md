@@ -1,4 +1,4 @@
-# New Bihar Guv to review higher education with VCs, edu deptt on March 30 | Hindustan Times
+# New Bihar Guv to review higher education with VCs, edu deptt on March 30
 
 **Patna** — Bihar governor Lt Gen (Rtd) Syed Aata Hasnain will hold his first meeting to review the higher education scenario, which remained the Achilles heel for the Nitish Kumar government, with the vice chancellors, education minister and other department officials at Raj Bhawan on March 30, said a senior Raj Bhawan official.
 
@@ -29,5 +29,3 @@ The apex court had, in an unprecedented move in 2013, quashed the appointment of
 It was during Konwar's tenure that the matter of appointment of VCs went up to the SC and laid the foundation for a transparent mechanism of VCs through search committee, though later its impact was also diluted as several VCs ended up getting arrested or had to leave midway through their terms on corruption charges.
 
 Former Bihar governor Rajendra Vishwanath Achlekar had tried to restore sanctity of campuses by reviving the old tradition of chairing the Senate meeting of the universities. This was the first time in many decades that the governor, in the capacity of chancellor, chaired the senate meetings of universities, but the process got discontinued after his short tenure.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

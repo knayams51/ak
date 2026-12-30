@@ -1,4 +1,4 @@
-# PUSU polls put off till further orders after unsavoury incidents | Hindustan Times
+# PUSU polls put off till further orders after unsavoury incidents
 
 **Patna** — Patna University Students' Union (PUSU) elections, 2025-26 , which was scheduled on February 28, has even postponed till further orders in view of some "unprecedented incident," said a Patna University notification issued on Saturday evening.
 
@@ -19,5 +19,3 @@ Saturday was the day when the names of the candidate for various central panel a
 "All the candidates had been requested to go through the 'Code of Conduct, the Rules of Election and Campaigning and the statute issued by thr Raj Bhawan'. The dos and don'ts were clearly laid down in keeping with the recommendations of the Lyngdoh committee to ensure election in a campus-centric, peaceful and healthy atmosphere," said the official.
 
 This time the election was announced before the end of the one-year stipulated tenure of the PUSU to lay a platform for timely polls in future. The election in 2025 was held after a gap of over two years, while in the past elections remained held up for years. After 1984, PUSU polls could not be held due to fear of violence till 2012 and after a gap of over five years it was held in 2018.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

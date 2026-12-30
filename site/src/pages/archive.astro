@@ -40,10 +40,10 @@ const htDigitalCount = articlesData.filter(a => !a.is_author_blog && !a.is_print
       </p>
 
       {/* Year Jump Pills */}
-      <div class="year-pills-wrap">
+      <div class="year-pills-wrap" id="archiveYearPills">
         {sortedYears.map(year => (
-          <a href={`#year-${year}`} class="btn btn-outline year-pill">
-            {year} <span class="year-count">({articlesByYear[year].length})</span>
+          <a href={`#year-${year}`} class="btn btn-outline year-pill" data-year-pill={year}>
+            {year} <span class="year-count" data-year-pill-count={year}>({articlesByYear[year].length})</span>
           </a>
         ))}
       </div>
@@ -123,6 +123,13 @@ const htDigitalCount = articlesData.filter(a => !a.is_author_blog && !a.is_print
         const meta = sec.querySelector('.year-meta');
         if (meta) {
           meta.textContent = `(${secVisible} ${secVisible === 1 ? 'dispatch' : 'dispatches'})`;
+        }
+        const year = sec.getAttribute('data-year');
+        if (year) {
+          const pill = document.querySelector(`[data-year-pill="${year}"]`) as HTMLElement | null;
+          const pillCount = document.querySelector(`[data-year-pill-count="${year}"]`);
+          if (pillCount) pillCount.textContent = `(${secVisible})`;
+          if (pill) pill.style.display = secVisible > 0 ? 'inline-flex' : 'none';
         }
         totalVisible += secVisible;
       });

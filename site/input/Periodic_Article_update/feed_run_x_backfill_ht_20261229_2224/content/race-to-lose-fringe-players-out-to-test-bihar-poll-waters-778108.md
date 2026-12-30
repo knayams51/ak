@@ -23,5 +23,3 @@ More than 80% of candidates in Bihar had forfeited their security deposits in th
 "The 2020 Assembly election results showed how close it could get and how small could be the margin of error. Given that, vote splitting could turn out to be a big spoiler either way. Elections these days are more a matter of strategy and that makes every vote important, irrespective of whether it is added or deleted from rivals," said former director of AN Sinha Institute of Social Studied, DM Diwakar.
 
 He, however, expressed surprise about the election funding to these parties. "Fighting election is no more the cup of tea of a common man. It is becoming more and more capital intensive and that makes me wonder why so many fringe players will join the race to lose. There is, however, also a different side to it. More parties mean more opportunities for candidates, who can go anywhere if denied ticket by their respective parties," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

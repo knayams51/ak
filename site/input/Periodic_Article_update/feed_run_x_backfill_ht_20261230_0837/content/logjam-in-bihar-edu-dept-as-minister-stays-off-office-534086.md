@@ -27,5 +27,3 @@ The ACS has been highlighting lack of upkeep and amenities in government schools
 Last week, Pathak had written to all the district magistrates that he had vested administrative and financial powers with the headmasters to spend up to ₹5 lakh, as the condition of government schools in Bihar was not good in terms of upkeep, provision of basic facilities like drinking water and toilets and academic atmosphere, even though ₹1400 crore remain unutilised in the bank accounts of schools, apart from the account of Centre's flagship Samagra Shiksha Abhiyaan (SSA).
 
 Pathak was not available for his response on the situation in the education department.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

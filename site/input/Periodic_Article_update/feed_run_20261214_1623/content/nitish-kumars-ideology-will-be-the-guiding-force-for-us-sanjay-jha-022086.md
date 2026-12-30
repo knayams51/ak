@@ -29,5 +29,3 @@ Move to expand the party in Uttar Pradesh ahead of the 2027 assembly elections s
 Will a party head from the Brahmin community be acceptable in the JD(U)?
 
 Well, anyone is acceptable in the JD(U), because that is how Nitish Kumar has groomed it. Caste and creed don't matter much, ideology certainly does. Nitish Kumar's development work has not been for any particular section or community. It has reached out to all sections in equal measure. As a result, the JD(U) gets votes from all sections, especially women. That will remain the guiding principle of the party whoever heads it. This is not the first time an upper caste will head the party, but Nitish Kumar remains the undisputed force.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

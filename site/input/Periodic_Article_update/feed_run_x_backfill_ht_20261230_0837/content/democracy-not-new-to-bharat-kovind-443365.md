@@ -17,5 +17,3 @@ Arlekar, in his address, said he was felt proud when he got to know from Prime M
 The Assam CM said that it was time to change the ecosystem that gives credit for everything positive to outside and the textbooks also need to give a clear picture about country's rich democratic legacy.
 
 Lekhi, at the outset, gave examples from the Rig Ved and Atharva Ved to underline ancient historical evidences through references of institutions pointed to the deep roots of democracy in Bharat. "It is n our DNA. It was also reflected at the G20 summit which came out with a joint declaration, as all got together for the right cause. Plurality and tolerance have been part of our civilisation. Sanatan has always existed and we drew strength from it. All these combine to make democracy the national spirit of India," she said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

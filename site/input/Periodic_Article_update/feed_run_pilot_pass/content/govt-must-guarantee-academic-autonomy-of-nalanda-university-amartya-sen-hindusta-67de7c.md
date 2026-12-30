@@ -1,4 +1,4 @@
-# Govt must guarantee academic autonomy of Nalanda University: Amartya Sen | Hindustan Times
+# Govt must guarantee academic autonomy of Nalanda University: Amartya Sen
 
 **Patna** — Chancellor of Nalanda University, Prof Amartya Sen, has withdrawn his candidature for a second term as head of the transnational Nalanda University in Bihar citing political interference. Here he speaks to ARUN KUMAR in an exclusive interview about the need to restrain political interference and greater academic autonomy. He has also cleared the mist over university spendingsHow tough is it for you not to be be at the head of Nalanda's revival?
 
@@ -27,5 +27,3 @@ I have not spoken to Nitish Kumar since he took over as the chief minister again
 How do you see Nalanda without you? The teachers and employees are disheartened by your exit?
 
 They will not be disheartened if (1) the new chancellor has impeccable intellectual credentials, and (2) the government guarantees NU's academic autonomy, with an academically high quality governing board. The academic plans for the future, which are being pursued in depth and detail, need not be disrupted in the best interest of Nalanda University and this will help prevent students and teachers from being disheartened.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

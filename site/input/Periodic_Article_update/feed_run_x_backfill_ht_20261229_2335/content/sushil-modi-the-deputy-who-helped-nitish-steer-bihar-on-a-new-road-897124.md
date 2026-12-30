@@ -31,5 +31,3 @@ Modi presented the state budget 11 times. Though he did not have finance backgro
 "He has an insatiable thirst to understand the nuances of finance and find ways to do the maximum for Bihar. He has a very inquisitive as well as receptive mind and that is good news for Bihar," is how once economist late Shaibal Gupta, who was fully involved with state's budget preparation, had remarked about him.
 
 For the journalists, however, his annual ritual of throwing a Banarsi Chaat party will be missed. It was one occasion when he hardly missed anyone, working or retired, to ensure a unique congregation and talked his heart out, shedding all his inhibitions, if he had any. "I know even journalists don't get opportunity to meet often. I also get an opportunity to meet you all through this small initiative," he would say.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

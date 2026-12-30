@@ -1,4 +1,4 @@
-# SD Sanjay appointed new Advocate General of Bihar | Hindustan Times
+# SD Sanjay appointed new Advocate General of Bihar
 
 **Patna** — Additional Solicitor General of India for the Supreme Court, Satya Darshi Sanjay, has been appointed the new Advocate General of Bihar. A cabinet notification to this effect was issued by Bihar's law department on Thursday. He took charge on Thursday itself.
 
@@ -27,5 +27,3 @@ After relinquishing his charge as Additional Solicitor General of India, Patna h
 Sanjay has long been associated with various social organisations. He is closely associated with the Dadhichi Dehdan Samiti - an organisation dedicated to promoting awareness of eye, organ, and body donation and encourages people to pledge their support to the cause. He is also associated with the Bharat Vikas Viklang Nyas, which runs a hospital in Patna for the physically challenged.
 
 The announcement has been met with widespread acclaim from the legal community. Prominent figures, including Manan Kumar Mishra, chairman of the Bar Council of India; Government Advocate Prashant Partap and Advocates' Association president Yogesh Chandra Verma extended their heartfelt congratulations to the newly- appointed AG. Several other leading lawyers also hailed the decision, expressing confidence that his leadership will greatly benefit the state's legal framework.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

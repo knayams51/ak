@@ -3,7 +3,7 @@
   "slug": "wishant-kumar-nitishs-son-pawan-singh-in-bjp-jdu-lists-for-m-647480-p1",
   "title": "Nitish’s son, Pawan Singh in BJP-JD(U) lists for MLC polls",
   "summary": "Nitish’s son, singer Pawan Singh in BJP-JD(U) names for MLC polls",
-  "byline": "Arun Kumar & Vijay Swaroop",
+  "byline": "Arun Kumar and Vijay Swaroop",
   "dateline": "Patna",
   "published_at": "2026-06-05T23:56:53.229Z",
   "modified_at": "2026-06-05T23:56:53.229Z",
@@ -57,5 +57,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

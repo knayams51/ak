@@ -13,5 +13,3 @@ Baikunthpur MLA Mithilesh Tiwari and Dehri MLA Rajeev Ranjan Singh alias Sonu Si
 Launched on March 22, 2021, by senior IPS Officer Vikas Vaibhav, the Let's Inspire Bihar campaign aims to create a developed Bihar and, consequently, a developed India by 2047 where none could feel the need to leave Bihar for education, employment, or healthcare.
 
 Vaibhav stressed the need to transcend divisions and restore Bihar's historical and cultural legacy. "The strong resonance of a "New Bihar" is clearly evident at the conclave. The nation is watching Bihar's transformation with hope," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

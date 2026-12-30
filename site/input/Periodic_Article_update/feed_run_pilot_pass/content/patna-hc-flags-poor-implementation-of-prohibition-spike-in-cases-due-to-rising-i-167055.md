@@ -1,4 +1,4 @@
-# Patna HC flags poor implementation of prohibition, spike in cases due to rising illicit liquor trade | Hindustan Times
+# Patna HC flags poor implementation of prohibition, spike in cases due to rising illicit liquor trade
 
 **Patna** — The Patna high court has expressed concern over increasing illicit trade of liquor leading to increase in number of cases in the lower court and the Patna High Court and failure of the State machinery to effectively implement the provision of the Bihar Prohibition and Excise Act, 2016.
 
@@ -23,5 +23,3 @@ The judge pointed to the recent trend of smuggling illicit liquor through minors
 "The consumers of illicit liquor laced with methyl alcohol and Urea (fertilizer) or dangerous drugs have lost their life in lakhs in the State. Scientifically, even 5 mililitres of Methyl alcohol is enough to make one blind and more than 10 mililitres is often fatal, while the other side effects manifest in the form of kidney failure," he added.
 
 Directing the release of petitioner on pre-arrest bail, the court also had an advice for the Chief Secretary. "The Court must not abdicate from its constitutional duty to advise the Chief Secretary to take proper care of the petitioner and his rehabilitation, having failed to carry the mandate of Article 47 of the Constitution of India in its true spirit, particularly in those case where juvenile or those who are aged between 18 to 35 years and indulged in offences relating to Excise Act, 2016.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

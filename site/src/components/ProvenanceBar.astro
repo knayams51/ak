@@ -1,86 +1,234 @@
 ---
-const { provenance, title = "Article", isAuthorBlog = false } = Astro.props;
+const { article, provenance, title = "Article", isAuthorBlog = false } = Astro.props;
 if (!provenance && !isAuthorBlog) return null;
 
-const { primary_source, archival_source, document_provenance } = provenance || {};
+const { primary_source, archival_source, document_provenance, verification } = provenance || {};
 const authorBlog = Boolean(
   isAuthorBlog ||
   primary_source?.is_author_blog ||
   primary_source?.publication === "Author's Blog"
 );
+const isPrintExclusive = Boolean(
+  article?.is_print_exclusive ||
+  primary_source?.is_print_exclusive
+);
+const editionLabel = authorBlog
+  ? (primary_source?.edition || 'Original Essay / Commentary')
+  : (isPrintExclusive ? 'Patna Print Broadsheet' : (primary_source?.edition || 'Hindustan Times Digital'));
+const dateline = article?.dateline || primary_source?.dateline || 'Patna';
+const canonicalUrl = primary_source?.canonical_url || '';
+const xStatusUrl = archival_source?.x_status_url || '';
+const hasDistinctXUrl = Boolean(xStatusUrl && xStatusUrl !== canonicalUrl);
+const waybackUrl = archival_source?.wayback_url || '';
+const hasWaybackTimestamp = Boolean(archival_source?.wayback_timestamp);
+const waybackLabel = hasWaybackTimestamp ? 'Wayback Snapshot ↗' : 'Wayback Lookup ↗';
+const waybackTitle = hasWaybackTimestamp
+  ? `Timestamped Wayback Machine snapshot (${archival_source.wayback_timestamp})`
+  : 'Look up this URL on the Internet Archive Wayback Machine (no timestamped capture stored yet)';
+const hasRealPdf = Boolean(
+  document_provenance?.has_pdf_scan &&
+  document_provenance?.pdf_public_url &&
+  /\.pdf(?:$|[?#])/i.test(String(document_provenance.pdf_public_url))
+);
+const hasSupportingDoc = Boolean(
+  document_provenance?.has_supporting_document &&
+  document_provenance?.supporting_document_public_url
+);
+const supportingDocLabel = document_provenance?.supporting_document_label || 'Supporting Document';
+const contentHash = verification?.content_sha256 || '';
+const shortHash = contentHash ? `${contentHash.slice(0, 12)}…${contentHash.slice(-6)}` : '';
+const transcriptionMethod = verification?.transcription_method || '';
+const needsReacquire = Boolean(verification?.partial_scan_needs_reacquire);
+const integrityLabel = needsReacquire
+  ? 'Partial Scan — Re-acquisition Pending'
+  : (contentHash ? 'SHA-256 Verified' : 'Unverified');
+const companionSlug = article?.companion_slug || '';
+const companionLabel = article?.companion_label || (isPrintExclusive ? 'HT Digital Edition' : 'Print Clipping');
+const instanceId = `prov-${Math.random().toString(36).slice(2, 9)}`;
 ---
 
-<div class="provenance-action-bar" aria-label="Article source and archival records">
-  <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
-    {authorBlog ? (
-      <span class="provenance-pill tag-author-blog" title="Original essay or commentary authored directly by Arun Kumar">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-        Author's Own Blog — {primary_source?.edition || 'Original Essay / Commentary'} ({primary_source?.dateline || 'Patna'})
-      </span>
-    ) : (
-      <>
-        {primary_source?.canonical_url ? (
-          <a 
-            href={primary_source.canonical_url} 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="provenance-pill tag-ht" 
-            title="View original publication on Hindustan Times"
-          >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            Hindustan Times ({primary_source?.dateline || 'Patna'}) ↗
-          </a>
-        ) : (
-          <span class="provenance-pill tag-ht">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            Hindustan Times ({primary_source?.dateline || 'Patna'})
-          </span>
-        )}
+<section class="provenance-panel" aria-label="Article provenance, source verification, and archival integrity">
+  <div class="provenance-top-row">
+    <div class="provenance-pills">
+      {authorBlog ? (
+        <span class="provenance-pill tag-author-blog" title="Original essay or commentary authored directly by Arun Kumar">
+          Author's Own Blog — {editionLabel} ({dateline})
+        </span>
+      ) : (
+        <>
+          {canonicalUrl ? (
+            <a
+              href={canonicalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class={`provenance-pill ${isPrintExclusive ? 'tag-print' : 'tag-ht'}`}
+              title={isPrintExclusive ? 'Original broadsheet dispatch shared on X' : 'View original publication on Hindustan Times'}
+            >
+              {isPrintExclusive ? `HT ${editionLabel} (${dateline}) ↗` : `Hindustan Times — ${editionLabel} (${dateline}) ↗`}
+            </a>
+          ) : (
+            <span class={`provenance-pill ${isPrintExclusive ? 'tag-print' : 'tag-ht'}`}>
+              Hindustan Times — {editionLabel} ({dateline})
+            </span>
+          )}
 
-        {archival_source?.wayback_url && (
-          <a 
-            href={archival_source.wayback_url} 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="provenance-pill tag-wayback" 
-            title="Permanent snapshot on Internet Archive Wayback Machine"
-          >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            Wayback Preserved ↗
-          </a>
-        )}
+          {hasDistinctXUrl && (
+            <a
+              href={xStatusUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="provenance-pill tag-x"
+              title="Original post on X (@ArunkrHt)"
+            >
+              X Post ↗
+            </a>
+          )}
 
-        {document_provenance?.has_pdf_scan && (
-          <a 
-            href={document_provenance.pdf_public_url} 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="provenance-pill tag-pdf"
-          >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            Print PDF Scan ↗
-          </a>
-        )}
-      </>
-    )}
+          {waybackUrl && (
+            <a
+              href={waybackUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="provenance-pill tag-wayback"
+              title={waybackTitle}
+            >
+              {waybackLabel}
+            </a>
+          )}
+
+          {hasRealPdf && (
+            <a
+              href={document_provenance.pdf_public_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="provenance-pill tag-pdf"
+            >
+              PDF Scan ↗
+            </a>
+          )}
+
+          {hasSupportingDoc && (
+            <a
+              href={document_provenance.supporting_document_public_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="provenance-pill tag-doc"
+              title={`Open verified primary supporting document image: ${supportingDocLabel}`}
+            >
+              📎 {supportingDocLabel} ↗
+            </a>
+          )}
+
+          {companionSlug && (
+            <a
+              href={`/articles/${companionSlug}`}
+              class="provenance-pill tag-companion"
+              title={`Open companion ${companionLabel}`}
+            >
+              Also available as {companionLabel} →
+            </a>
+          )}
+        </>
+      )}
+    </div>
   </div>
-</div>
+
+  {(transcriptionMethod || contentHash) && (
+    <div class="provenance-meta-strip">
+      <div class="prov-meta-item">
+        <span class={`integrity-dot ${needsReacquire ? 'dot-warn' : 'dot-ok'}`} aria-hidden="true"></span>
+        <strong class="prov-meta-label">Integrity:</strong>
+        <span class={`prov-meta-value ${needsReacquire ? 'integrity-warn' : 'integrity-ok'}`}>{integrityLabel}</span>
+      </div>
+
+      {transcriptionMethod && (
+        <div class="prov-meta-item">
+          <strong class="prov-meta-label">Method:</strong>
+          <span class="prov-meta-value">{transcriptionMethod}</span>
+        </div>
+      )}
+
+      {contentHash && (
+        <div class="prov-meta-item prov-hash-item">
+          <strong class="prov-meta-label">SHA-256:</strong>
+          <code class="prov-hash-code" title={contentHash}>{shortHash}</code>
+          <button
+            type="button"
+            class="prov-copy-btn"
+            id={`${instanceId}-copy`}
+            data-hash={contentHash}
+            aria-label="Copy full SHA-256 fingerprint"
+            title="Copy full SHA-256 fingerprint"
+          >
+            Copy
+          </button>
+        </div>
+      )}
+    </div>
+  )}
+
+  {archival_source?.archival_throwback && (
+    <div class="prov-notice prov-throwback-notice">
+      <strong>Archival Throwback Notice:</strong>{' '}
+      {archival_source.original_print_date_note || 'Historical print clipping shared later as a throwback post; exact original publication year is not stamped on the scan.'}
+    </div>
+  )}
+
+  {needsReacquire && verification?.reacquire_reason && (
+    <div class="prov-notice prov-reacquire-notice">
+      <strong>Partial Scan Note:</strong> {verification.reacquire_reason}
+    </div>
+  )}
+</section>
+
+<script is:inline define:vars={{ instanceId }}>
+(function() {
+  const btn = document.getElementById(`${instanceId}-copy`);
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    const hash = btn.getAttribute('data-hash') || '';
+    try {
+      await navigator.clipboard.writeText(hash);
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+    } catch {
+      btn.textContent = 'Error';
+      setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+    }
+  });
+})();
+</script>
 
 <style>
-  .provenance-action-bar {
-    margin: 1.25rem 0 1.75rem;
+  .provenance-panel {
+    margin: 1rem 0 1.75rem;
+    padding: 0.9rem 1rem;
+    background: var(--provenance-bg);
+    border: 1px solid var(--provenance-border);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .provenance-pills {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
   }
 
   .provenance-pill {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.8rem;
+    gap: 0.35rem;
+    font-size: 0.77rem;
     font-weight: 700;
-    padding: 0.35rem 0.75rem;
+    padding: 0.28rem 0.65rem;
     border-radius: 6px;
     text-decoration: none !important;
     transition: all 0.15s ease;
+    line-height: 1.3;
   }
 
   .tag-ht {
@@ -88,56 +236,140 @@ const authorBlog = Boolean(
     color: #991b1b !important;
     border: 1px solid #fca5a5;
   }
-  .tag-ht:hover {
-    background-color: #fecaca;
-    transform: translateY(-1px);
+  .tag-print {
+    background-color: #fef3c7;
+    color: #92400e !important;
+    border: 1px solid #fcd34d;
   }
-
+  .tag-x {
+    background-color: #f1f5f9;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1;
+  }
   .tag-wayback {
     background-color: #e0f2fe;
     color: #0369a1 !important;
     border: 1px solid #7dd3fc;
   }
-  .tag-wayback:hover {
-    background-color: #bae6fd;
-    transform: translateY(-1px);
-  }
-
   .tag-pdf {
     background-color: #f3e8ff;
     color: #6b21a8 !important;
     border: 1px solid #d8b4fe;
   }
-  .tag-pdf:hover {
-    background-color: #e9d5ff;
-    transform: translateY(-1px);
+  .tag-doc {
+    background-color: #ecfdf5;
+    color: #065f46 !important;
+    border: 1px solid #6ee7b7;
   }
-
-  :global([data-theme="dark"]) .tag-ht {
-    background-color: #450a0a;
-    color: #fca5a5 !important;
-    border-color: #7f1d1d;
+  .tag-companion {
+    background-color: #eff6ff;
+    color: #1e40af !important;
+    border: 1px solid #93c5fd;
   }
-  :global([data-theme="dark"]) .tag-wayback {
-    background-color: #082f49;
-    color: #7dd3fc !important;
-    border-color: #0369a1;
-  }
-  :global([data-theme="dark"]) .tag-pdf {
-    background-color: #3b0764;
-    color: #d8b4fe !important;
-    border-color: #6b21a8;
-  }
-
   .tag-author-blog {
     background-color: #f0fdfa;
     color: #115e59 !important;
     border: 1px solid #5eead4;
   }
 
-  :global([data-theme="dark"]) .tag-author-blog {
-    background-color: rgba(20, 184, 166, 0.16);
-    color: #5eead4 !important;
-    border-color: rgba(94, 234, 212, 0.4);
+  .provenance-pill:hover {
+    transform: translateY(-1px);
+    filter: brightness(0.97);
   }
+
+  .provenance-meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.25rem;
+    align-items: center;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+  }
+
+  .prov-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .prov-meta-label {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  .prov-meta-value {
+    color: var(--text-secondary);
+    overflow-wrap: anywhere;
+  }
+
+  .integrity-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .dot-ok { background: #16a34a; }
+  .dot-warn { background: #d97706; }
+
+  .integrity-ok { color: #15803d; font-weight: 600; }
+  .integrity-warn { color: #b45309; font-weight: 600; }
+
+  .prov-hash-code {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    color: var(--text-primary);
+  }
+
+  .prov-copy-btn {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.12rem 0.45rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    cursor: pointer;
+  }
+  .prov-copy-btn:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+  }
+
+  .prov-notice {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    padding: 0.55rem 0.75rem;
+    border-radius: 6px;
+  }
+  .prov-throwback-notice {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    color: #92400e;
+  }
+  .prov-reacquire-notice {
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    color: #9a3412;
+  }
+
+  :global([data-theme="dark"]) .tag-ht { background: #450a0a; color: #fca5a5 !important; border-color: #7f1d1d; }
+  :global([data-theme="dark"]) .tag-print { background: rgba(217, 119, 6, 0.22); color: #fde68a !important; border-color: rgba(251, 191, 36, 0.4); }
+  :global([data-theme="dark"]) .tag-x { background: #1e293b; color: #e2e8f0 !important; border-color: #475569; }
+  :global([data-theme="dark"]) .tag-wayback { background: #082f49; color: #7dd3fc !important; border-color: #0369a1; }
+  :global([data-theme="dark"]) .tag-pdf { background: #3b0764; color: #d8b4fe !important; border-color: #6b21a8; }
+  :global([data-theme="dark"]) .tag-doc { background: #064e3b; color: #6ee7b7 !important; border-color: #059669; }
+  :global([data-theme="dark"]) .tag-companion { background: #172554; color: #93c5fd !important; border-color: #1d4ed8; }
+  :global([data-theme="dark"]) .tag-author-blog { background: rgba(20, 184, 166, 0.16); color: #5eead4 !important; border-color: rgba(94, 234, 212, 0.4); }
+  :global([data-theme="dark"]) .integrity-ok { color: #4ade80; }
+  :global([data-theme="dark"]) .integrity-warn { color: #fbbf24; }
+  :global([data-theme="dark"]) .prov-throwback-notice { background: rgba(180, 83, 9, 0.2); border-color: rgba(251, 191, 36, 0.4); color: #fde68a; }
+  :global([data-theme="dark"]) .prov-reacquire-notice { background: rgba(154, 52, 18, 0.22); border-color: rgba(251, 146, 60, 0.45); color: #fed7aa; }
 </style>

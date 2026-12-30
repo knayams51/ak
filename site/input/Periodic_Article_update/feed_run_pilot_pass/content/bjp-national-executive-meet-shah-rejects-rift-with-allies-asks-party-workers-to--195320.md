@@ -1,6 +1,6 @@
-# BJP national executive meet: Shah rejects rift with allies, asks party workers to aim at bigger tally in 2024 LS polls | Hindustan Times
+# BJP national executive meet: Shah rejects rift with allies, asks party workers to aim at bigger tally in 2024 LS polls
 
-**PATNA** — PATNA: The two-day Bhartiya Janata Party (BJP) national meet of all its seven morchas in Patna concluded on Sunday with a call to party cadres, drawn from across the country, to get down to brass tacks to make the party register a more emphatic victory in 2024 than 2019 when the National Democratic Alliance (NDA) had a near clean sweep bagging 39 of the 40 Lok Sabha seats in Bihar.
+**Patna** — The two-day Bhartiya Janata Party (BJP) national meet of all its seven morchas in Patna concluded on Sunday with a call to party cadres, drawn from across the country, to get down to brass tacks to make the party register a more emphatic victory in 2024 than 2019 when the National Democratic Alliance (NDA) had a near clean sweep bagging 39 of the 40 Lok Sabha seats in Bihar.
 
 After party president JP Nadda's address to the leaders of the BJP cells, Union home minister Amit Shah, who was given a rousing reception at the airport on Sunday, made it clear that the NDA alliance in Bihar was here to stay till 2024-2025.
 
@@ -21,5 +21,3 @@ NDA brain game
 Political analyst and former director of AN Sinha Institute of Social Studies DM Diwakar said that despite the growing trust deficit between the JD(U) and BJP, both sides were merely playing to the gallery for public consumption knowing the nature of Bihar's triangle politics, which does not allow anyone mainstream party complete sway.
 
 "Nitish Kumar is upset after the 2020 Assembly poll debacle due to Chirag Paswan's politics to cut him to size despite his own rout. He is, therefore, always on the lookout to show BJP that he has other options in the form of RJD, but does not want to go that far. RCP Singh factor is also there, as he was not long ago the key man in the JD(U) but suddenly fell out of favour. BJP, on the other hand, is trying to give the message that it can go alone, though it knows by experience how the state politics behave. It is an interesting phase of Bihar politics, though not so productive in terms of governance and development. Nitish Kumar's illness also could not have come at a better time, as it puts a lid on any prospect of his meeting with any senior BJP leader," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,8 +1,6 @@
 # Spare us of attending schools, colleges, teachers urge govt
 
-**Patna** — PATNA
-
-With the Covid-19 surge unabated in Bihar and situation expected to worsen in the coming weeks, teachers' bodies have urged the state government and the Raj Bhawan to free them from the binding of one-third attendance so that all could remain indoors to break the fatal chain.
+**Patna** — With the Covid-19 surge unabated in Bihar and situation expected to worsen in the coming weeks, teachers' bodies have urged the state government and the Raj Bhawan to free them from the binding of one-third attendance so that all could remain indoors to break the fatal chain.
 
 Bihar Legislative Council member and president of the Bihar Secondary Teachers' Association, Kedar Nath Pandey, has written to education minister Vijay Kumar Choudhary to look into the matter in view of practical difficulties, viz over 15% teachers staying at least 50-150 kms from the school in villages, 35% women appointed as teachers and lack of any hostel or stay facilities in schools.
 
@@ -19,5 +17,3 @@ The FUTAB letter is in response to the letter from the department of education's
 Patna University vice-chancellor Girish Kumar Choudhary is himself suffering from Covid-19 and has proceeded on medical leave. Raj Bhawan has given additional charge of VC to Pro-VC Prof Ajay Kumar Singh to discharge the routine work till CHoudhary recovers.
 
 "In the universities and colleges, the government should first try to ensure sanitization before issuing orders. When even sweepers are not available, one can well imagine the chances of adhering to Covid safety guidelines," the FUTAB letter said, urging the Chancellor's office to intervene in the matter.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

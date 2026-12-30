@@ -1,4 +1,4 @@
-# Bhagalpur: WWII-era airbase to host PM Modi's final Bihar rally | India News
+# Bhagalpur: WWII-era airbase to host PM Modi's final Bihar rally
 
 **Patna** — A World War-era airbase in Bhagalpur will host Prime Minister Narendra Modi's final rally in Bihar ahead of the upcoming assembly elections, an event that state BJP leaders say will be marked by some serious hard talk.
 

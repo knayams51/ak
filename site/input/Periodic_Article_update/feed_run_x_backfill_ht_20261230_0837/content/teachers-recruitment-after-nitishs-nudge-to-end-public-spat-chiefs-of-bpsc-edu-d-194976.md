@@ -19,5 +19,3 @@ The BPSC is set to announce the results later this month, but for those awaiting
 The Bihar government had brought out an advertisement on June 30 inviting applications for appointment to more than 1.70 lakh posts in the primary, secondary and senior secondary schools within the state.
 
 The official quoted above, however, said all of them might not be filled despite lowering the cut-off, but another round of recruitment combining the existing vacancies in class 6-8 and backlog vacancies would be announced together within a couple of months.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

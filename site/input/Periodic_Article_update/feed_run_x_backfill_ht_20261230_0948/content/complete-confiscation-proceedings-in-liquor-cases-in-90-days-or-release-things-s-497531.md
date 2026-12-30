@@ -15,5 +15,3 @@ The bench said it had already laid down the time schedule for such cases.
 The Bihar Prohibition and Excise Act, 2016, prohibits manufacture, storage, distribution, transportation, possession, sale, purchase and consumption of any intoxicant or liquor. In addition to the penalty imposed for committing such an offence, Section 56 of the Act lays down the procedure for confiscation of "things" used for in the commission of such an offence.
 
 In an earlier order, the court had directed the state to provisionally release vehicle/property, subject to initiation/conclusion/finalisation of the confiscatory proceedings. It even threatened to initiate contempt proceedings and directed the chief secretary to evolve a mechanism to ensure that the provisions of the Act were implemented in letter and spirit.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

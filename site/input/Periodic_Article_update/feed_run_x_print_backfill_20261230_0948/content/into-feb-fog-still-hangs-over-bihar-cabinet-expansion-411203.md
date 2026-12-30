@@ -1,6 +1,6 @@
 # Into Feb, fog still hangs over Bihar Cabinet expansion
 
-**Patna** — PATNA: January has ended, but there is still no confirmation when the expansion of Nitish Kumar Cabinet will tke place Geapite intense speculation.
+**Patna** — January has ended, but there is still no confirmation when the expansion of Nitish Kumar Cabinet will tke place Geapite intense speculation.
 
 A senior JD-U minister, who did not wart to be quosed, said it could happen within hours of the BJP submitting its list of names for the cabinet. “There ts no confusion in the JD-U, as here decision making is quick and local. Once the BJP gives as list, the JD-U Hse will be added to &@ along with the names of the two allics amd sent to the Raj Bhawan. The government is working, but the delay is hurting its credibility. Sooner the mist ts cleared. better it will be.” he sak.
 

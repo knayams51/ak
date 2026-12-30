@@ -1,14 +1,14 @@
 {
   "id": "101740736107069",
   "slug": "bihar-governor-says-state-to-offer-12-mn-jobs-34-mn-other-opportunities-before-p-107069",
-  "title": "Bihar Governor says state to offer 1.2 mn jobs, 3.4 mn other opportunities before polls | Hindustan Times",
+  "title": "Bihar Governor says state to offer 1.2 mn jobs, 3.4 mn other opportunities before polls",
   "summary": "Governor Arif Mohammad Khan said the Centre was extending full support to add pace to the state's developmental journey under chief minister Nitish Kumar.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-02-28T09:48:26.000Z",
   "modified_at": "2025-02-28T09:48:26.000Z",
-  "word_count": 429,
-  "reading_time_minutes": 3,
+  "word_count": 407,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-says-state-to-offer-1-2-mn-jobs-3-4-mn-other-opportunities-before-polls-101740736107069.html",
       "original_article_id": "101740736107069",
       "published_at": "2025-02-28T09:48:26.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-says-state-to-offer-1-2-mn-jobs-3-4-mn-other-opportunities-before-polls-101740736107069.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "444e7eba4479e656b5b672175612ff0164f7d90eab5ffd86c5afc187fbbaad59",
+      "content_sha256": "64504d30f82ec7937a5f06238dac90536319d13de0ea4a11716c799c6fd7d86b",
       "last_verified_at": "2026-08-29T12:46:16.421Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

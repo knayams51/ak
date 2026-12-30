@@ -19,5 +19,3 @@ Traffic SP (Patna) Aparajit Lohan was prompt to share the real-time GPS location
 JD-U spokesman Neeraj Kumar, however, said that the rally had "just as much attendance as the normal number of evening walkers at the Gandhi Maidan".
 
 "Through rally, PK has done well to expose himself and there was no point putting the blame on others for his failures. He thought politics was business, but it is not so. He has got the message. Change does not come by talking big," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

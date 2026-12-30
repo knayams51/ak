@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2025-09-08T10:02:42.000Z",
   "modified_at": "2025-09-08T10:02:43.000Z",
-  "word_count": 380,
+  "word_count": 358,
   "reading_time_minutes": 2,
   "topic": {
     "id": "state-administration-vigilance",
@@ -51,10 +51,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "fe6f169f056e26e94a242dac514347ebcd60d09bc654baf715e2d06356d144d7",
+      "content_sha256": "6cc22aa569b3651ec442ac81a5c614ccd2fbf4033b36908c37c7b17ffe078904",
       "last_verified_at": "2026-12-28T17:24:42.977Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

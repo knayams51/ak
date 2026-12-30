@@ -1,14 +1,14 @@
 {
   "id": "101781195726280",
   "slug": "bihars-coaching-chaos-stems-from-feeble-implementation-of-2010-act-hindustan-tim-726280",
-  "title": "Bihar's coaching chaos stems from 'feeble' implementation of 2010 Act | Hindustan Times",
+  "title": "Bihar's coaching chaos stems from 'feeble' implementation of 2010 Act",
   "summary": "Despite strict provisions, coaching centres remained unbridled and made hay, with the government responding only with knee-jerk reaction to problems cropping up every now and then",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-11T16:35:25.000Z",
   "modified_at": "2026-06-11T16:35:25.000Z",
-  "word_count": 832,
-  "reading_time_minutes": 5,
+  "word_count": 810,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihars-coaching-chaos-stems-from-feeble-implementation-of-2010-act-101781195726280.html",
       "original_article_id": "101781195726280",
       "published_at": "2026-06-11T16:35:25.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihars-coaching-chaos-stems-from-feeble-implementation-of-2010-act-101781195726280.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "5dd17d00b00e9c17f6d4adddb75cccd2d668e47729c8dd888b0b4077435d00aa",
+      "content_sha256": "b216daf40e316931f829841cc5ee699552035843a61618135c629d6790dc73d9",
       "last_verified_at": "2026-08-29T12:46:16.261Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

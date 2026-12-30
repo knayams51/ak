@@ -21,5 +21,3 @@ Last year, NAAC A++ ranking had put CUSB on the list of elite institutions like 
 CUSB was the only central university among the 16 set up in 2009 to get NAAC A++.
 
 The objective behind the categorisation of universities is to reward high-quality institutions and motivate others. It is also seen as an attempt to make universities generate resources with the help of greater autonomy.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

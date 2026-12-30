@@ -15,5 +15,3 @@ BJP candidates Bhim Singh and Dharhsheela Gupta also received their certificates
 Of the six seats falling vacant, two are, at present, with the JD-U (former JD-U president Bashishth Narayan Singh and Aneel Hegde) and one with the BJP (Sushil Kumar Modi).
 
 The National Democratic Alliance (NDA) has sent new entrants to Rajya Sabha, while the Grand Alliance (GA) has retained two - Manoj Kumar Jha and Akhilesh Prasad Singh - and dropped RJD's Ashfaq Karim for Sanjay Yadav.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

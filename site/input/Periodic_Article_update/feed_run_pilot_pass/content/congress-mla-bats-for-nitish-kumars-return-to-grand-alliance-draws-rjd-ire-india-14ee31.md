@@ -1,4 +1,4 @@
-# Congress MLA bats for Nitish Kumar's return to Grand Alliance, draws RJD ire | India News
+# Congress MLA bats for Nitish Kumar's return to Grand Alliance, draws RJD ire
 
 **Patna** — A senior Congress legislator's statement that efforts should be made to bring back Bihar chief minister Nitish Kumar into the Grand Alliance to defeat the BJP in next year's general elections hasn't gone down well with the Rashtriya Janata Dal.
 

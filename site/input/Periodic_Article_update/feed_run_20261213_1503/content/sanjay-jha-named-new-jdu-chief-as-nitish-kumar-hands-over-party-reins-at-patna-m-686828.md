@@ -21,5 +21,3 @@ Reacting to Jha's appointment, JD(U) MP Bashistha Narain Singh called him a "cap
 JD(U) leader Shyam Rajak said the decision on Jha's appointment was taken unanimously after it was proposed by Nitish Kumar. "All of us unanimously followed what our leader ordered. JD(U) will further advance in Bihar and across the state," ANI cited Rajak as saying.
 
 Rajak echoed Singh's remarks, saying the party would "further advance" in Bihar "under the guidance of Nitish Kumar and leadership of Sanjay Kumar Jha." However, Rajak also said that Nitish's son, Nishant Kumar, was the "leader of the future" and his work was "strengthening the party."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

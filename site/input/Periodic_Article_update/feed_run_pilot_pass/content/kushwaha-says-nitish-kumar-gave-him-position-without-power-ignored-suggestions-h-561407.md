@@ -1,4 +1,4 @@
-# Kushwaha says Nitish Kumar gave him position without power, ignored suggestions | Hindustan Times
+# Kushwaha says Nitish Kumar gave him position without power, ignored suggestions
 
 **Patna** — Ruling Janata Dal (United) or JD(U) leader Upendra Kushwaha on Tuesday said Bihar chief minister Nitish Kumar has given him "a position without power" and ignored his suggestions.
 
@@ -15,5 +15,3 @@ He said Kumar made him the JD(U) Parliamentary Board chairman after amending the
 He said he cannot even nominate members. "So, how can the board function without the committee?" He said the need to take advice from the board was never felt despite several elections. "I gave the suggestion several times that there should be a leader from the extremely backward classes to champion their cause...Ministers...have been mostly relegated to a position where they have to follow their officers," he said. He accused "some vested interests" of trying to damage the party, which he will not allow.
 
 Kushwaha referred to the alleged attack on his vehicle even as authorities have denied this. "The sub-divisional officer has in a preliminary report said there was no such incident. Therefore, I wanted to show you the video clip. I urge the chief secretary and the police chief to get the incident of stone pelting on my vehicle probed."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

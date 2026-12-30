@@ -1,4 +1,4 @@
-# As missing file delays constituent status, HC asks Bihar govt to take a call on 4-decade old college | Hindustan Times
+# As missing file delays constituent status, HC asks Bihar govt to take a call on 4-decade old college
 
 **Patna** — The Patna high court has directed the Bihar government to take a final decision in accordance with law on granting constituent college status to a colleges, which was left out despite fulfilling conditions way back in 1986 and the matter remained pending for nearly four decades, as the file went missing, while other similarly situated colleges got the status.
 
@@ -17,5 +17,3 @@ The petitioners submitted that 36 Colleges were made constituent Colleges of dif
 With the State government all along intending to grant the college constituent status and the matter also evoking from the then education minister maintained that the case had been recommended and was pending before the Cabinet after the issue figured in the Bihar Vidhan Sabha and Vidhan Parishad, the court did not accept the state's contention of "delay and latches" and there a poser "if a person can be deprived of his right solely due to the fact that the original file is lost in the department."
 
 "The loss of a file does not automatically mean a loss of undelaying legal right. Because of the fault on the part of the State, the teaching and non-teaching employees of the State cannot be made to suffer. The State is not allowed to treat differently even in the matter of distribution of largess and bounty," the bench said citing Supreme Court order.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

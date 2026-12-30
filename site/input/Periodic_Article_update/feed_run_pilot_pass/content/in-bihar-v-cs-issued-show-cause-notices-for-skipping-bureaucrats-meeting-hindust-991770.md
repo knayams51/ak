@@ -1,6 +1,6 @@
-# In Bihar, V-Cs issued show cause notices for skipping bureaucrat's meeting | Hindustan Times
+# In Bihar, V-Cs issued show cause notices for skipping bureaucrat's meeting
 
-**PATNA** — PATNA: Bihar's education department on Thursday issued a show cause notice to the vice-chancellors and top officials of the state universities for skipping a meeting chaired by the department's director at the instance of Raj Bhavan and threatened to stop the release of funds to them if they do not fall in line. The show cause notice also threatened penal action against the vice-chancellors and university registrars, prompting Raj Bhavan to convene an urgent meeting of the vice-chancellors on Sunday, March 3.
+**Patna** — Bihar's education department on Thursday issued a show cause notice to the vice-chancellors and top officials of the state universities for skipping a meeting chaired by the department's director at the instance of Raj Bhavan and threatened to stop the release of funds to them if they do not fall in line. The show cause notice also threatened penal action against the vice-chancellors and university registrars, prompting Raj Bhavan to convene an urgent meeting of the vice-chancellors on Sunday, March 3.
 
 "This is to inform you that the governor will preside over the meeting. The agenda of the meeting will be communicated later on," a letter by Robert L Chongthu, principal secretary to governor Rajendra Arlekar, said.
 
@@ -23,5 +23,3 @@ A senior Raj Bhawan official said the education department's communication to th
 "Everything is laid down in the varsity Acts. The department can do gazette notification and audit accounts, but not tell the universities how to operate… The protocol is also defined. A higher education director cannot preside over a meeting of the V-Cs. They should know the rank of a V-C. When the Chancellor issued guidelines to varsities, after a few days the department gives its own guidelines. The department should focus on overcoming deficiencies and not try to be one up," he added.
 
 The official recalled that the governor has already asked the chief secretary to take corrective steps and that Raj Bhavan has made it clear in the past that the chancellor's authority is supreme in the context of running the academic and administrative affairs of the Universities and "no outside influence should be entertained".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

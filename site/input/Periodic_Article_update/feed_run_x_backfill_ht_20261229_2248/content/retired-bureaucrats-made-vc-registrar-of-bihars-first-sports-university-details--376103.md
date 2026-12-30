@@ -27,5 +27,3 @@ The 1983 Indian World Cup winning team member and TMC MP Kirti Azad said sports 
 Another international cricketer Amikar Dayal said roping in sportsmen who have the passion and expertise would help.
 
 "It would have been better had the government given some key positions to sportsmen. IAS officers can be good administrators, but that is not the only thing that sports requires. Having a sports academy and sports university are good initiatives, but ultimately it all boils down to sporting spirit, atmosphere and expertise," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

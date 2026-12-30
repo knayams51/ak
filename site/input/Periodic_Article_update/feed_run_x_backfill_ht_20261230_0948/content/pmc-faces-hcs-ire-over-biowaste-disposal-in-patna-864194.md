@@ -1,8 +1,6 @@
 # PMC faces HC's ire over biowaste disposal in Patna
 
-**Patna** — PATNA
-
-The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Thursday took up the matter of bio-waste disposal in Patna town and said it was an issue not confined to private and government hospitals only, but also labs and homes, where people were living in isolation.
+**Patna** — The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Thursday took up the matter of bio-waste disposal in Patna town and said it was an issue not confined to private and government hospitals only, but also labs and homes, where people were living in isolation.
 
 Not satisfied with the affidavit of the Patna Municipal Corporation (PMC), the court observed it "seemed to conceal more than it revealed" and wanted specific answers to its queries. "The affidavit says nothing. Do we shut our eyes on the realities? Is it the fact in Patna?" the bench of Chief Justice Sanjay Karol and Justice Sanjay Kumar observed, seeking clarity on bio-waste disposal.
 
@@ -19,5 +17,3 @@ Patna Medical College and Hospital (PMCH) will fortnightly apprise the Patna HC 
 Appearing for the PMCH, senior counsel PK Shahi said the hospital had set up three separate committees. While the first committee is to monitor oxygen supply, the second one would oversee the arrangements in the wards and the third would be for grievance redressal. "All care and caution is being taken with regard to oxygen. Today, more than 50% beds in the wards are not occupied," he said.
 
 Earlier, the three-member committee constituted by the Centre on the directive of the Patna HC to examine the facilities available at the hospitals in Patna and the status of oxygen supply, had visited the PMCH and pointed to deficiencies there and made some adverse remarks in its report on the status of oxygen supply. The committee was headed by Dr Umesh Kumar Bhadani of AIIMS, Patna.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -8,7 +8,7 @@
   "published_at": "2025-10-24T02:26:19.481Z",
   "modified_at": "2025-10-24T02:26:19.481Z",
   "word_count": 856,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -58,5 +58,9 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "nitish-remains-fit-to-lead-nda-heading-towards-biger-mandate-739393",
+  "companion_label": "HT Digital Edition"
 }

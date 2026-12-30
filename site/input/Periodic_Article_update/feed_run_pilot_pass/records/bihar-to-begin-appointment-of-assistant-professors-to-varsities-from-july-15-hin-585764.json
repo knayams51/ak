@@ -1,13 +1,13 @@
 {
   "id": "101625128585764",
   "slug": "bihar-to-begin-appointment-of-assistant-professors-to-varsities-from-july-15-hin-585764",
-  "title": "Bihar to begin appointment of assistant professors to varsities from July 15 | Hindustan Times",
+  "title": "Bihar to begin appointment of assistant professors to varsities from July 15",
   "summary": "Interview letters have been sent to the candidates through email. Those called for interview are required to come with their Covid-19 test report and all the original documents at the commission's office",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2021-07-01T08:36:25.000Z",
   "modified_at": "2021-07-01T08:36:25.000Z",
-  "word_count": 291,
+  "word_count": 269,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/education/employment-news/bihar-to-begin-appointment-of-assistant-professors-to-varsities-from-july-15-101625128585764.html",
       "original_article_id": "101625128585764",
       "published_at": "2021-07-01T08:36:25.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/education/employment-news/bihar-to-begin-appointment-of-assistant-professors-to-varsities-from-july-15-101625128585764.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "7efc7701a453500dcedf1418c3fcc2a9d8b01a3b2ecacee5151e2f68c7342cf0",
+      "content_sha256": "9b899408367071d4aca8798511e493eee9eb14ddd026a0b0aca75c8dec114d95",
       "last_verified_at": "2026-08-29T12:46:16.470Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

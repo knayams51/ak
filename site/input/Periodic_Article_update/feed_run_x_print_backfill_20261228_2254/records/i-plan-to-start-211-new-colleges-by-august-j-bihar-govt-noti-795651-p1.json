@@ -1,14 +1,14 @@
 {
   "id": "x_2073198237901795651-p1",
   "slug": "i-plan-to-start-211-new-colleges-by-august-j-bihar-govt-noti-795651-p1",
-  "title": "i PLAN TO START 211 NEW COLLEGES BY AUGUST j Bihar govt notifies 3,687 vacancies for Asst Profs",
+  "title": "Bihar govt notifies 3,687 vacancies for Asst Profs",
   "summary": "Race against time: Bihar notifies 3687 vacancies of Asst Profs on contract basis for a session",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-07-04T00:12:32.733Z",
   "modified_at": "2026-07-04T00:12:32.733Z",
   "word_count": 605,
-  "reading_time_minutes": 4,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -55,5 +55,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

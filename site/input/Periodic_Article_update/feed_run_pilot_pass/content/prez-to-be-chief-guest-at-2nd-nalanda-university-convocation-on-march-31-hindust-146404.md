@@ -1,4 +1,4 @@
-# Prez to be chief guest at 2nd Nalanda University convocation on March 31 | Hindustan Times
+# Prez to be chief guest at 2nd Nalanda University convocation on March 31
 
 **Patna** — President Droupadi Murmu will be the chief guest at the second convocation of Nalanda University in Rajgir on March 31. The President is also the Visitor of the (NU) and it will be her first visit to the institution.
 
@@ -17,5 +17,3 @@ Besides, the event will also see the launch of "Manjiri," a special alumni magaz
 Later in the day, the Centre for Southeast Asian Studies will be formally launched. Prime Minister Narendra Modi had during the 22nd ASEAN-India Summit announced the centre, which aims to strengthen research, academic collaboration, and cultural exchange between India and ASEAN member states.
 
 Professor Sachin Chaturvedi was appointed the vice chancellor of NU in May last year, while former vice chairman of the Niti Ayog Arvind Panagariya was appointed the Chancellor in 2023.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

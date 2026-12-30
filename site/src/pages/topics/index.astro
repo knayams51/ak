@@ -8,57 +8,56 @@ import articlesData from '../../data/articles.json';
   title="Editorial Beats | Arun Kumar Journalism"
   description="Explore Arun Kumar's journalistic coverage categorized across 5 canonical Bihar reporting beats."
 >
-  <div class="container" style="padding-top: 3.5rem; padding-bottom: 5rem;">
-    <div style="border-bottom: 2px solid var(--border-color); padding-bottom: 1.5rem; margin-bottom: 3rem;">
-      <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent-color); text-transform: uppercase; letter-spacing: 0.05em;">
+  <div class="container topics-page-container">
+    <div class="topics-header">
+      <span class="topics-eyebrow">
         Beat Explorer
       </span>
-      <h1 style="font-size: 2.75rem; margin: 0.5rem 0 1rem;">
+      <h1 class="topics-page-title">
         Editorial Beats
       </h1>
-      <p style="font-size: 1.15rem; color: var(--text-secondary);">
+      <p class="topics-page-desc">
         Structured reporting across the legislative, judicial, educational, administrative, and social pillars of Bihar.
       </p>
     </div>
 
-    <div style="display: grid; grid-template-columns: 1fr; gap: 2.5rem;">
+    <div class="topics-cards-grid">
       {taxonomyConfig.topics.map(topic => {
         const topicArticles = articlesData.filter(a => a.topic?.id === topic.id);
         return (
-          <div class="card" style="padding: 2rem;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
-              <div>
-                <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">
+          <div class="card topic-beat-card">
+            <div class="topic-beat-top">
+              <div class="topic-beat-info">
+                <h2 class="topic-beat-title">
                   <a href={`/topics/${topic.slug}`} style="color: inherit; text-decoration: none;">
                     {topic.title}
                   </a>
                 </h2>
-                <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.5;">
+                <p class="topic-beat-desc">
                   {topic.description}
                 </p>
               </div>
-              <a href={`/topics/${topic.slug}`} class="btn btn-primary" style="padding: 0.45rem 1rem; font-size: 0.85rem; white-space: nowrap;">
+              <a href={`/topics/${topic.slug}`} class="btn btn-primary topic-beat-cta">
                 View All {topicArticles.length} Dispatches →
               </a>
             </div>
 
             {/* Subtopics (Clickable) */}
             {topic.subtopics && topic.subtopics.length > 0 && (
-              <div style="border-top: 1px solid var(--border-light); padding-top: 1.25rem; margin-top: 1rem;">
-                <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.75rem; display: block;">
+              <div class="topic-subtopics-section">
+                <span class="topic-subtopics-label">
                   Subtopics in this Beat (Click to view linked dispatches):
                 </span>
-                <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                <div class="topic-subtopics-wrap">
                   {topic.subtopics.map(sub => {
                     const subCount = topicArticles.filter(a => a.subtopic?.id === sub.id || a.subtopic?.slug === sub.slug).length;
                     return (
                       <a
                         href={`/topics/${topic.slug}?subtopic=${sub.slug}`}
                         class="btn btn-outline subtopic-btn"
-                        style="padding: 0.35rem 0.8rem; font-size: 0.85rem; border-radius: 20px; text-decoration: none;"
                       >
-                        {sub.title}
-                        <span style="background: var(--border-color); color: var(--text-primary); font-size: 0.75rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 10px; margin-left: 0.35rem;">
+                        <span class="subtopic-btn-label">{sub.title}</span>
+                        <span class="subtopic-count-pill">
                           {subCount}
                         </span>
                       </a>
@@ -75,10 +74,156 @@ import articlesData from '../../data/articles.json';
 </BaseLayout>
 
 <style>
+  .topics-page-container {
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .topics-header {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .topics-eyebrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .topics-page-title {
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    margin: 0.5rem 0 1rem;
+  }
+
+  .topics-page-desc {
+    font-size: clamp(1rem, 2.8vw, 1.15rem);
+    color: var(--text-secondary);
+  }
+
+  .topics-cards-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .topic-beat-card {
+    padding: 1.75rem;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+  }
+
+  .topic-beat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    min-width: 0;
+  }
+
+  .topic-beat-info {
+    flex: 1 1 240px;
+    min-width: 0;
+  }
+
+  .topic-beat-title {
+    font-size: clamp(1.35rem, 4vw, 1.75rem);
+    margin-bottom: 0.5rem;
+    overflow-wrap: break-word;
+  }
+
+  .topic-beat-desc {
+    font-size: clamp(0.95rem, 2.5vw, 1.05rem);
+    color: var(--text-secondary);
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  .topic-beat-cta {
+    padding: 0.45rem 1rem;
+    font-size: 0.85rem;
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .topic-subtopics-section {
+    border-top: 1px solid var(--border-light);
+    padding-top: 1.25rem;
+    margin-top: 1rem;
+    min-width: 0;
+  }
+
+  .topic-subtopics-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+
+  .topic-subtopics-wrap {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .subtopic-btn {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.84rem;
+    border-radius: 20px;
+    text-decoration: none;
+    white-space: normal;
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .subtopic-btn-label {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  .subtopic-count-pill {
+    background: var(--border-color);
+    color: var(--text-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.1rem 0.45rem;
+    border-radius: 10px;
+    margin-left: 0.25rem;
+    flex-shrink: 0;
+  }
+
   .subtopic-btn:hover {
     border-color: var(--accent-color) !important;
     color: var(--accent-color) !important;
     background-color: var(--bg-surface) !important;
     transform: translateY(-1px);
+  }
+
+  @media (max-width: 640px) {
+    .topics-page-container {
+      padding-top: 1.75rem;
+      padding-bottom: 3.5rem;
+    }
+    .topic-beat-card {
+      padding: 1.15rem;
+    }
+    .topic-beat-cta {
+      width: 100%;
+      justify-content: center;
+    }
   }
 </style>

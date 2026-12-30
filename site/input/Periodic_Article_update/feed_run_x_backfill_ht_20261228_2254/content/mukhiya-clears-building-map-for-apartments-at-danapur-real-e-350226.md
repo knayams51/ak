@@ -11,5 +11,3 @@ Hearing a case involving the landowners and R R Builders and developers, the pro
 "It is a matter of serious concern. Let a copy of this judgment be sent to principal secretary, urban development and housing department, Government of Bihar, for conducting an inquiry in the concerned matter by appropriate authority and to take appropriate steps in accordance with law," it said.
 
 The tribunal also took exception to the fact that the promoters were engaged in selling apartments without completing the project and without obtaining completion and occupancy certificates. "It is mandatory obligation of the promoter to obtain completion certificate or occupancy certificate or both as applicable from the competent authority and to make available such certificates to the allottees individually and also to the association of allottees thereafter to execute registered conveyance deed in favour of allottees along with undivided proportionate title of common areas to association of allottees," it said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

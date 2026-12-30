@@ -1,8 +1,6 @@
 # India will vaccinate all above 18 by Dec: Prasad
 
-**Patna** — PATNA
-
-Union law minister Ravi Shankar Prasad on Saturday said it was the first time India was vaccinating its people with countrymade vaccines along with the developed world and claimed the country would be in a position to vaccinate all its people above 18 years of age by this year-end.
+**Patna** — Union law minister Ravi Shankar Prasad on Saturday said it was the first time India was vaccinating its people with countrymade vaccines along with the developed world and claimed the country would be in a position to vaccinate all its people above 18 years of age by this year-end.
 
 Talking to journalists at his residence in Patna, the minister also took a dig at Congress vice-president Rahul Gandhi. "He shares a lot of wisdom on Twitter on Covid-19, but he should explain if he has taken the vaccine or not. Prime Minister Narendra Modi has ensured vaccination against Covid-19 moves at a good pace. Indian scientists have made India self-reliant in this field, as the country is not dependent on foreign-made vaccines anymore," he said.
 
@@ -17,5 +15,3 @@ Maintaining that vaccination in India was moving at a faster rate compared to de
 "Despite rapid pace of infection spread during the second wave, India was able to control the situation fast due to war-scale efforts. Railways and Indian Air Force joined the efforts to deal with oxygen shortage. Now the focus is on vaccination and the PM wants that it carried out in mission mode. He is monitoring on a daily basis," he said.
 
 On vaccination of children, the minister said it should be best left to the experts.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

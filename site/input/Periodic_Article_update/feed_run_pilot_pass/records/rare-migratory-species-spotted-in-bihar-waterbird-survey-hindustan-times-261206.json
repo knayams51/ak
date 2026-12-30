@@ -1,13 +1,13 @@
 {
   "id": "101770567261206",
   "slug": "rare-migratory-species-spotted-in-bihar-waterbird-survey-hindustan-times-261206",
-  "title": "Rare migratory species spotted in Bihar Waterbird survey | Hindustan Times",
+  "title": "Rare migratory species spotted in Bihar Waterbird survey",
   "summary": "The Bird Survey in Bihar's Kosi region noted 4,982 birds of 92 species, including rare migratory ducks, highlighting the need for wetland conservation.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-02-08T16:14:20.000Z",
   "modified_at": "2026-02-08T16:14:21.000Z",
-  "word_count": 495,
+  "word_count": 473,
   "reading_time_minutes": 3,
   "topic": {
     "id": "social-issues-health-culture",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/rare-migratory-species-spotted-in-bihar-waterbird-survey-101770567261206.html",
       "original_article_id": "101770567261206",
       "published_at": "2026-02-08T16:14:20.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/rare-migratory-species-spotted-in-bihar-waterbird-survey-101770567261206.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "77912bbf0bfc4e42f8dd44c7eecc5001d5f59769e5409905542bdbc98a3492e7",
+      "content_sha256": "7881a39ab72a0888f276d95ce6dc00d4dced4ed553d1f16f5abf410e9c7e45dd",
       "last_verified_at": "2026-08-29T12:46:16.397Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

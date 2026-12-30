@@ -1,4 +1,4 @@
-# Nitish's son likely to ministerial berth as Bihar cabinet set for grand expansion on Thursday | Hindustan Times
+# Nitish's son likely to ministerial berth as Bihar cabinet set for grand expansion on Thursday
 
 **Patna** — Hours before the expansion of the Samrat cabinet, which would happen around Thursday noon, the buzz around former chief minister and Rajya Sabha member Nitish Kumar's son Nishant Kumar gathered momentum in Bihar, with party leaders saying there was a greater possibility that he could be inducted.
 
@@ -27,5 +27,3 @@ The grand function for cabinet expansion of the Samrat Chaudhary-led NDA governm
 A senior BJP leader said that there was a greater possibility of 12 ministers from the JD(U) could take oath to take its tally to 14 in the Samrat Cabinet, while BJP could also have around the same number, while LJP-R would have two and one each from HAM-S and RLM. There could be 3-4 vacancies after Thursday's expansion to meet future requirements.
 
 "The BJP is known for strong messaging and this will not be just a simple cabinet expansion, but a grand political show of strength. Having its first CM in Bihar and getting control of West Bengal for the first time are two major gains for the BJP and in that context the JD(U) might feel that by delaying Nishant's entry further it could miss the bus. Nishant is the dire necessity for the JD(U) now to survive and sustain in the absence of Nitish Kumar and growing might of the BJP," said social analyst Prof NK Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

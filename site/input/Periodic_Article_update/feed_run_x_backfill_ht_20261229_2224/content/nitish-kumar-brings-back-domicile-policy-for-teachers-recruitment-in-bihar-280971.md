@@ -1,6 +1,6 @@
 # Nitish Kumar brings back domicile policy for teachers' recruitment in Bihar
 
-**PATNA** — PATNA: Ahead of the state elections later this year, Bihar chief minister Nitish Kumar on Monday said the state would soon give preference to candidates domiciled in Bihar in the recruitment of government teachers.
+**Patna** — Ahead of the state elections later this year, Bihar chief minister Nitish Kumar on Monday said the state would soon give preference to candidates domiciled in Bihar in the recruitment of government teachers.
 
 "I have given instructions to the education department for necessary amendments in the rules to give preference to residents of Bihar (domicile). This will be implemented from the Teachers' Recruitment Exam (TRE) - 4," he said in a post in Hindi on X.
 
@@ -21,5 +21,3 @@ However, last month, the Nitish Kumar-led cabinet also decided that only women w
 Last week, Kumar also announced a doubling of honorarium to cooks preparing mid-day meal schemes for students in the government schools, night guards working in the secondary and higher secondary schools, and physical education and health instructors.
 
 In TRE-1 & 2, the government recruited 170,000 and 70,000 teachers respectively, while in TRE-3 only 66,603 posts were filled against 87,774 vacancies
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

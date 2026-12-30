@@ -1,6 +1,6 @@
 # Work on to ramp up testing in a big way, Bihar tells HC
 
-**Patna** — PATNA: The Bihargovernownt has decides! to procure nine auto mated RNA extraction machines andnine RT-PCR machines for ali the nine government medical ol leges of the state tofurther boost testing.
+**Patna** — The Bihargovernownt has decides! to procure nine auto mated RNA extraction machines andnine RT-PCR machines for ali the nine government medical ol leges of the state tofurther boost testing.
 
 Besides, one adiditiona] auto. mated RN A-xtraction machine would be procured for the Patna Medical College and Hospital (PMCH) and an ariditional RNAextraction machine and RT-PCR machine would be procured for the Darthamga Medical College and Hossital(DMCH).
 

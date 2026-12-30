@@ -1,4 +1,4 @@
-# PK to contest Bankipur bypoll | Hindustan Times
+# PK to contest Bankipur bypoll
 
 **Patna** — Ending all speculations, Jan Suraaj Party on Sunday officially announced its founder Prashant Kishor as the party candidate from Bankipur, which will go to the bypoll on July 30.
 
@@ -31,5 +31,3 @@ All through his campaigning so far, Kishor has been throwing ample hints about c
 In Bankipur, a constituency of Patna district, Kayasth community forms the single largest vote bloc (around 15% of voters), but it also has substantial presence of other upper castes (such as Bhumihars, Rajputs, and Brahmins), Muslim voters, Yadavs and Lav-Kush (Kurmi and Kushwaha) communities.
 
 As far as the BJP is considered, several names are doing the rounds, but even party leaders are not ready to hazard a guess despite exuding optimism of an easy victory.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

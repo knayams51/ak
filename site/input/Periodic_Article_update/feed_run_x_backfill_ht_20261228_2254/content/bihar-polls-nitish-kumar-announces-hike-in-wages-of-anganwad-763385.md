@@ -17,5 +17,3 @@ The CM has made a slew of announcements in the last few months for virtually eve
 He had earlier announced nearly three-fold increase in old-age pension, 1.5 times increase in monthly allowance for all panchayat representatives - including mukhiyas, deputy mukhiyas, ward members, sarpanches and panchs, doubling of the honorarium of nearly 1.4 lakh Jeevika workers engaged in various administrative, training, and other activities related to self-help groups (SHGs), three fold increase in honorarium of ASHA and MAMTA workers etc.
 
 Janata Dal (United) leader and Bihar parliamentary affairs minister Vijay Kumar Choudhary said the Nitish Kumar government's inclusive development model was amply manifested through his announcements. "This is the reward and appreciation to those deserving ones who delivered for the state's growth over the years in different capacities and at different levels. This is the sensitivity of Nitish Kumar," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

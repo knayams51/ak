@@ -17,5 +17,3 @@ The BPSC had issued a communique on Sunday, a day after the Economic Offence Uni
 "The commission has sought credible evidence from the EOU regarding the alleged question leak prior to the exam. Once that is provided, the situation will be reviewed in that light to take any regarding the fate of the examination. The commission got first information about the question leak at 2.30 pm on March 15 only, while the first sitting was over by 12.30 pm," said the communique.
 
 EOU, on the other hand, had maintained that it started the investigations into the alleged question leak on Wednesday itself following a tip-off that a gang had made available solved answers with questions to the aspirants.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

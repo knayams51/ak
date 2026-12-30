@@ -1,6 +1,6 @@
 # As Bihar governor preps for Delhi trip, Magadh Univ vice-chancellor goes on leave
 
-**PATNA** — PATNA: Bihar's Magadh University vice chancellor Rajendra Prasad, who was raided by special vigilance team investigating him for corruption, finally went on medical leave on Tuesday after pressure was mounted on Raj Bhavan to take firm action against the top university official.
+**Patna** — Bihar's Magadh University vice chancellor Rajendra Prasad, who was raided by special vigilance team investigating him for corruption, finally went on medical leave on Tuesday after pressure was mounted on Raj Bhavan to take firm action against the top university official.
 
 Magadh University pro-vice chancellor Vibhuti Narayan Singh will handle charge as vice chancellor from November 23 to December 12, a Raj Bhavan notification late on Tuesday evening said after Prasad's request for medical leave was granted.
 

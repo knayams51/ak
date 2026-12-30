@@ -1,8 +1,6 @@
 # Bihar to review system for death data complication
 
-**Patna** — PATNA
-
-Development commissioner Amir Subhani, who is also in-charge of the department of planning and statistics, on Saturday told the Patna High Court that he would immediately review the existing system involving deputy registrar and chief registrar for collection and uploading of data and compliance to ensure publication as per the existing rules.
+**Patna** — Development commissioner Amir Subhani, who is also in-charge of the department of planning and statistics, on Saturday told the Patna High Court that he would immediately review the existing system involving deputy registrar and chief registrar for collection and uploading of data and compliance to ensure publication as per the existing rules.
 
 On Friday, the high court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, had sought to know from the state government if the Covid death figures were revised by it recently were complete. The court had sought to know why there were multiple official websites for data on births and deaths offering different figures.
 

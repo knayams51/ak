@@ -47,5 +47,3 @@ LJP-R chief Chirag Paswan's cousin Prince Raj, the sitting MP who won the Samast
 Samastipur seat was once represented by former CM Karpoori Thakur, who posthumously got Bharat Ratna this year and is regarded as the harbinger of subaltern revolution in the state politics that finds its echo to date. Ramnath Thakur, son of Karpoori Thakur, had accompanied Shambhavi when she filed nomination.
 
 CM Kumar also campaigned for her and attacked his cabinet colleague Hazari for anti-party activities. PM modi addressed a public meeting in the neighbouring Darbhanga on May 4 and Shambhavi was also present at the dais. He asked the people to ensure her victory to make her the youngest MP.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

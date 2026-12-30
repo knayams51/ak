@@ -7,8 +7,8 @@
   "dateline": "Patna",
   "published_at": "2025-07-22T04:03:40.521Z",
   "modified_at": "2025-07-22T04:03:40.521Z",
-  "word_count": 442,
-  "reading_time_minutes": 3,
+  "word_count": 149,
+  "reading_time_minutes": 1,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "02cff4c7860da24a7827ee6fd165e1fd225918ebce6fa87ed895b2b40567b55f",
+      "content_sha256": "d9105622cb89904008c5c3e3755f6451253e16cde7f5be84b0c3674e695dd479",
       "last_verified_at": "2026-12-29T16:54:21.568Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)",
+      "image_edit_note": "Adjacent PTI wire stories masked to white while preserving full-width headline and photo.",
+      "document_note": "Adjacent PTI wire stories excluded from body transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

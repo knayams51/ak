@@ -29,5 +29,3 @@ Maintaining that the education department officials are deliberately transgressi
 Kumar also reviewed the progress on the choice-based credit system (CBCS) and semester system for a smooth transition to the new education policy (NEP), as Bihar has been late on this count. "NEP also offers a three-year degree and the fourth year is for those who deserve and want to go in for higher education," he added.
 
 On Wednesday, Governor Rajendra Vishwanath Arlekar, who also is the chancellor of state universities, held a review meeting with all university VCs and asked them to streamline the academic session and clear backlog of post-graduate and under-graduate exams backlog, smoothen certificate distribution and ensure timely payment of retirement dues to teachers and employees.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

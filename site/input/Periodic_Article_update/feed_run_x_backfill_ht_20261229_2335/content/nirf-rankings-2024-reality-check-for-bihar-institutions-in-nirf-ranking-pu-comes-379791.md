@@ -27,5 +27,3 @@ Another institution in the 151-200 ranking in the category of universities is th
 Bihar's own institutions have been reluctant to participate in the NIRF ranking due to a number of factors, including the handicaps they face in terms of infrastructural deficiencies and teachers' shortage, besides late academic sessions and poor students' feedback.
 
 "We hope more and more institutions participate in the NIRF ranking in future and strive to improve quality to be in the reckoning. First step is participation and at least they have started participating," said state nodal officer at the state higher education council (SHEC) NK Agarwal.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

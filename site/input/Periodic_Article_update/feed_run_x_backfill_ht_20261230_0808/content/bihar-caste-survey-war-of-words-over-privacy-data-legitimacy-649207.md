@@ -27,5 +27,3 @@ Leader of Opposition Vijay Kumar Sinha, who was present at the all-party meeting
 Former CM Jitan Ram Manjhi of HAM also questioned how the population of some EBCs and Dalit castes came down when the number of poor has risen. "Now, time has come for Dalits and EBCs to take over the reins of the state. I request CM to form a new cabinet and give representation as per the caste population," he said.
 
 LJP (Ramvilas) chief Chirag Paswan said the caste survey data seemed to have been presented for political reasons, as it was heavily tilted in favour of some castes. "Many smaller castes under the Scheduled Caste and Scheduled Tribe have been ignored completely. All along, transparency was compromised and the mechanism was hardly known. The intent seems to be wrong," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

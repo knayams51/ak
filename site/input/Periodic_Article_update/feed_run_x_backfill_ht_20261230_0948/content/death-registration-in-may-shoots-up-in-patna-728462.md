@@ -1,8 +1,6 @@
 # Death registration in May shoots up in Patna
 
-**Patna** — PATNA
-
-With Covid-19 pandemic spreading fast and gripping newer areas with disconcerting intensity, the positivity rate has gone up past 15% in the state while recovery has plummeted to 78-79%, increasing the mortality rate.
+**Patna** — With Covid-19 pandemic spreading fast and gripping newer areas with disconcerting intensity, the positivity rate has gone up past 15% in the state while recovery has plummeted to 78-79%, increasing the mortality rate.
 
 There are queues in cremation ghats and graveyards, say those who have performed the last rites of their near and dear ones.
 
@@ -21,5 +19,3 @@ According to official health department figures, over 62 people lost their life 
 A senior official said that the crematoriums were working round-the-clock and it would be difficult to assess the figures of Covid-related deaths out of the total, considering that many deaths are also taking place at home without proper testing or due to difficulty in admission in hospitals.
 
 "Death registration is poor in India as a whole, and more so in Bihar. Besides, the cause of death is often not confirmed by a medical practitioner if the deaths are reported at home," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -8,7 +8,7 @@
   "published_at": "2026-10-14T01:55:27.678Z",
   "modified_at": "2026-10-14T01:55:27.678Z",
   "word_count": 408,
-  "reading_time_minutes": 3,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -52,5 +52,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

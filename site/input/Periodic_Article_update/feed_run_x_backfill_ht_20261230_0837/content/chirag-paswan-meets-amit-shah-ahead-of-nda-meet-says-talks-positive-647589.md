@@ -25,5 +25,3 @@ Both are in the NDA, and the BJP would also want to see the matter getting resol
 Rajya Sabha MP Sushil Kumar Modi said that between the two meetings of the opposition parties, the significant things that happened are the Congress getting into the driver's seat, Nitish Kumar (Bihar cheif minister) being left stranded and Sharad Pawar's Nationalist Congress Party splitting to show clear signs of weakening, while the NDA has got stronger with the induction of Jitan Ram Manjhi, Om Prakash Rajbhar, Chirag Paswan and Upendra Kushwaha.
 
 "Just by adding smaller groups from south India, especially eight from the two states where BJP has never been very strong, there will be no impact on the NDA at the national level. The entire premise of opposing the BJP in the name of united opposition will not take them too far before they disintegrate due to glaring contradictions," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

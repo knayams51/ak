@@ -8,7 +8,7 @@
   "published_at": "2023-12-04T04:39:44.947Z",
   "modified_at": "2023-12-04T04:39:44.947Z",
   "word_count": 635,
-  "reading_time_minutes": 4,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
     "slug": "politics-elections-governance",
@@ -55,10 +55,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "4c82f2a74026ac8f0b93edb8892d3cc1a29eb16125eb40a73f16e2b6b5a08944",
+      "content_sha256": "59081d3e5df3bc549cbe5f17d4259c970271d6dafb3c571eb39031777c226744",
       "last_verified_at": "2026-12-30T02:38:17.543Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

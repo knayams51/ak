@@ -37,5 +37,3 @@ In his speech, Nitish Kumar said he had heard about corruption (in his governmen
 Deputy chief minister and BJP leader Samrat Choudhary attacked RJD for alleged corruption and said they were facing cases due to the "sins of the past". "Even reservation could not go beyond one family in the RJD and its leaders have no right to speak about marginalised sections of the society," he said.
 
 Deputy CM Vijay Kumar Sinha of the BJP said there was a change in environment in the entire state and in the House there was change in the language. "But the reality is that Bihar has heaved a sigh of relief. The kind of situation that was created for Nitishji was the reason why he moved out to settle at his old and trusted place," he said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

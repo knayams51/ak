@@ -23,5 +23,3 @@ With many of the universities running under additional charge and one V-C holdin
 Aryabhatt Knowledge University (AKU) and Purnea University, however, with interim measure and the two universities would now get regular V-Cs only after the election.
 
 The notification inviting applications for the posts of VC and pro-VC was issued by the Raj Bhawan in March itself and after that the last date for submitting applications online was extended twice up to May 15.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

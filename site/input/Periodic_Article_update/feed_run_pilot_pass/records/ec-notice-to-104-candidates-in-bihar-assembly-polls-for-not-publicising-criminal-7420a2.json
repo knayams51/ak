@@ -1,13 +1,13 @@
 {
   "id": "7a75f1b51c7420a2",
   "slug": "ec-notice-to-104-candidates-in-bihar-assembly-polls-for-not-publicising-criminal-7420a2",
-  "title": "EC notice to 104 candidates in Bihar assembly polls for not publicising criminal cases | Hindustan Times",
+  "title": "EC notice to 104 candidates in Bihar assembly polls for not publicising criminal cases",
   "summary": "An EC directive requires candidates and parties to mandatorily publicise pending criminal cases against the candidates through advertisements in a local and a national newspaper, besides official social media platforms of the political party, and explain reasons for fielding them.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2020-11-02T06:37:47.000Z",
   "modified_at": "2020-11-02T06:49:51.000Z",
-  "word_count": 548,
+  "word_count": 516,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -31,7 +31,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/ec-notice-to-104-candidates-in-bihar-assembly-polls-for-not-publicising-criminal-cases/story-IlmG2kPA38iRFkvmPkbqgN.html",
       "original_article_id": "7a75f1b51c7420a2",
       "published_at": "2020-11-02T06:37:47.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/ec-notice-to-104-candidates-in-bihar-assembly-polls-for-not-publicising-criminal-cases/story-IlmG2kPA38iRFkvmPkbqgN.html",
@@ -44,9 +45,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "703e6c86e7bdc4b7362d79d3eb7f1db1e15856dcf4d61d726cba9a815252b60d",
+      "content_sha256": "ce1e965adb0f9243cc6e5baeb1a9b4a613533fae7ad89e6e54a1c0fdb5c01dbd",
       "last_verified_at": "2026-08-29T12:46:16.477Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

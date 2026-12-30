@@ -4,11 +4,11 @@
   "title": "'Wanton interference': Raj Bhavan stings Bihar education dept over letter to V-Cs",
   "summary": "The Raj Bhavan's letter was sent hours after the Bihar education department sent a letter to vice chancellors that threatened action for skipping a meeting",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2024-03-01T12:54:11.000Z",
   "modified_at": "2024-03-01T12:54:11.000Z",
-  "word_count": 446,
-  "reading_time_minutes": 3,
+  "word_count": 423,
+  "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -53,10 +53,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "74add3fcc3b38aea2d53bbf20053714121bb57f3a3ad52fcfc38fed4e1ff8ea9",
+      "content_sha256": "57c4109eaa67d6ab4f02fcd328e4272003c9ade9384fec07e404ef39e2a13cb4",
       "last_verified_at": "2026-12-29T18:05:33.435Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

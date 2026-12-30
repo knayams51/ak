@@ -1,4 +1,4 @@
-# Teachers in 'dry' Bihar protest order to tip off govt on tipplers | Hindustan Times
+# Teachers in 'dry' Bihar protest order to tip off govt on tipplers
 
 **Patna** — Teachers' bodies in "dry" Bihar have strongly protested the state government's directive issued on Friday that school teachers and headmasters should keep a watch for liquor smugglers and consumers and report them to authorities.
 
@@ -19,5 +19,3 @@ Congress MLC Premchandra Mishra also tweeted that the order be withdrawn. "Teach
 RJD chief spokesman and MLA Bhai Virendra termed the order as "Tughlaqi" (arbitrary) and one which could endanger the lives of teachers by bringing them in direct conflict with powerful "liquor mafia".
 
 The Bihar government has been in an overdrive in the wake of serial hooch tragedies that have claimed more than 50 lives across half a dozen districts since November last year, bringing the prohibition law imposed in April 2016 under serious scrutiny.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

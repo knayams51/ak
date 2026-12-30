@@ -1,6 +1,6 @@
 # 'Violative of equality clause': Patna HC sets aside 65% for SC, ST & OBC
 
-**Patna** — Patna: The Patna high court on Thursday struck down the Bihar government's move to increase the quota for Scheduled Caste (EC), Scheduled Tribe (ST), Extremely Backward Classes (EBC) and Other Backward Classes (OBC) in educational institutions and government jobs, to 65% from previous 50%.
+**Patna** — The Patna high court on Thursday struck down the Bihar government's move to increase the quota for Scheduled Caste (EC), Scheduled Tribe (ST), Extremely Backward Classes (EBC) and Other Backward Classes (OBC) in educational institutions and government jobs, to 65% from previous 50%.
 
 A high court division bench headed by Chief Justice K Vinod Chandran passed the order on a bunch of petitions opposing the legislation.
 
@@ -25,5 +25,3 @@ Under the new provision, based on the findings of the landmark caste-based surve
 Under the new provision, based on the findings of the landmark caste-based survey in the state, the quota for SC goes up to 20%, while that of ST to 2%, EBC to 25% and OBC to 18% to take the total reservation to 65%.
 
 The survey - the first in independent India to successfully enumerate all castes - had found that EBC, which comprises 112 castes, and OBC, formed by 30 communities, together comprised 63.13% of the state population. The SC form 19.65% and the ST, 1.68%. Upper castes were 15.52% of the state's population.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

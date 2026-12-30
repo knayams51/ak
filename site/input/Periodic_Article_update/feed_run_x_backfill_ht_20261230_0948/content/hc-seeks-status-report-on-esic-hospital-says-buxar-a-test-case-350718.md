@@ -1,8 +1,6 @@
 # HC seeks status report on ESIC Hospital, says Buxar a test case
 
-**Patna** — PATNA
-
-The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Friday sought to know if the issues confronting the ESIC Hospital in Bihta, as pointed out by the three-member expert committee constituted by its order, had been addressed and asked the authorities concerned, the Army Service Corp and the state government, to file separate affidavits in that regard.
+**Patna** — The Patna High Court, which has been hearing a public interest litigation (PIL) on Covid management in Bihar, on Friday sought to know if the issues confronting the ESIC Hospital in Bihta, as pointed out by the three-member expert committee constituted by its order, had been addressed and asked the authorities concerned, the Army Service Corp and the state government, to file separate affidavits in that regard.
 
 "We must prepare for the third wave and the ESIC Hospital, which has 500 beds and is closer to Patna, could address the problems in the longer run," said the bench of Chief Justice Sanjay Karol and Justice Sanjay Kumar.
 
@@ -23,5 +21,3 @@ Biowaste disposal
 With the availability of home testing kits likely from next week through the open market, the issue of biowaste disposal was again raised before the bench. The bench said it was time to seek information from the four private agencies, which have been assigned the job of collecting biowaste.
 
 The court had on Thursday observed that the matter of biowaste disposal in Patna town was an issue not confined to private and government hospitals only, but also labs and homes, where people were living in isolation, and sought details of the quantum of biowaste generation and the way they were being treated from the Patna Municipal Corporation.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

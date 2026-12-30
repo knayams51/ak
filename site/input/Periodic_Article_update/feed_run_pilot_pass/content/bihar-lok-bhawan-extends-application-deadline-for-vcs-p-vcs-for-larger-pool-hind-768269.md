@@ -1,4 +1,4 @@
-# Bihar Lok Bhawan extends application deadline for VCs, P-VCs for larger pool | Hindustan Times
+# Bihar Lok Bhawan extends application deadline for VCs, P-VCs for larger pool
 
 **Patna** — The Bihar Governor's secretariat has extended the last date for submission of applications for the apex academic positions of vice chancellors and pro-vice chancellors in the state universities.
 
@@ -21,5 +21,3 @@ While the appointment of Pro-VCs had been put on cold burner for the last few ye
 While the three universities had slipped under ad hoc arrangement months ago, for the rest the Chancellor's office has initiated the process well in advance to ensure that practice of interim arrangement is done away with in future.
 
 What is significant about the large-scale appointments to the top academic positions is that it will be the first time during the term of Governor Lt Gen (Retd) Syed Ata Hasnain and Chief Minister Samrat Choudhary.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,7 +1,7 @@
 {
   "id": "x_2105121087898132718",
   "slug": "dy-cm-downplays-feud-within-jdu-132718",
-  "title": "Dy CM downplays feud’ within JD(U)",
+  "title": "Dy CM downplays 'feud' within JD(U)",
   "summary": "Deputy CM makes light of JD-U infighting, says Samrat govt following Nitish policy against crime",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -53,5 +53,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

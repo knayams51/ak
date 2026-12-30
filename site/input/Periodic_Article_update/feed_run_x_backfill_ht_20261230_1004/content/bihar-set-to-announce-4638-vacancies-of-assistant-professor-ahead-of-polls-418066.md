@@ -41,5 +41,3 @@ Math ----261
 Zoology ----285
 
 Botany ---333
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

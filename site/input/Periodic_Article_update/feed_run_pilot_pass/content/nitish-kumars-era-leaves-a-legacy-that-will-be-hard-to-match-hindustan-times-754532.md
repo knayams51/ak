@@ -1,4 +1,4 @@
-# Nitish Kumar's era leaves a legacy that will be hard to match | Hindustan Times
+# Nitish Kumar's era leaves a legacy that will be hard to match
 
 **Patna** — Nitish Kumar resigned as Bihar chief minister on Tuesday ahead of his beginning as a Rajya Sabha member, ticking one more box in a long political journey that he started as a student leader in 1974.
 
@@ -41,5 +41,3 @@ In his first stint as the CM, Nitish lasted just for seven days as he could not 
 The first stint of the Nitish-led NDA government from 2005-10 came in the backdrop of Bihar's pitiable state marked by decrepit roads, long power cuts in Patna, erratic power supply in much of the state, lawlessness, absence of basic infrastructure and a meagre annual budget of just ₹21000-crore.
 
 In the first term he worked on the basics and the result was the biggest ever landslide for the NDA in 2010, and it continued till 2013, when he left the NDA for the first time. After that he kept changing sides until January 2024, when he returned to the NDA fold, vowing never to 'flip flop' again.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

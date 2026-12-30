@@ -21,5 +21,3 @@ Binde said that the BUHS has at present 561 institutions of different fields of 
 It has highest number of 346 nursing colleges, including 242 private and 108 government, affiliated to it, offering degree and diploma courses. Besides, there are 92 pharmacy institutions, including 86 in the private sector, and 89 paramedical institutions, including 47 in the private sector, affiliated to BUHS, offering degree and diploma courses.
 
 The VC said that Bihar has 78,100 seats under various streams for different degree and diploma courses, including 2020 for MBBS and 681 for post-graduate in both government and private medical colleges. "Once the campus is ready, things would be smoother. We have completed all exams for 2024 and 2025 and results have been mostly published, barring some which are under process," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

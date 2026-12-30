@@ -8,7 +8,7 @@
   "published_at": "2025-01-14T11:22:13.788Z",
   "modified_at": "2025-01-14T11:22:13.788Z",
   "word_count": 828,
-  "reading_time_minutes": 5,
+  "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -52,10 +52,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "13efafbb4032d59289eaf3fae56a88bc39ca3d98f03df27e807769178a49abe4",
+      "content_sha256": "7c4ca3f48818a58ef41b3aefdef2191f5dab709905f7268bd5c45a675b50bb9a",
       "last_verified_at": "2026-12-29T17:18:17.834Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false,
+  "companion_slug": "bpsc-protest-governor-meets-students-delegation-prashant-kishor-terms-it-positiv-165934",
+  "companion_label": "HT Digital Edition"
 }

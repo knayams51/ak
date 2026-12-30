@@ -1,4 +1,4 @@
-# Ahead of joining of Asst Profs, fake teaching experience stumps BBABU | Hindustan Times
+# Ahead of joining of Asst Profs, fake teaching experience stumps BBABU
 
 **Patna** — The controversy-ridden appointment of assistant professors in Bihar has faced yet another roadblock, with the Babasaheb Bhimrao Ambedkar Bihar University (Muzaffarpur) writing to the Bihar State University Service Commission (BSUSC) and the department of higher education for specific guidelines to determine the yardstick for verification of experience certificates after the recommendation has been made.
 
@@ -27,5 +27,3 @@ Strangely, while the ongoing appointment of assistant professors since 2020 is y
 The ongoing recruitment process, on for over five years, has been consistently embroiled in one controversy after another, which also evoked sharp criticism from the HC due to numerous petitions and controversies and failed to improve the health of seriously understaffed universities of Bihar, as regular retirements dilute the impact. The result is there is no state university ranked in NIRF or having NAAC A grade.
 
 BSUSC had advertised 4,638 vacancies of assistant professors in 52 subjects on September 23, 2020, just ahead of the announcement of state assembly elections. The previous recruitment process through the BPSC had also lingered for around five years.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

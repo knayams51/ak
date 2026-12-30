@@ -1,4 +1,4 @@
-# JD-U hits back at Shah, says nervous after Oppn unity meet | Hindustan Times
+# JD-U hits back at Shah, says nervous after Oppn unity meet
 
 **Patna** — The ruling Janata Dal-United (JD-U) in Bihar on Thursday lashed out at union home minister Amit Shah, soon after he described chief minister Nitish Kumar as "paltu (one who takes frequent U-turns)" and called the June 23 Opposition unity meeting in Patna a gathering of "dynasts soaked in corruption".
 
@@ -13,5 +13,3 @@ However, Rajya Sabha member and BJP leader Sushil Kumar Modi said that the Centr
 Neeraj Kumar said Shah's public meeting at Lakhisarai has made it clear that BJP is trying to take on JD-U national president Rajiv Ranjan alias Lalan Singh, who represents Munger Lok Sabha seat, but they should also disclose the name of their candidate. Lakhisarai is a part of Munger Lok Sabha constituency.
 
 RJD spokesman Mrityunjay Tiwari said that ever since BJP was stripped of power in Bihar in August last year, Shah has been remembering Bihar far too frequently, but now the time is running out for the party at the Centre.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

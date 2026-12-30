@@ -15,5 +15,3 @@ Jha was appointed the working president of the JD(U) on June 29, 2024, during th
 The JD(U) National Executive and National Council meetings are significant as they are happening soon after the party's full support to the passage of three important bills, including the Constitution (132nd amendment) Bill, 2026 and Delimitation (2nd) Bill, 2026.
 
 The JD(U) meeting, according to party leaders, could also decide on some important organisational role for Nitish Kumar's son health minister Nishant Kumar and the party's participation in the UP elections next year.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

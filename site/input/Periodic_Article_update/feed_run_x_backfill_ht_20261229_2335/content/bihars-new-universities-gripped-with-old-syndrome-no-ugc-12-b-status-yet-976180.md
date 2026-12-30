@@ -33,5 +33,3 @@ Pataliputra University registrar NK Jha said the process was on to apply for 12-
 Former VC of Munger University RK Verma said that when he joined, the university did not even exist and the effective gazette notification was issued after his joining, rectifying the earlier notification.
 
 "As the university did not exist on ground, applying under 12-B was not possible. It required functional post-graduate departments with regular staff on substantive posts. That could not happen, but for legitimacy of degrees I got it recognised under 22-B with effect from July 12, 2018 and later I also applied for 12-B, but it was not possible. I am not aware of the reasons why it could not happen for so long. The recognition under 12-B is a mandatory requirement," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

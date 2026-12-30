@@ -1,8 +1,6 @@
-# JD(U) pledges to follow Nitish, promote Nishant | Hindustan Times
+# JD(U) pledges to follow Nitish, promote Nishant
 
-**Patna** — PATNA
-
-The Janata Dal-United, JD(U), held its national and state council meetings on Sunday at the party's state office in Patna, emphasising faith in the leadership of its national president Nitish Kumar and batting for expansion of the party footprints in his leadership. Party leaders also sought "bigger" role for Nitish's son and Bihar's health minister Nishant Kumar, with some calling him the future of JD(U).
+**Patna** — The Janata Dal-United, JD(U), held its national and state council meetings on Sunday at the party's state office in Patna, emphasising faith in the leadership of its national president Nitish Kumar and batting for expansion of the party footprints in his leadership. Party leaders also sought "bigger" role for Nitish's son and Bihar's health minister Nishant Kumar, with some calling him the future of JD(U).
 
 The party also appreciated centre's continued help in development of Bihar and congratulated the Samrat government for being committed to taking forward Nitish's legacy of good governance blending social justice with inclusive development.
 
@@ -31,5 +29,3 @@ Earlier, senior party leader and Bihar minister Sunil Kumar had told reporters t
 Nishant told reporters after the party meeting, "The party's faith in me has put a huge responsibility on my shoulders. But I must carry forward the legacy of my father".
 
 The national executive also praised the Narendra Modi government for its foresight, patience, diplomacy and effective management in the face of globally challenging times due to war in West Asia to protect national interest and limit the impact of emerge crisis on the people.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

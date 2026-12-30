@@ -1,8 +1,6 @@
 # Interim office of Dolphin centre opens at PU after a long wait
 
-**Patna** — PATNA
-
-The long awaited interim office of the National Dolphin Research Centre (NDRC) was inaugurated by minister for environment, forests and climate change Neeraj Kumar at the Dolphin research laboratory of the Zoology department of Patna University on Friday.
+**Patna** — The long awaited interim office of the National Dolphin Research Centre (NDRC) was inaugurated by minister for environment, forests and climate change Neeraj Kumar at the Dolphin research laboratory of the Zoology department of Patna University on Friday.
 
 It will run under Dr Gopal Sharma, regional head of the Zoological Survey of India (Bihar & Jharkhand), and his team comprising PU teachers and researchers.
 
@@ -19,5 +17,3 @@ Sinha said the NDRC would be a big step forward for the conservation of the mamm
 Minister Kumar said Bihar, having the highest population of Gangetic Dolphins, will get a substantial share of funds committed by Prime Minister Narendra Modi for research on dolphins.
 
 The NDRC is a long-pending project, but it got further delayed due to Covid-19 pandemic. The erstwhile Planning Commission had sanctioned a sum of ₹28.06 crore for it in 2013 and subsequently the state government also released a sum of ₹19.16 crore for the project.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

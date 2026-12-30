@@ -19,5 +19,3 @@ The Federation of Universities Teachers' Associations of Bihar (FUTAB) has expre
 "If the data required for the portal is taking longer, there is no justification of holding salary of all. When the universities are functioning at half the sanctioned strength, the department is unable to ensure timely release of salary. I have been raising the matter in the House also. One can understand the CFMS issue, but delaying release of salary to pensioners, university teachers and staff has developed a pattern," said FUTAB general secretary Sanjay Kumar Singh, MLC.
 
 FUTAB working President Kanhaiya Bahadur Sinha said that the department should hold the university authorities accountable for non-compliance, not penalise all pensioners, teachers and employees.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

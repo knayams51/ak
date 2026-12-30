@@ -1,4 +1,4 @@
-# Bihar governor initiates process to appoint VCs of six universities | Hindustan Times
+# Bihar governor initiates process to appoint VCs of six universities
 
 **Patna** — Bihar Lok Bhavan has initiated the process to appoint vice-chancellors in six state universities to eliminate ad hocism from these universities.
 
@@ -25,5 +25,3 @@ Prior to 2020, there was only one recruitment carried out by the Bihar Public Se
 JD(U) MLC Sanjiv Kumar, who is a teacher representative, said that the Governor's move to start the appointment process well before vacancies arise is welcome. This will eliminate chronic ad hocism and give the search committee enough time to select the best candidates, as transforming higher education is impossible without capable leadership in universities.
 
 "The inordinate delay in promotions certainly looks deliberate to create room for outsiders and old guards, who benefit from status quo. I had raised the issue in the Legislative Council and everyone urged the Chancellor as well as the Education Minister to issue a direction for a promotion calendar, similar to the gazette notification of exam calendar. The present Governor is sensitive and I hope he will take the corrective measures soon to end arbitrariness and fix accountability," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -11,5 +11,3 @@ JD-U MP Sunil Kumar Pintu said it was decided at the meeting at the residence of
 Former Bihar BJP president Dr Sanjay Jaiswal said it was unfortunate that JD-U and RJD were unable to see beyond politics. "This is nothing but a reflection of dirty politics. Nitish Kumar is perhaps the only CM not to call any meeting of all the state MPs, and the when the Governor takes the initiative, he puts an obstacle. It is a good initiative for interaction and discuss Bihar issues, but some RJD and JD-U are unable to appreciate good things," he said.
 
 Governor Arlekar had invited all MPs from Bihar for the dinner at a Delhi hotel. "Since taking over as Governor in February, I have not been able to meet you all personally. I have organised a meeting to discuss issues of public interest with you all at Hotel Ashoka in New Delhi on July 27, as the Parliament session is on. It will be followed by dinner," says the invite from the Governor sent to Bihar MPs.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

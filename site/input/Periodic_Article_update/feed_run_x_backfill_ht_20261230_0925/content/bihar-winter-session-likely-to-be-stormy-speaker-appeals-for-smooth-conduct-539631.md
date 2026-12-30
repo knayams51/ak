@@ -29,5 +29,3 @@ Congress legislature party leader Ajeet Sharma said that the party, as well as t
 Senior Janata Dal-United (JDU) leader and parliamentary affairs minister Vijay Kumar Choudhary said that the government would be ready to face any challenge posed by the opposition as its work was transparent and for inclusive growth.
 
 "We are confident about our bona fide. Bihar government's zero tolerance to corruption has been apparent right through. Even in the case of universities, the CM, as well as the education department, has demanded a probe. Elsewhere, those indulging in corruption are facing action. As far as prohibition is concerned, the government is serious about it. Those opposing it should say liquor is good. Spurious liquor causes death because people drink it. The opposition should call for stricter enforcement, else it would appear they were supporting illegal legal trade," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,13 +1,13 @@
 {
   "id": "101782475948097",
   "slug": "bihar-to-have-new-act-to-govern-state-varsities-hindustan-times-948097",
-  "title": "Bihar to have new Act to govern state varsities | Hindustan Times",
+  "title": "Bihar to have new Act to govern state varsities",
   "summary": "The new law will incorporate best practices adopted by 15 other states and also key features of similar acts prevalent there",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-06-26T12:12:27.000Z",
   "modified_at": "2026-06-26T12:12:27.000Z",
-  "word_count": 527,
+  "word_count": 505,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-to-have-new-act-to-govern-state-varsities-101782475948097.html",
       "original_article_id": "101782475948097",
       "published_at": "2026-06-26T12:12:27.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-to-have-new-act-to-govern-state-varsities-101782475948097.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "6397776ea4d012d2784ba7aa6a31c714f6ba89377d8ccc9e0b89dc5715cde288",
+      "content_sha256": "c751d1e56afc0b49084e59fffc9fee4c338649c079937b3b500831e616c6a963",
       "last_verified_at": "2026-08-29T12:46:16.242Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

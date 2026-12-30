@@ -1,4 +1,4 @@
-# Asst Profs appointment: LNMU seeks supporting documents of experience | Hindustan Times
+# Asst Profs appointment: LNMU seeks supporting documents of experience
 
 **Patna** — With the controversy surrounding experience certificates furnished by assistant professor aspirants to get weightage landing in the Patna high court, the universities have become cautious before allowing their joining despite recommendation by the Bihar state university service commission (BSUSC) and the Bihar government letter.
 
@@ -15,5 +15,3 @@ However, while many universities allowed joining of recommended candidates who d
 After the growing delay in joining of candidates in the Political Science subject, the government had on December 15 set a deadline of one month to complete the process, which ended on January 15.
 
 The BBA Bihar University had released the notification for 50 candidates on January 13, while the appointment of 10 others had been kept on hold till the verification of their experience certificates. Pataliputra University and Veer Kunwar Singh University had notified provisional joining within a week of the government giving deadline.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

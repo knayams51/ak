@@ -1,6 +1,6 @@
 # Arif Mohammad Khan sworn in as Governor of poll-bound Bihar
 
-**PATNA** — PATNA: Arif Mohammad Khan on Thursday took oath as the 42nd governor of Bihar, succeeding Rajendra Vishwanath Arlekar who has gone to Kerala in the same capacity.
+**Patna** — Arif Mohammad Khan on Thursday took oath as the 42nd governor of Bihar, succeeding Rajendra Vishwanath Arlekar who has gone to Kerala in the same capacity.
 
 Patna high court chief justice K Vinod Chandran administered Khan the oath of office at the Raj Bhavan in the presence of chief minister Nitish Kumar, deputy CMs Samrat Choudhary and Vijay Kumar Sinha, speaker of the assembly Anand Kishor Yadav, legislative council chairman Avadhesh Kumar Singh, leader of opposition Tejashwi Yadav and several other dignitaries.
 
@@ -21,5 +21,3 @@ Khan also had to face serious differences with the Kerala government over the ap
 He also had to face protests over his support for the Citizenship Amendment Act (CAA). Later, the Kerala government passed three bills to curtail the powers of the Governor as Chancellor, but Khan did not give them assent.
 
 The Pinarayi Vijayan government in Kerala even moved the Supreme Court against the Governor, highlighting the Raj Bhavan's delay in clearing the Bills passed by the Assembly. Khan, however, gave his consent to only one Bill and sent two others to the President.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

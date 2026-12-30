@@ -1,4 +1,4 @@
-# RLM MLAs dare Kushwaha not to ignore party sentiments; JD-U crisis far from over | India News
+# RLM MLAs dare Kushwaha not to ignore party sentiments; JD-U crisis far from over
 
 **Patna** — The Bihar Legislative Council election for eight seats - four each for teacher and graduate constituencies - has brought to the fore the fissures within political parties and alliances, especially within the NDA.
 
@@ -27,5 +27,3 @@ However, senior party leaders admitted that the Anant Singh-Neeraj Kumar fight w
 The situation for the JD-U has, however, turned peculiar, with party MLA Anant Singh openly campaigning against the party nominee, and in favour of Jan Suraj Party candidate Anuj Singh.
 
 Jan Suraj founder Prashant Kishor also took a dig at the NDA over the ongoing tussle. "An NDA leader campaigning for Anuj Singh candidate is in itself a victory of Jan Suraj. Bihar has embarked on change with the Bankipore verdict and it will continue. The fight is between the NDA and Jan Suraj only," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

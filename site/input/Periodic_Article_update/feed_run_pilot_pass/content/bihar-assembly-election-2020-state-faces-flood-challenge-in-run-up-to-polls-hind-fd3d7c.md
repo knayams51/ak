@@ -1,4 +1,4 @@
-# Bihar Assembly Election 2020: State faces flood challenge in run-up to polls | Hindustan Times
+# Bihar Assembly Election 2020: State faces flood challenge in run-up to polls
 
 **Patna** — Amid the hectic preparations for the upcoming three-phase assembly elections in Bihar, while braving the coronavirus disease (Covid-19) threat, the spectre of floods in many parts of the poll-bound state still looms large.
 
@@ -33,5 +33,3 @@ Chief Election Commissioner (CEC) Sunil Arora and Election Commissioners (EC) Su
 The first phase of polling will be held on October 28 for 71 seats, the second phase on November 3 (94 seats), and the third phase on November 7 (78 seats).
 
 The results of the 243-member Bihar assembly will be declared on November 10.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

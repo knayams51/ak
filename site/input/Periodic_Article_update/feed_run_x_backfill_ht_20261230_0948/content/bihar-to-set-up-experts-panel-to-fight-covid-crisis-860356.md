@@ -1,8 +1,6 @@
 # Bihar to set up experts' panel to fight Covid crisis
 
-**Patna** — PATNA
-
-The Patna High Court on Friday asked the Bihar government to constitute an eight-member committee of experts it had once proposed to tide over the Covid-19 situation.
+**Patna** — The Patna High Court on Friday asked the Bihar government to constitute an eight-member committee of experts it had once proposed to tide over the Covid-19 situation.
 
 The committee, to be headed by Patna AIIMS director, would suggest and advise the government.
 
@@ -19,5 +17,3 @@ Justice Shivaji Pandey, who was in the bench with chief justice Sanjay Karol, wa
 The HC has been hearing the matter related to management of Covid situation and shortage of oxygen supply in Bihar since April 15 on a regular basis.
 
 The next hearing is scheduled for Monday.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

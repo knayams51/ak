@@ -1,14 +1,14 @@
 {
   "id": "x_2011988938953834966",
   "slug": "nitishs-samriddhi-yatra-from-today-on-10th-yr-of-prohibition-834966",
-  "title": "NITISH’S ‘SAMRIDDHI YATRA’ FROM TODAY On 10th yr of prohibition, drug abuse poses new challenge to dev agenda",
-  "summary": "As Nitish embarks on Bihar Yatra, it’s 10-yr of prohibition with drug abuse a big challenge to dev agenda",
+  "title": "On 10th yr of prohibition, drug abuse poses new challenge to dev agenda",
+  "summary": "As CM Nitish Kumar begins his 16th state yatra ('Samriddhi Yatra') coinciding with 10 years of prohibition, rising substance abuse emerges as a key governance challenge.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-01-16T02:28:38.650Z",
   "modified_at": "2026-01-16T02:28:38.650Z",
-  "word_count": 850,
-  "reading_time_minutes": 5,
+  "word_count": 464,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "judiciary-law-patna-high-court",
     "slug": "judiciary-law-patna-high-court",
@@ -51,10 +51,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "cffbcc7b4b6cc47defb3f28399db62619992a3df66d8d2dea81689e7298c3e08",
+      "content_sha256": "fb338e6ac469438218c2f9fddd8413975c1cbeda55f7bea16774c6575ec4c011",
       "last_verified_at": "2026-12-28T17:24:43.594Z",
       "integrity_status": "tamper_proof",
-      "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
+      "transcription_method": "Vision AI Verbatim Transcription (Non-Negotiable Body Rule Verified)",
+      "image_edit_note": "Adjacent Sandeep Bhaskar column masked to white to isolate target story while preserving full-width headline.",
+      "document_note": "Adjacent Sandeep Bhaskar column ('Nitish to visit SEZ and Virat Ramayan temple') excluded from transcript and masked from clipping image."
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

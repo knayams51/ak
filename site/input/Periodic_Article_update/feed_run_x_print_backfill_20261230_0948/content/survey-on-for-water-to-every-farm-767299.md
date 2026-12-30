@@ -1,6 +1,6 @@
 # ‘Survey on for water to every farm’
 
-**Patna** — PATNA: The government is committed water to farm in the next Sieewerenesie vey to shortlist potential irrigaposed se pcan in cementite cal The informatian was shared by water resource minister San——_ his department's budgetary demand of pi fe heb Vidluan Sobiee aon te Oppest tion walkout, Jha said 9.422 schemes have been selected,
+**Patna** — The government is committed water to farm in the next Sieewerenesie vey to shortlist potential irrigaposed se pcan in cementite cal The informatian was shared by water resource minister San——_ his department's budgetary demand of pi fe heb Vidluan Sobiee aon te Oppest tion walkout, Jha said 9.422 schemes have been selected,
 
 completed TAS villages in cad han tl Pebrunty 28.900 “This year. there is a plan to start work on it and a sum of 2100 crore has been earmarked for the purpose.” he said. “Work is also underway on ancther ambitious scheme to take Ganga water to Gaya, Rajgr and Nawada through pipeline for 148.77 km during monsoon and there will be rescr+ strana dor Pa Te te orenee teal under the Jal-Jecvan oe dereretar-or paca More minister (CM) help restore underground water devel in these areas. “TIS Fetru-
 

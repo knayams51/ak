@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-12-03T12:17:08.000Z",
   "modified_at": "2026-12-03T12:17:08.000Z",
-  "word_count": 502,
+  "word_count": 480,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india-news/lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-singh-101796300229301.html",
       "original_article_id": "101796300229301",
       "published_at": "2026-12-03T12:17:08.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india-news/lalu-disappointed-will-have-to-act-against-3-rjd-mps-for-cross-voting-sudhakar-singh-101796300229301.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "13801aa9b71b30a142843424f9d81a13c991ecace322c52c47a2fb6d419cb8aa",
+      "content_sha256": "7336ea3528a667a43b5d9b1b481e66bd64095966c494de35e8e471db41cfb8c9",
       "last_verified_at": "2026-12-04T02:33:35.078Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

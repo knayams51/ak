@@ -1,14 +1,7 @@
 {
   "package_name": "feed_run_x_print_20261215_2009",
   "generated_at": "2026-12-15T14:39:45.108Z",
-  "article_count": 1,
+  "article_count": 0,
   "source_type": "x_print_clippings",
-  "articles": [
-    {
-      "id": "x_2132737917298803015",
-      "slug": "patna-mee-4-me-kk-aer-varewrva-803015",
-      "title": "Corruption or diarchy, struggling universities search for answers",
-      "sha256": "7d5a676c03e019571cdb6438f85fbbf8dd88b6abf407c5a52d21cf67d388851e"
-    }
-  ]
+  "articles": []
 }

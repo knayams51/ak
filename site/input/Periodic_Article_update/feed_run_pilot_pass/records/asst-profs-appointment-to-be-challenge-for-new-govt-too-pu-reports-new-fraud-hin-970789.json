@@ -1,13 +1,13 @@
 {
   "id": "101776360970789",
   "slug": "asst-profs-appointment-to-be-challenge-for-new-govt-too-pu-reports-new-fraud-hin-970789",
-  "title": "Asst Profs' appointment to be challenge for new govt too; PU reports new 'fraud' | Hindustan Times",
+  "title": "Asst Profs' appointment to be challenge for new govt too; PU reports new 'fraud'",
   "summary": "Patna University registrar has written to the director, higher education, NK Aggarwal, that the recommendation of the candidate Vivek Kumar, made by BSUSC on serial No. 1 in the geography subject, is under cloud",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-16T21:34:13.000Z",
   "modified_at": "2026-04-16T21:34:13.000Z",
-  "word_count": 779,
+  "word_count": 757,
   "reading_time_minutes": 4,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/asst-profs-appointment-to-be-challenge-for-new-govt-too-pu-reports-new-fraud-101776360970789.html",
       "original_article_id": "101776360970789",
       "published_at": "2026-04-16T21:34:13.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/asst-profs-appointment-to-be-challenge-for-new-govt-too-pu-reports-new-fraud-101776360970789.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "be7814b5f1a616f154837a38659471dc3c0c20d2626df50345e8392f9f1be34b",
+      "content_sha256": "33365b2c1bd7b01902d352493eae573f7b6e3ffc30adb0a28ba655843f82ee4c",
       "last_verified_at": "2026-08-29T12:46:16.307Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

@@ -29,5 +29,3 @@ Trump education secretary pick testifies on plans to eliminate department
 The announcement was greeted enthusiastically. Three years later, the college has got another ₹47.23-crore for Science Bloc and hostels.
 
 "A detailed proposal was sent after that through the college and it has finally come through. The college will have state-of-the-art building to match the adjoining international convention centre having signature buildings like Bapu Sabhagar, Gyan Bhawan and Sabhyata Dwar," said former Patna University's VC Girish Choudhary, during whose tenure the proposal for the college was sent and the 108-year-old Patna University also got ₹147-crore worth infrastructure projects in 2023 and promise of more worth ₹151-crore after having missed the Central University status.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -43,5 +43,3 @@ HAM-S spokesman Danish Rizwan said that Chirag would have to resign from the pos
 RJD leaders at Purnia declared it a political move of Nitish Kumar to take the people's support emotionally. "When he failed to garner the support of the people in the elections, he announced this amidst campaigning," senior RJD leader Kamal Kishor Yadav said.
 
 Congress spokesperson BK Thakur also declared it a strategic move of Nitish Kumar to win the assembly elections.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

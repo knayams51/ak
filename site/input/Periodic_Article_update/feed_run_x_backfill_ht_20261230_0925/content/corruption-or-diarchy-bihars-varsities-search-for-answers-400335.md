@@ -39,5 +39,3 @@ Chief minister Nitish Kumar's focus is on increasing the gross enrolment ratio (
 Under the new education policy, the target is to take GER to 50% nationally by 2035. To achieve the target, the government aims to increase around 20,000 seats this year and open post-graduate teaching at the district level to boost GER, despite 50% of posts in colleges and universities lying vacant.
 
 To make up for the shortage of teachers, the government has decided to appoint ad-hoc teachers, which has led to demand for absorption or weightage in appointments and the matter has landed in the high court. The government decision to provide free post graduate education to girls has created a new set of practical problems for institutions as except Patna University no other educational institution has been reimbursed the fee.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

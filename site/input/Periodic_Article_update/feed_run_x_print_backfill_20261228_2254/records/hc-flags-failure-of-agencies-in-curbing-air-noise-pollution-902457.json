@@ -1,7 +1,7 @@
 {
   "id": "x_2068141089861902457",
   "slug": "hc-flags-failure-of-agencies-in-curbing-air-noise-pollution-902457",
-  "title": "HC flags failure of agencies in curbing air, noise pollution -",
+  "title": "HC flags failure of agencies in curbing air, noise pollution",
   "summary": "HC flags failure to agencies to check noise, air pollution",
   "byline": "Arun Kumar",
   "dateline": "Patna",
@@ -55,5 +55,7 @@
       "integrity_status": "tamper_proof",
       "transcription_method": "Tesseract OCR (Non-Negotiable Body Rule Verified; deduped against archive & resolved HT links)"
     }
-  }
+  },
+  "content_type": "print_exclusive",
+  "is_author_blog": false
 }

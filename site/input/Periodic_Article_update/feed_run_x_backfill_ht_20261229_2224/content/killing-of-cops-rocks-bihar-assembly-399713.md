@@ -21,5 +21,3 @@ BJP legislator Hari Bhushan Thakur Bachaul said that the police had full freedom
 "The incidents that have taken place are Opposition sponsored, but the law will reach anyone responsible for such incidents. The days are gone when crime got patronage from 1, Aney Marg (the official residence of CM). The anti-socials will face the music as there is rule of law in the state," he added.
 
 Earlier, Rajya Sabha MP and JD-U working president Sanjay Jha had also apprehended foul play behind attacks on police with the aim of defaming the government.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

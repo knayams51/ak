@@ -1,4 +1,4 @@
-# Ahead of teachers' transfer policy, Samrat says no excuses after choice posting | Hindustan Times
+# Ahead of teachers' transfer policy, Samrat says no excuses after choice posting
 
 **Patna** — Bihar chief minister Samrat Choudhary on Tuesday said that the government was trying to resolve the vexed issue of teachers' transfer with a policy that would favour all, but the teachers would also be required to deliver what is expected of them - quality education in schools.
 
@@ -23,5 +23,3 @@ Last year in August, the issue of large-scale transfer of teachers had snowballe
 During a review after transfers under special circumstances in 2025, it came to light that Bihar had been left with 3331 schools with just one or two teachers and 29 schools without any teacher, while there are 14213 schools with student-teacher ratio of above 40, prompting move to depute teachers in understaffed schools.
 
 Interestingly, Patna, the state capital where teachers usually vie for posting, had the second highest number of 57 single teacher schools and 383 two teacher schools, only behind Banka with 65 single-teacher and 413 two teacher schools in the state.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

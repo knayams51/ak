@@ -1,9 +1,9 @@
 {
   "id": "2099ec98cfbb2b43",
   "slug": "lalu-sounds-warning-bell-hindustan-times-bb2b43",
-  "title": "Lalu sounds warning bell | Hindustan Times",
+  "title": "Lalu sounds warning bell",
   "summary": "Railway Minister Lalu Prasad predicts an early fall for the Nitish Kumar-led NDA government in Bihar, report Anirban Guha Roy & Arun Kumar.",
-  "byline": "Anirban Guha Roy & Arun Kumar",
+  "byline": "Anirban Guha Roy and Arun Kumar",
   "dateline": "Patna",
   "published_at": "2007-10-28T21:21:14.000Z",
   "modified_at": "2007-10-28T21:26:06.000Z",
@@ -33,7 +33,8 @@
       "canonical_url": "https://www.hindustantimes.com/patna/lalu-sounds-warning-bell/story-W4AAQheqifEC0AcCY1ofOM.html",
       "original_article_id": "2099ec98cfbb2b43",
       "published_at": "2007-10-28T21:21:14.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/patna/lalu-sounds-warning-bell/story-W4AAQheqifEC0AcCY1ofOM.html",
@@ -48,7 +49,11 @@
     "verification": {
       "content_sha256": "b881a088a46cd39d5cbaf49a8d4c5a65b8b700334d871177880b7547d55e49e0",
       "last_verified_at": "2026-08-29T12:46:16.564Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

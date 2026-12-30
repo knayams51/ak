@@ -1,13 +1,13 @@
 {
   "id": "101779299250671",
   "slug": "bihar-governor-removes-mu-vc-midway-through-extended-tenure-senior-most-professo-250671",
-  "title": "Bihar governor removes MU VC midway through extended tenure; senior- most professor given charge | Hindustan Times",
+  "title": "Bihar governor removes MU VC midway through extended tenure; senior- most professor given charge",
   "summary": "This is the first removal of the VC since Hasnain took charge on March 14 last. What exactly led to the sudden removal is not known, but it is said to be the fallout of complaints against the VC reaching the Lok Bhawan.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-05-20T21:36:07.000Z",
   "modified_at": "2026-05-20T21:36:07.000Z",
-  "word_count": 377,
+  "word_count": 355,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-governor-removes-mu-vc-midway-through-extended-tenure-senior-most-professor-given-charge-101779299250671.html",
       "original_article_id": "101779299250671",
       "published_at": "2026-05-20T21:36:07.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-governor-removes-mu-vc-midway-through-extended-tenure-senior-most-professor-given-charge-101779299250671.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "f7780acfb63e87f6143f02fff354185a50d20df7ea00396db552445868809e03",
+      "content_sha256": "605b3e11a27c8ecd523f25c16fcc861137237c8d481e8b62e12e8e21fec3b0e8",
       "last_verified_at": "2026-08-29T12:46:16.272Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

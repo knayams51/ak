@@ -23,5 +23,3 @@ Asked about reports that RJD chief Lalu Prasad Yadav was disappointed over the h
 The three bills provide for expansion of the Lok Sabha to a maximum of 850 seats, implement a 50% proportional increase in every state's share, and bring into force 33% reservation for women.
 
 The Opposition sought to block the bills, citing concerns that the delimitation exercise would be used to manipulate constituency boundaries to favour the BJP. Union home minister Amit Shah has rejected the charge.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

@@ -1,4 +1,4 @@
-# As Oppn gears up for unity meet, BJP plans PM visit to Bihar | Hindustan Times
+# As Oppn gears up for unity meet, BJP plans PM visit to Bihar
 
 **Patna** — Prime Minister Narendra Modi will visit Bihar in June and address a public meeting organised by his party BJP, according to its state unit president Samrat Choudhary.
 
@@ -13,5 +13,3 @@ The state accounts for 40 of the total 543 Lok Sabha seats in the country.
 Referring to the meeting of anti-BJP leaders called by Nitish Kumar in Patna on June 12, Choudhary said it was nothing more than a desperate attempt on part of Nitish Kumar get "resurrect his own sagging political image due to the huge trust deficit with him".
 
 Over the past few months, the Bihar CM has travelled to different parts of the country, meeting a number of leaders in his bid to stitch an alliance of parties to take on the BJP in the 2024 Lok Sabha elections.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

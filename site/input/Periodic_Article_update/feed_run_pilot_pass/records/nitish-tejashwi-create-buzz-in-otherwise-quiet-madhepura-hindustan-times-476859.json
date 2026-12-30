@@ -1,13 +1,13 @@
 {
   "id": "101714492476859",
   "slug": "nitish-tejashwi-create-buzz-in-otherwise-quiet-madhepura-hindustan-times-476859",
-  "title": "Nitish, Tejashwi create buzz in otherwise quiet Madhepura | Hindustan Times",
+  "title": "Nitish, Tejashwi create buzz in otherwise quiet Madhepura",
   "summary": "Mahagathbandhan candidate Kumar Chandradeep of the RJD, an English professor, is making his electoral debut against the sitting MP Dinesh Chandra Yadav of the JD-U, who is the NDA nominee.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2024-04-30T15:54:36.000Z",
   "modified_at": "2024-04-30T15:54:36.000Z",
-  "word_count": 778,
+  "word_count": 756,
   "reading_time_minutes": 4,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/others/nitish-tejashwi-create-buzz-in-otherwise-quiet-madhepura-101714492476859.html",
       "original_article_id": "101714492476859",
       "published_at": "2024-04-30T15:54:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/others/nitish-tejashwi-create-buzz-in-otherwise-quiet-madhepura-101714492476859.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "338e5822db2c7e61c55c8db74005fa146fe396f20f994788a811e2eb78e79b8e",
+      "content_sha256": "82bd9b0bd9933c917499f077f8bce0ba1b2cde373ddc7bdde02389d587bb1b16",
       "last_verified_at": "2026-08-29T12:46:16.423Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

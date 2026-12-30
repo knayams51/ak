@@ -17,5 +17,3 @@ He said the truth came out when the Lok Sabha secretariat issued the list of vot
 Kishor said Yadav had been having deals with the BJP, but this time he has been caught. "His lawmakers in Jharkhand voted for a big businessman in the Rajya Sabha election." Kishor said Yadav tried another deal to get the cases against him managed while he was a minister in the state government.
 
 There was no immediate repose from the RJD. On Wednesday, Yadav insisted that his party MPs voted against the delimitation bill and alleged a false BJP propaganda.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

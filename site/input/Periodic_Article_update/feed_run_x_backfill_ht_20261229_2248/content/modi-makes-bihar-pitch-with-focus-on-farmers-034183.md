@@ -49,5 +49,3 @@ The PM also accused the RJD and its ally Congress of having brought "ruin and di
 "Whether Congress or jungle raj wale, the difficulties of farmers do not make any difference. These people used to leave farmers to endure for themselves in times of rain, hailstorms and drought. In 2014, when you blessed the NDA, the BJP-led NDA made PM Phasal Bima Yojana for the farmers during natural calamities. To increase the incomes of the small farmers, NDA is encouraging animal husbandry," he said.
 
 PM Kisan, the Union government's cash-transfer scheme for farmers, has completed six years and 19 instalments so far. The government's data show nearly 100 million people have received over ₹3.5 lakh crore since the scheme's launch. "The scheme supports farmers nationwide and further reaffirms the government's commitment to rural development and agricultural prosperity," Modi said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

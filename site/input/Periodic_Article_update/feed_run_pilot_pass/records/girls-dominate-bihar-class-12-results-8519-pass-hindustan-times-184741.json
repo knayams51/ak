@@ -1,13 +1,13 @@
 {
   "id": "101774271184741",
   "slug": "girls-dominate-bihar-class-12-results-8519-pass-hindustan-times-184741",
-  "title": "Girls dominate Bihar Class 12 results, 85.19% pass | Hindustan Times",
+  "title": "Girls dominate Bihar Class 12 results, 85.19% pass",
   "summary": "In the top 5, there were four girls out of six students, with the second and third position going to Sakshi Kumari (Sitamarhi) and Sapna Kumari (Nawada)",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-23T13:06:24.000Z",
   "modified_at": "2026-03-23T13:06:24.000Z",
-  "word_count": 463,
+  "word_count": 441,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/girls-dominate-bihar-class-12-results-85-19-pass-101774271184741.html",
       "original_article_id": "101774271184741",
       "published_at": "2026-03-23T13:06:24.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/girls-dominate-bihar-class-12-results-85-19-pass-101774271184741.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "de21f1ff4c504b521a2f2ec74a3203b5a4fc881f9b4370774d0054a9302027f7",
+      "content_sha256": "26c34281495b13d08611f49eccdbfa55c7631dea8c5dffa0d4c2ef9830f155a0",
       "last_verified_at": "2026-08-29T12:46:16.341Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

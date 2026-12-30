@@ -13,5 +13,3 @@ The budget session of the assembly, the last before the announcement of the nati
 In August 2022, Vijay Kumar Sinha, who was on Sunday sworn in as a deputy chief minister, resigned as the speaker after Kumar quit the NDA and formed the government with Rashtriya Janata Dal, the Congress, and the Left parties.
 
 In his speech before stepping down, Sinha said he would have resigned the day the new government was formed but was not given the opportunity after the notice of his removal was served ignoring rules, provisions, and parliamentary decorum. He added the notice carried some baseless allegations against him of being undemocratic and dictatorial.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

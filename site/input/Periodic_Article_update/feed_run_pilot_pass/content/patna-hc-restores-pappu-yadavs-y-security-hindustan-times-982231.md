@@ -1,4 +1,4 @@
-# Patna HC restores Pappu Yadav's Y+ security | Hindustan Times
+# Patna HC restores Pappu Yadav's Y+ security
 
 **Patna** — The Patna high court restored Purnea MP Pappu Yadav's security to 'Y+' and directed Bihar's home secretary to restore the cover while setting aside an order dated September 23, 2025, that scaled down his security to 'Y' category. The order passed on May 14 was uploaded on Tuesday.
 
@@ -15,5 +15,3 @@ Yadav has filed the writ petition seeking enhancement of security in view of the
 Yadav's counsel submitted that no communication was made to the petitioner regarding upgrading of his security cover from 'Y' to 'Y+' vide order dated August 9, 2025 or scaling down of his security from 'Y+' to 'Y' category vide order dated September 23, 2025.
 
 "As such, the petitioner is having only 'Y' category security at present. As such, the prayer of the petitioner for enhancement of security cover still subsists," the court said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

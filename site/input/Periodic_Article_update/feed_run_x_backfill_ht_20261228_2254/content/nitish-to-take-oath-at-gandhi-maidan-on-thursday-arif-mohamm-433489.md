@@ -23,5 +23,3 @@ Gandhi Maidan has been the venue for other major political ceremonies as well. O
 Former chief secretary VS Dube, who served in undivided Bihar and later in Jharkhand, said the practice of holding oath ceremonies at Gandhi Maidan is relatively recent but serves both political and public interests.
 
 "I don't recall if any other chief minister apart from Nitish Kumar or Lalu Prasad took oath at the Gandhi Maidan. There is nothing in the Constitution about the venue. It only states that the Governor should administer the oath, and usually this happens at the Raj Bhawan," he said. "But entry there is restricted, and few people can attend. At Gandhi Maidan, it becomes a show of strength and publicity, and people take back the memory of having witnessed the ceremony."
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

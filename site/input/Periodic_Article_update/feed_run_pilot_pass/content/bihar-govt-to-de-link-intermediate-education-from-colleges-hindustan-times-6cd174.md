@@ -1,4 +1,4 @@
-# Bihar Govt to de-link intermediate education from colleges | Hindustan Times
+# Bihar Govt to de-link intermediate education from colleges
 
 **Patna** — From 2008, Intermediate teaching will be de-linked from all the degree colleges of the State.
 
@@ -29,5 +29,3 @@ The government had taken a policy decision to phase out Intermediate education f
 With the dissolution of the Bihar Intermediate Education Council and revamping of the Bihar School Examination Board, the State now has just one body for both X and plus two, in line with the CBSE and ICSE. "It will also give opportunities to the colleges to grow. The government has already approved PU move to increase the number of seats significantly for its graduation courses," he added.
 
 arunkr@hindustantimes.com
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

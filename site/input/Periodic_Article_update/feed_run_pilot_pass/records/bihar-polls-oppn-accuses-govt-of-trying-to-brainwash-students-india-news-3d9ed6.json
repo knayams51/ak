@@ -1,14 +1,14 @@
 {
   "id": "7617de0f043d9ed6",
   "slug": "bihar-polls-oppn-accuses-govt-of-trying-to-brainwash-students-india-news-3d9ed6",
-  "title": "Bihar polls: Oppn accuses govt of trying to 'brainwash' students | India News",
+  "title": "Bihar polls: Oppn accuses govt of trying to 'brainwash' students",
   "summary": "Opposition parties in poll-bound Bihar have questioned the ruling JD(U) for an alleged \"misuse\" of the state's education network for electoral benefit after a footage of government school teachers \"educating\" students about the \"welfare schemes\" undertaken by the Nitish Kumar government was aired. | India News",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2015-08-28T10:22:08.000Z",
   "modified_at": "2015-08-31T06:40:14.000Z",
-  "word_count": 678,
-  "reading_time_minutes": 4,
+  "word_count": 656,
+  "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
     "slug": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/india/bihar-polls-oppn-accuses-govt-of-trying-to-brainwash-students/story-QjrbTGDOEqFZGbH74bUpTI.html",
       "original_article_id": "7617de0f043d9ed6",
       "published_at": "2015-08-28T10:22:08.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/india/bihar-polls-oppn-accuses-govt-of-trying-to-brainwash-students/story-QjrbTGDOEqFZGbH74bUpTI.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "9fae4bf8b31a5d00b2993066fa030057cdf314c87759baeeb5fc61912e7ab2c1",
+      "content_sha256": "d0961f16d28f34dc4f5da91d3eb966b8a2fa38ba17b2f95bb299e7f28c5f0602",
       "last_verified_at": "2026-08-29T12:46:16.523Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

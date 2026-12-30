@@ -1,6 +1,6 @@
 # Renotify OBC seats as general category for urban local body elections': Patna HC
 
-**PATNA** — PATNA: The Patna high court on Tuesday ordered the state election commission (SEC) to re-notify seats reserved for the other backward classes (OCB) in urban local body elections as general category seats, ruling that the state's move to reserve seats for OBC without complying with the triple test laid down by the Supreme Court was "illegal".
+**Patna** — The Patna high court on Tuesday ordered the state election commission (SEC) to re-notify seats reserved for the other backward classes (OCB) in urban local body elections as general category seats, ruling that the state's move to reserve seats for OBC without complying with the triple test laid down by the Supreme Court was "illegal".
 
 The high court's ruling will require the SEC to put off elections to 224 urban local bodies that were scheduled to be held in two phases on October 10 and 20. The process to hold elections for 24 more urban local bodies wasn't notified due to "technical issues" and was slated to be held at a later date.
 
@@ -15,5 +15,3 @@ The Supreme Court laid down the triple test for implementing reservations for OB
 The high court noted that the commissions formed under the Backward Classes Act and the Commission for Extremely Backward Classes were formed for purposes independent and distinct from ascertaining political backwardness. "The same were for the purposes of evaluating and computing socially and economically backward castes of any character," it said.
 
 The high court also put the spotlight on the large number of overlapping statutes muddying the waters rather than facilitating smooth functioning of providing reservations and asked Bihar to "consider enacting a comprehensive legislation pertaining to reservations in elections to local bodies, urban or rural, to bring the State seamlessly in line with the directions issued by apex court".
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

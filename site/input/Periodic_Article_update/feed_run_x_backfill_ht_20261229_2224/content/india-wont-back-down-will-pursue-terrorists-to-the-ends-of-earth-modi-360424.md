@@ -41,5 +41,3 @@ Security agencies have named five people as responsible for the attack - three P
 More measures could follow, an eventuality hinted at by Union defence minister Rajnath Singh who said India will not only hunt down the people who perpetrated the attack but will also trace those "sitting behind the scenes" who conspired to carry out the strike.
 
 The last big retaliatory strike by India against Pakistan was the 2019 Balakot air strike, which came 12 days after the Pulwama attack; the 2016 surgical strike came 10 days after the Uri attack.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

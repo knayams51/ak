@@ -11,5 +11,3 @@ A bench of justices Rajeev Ranjan Prasad and Sourendra Pandey cited facts and ci
 Justice Pandey observed that he was reminded of the epic Mahabharat, which is a tale of feud over land and power between cousins. "The Kauravas were the aggressors, who attempted to kill relatives for property or to seize the reign of the empire. Mahabharat culminates with a message that aggressors meet a tragic end as divine punishment for their 'adharm', ie to try to kill their brother (cousins) to seize power," Justice Pandey said.
 
 The convicts killed Vijay Singh and his sons Deepak Singh and Rakesh Singh with swords. Ajay Singh, father of the convicts, has been named a proclaimed offender.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

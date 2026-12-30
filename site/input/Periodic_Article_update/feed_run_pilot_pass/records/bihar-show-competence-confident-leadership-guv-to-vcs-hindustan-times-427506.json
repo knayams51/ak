@@ -1,13 +1,13 @@
 {
   "id": "101774890427506",
   "slug": "bihar-show-competence-confident-leadership-guv-to-vcs-hindustan-times-427506",
-  "title": "Bihar: Show competence, confident leadership: Guv to VCs | Hindustan Times",
+  "title": "Bihar: Show competence, confident leadership: Guv to VCs",
   "summary": "Describing the role of the VCs as very important, the governor said that they are in a position to better solve the problems of the universities based on their experience and grassroots understanding.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-03-30T17:07:06.000Z",
   "modified_at": "2026-03-30T17:07:07.000Z",
-  "word_count": 330,
+  "word_count": 308,
   "reading_time_minutes": 2,
   "topic": {
     "id": "higher-education-reforms",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-show-competence-confident-leadership-guv-to-vcs-101774890427506.html",
       "original_article_id": "101774890427506",
       "published_at": "2026-03-30T17:07:06.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-show-competence-confident-leadership-guv-to-vcs-101774890427506.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "1cff2a409eec37304ab2f2d96ad9eacb4e1a3db5a6800355977e7f5f1b78d45d",
+      "content_sha256": "463f9a1d3637e64d27d98d8384cbf3d2e186f6e7d866c995d48c56ec022bf2ab",
       "last_verified_at": "2026-08-29T12:46:16.327Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

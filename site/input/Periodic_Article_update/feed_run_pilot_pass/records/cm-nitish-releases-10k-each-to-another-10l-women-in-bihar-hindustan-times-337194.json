@@ -1,13 +1,13 @@
 {
   "id": "101764333337194",
   "slug": "cm-nitish-releases-10k-each-to-another-10l-women-in-bihar-hindustan-times-337194",
-  "title": "CM Nitish releases ₹10k each to another 10L women in Bihar | Hindustan Times",
+  "title": "CM Nitish releases ₹10k each to another 10L women in Bihar",
   "summary": "With the release of the fifth instalment, the total number of beneficiaries under the scheme has reached 1.56-crore",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2025-11-28T12:35:36.000Z",
   "modified_at": "2025-11-28T12:35:36.000Z",
-  "word_count": 370,
+  "word_count": 348,
   "reading_time_minutes": 2,
   "topic": {
     "id": "politics-elections-governance",
@@ -32,7 +32,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/cm-nitish-releases-10k-each-to-another-10l-women-in-bihar-101764333337194.html",
       "original_article_id": "101764333337194",
       "published_at": "2025-11-28T12:35:36.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/cm-nitish-releases-10k-each-to-another-10l-women-in-bihar-101764333337194.html",
@@ -45,9 +46,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "de56f6795444b2a8dda6947b116decf7099080b2c2da0798f8e4715a9ed561e3",
+      "content_sha256": "62c4f25558e8d94e13685c7ac59ba8d7a3911a28f4bcb6382135062a05630949",
       "last_verified_at": "2026-08-29T12:46:16.411Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

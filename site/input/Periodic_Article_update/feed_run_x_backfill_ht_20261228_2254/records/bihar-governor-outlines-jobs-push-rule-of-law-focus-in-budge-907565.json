@@ -7,7 +7,7 @@
   "dateline": "Patna",
   "published_at": "2026-02-02T08:28:27.000Z",
   "modified_at": "2026-02-02T08:28:27.000Z",
-  "word_count": 563,
+  "word_count": 541,
   "reading_time_minutes": 3,
   "topic": {
     "id": "higher-education-reforms",
@@ -51,10 +51,14 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "412ce0c8849e9b4a270e46584fde1c99a43ce7c530e7ff69f4096fc6adb3756d",
+      "content_sha256": "817639cb72a52edb17bd70429be8694da9480ed85c7af17de54429a0ec626ddf",
       "last_verified_at": "2026-12-28T17:24:42.968Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false,
+  "companion_slug": "guv-opens-budget-session-highlights-govts-dev-work-317835",
+  "companion_label": "Print Clipping"
 }

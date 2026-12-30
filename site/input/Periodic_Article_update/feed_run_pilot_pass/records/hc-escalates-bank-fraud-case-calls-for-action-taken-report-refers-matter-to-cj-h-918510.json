@@ -1,13 +1,13 @@
 {
   "id": "101777393918510",
   "slug": "hc-escalates-bank-fraud-case-calls-for-action-taken-report-refers-matter-to-cj-h-918510",
-  "title": "HC escalates bank fraud case, calls for action taken report; refers matter to CJ | Hindustan Times",
+  "title": "HC escalates bank fraud case, calls for action taken report; refers matter to CJ",
   "summary": "The Patna High Court has ordered action against a major bank fraud involving ₹47 lakh in government funds, emphasizing the need for strict oversight.",
   "byline": "Arun Kumar",
   "dateline": "Patna",
   "published_at": "2026-04-28T16:31:58.000Z",
   "modified_at": "2026-04-28T16:31:59.000Z",
-  "word_count": 779,
+  "word_count": 757,
   "reading_time_minutes": 4,
   "topic": {
     "id": "judiciary-law-patna-high-court",
@@ -30,7 +30,8 @@
       "canonical_url": "https://www.hindustantimes.com/cities/patna-news/hc-escalates-bank-fraud-case-calls-for-action-taken-report-refers-matter-to-cj-101777393918510.html",
       "original_article_id": "101777393918510",
       "published_at": "2026-04-28T16:31:58.000Z",
-      "dateline": "Patna"
+      "dateline": "Patna",
+      "is_print_exclusive": false
     },
     "archival_source": {
       "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/hc-escalates-bank-fraud-case-calls-for-action-taken-report-refers-matter-to-cj-101777393918510.html",
@@ -43,9 +44,13 @@
       "pdf_public_url": null
     },
     "verification": {
-      "content_sha256": "599323ae82c4d9d08eaf8af86e0e7b0782ce38f8c8b2ca7450c6f9a3433728eb",
+      "content_sha256": "bddc2485fed783b88befbbdb3370d94d47019dc684d73e89261e8edc1cfbbddb",
       "last_verified_at": "2026-08-29T12:46:16.291Z",
-      "integrity_status": "tamper_proof"
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

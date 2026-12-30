@@ -2,7 +2,7 @@
 
 **Patna** — have been clearly drawn for the Va > ee
 
-Bihar assembly elections. The Fre Se or RA WN Opposition, led by the ConBe RO Ss Sy a gress, has picked up the theme Ss. Eke = Jad tS ; of'Vote Chori (Vote Theft) with [EAs SiMe a Goro a> allegation against the Election "i ~ a Bu; Commission of committing it i wee» ~ on behalf of the BJP. This mess oS .. sage is now travelling across <a mm \\) | Bihar with its star campaigner s = bd x Rahul Gandhi. The ruling NDA, 3 4 M led by Prime Minister Narendra ae) Modi, has prepared a counter |. SS. "a with insistence on the govern- | == ay A ment's resolve to act against - en cent ' \ infiltrators and how the OppoA NY ae sition was backing them. >| eae ae
+Bihar assembly elections. The Fre Se or RA WN Opposition, led by the ConBe RO Ss Sy a gress, has picked up the theme Ss. Eke = Jad tS ; of'Vote Chori (Vote Theft) with [EAs SiMe a Goro a> allegation against the Election "i ~ a Bu; Commission of committing it i wee» ~ on behalf of the BJP. This mess oS .. sage is now travelling across a mm \\) | Bihar with its star campaigner s = bd x Rahul Gandhi. The ruling NDA, 3 4 M led by Prime Minister Narendra ae) Modi, has prepared a counter |. SS. "a with insistence on the govern- | == ay A ment's resolve to act against - en cent ' \ infiltrators and how the OppoA NY ae sition was backing them. >| eae ae
 
 For the Congress, it is after a Yi HX s ot long wait that the party has k= A 4 ' re taken the lead to spearhead the eet _ Opposition in Bihar, a state Voters in aqueue tocast their vo where it mostly played second Khagaria in 2024. fiddle to the RJD since 1990.
 

@@ -17,5 +17,3 @@ The VC, however, said that he would give a detailed reply to the Raj Bhavan.
 "Till I send the reply, it will not be appropriate for me to speak on such matters. There are wide powers to the VCs, and I have done whatever was required to take the university forward from a precarious situation within the provisions laid down in the Acts and statutes," he added.
 
 In March, former deputy CM and senior BJP leader Tarkeshwar Prasad Singh had written to the education department alleging corruption in the university and accused the VC, the then registrar and two principals of conniving with a security agency to put pressure on colleges to keep guards from the same agency.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

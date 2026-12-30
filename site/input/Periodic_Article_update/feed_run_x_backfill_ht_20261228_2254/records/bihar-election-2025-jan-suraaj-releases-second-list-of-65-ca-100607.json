@@ -4,10 +4,10 @@
   "title": "Bihar election 2025: Jan Suraaj releases second list of 65 candidates, Prashant Kishor not yet included",
   "summary": "Prashant Kishor's name was expected to contest the polls from the Raghopur seat",
   "byline": "Arun Kumar",
-  "dateline": "PATNA",
+  "dateline": "Patna",
   "published_at": "2025-10-13T10:11:40.000Z",
   "modified_at": "2025-10-13T13:40:44.000Z",
-  "word_count": 470,
+  "word_count": 447,
   "reading_time_minutes": 3,
   "topic": {
     "id": "politics-elections-governance",
@@ -54,10 +54,12 @@
       "pdf_asset_path": null
     },
     "verification": {
-      "content_sha256": "020ee10b5de4b194ca00e18f2d27ef3bf142cf96c83764242aba50a01be5bf41",
+      "content_sha256": "4138b6b0e767aad3a7db0861fdb6b6a3265bf13412b0a70c593a1d740dbe0945",
       "last_verified_at": "2026-12-28T17:24:42.976Z",
       "integrity_status": "tamper_proof",
       "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
     }
-  }
+  },
+  "content_type": "ht_dispatch",
+  "is_author_blog": false
 }

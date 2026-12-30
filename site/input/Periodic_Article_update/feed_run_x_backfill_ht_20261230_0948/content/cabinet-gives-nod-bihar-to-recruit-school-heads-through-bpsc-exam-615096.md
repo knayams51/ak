@@ -1,8 +1,6 @@
 # Cabinet gives nod, Bihar to recruit school heads through BPSC exam
 
-**Patna** — PATNA
-
-The Bihar cabinet on Tuesday cleared a proposal to create separate cadres of head teachers in primary schools and head masters in the higher secondary schools of the state, two days after chief minister Nitish Kumar made an announcement to this effect in his Independence Day address in Patna.
+**Patna** — The Bihar cabinet on Tuesday cleared a proposal to create separate cadres of head teachers in primary schools and head masters in the higher secondary schools of the state, two days after chief minister Nitish Kumar made an announcement to this effect in his Independence Day address in Patna.
 
 So far, government school teachers appointed through panchayati raj institutions were promoted as school heads, who will now be recruited by the Bihar Public Service Commission (BPSC) through a competitive examination, education minister Vijay Kumar Choudhary said, adding that the decision reflected the government's focus on improving quality of education in government schools.
 
@@ -35,5 +33,3 @@ A separate cadre will be built for school heads, to be selected through a compet
 Centre's nudge
 
 The move is in keeping with the Union HRD ministry's suggestion last year to the states to consider filling 50% posts of headmasters in primary and upper primary schools through direct recruitment.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

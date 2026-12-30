@@ -19,5 +19,3 @@ Reacting to the development, Janata Dal United (JD-U) spokesman and MLC Neeraj K
 Echoing similar sentiments, Union minister of state for home (MoS) Nityanand Rai said that Rashtriya Janata Dal (RJD) leader Tejashwi Prasad Yadav should now reflect on this "moral corruption", which the Patna HC has also taken cognisance of and directed the Congress Party to remove it from all social media platforms.
 
 "He speaks on moral corruption despite his entire family being neck deep in corruption. Now, after the HC verdict, he should at least speak. The Congress tried to defend the indefensible, as it has stooped to a new low under Rahul Gandhi. Insult of PM's mother, who is no more, and the silence of Tejashwi shows the complicity of both in it, and the people of Bihar will show them their place," he added.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.

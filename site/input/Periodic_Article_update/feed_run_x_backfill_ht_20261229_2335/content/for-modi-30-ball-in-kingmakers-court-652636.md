@@ -17,7 +17,3 @@ The alliance is key to his success; the BJP gave him national heft and the argum
 This leaves Naidu in a position that he is not unfamiliar with. "He was instrumental in installing three governments at the Centre - the first United Front government of H D Deve Gowda and later that of I K Gujral, followed by the National Democratic Alliance government of Atal Bihari Vajpayee twice," said author and political analyst Sriram Karri.
 
 One TDP leader said that Naidu was unlikely to waver, would stick by the BJP and has spoken to both Prime Minister Modi and union minister Amit Shah. "They have reportedly invited him to New Delhi on Wednesday," the leader said.
-
-Arun Kumar is Senior Assistant Editor with Hindustan Times. He has spent two-and-half decades covering Bihar, including politics, educational and social issues.
-
-Srinivasa Rao is Senior Assistant Editor based out of Hyderabad covering developments in Andhra Pradesh and Telangana . He has over three decades of reporting experience.
