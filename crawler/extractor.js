@@ -64,18 +64,28 @@ class HTArticleExtractor {
     // 2. Headline
     let headline = '';
     if (jsonldData && jsonldData.headline) {
-      headline = jsonldData.headline.replace(/\s*\|\s*(?:India News|Patna News|Hindustan Times).*$/i, '').trim();
+      headline = jsonldData.headline;
     } else {
-      headline = $('h1.hdg1, h1.story-headline, h1.article-title, h1').first().text().trim();
+      headline = $('h1.hdg1, h1.story-headline, h1.article-title, h1').first().text();
     }
+    headline = headline
+      .replace(/[\u200b\u200c\u200d\ufeff]/g, '')
+      .replace(/\s*\|\s*(?:India News|Patna News|Hindustan Times).*$/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
 
     // 3. Sub-headline / Summary
     let subHeadline = '';
     if (jsonldData && jsonldData.description) {
-      subHeadline = jsonldData.description.replace(/\s*\|\s*(?:India News|Patna News|Hindustan Times).*$/i, '').trim();
+      subHeadline = jsonldData.description;
     } else {
-      subHeadline = $('.story-summary, .article-subtitle, .hdg2, h2.sortHdg').first().text().trim();
+      subHeadline = $('.story-summary, .article-subtitle, .hdg2, h2.sortHdg').first().text();
     }
+    subHeadline = subHeadline
+      .replace(/[\u200b\u200c\u200d\ufeff]/g, '')
+      .replace(/\s*\|\s*(?:India News|Patna News|Hindustan Times).*$/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
 
     // 4. Byline
     let byline = '';
@@ -89,11 +99,14 @@ class HTArticleExtractor {
       }
     }
     if (!byline) {
-      byline = $('.storyBy, .byLine, .author-name, .story-byline, .author').first().text().replace(/^By:?\s*/i, '').trim();
+      byline = $('.storyBy, .byLine, .author-name, .story-byline, .author').first().text().replace(/^By:?\s*/i, '');
     }
-    if (!byline) {
-      byline = '';
-    }
+    byline = byline
+      .replace(/[\u00a0\u2009\u200b\u200c\u200d\ufeff]/g, ' ')
+      .replace(/\s*\|\s*Edited by.*$/i, '')
+      .replace(/\bArun Kumar(?:\s+Arun Kumar)+\b/gi, 'Arun Kumar')
+      .replace(/\s+/g, ' ')
+      .trim();
 
     // 5. Timestamps
     let publishedAt = '';
@@ -135,28 +148,42 @@ class HTArticleExtractor {
 
     const paragraphs = [];
     $bodyContainer.find('p').each((_, elem) => {
-      const pText = $(elem).text().replace(/\s+/g, ' ').trim();
-      // Skip empty or ad disclaimer paragraphs
+      let pText = $(elem).text()
+        .replace(/[\u200b\u200c\u200d\ufeff]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      // Skip empty or ad disclaimer / boilerplate / author-bio paragraphs
       if (!pText || pText.length < 5) return;
       if (/^(also read|read:|watch:|subscribe to|follow us|advertisement)/i.test(pText)) return;
-      if (/Read More$/i.test(pText) && /journalist|covers|writes regularly|bureau|correspondent/i.test(pText)) return;
+      if (/Click here for full coverage of Bihar Assembly Election/i.test(pText)) return;
+      if (/^Arun Kumar is (?:a |an )?(?:Senior Assistant |Associate |Deputy |Assistant |Senior )?Editor (?:with|at) Hindustan Times\./i.test(pText)) return;
+      if (/Read More$/i.test(pText) && /journalist|covers|writes regularly|bureau|correspondent|hindustan times/i.test(pText)) return;
+      pText = pText
+        .replace(/\s+Arun Kumar is (?:a |an )?(?:Senior Assistant |Associate |Deputy |Assistant |Senior )?Editor (?:with|at) Hindustan Times\.[\s\S]*$/i, '')
+        .trim();
+      if (!pText) return;
       paragraphs.push(pText);
     });
 
-    const bodyText = paragraphs.join('\n\n');
-
-    // 7. Dateline Extraction
+    // 7. Dateline Extraction (capture before stripping leading prefix from first paragraph)
     let dateline = '';
     const firstP = paragraphs[0] || '';
     const datelineMatch = firstP.match(/^([A-Z\s]{3,20}):\s*/);
     if (datelineMatch) {
       dateline = datelineMatch[1].trim();
+      paragraphs[0] = firstP.slice(datelineMatch[0].length).trim();
+      if (!paragraphs[0]) paragraphs.shift();
     } else if (jsonldData && jsonldData.dateline) {
       dateline = (typeof jsonldData.dateline === 'string' ? jsonldData.dateline : (jsonldData.dateline.name || '')).trim();
     } else if (jsonldData && jsonldData.contentLocation) {
       const loc = jsonldData.contentLocation;
       dateline = (typeof loc === 'string' ? loc : (loc.name || '')).trim();
     }
+    if (/^PATNA$/i.test(dateline)) {
+      dateline = 'Patna';
+    }
+
+    const bodyText = paragraphs.join('\n\n');
 
     // 8. Article ID & URL
     let articleId = '';

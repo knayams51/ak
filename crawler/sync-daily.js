@@ -299,9 +299,35 @@ class DailySyncEngine {
         const evalResult = this.disambiguator.evaluate(articleData);
 
         if (evalResult.isValid) {
+          const normPreview = this.packageBuilder.normalizer.normalize(articleData);
+          if (!normPreview.title || normPreview.title.length < 5) {
+            console.warn(`[Process] [SKIPPED] Invalid/short headline for ${targetUrl}`);
+            this.stats.filteredCount++;
+            continue;
+          }
+          if (!normPreview.byline || !normPreview.byline.includes('Arun Kumar')) {
+            console.warn(`[Process] [SKIPPED] Normalized byline missing Arun Kumar ("${normPreview.byline}") for ${targetUrl}`);
+            this.stats.filteredCount++;
+            continue;
+          }
+          if (normPreview.word_count < 80) {
+            console.warn(`[Process] [SKIPPED] Stub body (<80 words after bio/boilerplate strip: ${normPreview.word_count}w) for ${targetUrl}`);
+            this.queue.enqueue(targetUrl, 'daily_sync', 10);
+            this.queue.markFilteredOut(targetUrl, `Stub body (${normPreview.word_count}w < 80w)`);
+            this.stats.filteredCount++;
+            continue;
+          }
+
+          articleData.headline = normPreview.title;
+          articleData.byline = normPreview.byline;
+          articleData.dateline = normPreview.dateline;
+          articleData.body_text = normPreview.body_text;
+          articleData.paragraphs = normPreview.paragraphs;
+          articleData.body_sha256 = normPreview.content_sha256;
+
           console.log(`[Process] [ACCEPTED] ✅ Score: ${evalResult.score} | Dateline: "${articleData.dateline}" | Byline: "${articleData.byline}"`);
           console.log(`          Headline: "${articleData.headline.substring(0, 80)}..."`);
-          console.log(`          Word Count: ${articleData.body_text.split(/\s+/).length} words`);
+          console.log(`          Word Count: ${normPreview.word_count} words`);
 
           articleData.is_disambiguated = true;
           articleData.disambiguation_score = evalResult.score;

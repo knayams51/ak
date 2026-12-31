@@ -125,6 +125,31 @@ class XSyncEngine {
     return isJpeg || isPng || isGif || isWebp;
   }
 
+  convertBufferToJpeg(buf) {
+    const pyScript = [
+      'import sys',
+      'from io import BytesIO',
+      'from PIL import Image',
+      'raw = sys.stdin.buffer.read()',
+      'im = Image.open(BytesIO(raw)).convert("RGB")',
+      'out = BytesIO()',
+      'im.save(out, format="JPEG", quality=92)',
+      'sys.stdout.buffer.write(out.getvalue())'
+    ].join('; ');
+    for (const cmd of ['python', 'python3']) {
+      const res = spawnSync(cmd, ['-c', pyScript], {
+        input: buf,
+        maxBuffer: 25 * 1024 * 1024,
+        timeout: 20000
+      });
+      if (!res.error && res.status === 0 && res.stdout && res.stdout.length > 0 &&
+          res.stdout[0] === 0xFF && res.stdout[1] === 0xD8 && res.stdout[2] === 0xFF) {
+        return res.stdout;
+      }
+    }
+    throw new Error('Failed to transcode non-JPEG image buffer to JPEG');
+  }
+
   async downloadClippingImage(imageUrl, destPath) {
     const resp = await axios.get(imageUrl, {
       responseType: 'arraybuffer',
@@ -132,7 +157,7 @@ class XSyncEngine {
       timeout: 20000
     });
     const contentType = String(resp.headers?.['content-type'] || '').toLowerCase();
-    const buf = Buffer.from(resp.data);
+    let buf = Buffer.from(resp.data);
     if (buf.length === 0) {
       throw new Error('Downloaded image is empty (0 bytes)');
     }
@@ -141,6 +166,10 @@ class XSyncEngine {
     }
     if (!this.isValidImageBuffer(buf)) {
       throw new Error(`Downloaded payload is not a valid image (content-type="${contentType || 'missing'}", ${buf.length} bytes)`);
+    }
+    const isJpeg = buf[0] === 0xFF && buf[1] === 0xD8 && buf[2] === 0xFF;
+    if (/\.jpe?g$/i.test(destPath) && !isJpeg) {
+      buf = this.convertBufferToJpeg(buf);
     }
     const tmpPath = `${destPath}.tmp-${process.pid}-${Date.now()}`;
     try {
@@ -281,18 +310,39 @@ class XSyncEngine {
           body_text: ocrData.body_text
         });
 
+        const normHeadline = this.normalizer.cleanHeadline(headline);
+        const normDateline = this.normalizer.cleanDateline(ocrData.dateline || 'Patna');
+        const normOcr = this.normalizer.normalize({
+          article_id: articleId,
+          slug: slug,
+          url: tweet.status_url,
+          headline: normHeadline,
+          sub_headline: tweet.text || 'Print broadsheet report published in Hindustan Times (Patna)',
+          byline: 'Arun Kumar',
+          dateline: normDateline,
+          published_at: articleDate,
+          modified_at: articleDate,
+          body_text: ocrData.body_text
+        });
+        if (normOcr.title.length < 5 || normOcr.word_count < 30) {
+          console.log(`[XSync] ❌ Skipping OCR clipping (too short after normalization: ${normOcr.word_count}w, title="${normOcr.title}").`);
+          try { if (fs.existsSync(clippingLocalPath)) fs.unlinkSync(clippingLocalPath); } catch {}
+          continue;
+        }
+
         const articleData = {
           article_id: articleId,
           slug: slug,
           url: tweet.status_url,
-          headline: headline,
-          sub_headline: tweet.text || 'Print broadsheet report published in Hindustan Times (Patna)',
-          byline: 'Arun Kumar',
-          dateline: ocrData.dateline || 'Patna',
-          published_at: articleDate,
-          modified_at: articleDate,
-          body_text: ocrData.body_text,
-          body_sha256: ocrData.body_sha256,
+          headline: normOcr.title,
+          sub_headline: normOcr.summary,
+          byline: normOcr.byline,
+          dateline: normOcr.dateline,
+          published_at: normOcr.published_at,
+          modified_at: normOcr.modified_at,
+          body_text: normOcr.body_text,
+          body_sha256: normOcr.content_sha256,
+          partial_scan_needs_reacquire: normOcr.word_count < 80,
           is_print_exclusive: isPrintExclusive,
           clipping_public_url: clippingPublicUrl,
           clipping_asset_path: `documents/clippings/${clippingFilename}`,
@@ -386,10 +436,14 @@ class XSyncEngine {
 
         const norm = this.normalizer.normalize({
           ...extracted,
-          byline: 'Arun Kumar',
+          byline: extracted.byline || 'Arun Kumar',
           dateline: extracted.dateline || 'Patna',
           url: finalUrl
         });
+        if (!norm.title || norm.title.length < 5 || !norm.byline.includes('Arun Kumar') || norm.word_count < 80) {
+          console.warn(`[XSync] ⚠️ Skipping HT link from X (title/byline/length gate: ${norm.word_count}w, byline="${norm.byline}"): ${finalUrl}`);
+          continue;
+        }
 
         const normTitle = this.normalizeTitle(norm.title);
         if (knownTitles.has(normTitle) || knownIds.has(String(norm.id).toLowerCase()) || knownIds.has(finalUrl.toLowerCase())) {
@@ -399,8 +453,8 @@ class XSyncEngine {
         }
 
         // Check for companion primary document image in an adjacent tweet by @ArunkrHt within 6 hours
-        let pdfPublicUrl = null;
-        let pdfAssetPath = null;
+        let supportingDocPublicUrl = null;
+        let supportingDocAssetPath = null;
         const titleWords = norm.title.toLowerCase().replace(/[^a-z0-9\s]/g, '').split(/\s+/).filter(w => w.length >= 4);
         const tweetTime = new Date(tweet.created_at || Date.now()).getTime();
         const companionTweet = tweets.find(other => {
@@ -419,8 +473,8 @@ class XSyncEngine {
           try {
             console.log(`[XSync] Saving companion primary document from ${companionTweet.status_url} -> ${docLocalPath}`);
             await this.downloadClippingImage(companionTweet.images[0], docLocalPath);
-            pdfPublicUrl = `/documents/provenance/${docFilename}`;
-            pdfAssetPath = `documents/provenance/${docFilename}`;
+            supportingDocPublicUrl = `/documents/provenance/${docFilename}`;
+            supportingDocAssetPath = `documents/provenance/${docFilename}`;
           } catch (err) {
             console.warn(`[XSync] Warning saving companion document image: ${err.message}`);
           }
@@ -438,7 +492,7 @@ class XSyncEngine {
           canonical_url: finalUrl,
           headline: norm.title,
           sub_headline: norm.summary,
-          byline: 'Arun Kumar',
+          byline: norm.byline,
           dateline: norm.dateline || 'Patna',
           published_at: norm.published_at,
           modified_at: norm.modified_at,
@@ -448,8 +502,9 @@ class XSyncEngine {
           is_digital_from_x: true,
           clipping_public_url: null,
           clipping_asset_path: null,
-          pdf_public_url: pdfPublicUrl,
-          pdf_asset_path: pdfAssetPath,
+          supporting_document_public_url: supportingDocPublicUrl,
+          supporting_document_asset_path: supportingDocAssetPath,
+          supporting_document_label: supportingDocPublicUrl ? 'Supporting Document' : null,
           x_status_url: tweet.status_url,
           tweet_text: tweet.text,
           topic: tax.topic,
@@ -486,8 +541,23 @@ class XSyncEngine {
 
     for (const art of articles) {
       const slug = art.slug || this.generateSlug(art.headline, art.article_id.replace(/^x_/, ''));
-      const words = art.body_text.split(/\s+/).length;
-      const readMins = Math.max(1, Math.ceil(words / 200));
+      const norm = this.normalizer.normalize({
+        article_id: art.article_id,
+        slug: slug,
+        url: art.canonical_url || art.x_status_url,
+        headline: art.headline,
+        sub_headline: art.sub_headline,
+        byline: art.byline,
+        dateline: art.dateline,
+        published_at: art.published_at,
+        modified_at: art.modified_at,
+        body_text: art.body_text
+      });
+      const words = norm.word_count;
+      const readMins = norm.reading_time_minutes;
+      const isPdfDoc = Boolean(art.pdf_public_url && /\.pdf(?:$|[?#])/i.test(art.pdf_public_url));
+      const supportingUrl = art.supporting_document_public_url || (!isPdfDoc ? art.pdf_public_url : null) || null;
+      const supportingPath = art.supporting_document_asset_path || (!isPdfDoc ? art.pdf_asset_path : null) || null;
 
       const provenance = {
         primary_source: {
@@ -495,9 +565,9 @@ class XSyncEngine {
           edition: art.is_digital_from_x ? "Patna / National" : "Patna Print Broadsheet",
           canonical_url: art.canonical_url || art.x_status_url,
           original_article_id: art.article_id,
-          published_at: art.published_at,
-          dateline: art.dateline,
-          is_print_exclusive: art.is_print_exclusive
+          published_at: norm.published_at,
+          dateline: norm.dateline,
+          is_print_exclusive: Boolean(art.is_print_exclusive)
         },
         archival_source: {
           platform: "X / Twitter",
@@ -510,27 +580,34 @@ class XSyncEngine {
           has_clipping_image: Boolean(art.clipping_public_url),
           clipping_public_url: art.clipping_public_url,
           clipping_asset_path: art.clipping_asset_path,
-          has_pdf_scan: Boolean(art.pdf_public_url),
-          pdf_public_url: art.pdf_public_url || null,
-          pdf_asset_path: art.pdf_asset_path || null
+          has_pdf_scan: isPdfDoc,
+          pdf_public_url: isPdfDoc ? art.pdf_public_url : null,
+          pdf_asset_path: isPdfDoc ? art.pdf_asset_path : null,
+          ...(supportingUrl ? {
+            has_supporting_document: true,
+            supporting_document_public_url: supportingUrl,
+            supporting_document_asset_path: supportingPath,
+            supporting_document_label: art.supporting_document_label || "Supporting Document"
+          } : {})
         },
         verification: {
-          content_sha256: art.body_sha256,
+          content_sha256: norm.content_sha256,
           last_verified_at: new Date().toISOString(),
           integrity_status: "tamper_proof",
-          transcription_method: art.is_digital_from_x ? "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)" : "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+          transcription_method: art.is_digital_from_x ? "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)" : "Tesseract OCR (Non-Negotiable Body Rule Verified)",
+          ...(art.partial_scan_needs_reacquire ? { partial_scan_needs_reacquire: true } : {})
         }
       };
 
       const record = {
         id: art.article_id,
         slug: slug,
-        title: art.headline,
-        summary: art.sub_headline,
-        byline: art.byline,
-        dateline: art.dateline,
-        published_at: art.published_at,
-        modified_at: art.modified_at,
+        title: norm.title,
+        summary: norm.summary,
+        byline: norm.byline,
+        dateline: norm.dateline,
+        published_at: norm.published_at,
+        modified_at: norm.modified_at,
         word_count: words,
         reading_time_minutes: readMins,
         topic: art.topic,
@@ -538,7 +615,8 @@ class XSyncEngine {
         tags: art.tags,
         source_url: art.canonical_url || art.x_status_url,
         is_print_edition: !art.is_digital_from_x,
-        is_print_exclusive: art.is_print_exclusive,
+        is_print_exclusive: Boolean(art.is_print_exclusive),
+        content_type: art.is_print_exclusive ? 'print_exclusive' : 'ht_dispatch',
         provenance: provenance
       };
 
@@ -550,7 +628,7 @@ class XSyncEngine {
       );
 
       // 2. Body Markdown (Non-Negotiable Body Rule)
-      const contentMd = `# ${art.headline}\n\n**${art.dateline}** — ${art.body_text}`;
+      const contentMd = `# ${norm.title}\n\n**${norm.dateline}** — ${norm.body_text}`;
       fs.writeFileSync(
         path.join(packageDir, 'content', `${slug}.md`),
         contentMd,
@@ -559,13 +637,13 @@ class XSyncEngine {
 
       // 3. SEO JSON
       const seo = {
-        meta_title: `${art.headline} | Arun Kumar (Hindustan Times Print Edition)`,
-        meta_description: art.sub_headline.substring(0, 155),
+        meta_title: `${norm.title} | Arun Kumar (Hindustan Times Print Edition)`,
+        meta_description: norm.summary.substring(0, 155),
         canonical_url: `https://ak-89y.pages.dev/articles/${slug}`,
         keywords: [...art.tags, art.topic.title, 'Arun Kumar Hindustan Times', 'BPSC TRE-4 Print Broadsheet'].join(', '),
         og_type: 'article',
-        og_title: art.headline,
-        og_description: art.sub_headline.substring(0, 155),
+        og_title: norm.title,
+        og_description: norm.summary.substring(0, 155),
         twitter_card: 'summary_large_image',
         twitter_site: '@ArunkrHt',
         twitter_creator: '@ArunkrHt'

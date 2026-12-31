@@ -40,15 +40,25 @@ class PackageBuilder {
       const norm = this.normalizer.normalize(raw);
       const tax = this.classifier.classify(norm);
 
+      const isPrintExclusive = Boolean(raw.is_print_exclusive);
+      const isPdfScan = Boolean(raw.pdf_scan_path && /\.pdf$/i.test(raw.pdf_scan_path));
+      const isSupportingDoc = Boolean(raw.pdf_scan_path && !isPdfScan);
+      const transcriptionMethod = raw.transcription_method || (
+        isPrintExclusive
+          ? "Tesseract OCR (Non-Negotiable Body Rule Verified)"
+          : "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+      );
+
       // Construct Provenance Object
       const provenance = {
         primary_source: {
           publication: "Hindustan Times",
-          edition: "Patna / National",
+          edition: isPrintExclusive ? "Patna Print Broadsheet" : "Patna / National",
           canonical_url: norm.source_url,
           original_article_id: norm.id,
           published_at: norm.published_at,
-          dateline: norm.dateline
+          dateline: norm.dateline,
+          is_print_exclusive: isPrintExclusive
         },
         archival_source: {
           wayback_url: raw.wayback_url || `https://web.archive.org/web/${norm.source_url}`,
@@ -56,14 +66,21 @@ class PackageBuilder {
           archive_status: raw.wayback_url ? "verified_live" : "pending_snapshot"
         },
         document_provenance: {
-          has_pdf_scan: Boolean(raw.pdf_scan_path),
-          pdf_asset_path: raw.pdf_scan_path || null,
-          pdf_public_url: raw.pdf_scan_path ? `/documents/provenance/${path.basename(raw.pdf_scan_path)}` : null
+          has_pdf_scan: isPdfScan,
+          pdf_asset_path: isPdfScan ? raw.pdf_scan_path : null,
+          pdf_public_url: isPdfScan ? `/documents/provenance/${path.basename(raw.pdf_scan_path)}` : null,
+          ...(isSupportingDoc ? {
+            has_supporting_document: true,
+            supporting_document_asset_path: raw.pdf_scan_path,
+            supporting_document_public_url: `/documents/provenance/${path.basename(raw.pdf_scan_path)}`,
+            supporting_document_label: raw.supporting_document_label || "Supporting Document"
+          } : {})
         },
         verification: {
           content_sha256: norm.content_sha256,
           last_verified_at: new Date().toISOString(),
-          integrity_status: "tamper_proof"
+          integrity_status: "tamper_proof",
+          transcription_method: transcriptionMethod
         }
       };
 
@@ -83,6 +100,8 @@ class PackageBuilder {
         subtopic: tax.subtopic,
         tags: tax.tags,
         source_url: norm.source_url,
+        is_print_exclusive: isPrintExclusive,
+        content_type: isPrintExclusive ? 'print_exclusive' : 'ht_dispatch',
         provenance: provenance
       };
 

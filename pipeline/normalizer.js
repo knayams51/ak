@@ -6,27 +6,34 @@ class ArticleNormalizer {
    * Preserves exact journalistic wording, paragraphs, and datelines without any rewriting.
    */
   normalize(rawArticle) {
-    const headline = this.cleanString(rawArticle.headline);
-    const subHeadline = this.cleanString(rawArticle.sub_headline || '');
-    const byline = this.cleanString(rawArticle.byline || 'Arun Kumar');
-    const dateline = this.cleanString(rawArticle.dateline || 'Patna');
-    const url = rawArticle.url.trim();
+    const headline = this.cleanHeadline(rawArticle.headline || rawArticle.title || '');
+    const subHeadline = this.cleanString(rawArticle.sub_headline || rawArticle.summary || '');
+    const byline = this.cleanByline(rawArticle.byline || 'Arun Kumar');
+    const dateline = this.cleanDateline(rawArticle.dateline || 'Patna');
+    const url = (rawArticle.url || rawArticle.canonical_url || rawArticle.source_url || '').trim();
 
-    // 1. Exact Paragraph Preservation
+    // 1. Exact Paragraph Preservation (with deterministic hygiene stripping)
     let paragraphs = [];
     if (Array.isArray(rawArticle.paragraphs) && rawArticle.paragraphs.length > 0) {
       paragraphs = rawArticle.paragraphs.map(p => this.cleanParagraph(p)).filter(Boolean);
     } else if (rawArticle.body_text) {
-      paragraphs = rawArticle.body_text.split(/\n\s*\n/).map(p => this.cleanParagraph(p)).filter(Boolean);
+      paragraphs = rawArticle.body_text
+        .replace(/\r\n/g, '\n')
+        .replace(/\r/g, '\n')
+        .split(/\n\s*\n/)
+        .map(p => this.cleanParagraph(p))
+        .filter(Boolean);
     }
+
+    paragraphs = this.stripNoiseAndBoilerplate(paragraphs, dateline);
 
     const cleanBodyText = paragraphs.join('\n\n');
 
-    // 2. Cryptographic Content Hash (SHA-256)
+    // 2. Cryptographic Content Hash (SHA-256 of LF body without H1/dateline)
     const contentSha256 = crypto.createHash('sha256').update(cleanBodyText, 'utf8').digest('hex');
 
     // 3. Slug Generation
-    const slug = this.generateSlug(headline, rawArticle.article_id);
+    const slug = rawArticle.slug || this.generateSlug(headline, rawArticle.article_id);
 
     // 4. Standardized ISO Timestamps
     const publishedIso = this.parseDate(rawArticle.published_at);
@@ -57,6 +64,8 @@ class ArticleNormalizer {
   cleanString(str) {
     if (!str) return '';
     return str
+      .replace(/[\u200b\u200c\u200d\ufeff]/g, '')
+      .replace(/[\u00a0\u2009]/g, ' ')
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/[\u201C\u201D]/g, '"')
       .replace(/[\u2013\u2014]/g, '-')
@@ -64,10 +73,68 @@ class ArticleNormalizer {
       .trim();
   }
 
+  cleanHeadline(str) {
+    return this.cleanString(str)
+      .replace(/\s*\|\s*(?:Hindustan Times|India News|Patna News).*$/i, '')
+      .replace(/\s*-\s*Hindustan Times.*$/i, '')
+      .trim();
+  }
+
+  cleanByline(str) {
+    let b = this.cleanString(str)
+      .replace(/^By:?\s*/i, '')
+      .replace(/\s*\|\s*Edited by.*$/i, '')
+      .replace(/\bArun Kumar(?:\s+Arun Kumar)+\b/gi, 'Arun Kumar')
+      .trim();
+    return b || 'Arun Kumar';
+  }
+
+  cleanDateline(str) {
+    const d = this.cleanString(str).replace(/:$/, '').trim();
+    if (!d) return 'Patna';
+    if (/^PATNA$/i.test(d)) return 'Patna';
+    if (d === d.toUpperCase() && /^[A-Z\s]{3,25}$/.test(d)) {
+      return d.toLowerCase().replace(/\b[a-z]/g, ch => ch.toUpperCase());
+    }
+    return d;
+  }
+
+  stripNoiseAndBoilerplate(paragraphs, dateline) {
+    const filtered = [];
+    for (let i = 0; i < paragraphs.length; i++) {
+      let p = paragraphs[i];
+      if (!p) continue;
+      if (/Click here for full coverage of Bihar Assembly Election/i.test(p)) continue;
+      if (/^Arun Kumar is (?:a |an )?(?:Senior Assistant |Associate |Deputy |Assistant |Senior )?Editor (?:with|at) Hindustan Times\./i.test(p)) continue;
+      if (i === paragraphs.length - 1 && /Read More$/i.test(p) && /journalist|covers|writes regularly|bureau|correspondent|hindustan times/i.test(p)) continue;
+      p = p
+        .replace(/\s+Arun Kumar is (?:a |an )?(?:Senior Assistant |Associate |Deputy |Assistant |Senior )?Editor (?:with|at) Hindustan Times\.[\s\S]*$/i, '')
+        .trim();
+      if (p) filtered.push(p);
+    }
+    if (filtered.length > 0) {
+      // Strip duplicated leading dateline (e.g. "PATNA:" or "Patna:") so "**Patna** — " is never doubled
+      if (/^patna$/i.test(dateline || '')) {
+        filtered[0] = filtered[0].replace(/^(?:PATNA|Patna)\s*:\s*/i, '').trim();
+        if (/^(?:PATNA|Patna)$/i.test(filtered[0])) {
+          filtered.shift();
+        }
+      } else if (dateline) {
+        const escaped = dateline.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        filtered[0] = filtered[0].replace(new RegExp(`^${escaped}\\s*:\\s*`, 'i'), '').trim();
+      }
+      if (filtered.length > 0 && !filtered[0]) filtered.shift();
+    }
+    return filtered;
+  }
+
   cleanParagraph(p) {
     if (!p) return '';
     const cleaned = p
       .replace(/\r\n/g, '\n')
+      .replace(/\r/g, '\n')
+      .replace(/[\u200b\u200c\u200d\ufeff]/g, '')
+      .replace(/[\u00a0\u2009]/g, ' ')
       .replace(/\t/g, ' ')
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/[\u201C\u201D]/g, '"')
