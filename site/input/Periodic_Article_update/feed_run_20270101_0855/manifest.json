@@ -1,0 +1,15 @@
+{
+  "package_name": "feed_run_20270101_0855",
+  "generated_at": "2027-01-01T08:55:50.432Z",
+  "article_count": 1,
+  "status": "ready_for_ingestion",
+  "checksum_algorithm": "SHA-256",
+  "articles": [
+    {
+      "id": "101798632902154",
+      "slug": "bihar-gets-third-university-since-sept-902154",
+      "title": "Bihar gets third university since Sept",
+      "sha256": "f166841c08e50e1b74cdebbe400b98fb3b2d76e4638d9602adabc0c9e142a9da"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "101798632902154",
+  "slug": "bihar-gets-third-university-since-sept-902154",
+  "title": "Bihar gets third university since Sept",
+  "summary": "Licchavi University will comprise all the constituent and affiliated colleges of Vaishali district. Hitherto, they were under the BBA Bihar University, Muzaffarpur.",
+  "byline": "Arun Kumar",
+  "dateline": "Patna",
+  "published_at": "2026-12-30T12:15:01.000Z",
+  "modified_at": "2026-12-30T12:15:03.000Z",
+  "word_count": 578,
+  "reading_time_minutes": 3,
+  "topic": {
+    "id": "higher-education-reforms",
+    "slug": "higher-education-reforms",
+    "title": "Higher Education & Academic Reforms"
+  },
+  "subtopic": {
+    "id": "university-reforms-acts",
+    "slug": "university-reforms-acts",
+    "title": "University Reforms & Governance"
+  },
+  "tags": [
+    "Bihar",
+    "Patna News",
+    "Hindustan Times"
+  ],
+  "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+  "is_print_exclusive": false,
+  "content_type": "ht_dispatch",
+  "provenance": {
+    "primary_source": {
+      "publication": "Hindustan Times",
+      "edition": "Patna / National",
+      "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+      "original_article_id": "101798632902154",
+      "published_at": "2026-12-30T12:15:01.000Z",
+      "dateline": "Patna",
+      "is_print_exclusive": false
+    },
+    "archival_source": {
+      "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+      "wayback_timestamp": null,
+      "archive_status": "pending_snapshot"
+    },
+    "document_provenance": {
+      "has_pdf_scan": false,
+      "pdf_asset_path": null,
+      "pdf_public_url": null
+    },
+    "verification": {
+      "content_sha256": "f166841c08e50e1b74cdebbe400b98fb3b2d76e4638d9602adabc0c9e142a9da",
+      "last_verified_at": "2027-01-01T08:55:50.432Z",
+      "integrity_status": "tamper_proof",
+      "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+    }
+  }
+}

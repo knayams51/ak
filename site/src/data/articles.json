@@ -1,5 +1,64 @@
 [
   {
+    "id": "101798632902154",
+    "slug": "bihar-gets-third-university-since-sept-902154",
+    "title": "Bihar gets third university since Sept",
+    "summary": "Licchavi University will comprise all the constituent and affiliated colleges of Vaishali district. Hitherto, they were under the BBA Bihar University, Muzaffarpur.",
+    "byline": "Arun Kumar",
+    "dateline": "Patna",
+    "published_at": "2026-12-30T12:15:01.000Z",
+    "modified_at": "2026-12-30T12:15:03.000Z",
+    "word_count": 578,
+    "reading_time_minutes": 3,
+    "topic": {
+      "id": "higher-education-reforms",
+      "slug": "higher-education-reforms",
+      "title": "Higher Education & Academic Reforms"
+    },
+    "subtopic": {
+      "id": "university-reforms-acts",
+      "slug": "university-reforms-acts",
+      "title": "University Reforms & Governance"
+    },
+    "tags": [
+      "Bihar",
+      "Patna News",
+      "Hindustan Times"
+    ],
+    "source_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+    "is_print_exclusive": false,
+    "content_type": "ht_dispatch",
+    "provenance": {
+      "primary_source": {
+        "publication": "Hindustan Times",
+        "edition": "Patna / National",
+        "canonical_url": "https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+        "original_article_id": "101798632902154",
+        "published_at": "2026-12-30T12:15:01.000Z",
+        "dateline": "Patna",
+        "is_print_exclusive": false
+      },
+      "archival_source": {
+        "wayback_url": "https://web.archive.org/web/https://www.hindustantimes.com/cities/patna-news/bihar-gets-third-university-since-sept-101798632902154.html",
+        "wayback_timestamp": null,
+        "archive_status": "pending_snapshot"
+      },
+      "document_provenance": {
+        "has_pdf_scan": false,
+        "pdf_asset_path": null,
+        "pdf_public_url": null
+      },
+      "verification": {
+        "content_sha256": "f166841c08e50e1b74cdebbe400b98fb3b2d76e4638d9602adabc0c9e142a9da",
+        "last_verified_at": "2027-01-01T08:55:50.432Z",
+        "integrity_status": "tamper_proof",
+        "transcription_method": "HT Digital JSON-LD & DOM Extraction (Non-Negotiable Body Rule Verified)"
+      }
+    },
+    "body_markdown": "# Bihar gets third university since Sept\n\n**Patna** — The Samrat Cabinet approved the creation of Licchavi University on Wednesday, marking the third state university announced in Bihar since September. The new institution will include all constituent and affiliated colleges in the Vaishali district, which were previously under the jurisdiction of BBA Bihar University, Muzaffarpur.\n\nIn November, the Bihar government notified the establishment of Ramdhari Singh Dinkar University in Begusarai to oversee higher education institutions in the Begusarai and Khagaria districts, excluding those affiliated with Kameshwar Singh Darbhanga Sanskrit University (KSDSU). This followed the cabinet's September approval of the Mata Sita Women's University in Patna, a project originally proposed in 2014 and announced by the Chief Minister on Raksha Bandhan.\n\nThe modalities for the functioning of the new universities would be worked out soon, said a department of higher education official.\n\nAll the three new universities will be under the Bihar Specialized Universities Act, 2026, with the chief minister as the chancellor, a move aimed at bringing the new universities under the government control.\n\nWhile traditional and conventional state universities in Bihar continue to have the Governor of Bihar as chancellor, the move to make CM as the chancellor was first started in 2021 with three new universities - Bihar Engineering University (Patna), Bihar University of Health Sciences (Patna) and Bihar Sports University (Rajgir).\n\n\"The establishment of Licchavi University under the Bihar Special Universities Act, 2026 will create new opportunities in higher education across Bihar, including Vaishali, and make it easier for students to access quality education,\" said the CM.\n\nThe new universities will ensure proper administration of affiliated and constituent higher education institutions under their respective jurisdiction.\n\nAdministrative approval has also been granted for the salaries and other remuneration of the proposed Licchavi University officers and staff as part of its establishment.\n\n\"Our government remains committed to expanding education in the state and building a bright future for young people,\" the CM said.\n\nThe last time three new state universities were established was in 2018 -- Pataliputra University, Munger University, and Purnea University -- all of which are still awaiting the construction of their own standalone campuses\n\nBihar also has its third central university in the pipeline, with the Cabinet earlier this month approving ₹115.19 crore for land acquisition in Bhagalpur district for the proposed Vikramshila University, which was announced in 2015.\n\nThe matter was also raised in the Parliament recently to fast track the construction in the vicinity of the historical site of Vikramshila and starting classes from a temporary campus.\n\nBihar already has a fully functional Central University of South Bihar (CUSB), set up in 2009, on a sprawling campus at Panchanpur in Gaya, while the Mahatma Gandhi Central University has been functioning from temporary venues since 2016, but is yet to have its own campus. The land for it has, however, now been allotted.\n\nNalanda University in Rajgir, though envisioned as an international seat of learning, is also in the UGC's list of central universities, but it is under the ministry of external affairs and has a different set up.\n\nAccording to rough estimates, Bihar still has a much smaller share of universities, including private universities, compared to its population -- roughly 2.5% of India's total universities despite accounting for nearly 10% of the country's population.\n\nHigher education director NK Agarwal said that smaller and localised universities would lead to greater access to youth for achieving higher gross enrolment ratio (GER), which still remains very low in the state, and better administrative control.",
+    "is_author_blog": false
+  },
+  {
     "id": "x_2138094128936456572",
     "slug": "samrat-invites-sikh-pilgrims-from-punjab-to-prakash-parv-456572",
     "title": "Samrat invites Sikh pilgrims from Punjab to Prakash Parv",
