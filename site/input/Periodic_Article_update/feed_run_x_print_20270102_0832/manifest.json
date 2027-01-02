@@ -1,0 +1,20 @@
+{
+  "package_name": "feed_run_x_print_20270102_0832",
+  "generated_at": "2027-01-02T08:32:49.135Z",
+  "article_count": 2,
+  "source_type": "x_print_clippings",
+  "articles": [
+    {
+      "id": "x_2139159067390316606",
+      "slug": "bihar-to-set-up-panel-to-execute-exam-reforms-316606",
+      "title": "Bihar to set up panel to execute exam reforms",
+      "sha256": "61fd732fb5ebd0118a8305e1a7aa85dc30338980d0b95c73b8f2da43f41d1008"
+    },
+    {
+      "id": "x_2138813087482617923",
+      "slug": "munger-govt-proposes-setting-up-ang-raj-karn-forestry-univer-617923",
+      "title": "Munger: Govt proposes setting up Ang Raj Karn forestry university",
+      "sha256": "da366af8e0913f44fad2357dc689e69b35bcd431cd748392a828aaa6f724b738"
+    }
+  ]
+}
